@@ -1,0 +1,6233 @@
+{
+  "articles": {
+    "23555247": {
+      "date": "2013-03-21",
+      "doi": "10.1371/journal.ppat.1003231",
+      "journal": "PLoS Pathog",
+      "pmid": "23555247",
+      "relations": [
+        {
+          "id": "28253362",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "38709723",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "25974275": {
+      "date": "2015-09-01",
+      "doi": "10.1097/aap.0000000000000125",
+      "journal": "Reg Anesth Pain Med",
+      "pmid": "25974275",
+      "relations": [
+        {
+          "id": "26678761",
+          "source": "MED",
+          "type": "Comment in"
+        },
+        {
+          "id": "38719231",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "27058413": {
+      "date": "2016-05-01",
+      "doi": "10.18632/oncotarget.8583",
+      "journal": "Oncotarget",
+      "pmid": "27058413",
+      "relations": [
+        {
+          "id": "38712739",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "30218674": {
+      "date": "2018-09-12",
+      "doi": "10.1016/j.neuropharm.2018.09.015",
+      "journal": "Neuropharmacology",
+      "pmid": "30218674",
+      "relations": [
+        {
+          "id": "38719732",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "31606431": {
+      "date": "2019-10-10",
+      "doi": "10.1016/j.freeradbiomed.2019.10.006",
+      "journal": "Free Radic Biol Med",
+      "pmid": "31606431",
+      "relations": [
+        {
+          "id": "38718559",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "32176741": {
+      "date": "2020-03-16",
+      "doi": "10.1371/journal.ppat.1008437",
+      "journal": "PLoS Pathog",
+      "pmid": "32176741",
+      "relations": [
+        {
+          "id": "38709737",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "32181889": {
+      "date": "2020-03-17",
+      "doi": "10.1111/trf.15762",
+      "journal": "Transfusion",
+      "pmid": "32181889",
+      "relations": [
+        {
+          "id": "38708709",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "32374731": {
+      "date": "2020-05-06",
+      "doi": "10.1371/journal.pone.0232011",
+      "journal": "PLoS One",
+      "pmid": "32374731",
+      "relations": [
+        {
+          "id": "38713658",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "32411831": {
+      "date": "2020-04-29",
+      "doi": "10.1136/bmjpo-2019-000630",
+      "journal": "BMJ Paediatr Open",
+      "pmid": "32411831",
+      "relations": [
+        {
+          "id": "38719566",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "32485046": {
+      "date": "2020-07-01",
+      "doi": "10.1002/anie.202005739",
+      "journal": "Angew Chem Int Ed Engl",
+      "pmid": "32485046",
+      "relations": [
+        {
+          "id": "38713195",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "32701172": {
+      "date": "2020-07-23",
+      "doi": "10.1111/aos.14543",
+      "journal": "Acta Ophthalmol",
+      "pmid": "32701172",
+      "relations": [
+        {
+          "id": "38711164",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "33941781": {
+      "date": "2021-05-03",
+      "doi": "10.1038/s41467-021-22784-y",
+      "journal": "Nat Commun",
+      "pmid": "33941781",
+      "relations": [
+        {
+          "id": "38714655",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "33970103": {
+      "date": "2021-05-10",
+      "doi": "10.7554/elife.66608",
+      "journal": "Elife",
+      "pmid": "33970103",
+      "relations": [
+        {
+          "id": "38713184",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR270451",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "34221542": {
+      "date": "2021-07-01",
+      "doi": "10.14336/ad.2021.0511",
+      "journal": "Aging Dis",
+      "pmid": "34221542",
+      "relations": [
+        {
+          "id": "37728584",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "34264976": {
+      "date": "2021-07-15",
+      "doi": "10.1371/journal.pone.0253728",
+      "journal": "PLoS One",
+      "pmid": "34264976",
+      "relations": [
+        {
+          "id": "38713683",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "34653565": {
+      "date": "2021-10-13",
+      "doi": "10.1016/j.diabres.2021.109092",
+      "journal": "Diabetes Res Clin Pract",
+      "pmid": "34653565",
+      "relations": [
+        {
+          "id": "38719761",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "34797660": {
+      "date": "2021-11-19",
+      "doi": "10.1021/acs.jcim.1c01089",
+      "journal": "J Chem Inf Model",
+      "pmid": "34797660",
+      "relations": [
+        {
+          "id": "38713760",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "35250719": {
+      "date": "2022-02-18",
+      "doi": "10.3389/fpsyg.2022.780059",
+      "journal": "Front Psychol",
+      "pmid": "35250719",
+      "relations": [
+        {
+          "id": "38770249",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "35441711": {
+      "date": "2022-04-20",
+      "doi": "10.1111/jan.15258",
+      "journal": "J Adv Nurs",
+      "pmid": "35441711",
+      "relations": [
+        {
+          "id": "38708588",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "35510299": {
+      "date": "2022-05-19",
+      "doi": "10.1111/ejn.15684",
+      "journal": "Eur J Neurosci",
+      "pmid": "35510299",
+      "relations": [
+        {
+          "id": "38712542",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR171942",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "35977778": {
+      "date": "2022-08-17",
+      "doi": "10.1136/rapm-2021-103452",
+      "journal": "Reg Anesth Pain Med",
+      "pmid": "35977778",
+      "relations": [
+        {
+          "id": "38719230",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "35998517": {
+      "date": "2022-09-04",
+      "doi": "10.1002/adma.202109973",
+      "journal": "Adv Mater",
+      "pmid": "35998517",
+      "relations": [
+        {
+          "id": "38708809",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36195533": {
+      "date": "2022-10-02",
+      "doi": "10.1016/j.jormas.2022.09.018",
+      "journal": "J Stomatol Oral Maxillofac Surg",
+      "pmid": "36195533",
+      "relations": [
+        {
+          "id": "38714435",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36265905": {
+      "date": "2022-11-09",
+      "doi": "10.1523/eneuro.0207-22.2022",
+      "journal": "eNeuro",
+      "pmid": "36265905",
+      "relations": [
+        {
+          "id": "38719456",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36342139": {
+      "date": "2022-11-07",
+      "doi": "10.1128/aem.01635-22",
+      "journal": "Appl Environ Microbiol",
+      "pmid": "36342139",
+      "relations": [
+        {
+          "id": "38712952",
+          "source": "MED",
+          "type": "Republished in"
+        },
+        {
+          "id": "38712953",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36385624": {
+      "date": "2022-11-16",
+      "doi": "10.1038/s41598-022-23972-6",
+      "journal": "Sci Rep",
+      "pmid": "36385624",
+      "relations": [
+        {
+          "id": "38710928",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36412898": {
+      "date": "2022-11-19",
+      "doi": "10.3390/jfb13040257",
+      "journal": "J Funct Biomater",
+      "pmid": "36412898",
+      "relations": [
+        {
+          "id": "38786648",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36490235": {
+      "date": "2022-12-09",
+      "doi": "10.1371/journal.pone.0277907",
+      "journal": "PLoS One",
+      "pmid": "36490235",
+      "relations": [
+        {
+          "id": "38713703",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36696921": {
+      "date": "2023-01-22",
+      "doi": "10.1016/j.jiac.2023.01.007",
+      "journal": "J Infect Chemother",
+      "pmid": "36696921",
+      "relations": [
+        {
+          "id": "38710470",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36792013": {
+      "date": "2023-02-14",
+      "doi": "10.1016/j.neuro.2023.02.004",
+      "journal": "Neurotoxicology",
+      "pmid": "36792013",
+      "relations": [
+        {
+          "id": "38714368",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "36890500": {
+      "date": "2023-03-08",
+      "doi": "10.1186/s12887-023-03918-1",
+      "journal": "BMC Pediatr",
+      "pmid": "36890500",
+      "relations": [
+        {
+          "id": "38711097",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR576645",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "36987152": {
+      "date": "2023-03-09",
+      "doi": "10.3390/polym15061371",
+      "journal": "Polymers (Basel)",
+      "pmid": "36987152",
+      "relations": [
+        {
+          "id": "38794637",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37012865": {
+      "date": "2023-03-08",
+      "doi": "10.1016/j.intimp.2023.109960",
+      "journal": "Int Immunopharmacol",
+      "pmid": "37012865",
+      "relations": [
+        {
+          "id": "38719728",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37016132": {
+      "date": "2023-04-04",
+      "doi": "10.1038/s41598-023-32761-8",
+      "journal": "Sci Rep",
+      "pmid": "37016132",
+      "relations": [
+        {
+          "id": "38714728",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37040259": {
+      "date": "2023-09-19",
+      "doi": "10.1002/adma.202301314",
+      "journal": "Adv Mater",
+      "pmid": "37040259",
+      "relations": [
+        {
+          "id": "38708773",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37064645": {
+      "date": "2023-03-31",
+      "doi": "10.4102/hsag.v28i0.2159",
+      "journal": "Health SA",
+      "pmid": "37064645",
+      "relations": [
+        {
+          "id": "38841349",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37067860": {
+      "date": "2023-05-11",
+      "doi": "10.1039/d3fo00092c",
+      "journal": "Food Funct",
+      "pmid": "37067860",
+      "relations": [
+        {
+          "id": "38651997",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37069987": {
+      "date": "2023-01-19",
+      "doi": "10.1016/j.ekir.2023.01.015",
+      "journal": "Kidney Int Rep",
+      "pmid": "37069987",
+      "relations": [
+        {
+          "id": "39081775",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37191083": {
+      "date": "2023-06-06",
+      "doi": "10.1039/d3dt01357j",
+      "journal": "Dalton Trans",
+      "pmid": "37191083",
+      "relations": [
+        {
+          "id": "38655685",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37222274": {
+      "date": "2023-05-24",
+      "doi": "10.1021/acsami.3c04234",
+      "journal": "ACS Appl Mater Interfaces",
+      "pmid": "37222274",
+      "relations": [
+        {
+          "id": "38713505",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37252959": {
+      "date": "2023-05-30",
+      "doi": "10.1073/pnas.2220021120",
+      "journal": "Proc Natl Acad Sci U S A",
+      "pmid": "37252959",
+      "relations": [
+        {
+          "id": "38709936",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37254890": {
+      "date": "2023-05-31",
+      "doi": "10.4081/ejh.2023.3535",
+      "journal": "Eur J Histochem",
+      "pmid": "37254890",
+      "relations": [
+        {
+          "id": "38713031",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37377556": {
+      "date": "2023-06-12",
+      "doi": "10.3389/fpubh.2023.1082581",
+      "journal": "Front Public Health",
+      "pmid": "37377556",
+      "relations": [
+        {
+          "id": "38770359",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37417885": {
+      "date": "2023-07-07",
+      "doi": "10.1021/acs.jpcb.3c02970",
+      "journal": "J Phys Chem B",
+      "pmid": "37417885",
+      "relations": [
+        {
+          "id": "38712629",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37572874": {
+      "date": "2023-08-11",
+      "doi": "10.1016/j.cryobiol.2023.104566",
+      "journal": "Cryobiology",
+      "pmid": "37572874",
+      "relations": [
+        {
+          "id": "38719766",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37705899": {
+      "date": "2023-07-01",
+      "doi": "10.1016/j.ekir.2023.06.022",
+      "journal": "Kidney Int Rep",
+      "pmid": "37705899",
+      "relations": [
+        {
+          "id": "39081751",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37741884": {
+      "date": "2023-09-23",
+      "doi": "10.1038/s41598-023-43227-2",
+      "journal": "Sci Rep",
+      "pmid": "37741884",
+      "relations": [
+        {
+          "id": "38710777",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37786434": {
+      "date": "2023-03-13",
+      "doi": "10.1093/hr/uhad044",
+      "journal": "Hortic Res",
+      "pmid": "37786434",
+      "relations": [
+        {
+          "id": "39995851",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37791770": {
+      "date": "2023-10-04",
+      "doi": "10.1128/spectrum.02585-23",
+      "journal": "Microbiol Spectr",
+      "pmid": "37791770",
+      "relations": [
+        {
+          "id": "38712957",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37848462": {
+      "date": "2023-10-17",
+      "doi": "10.1038/s41598-023-41980-y",
+      "journal": "Sci Rep",
+      "pmid": "37848462",
+      "relations": [
+        {
+          "id": "38714723",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR626845",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "37873835": {
+      "date": "2023-10-09",
+      "doi": "10.3390/neurolint15040078",
+      "journal": "Neurol Int",
+      "pmid": "37873835",
+      "relations": [
+        {
+          "id": "38804484",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37943075": {
+      "date": "2023-11-27",
+      "doi": "10.1039/d3fo02820h",
+      "journal": "Food Funct",
+      "pmid": "37943075",
+      "relations": [
+        {
+          "id": "38623634",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37965279": {
+      "date": "2023-11-09",
+      "doi": "10.2147/ijn.s431061",
+      "journal": "Int J Nanomedicine",
+      "pmid": "37965279",
+      "relations": [
+        {
+          "id": "38736652",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "37990058": {
+      "date": "2023-11-21",
+      "doi": "10.1038/s42003-023-05559-7",
+      "journal": "Commun Biol",
+      "pmid": "37990058",
+      "relations": [
+        {
+          "id": "38714887",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR692804",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "38038457": {
+      "date": "2023-12-01",
+      "doi": "10.1128/spectrum.02866-23",
+      "journal": "Microbiol Spectr",
+      "pmid": "38038457",
+      "relations": [
+        {
+          "id": "38712958",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38066037": {
+      "date": "2023-12-07",
+      "doi": "10.1038/s41598-023-48542-2",
+      "journal": "Sci Rep",
+      "pmid": "38066037",
+      "relations": [
+        {
+          "id": "38710816",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38076079": {
+      "date": "2023-11-22",
+      "doi": "10.1016/j.heliyon.2023.e22187",
+      "journal": "Heliyon",
+      "pmid": "38076079",
+      "relations": [
+        {
+          "id": "38887381",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38095350": {
+      "date": "2023-12-28",
+      "doi": "10.1002/anie.202315005",
+      "journal": "Angew Chem Int Ed Engl",
+      "pmid": "38095350",
+      "relations": [
+        {
+          "id": "38713199",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38113085": {
+      "date": "2024-01-18",
+      "doi": "10.1039/d3cc04777f",
+      "journal": "Chem Commun (Camb)",
+      "pmid": "38113085",
+      "relations": [
+        {
+          "id": "38683137",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38206409": {
+      "date": "2024-01-11",
+      "doi": "10.1007/s10856-023-06768-6",
+      "journal": "J Mater Sci Mater Med",
+      "pmid": "38206409",
+      "relations": [
+        {
+          "id": "38710980",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38236046": {
+      "date": "2024-01-18",
+      "doi": "10.1021/acsnano.3c09576",
+      "journal": "ACS Nano",
+      "pmid": "38236046",
+      "relations": [
+        {
+          "id": "38713192",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38263255": {
+      "date": "2024-01-23",
+      "doi": "10.1038/s41419-024-06474-3",
+      "journal": "Cell Death Dis",
+      "pmid": "38263255",
+      "relations": [
+        {
+          "id": "38714647",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38264914": {
+      "date": "2024-01-24",
+      "doi": "10.1161/cir.0000000000001209",
+      "journal": "Circulation",
+      "pmid": "38264914",
+      "relations": [
+        {
+          "id": "38709844",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "40549848",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38295622": {
+      "date": "2024-01-31",
+      "doi": "10.1016/j.visres.2024.108363",
+      "journal": "Vision Res",
+      "pmid": "38295622",
+      "relations": [
+        {
+          "id": "38718619",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR570784",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "38296977": {
+      "date": "2024-02-01",
+      "doi": "10.1038/s41467-024-45328-6",
+      "journal": "Nat Commun",
+      "pmid": "38296977",
+      "relations": [
+        {
+          "id": "38714657",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38301617": {
+      "date": "2024-02-01",
+      "doi": "10.1159/000536586",
+      "journal": "Neuroendocrinology",
+      "pmid": "38301617",
+      "relations": [
+        {
+          "id": "38710178",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38323487": {
+      "date": "2024-02-19",
+      "doi": "10.1039/d3fo05076a",
+      "journal": "Food Funct",
+      "pmid": "38323487",
+      "relations": [
+        {
+          "id": "38646732",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38341558": {
+      "date": "2024-02-10",
+      "doi": "10.1186/s12917-024-03895-2",
+      "journal": "BMC Vet Res",
+      "pmid": "38341558",
+      "relations": [
+        {
+          "id": "38714992",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38383600": {
+      "date": "2024-02-21",
+      "doi": "10.1038/s41467-024-45693-2",
+      "journal": "Nat Commun",
+      "pmid": "38383600",
+      "relations": [
+        {
+          "id": "38714829",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38409583": {
+      "date": "2024-02-26",
+      "doi": "10.1038/s41598-024-55458-y",
+      "journal": "Sci Rep",
+      "pmid": "38409583",
+      "relations": [
+        {
+          "id": "38710712",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38418903": {
+      "date": "2024-02-28",
+      "doi": "10.1038/s43856-024-00458-2",
+      "journal": "Commun Med (Lond)",
+      "pmid": "38418903",
+      "relations": [
+        {
+          "id": "38714882",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38423026": {
+      "date": "2024-02-26",
+      "doi": "10.1016/s2213-8587(23)00385-6",
+      "journal": "Lancet Diabetes Endocrinol",
+      "pmid": "38423026",
+      "relations": [
+        {
+          "id": "38430914",
+          "source": "MED",
+          "type": "Comment in"
+        },
+        {
+          "id": "38723645",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38435979": {
+      "date": "2024-02-15",
+      "doi": "10.3389/fpsyt.2024.1323846",
+      "journal": "Front Psychiatry",
+      "pmid": "38435979",
+      "relations": [
+        {
+          "id": "38774433",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "42422514",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38450630": {
+      "date": "2024-03-07",
+      "doi": "10.1080/13607863.2024.2320132",
+      "journal": "Aging Ment Health",
+      "pmid": "38450630",
+      "relations": [
+        {
+          "id": "38711350",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38461300": {
+      "date": "2024-03-09",
+      "doi": "10.1186/s12903-024-03966-8",
+      "journal": "BMC Oral Health",
+      "pmid": "38461300",
+      "relations": [
+        {
+          "id": "38714967",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38480868": {
+      "date": "2024-03-13",
+      "doi": "10.1038/s41698-024-00519-8",
+      "journal": "NPJ Precis Oncol",
+      "pmid": "38480868",
+      "relations": [
+        {
+          "id": "38710993",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38486010": {
+      "date": "2024-03-14",
+      "doi": "10.1038/s41598-024-56478-4",
+      "journal": "Sci Rep",
+      "pmid": "38486010",
+      "relations": [
+        {
+          "id": "38710710",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38487192": {
+      "date": "2024-02-29",
+      "doi": "10.3389/fpubh.2024.1355384",
+      "journal": "Front Public Health",
+      "pmid": "38487192",
+      "relations": [
+        {
+          "id": "38774046",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38498240": {
+      "date": "2024-03-18",
+      "doi": "10.1007/s11701-024-01840-x",
+      "journal": "J Robot Surg",
+      "pmid": "38498240",
+      "relations": [
+        {
+          "id": "38709393",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR754589",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "38504387": {
+      "date": "2024-03-19",
+      "doi": "10.1002/ajh.27283",
+      "journal": "Am J Hematol",
+      "pmid": "38504387",
+      "relations": [
+        {
+          "id": "38712755",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "39665297",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "40183142",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38508143": {
+      "date": "2024-03-01",
+      "doi": "10.1016/j.xcrm.2024.101477",
+      "journal": "Cell Rep Med",
+      "pmid": "38508143",
+      "relations": [
+        {
+          "id": "38718795",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38514521": {
+      "date": "2024-03-22",
+      "doi": "10.1007/s00701-024-06015-z",
+      "journal": "Acta Neurochir (Wien)",
+      "pmid": "38514521",
+      "relations": [
+        {
+          "id": "38713321",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38514723": {
+      "date": "2024-03-21",
+      "doi": "10.1038/s41598-024-57503-2",
+      "journal": "Sci Rep",
+      "pmid": "38514723",
+      "relations": [
+        {
+          "id": "38710743",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR687538",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "38517472": {
+      "date": "2024-03-22",
+      "doi": "10.2196/49133",
+      "journal": "JMIR Form Res",
+      "pmid": "38517472",
+      "relations": [
+        {
+          "id": "38713906",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38519507": {
+      "date": "2024-03-22",
+      "doi": "10.1038/s41598-024-56840-6",
+      "journal": "Sci Rep",
+      "pmid": "38519507",
+      "relations": [
+        {
+          "id": "38710899",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38549631": {
+      "date": "2024-03-15",
+      "doi": "10.3233/adr-230077",
+      "journal": "J Alzheimers Dis Rep",
+      "pmid": "38549631",
+      "relations": [
+        {
+          "id": "38746642",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38555403": {
+      "date": "2024-03-30",
+      "doi": "10.1038/s41538-024-00261-2",
+      "journal": "NPJ Sci Food",
+      "pmid": "38555403",
+      "relations": [
+        {
+          "id": "38710681",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38563820": {
+      "date": "2024-04-02",
+      "doi": "10.1084/jem.20232387",
+      "journal": "J Exp Med",
+      "pmid": "38563820",
+      "relations": [
+        {
+          "id": "38709237",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38582089": {
+      "date": "2024-04-03",
+      "doi": "10.1016/s1473-3099(24)00142-7",
+      "journal": "Lancet Infect Dis",
+      "pmid": "38582089",
+      "relations": [
+        {
+          "id": "38582090",
+          "source": "MED",
+          "type": "Comment in"
+        },
+        {
+          "id": "38723651",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "41935532",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38589664": {
+      "date": "2024-04-08",
+      "doi": "10.1038/s41698-024-00561-6",
+      "journal": "NPJ Precis Oncol",
+      "pmid": "38589664",
+      "relations": [
+        {
+          "id": "38710943",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38589856": {
+      "date": "2024-04-08",
+      "doi": "10.1186/s12885-024-12225-6",
+      "journal": "BMC Cancer",
+      "pmid": "38589856",
+      "relations": [
+        {
+          "id": "38711003",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38605874": {
+      "date": "2024-03-28",
+      "doi": "10.3389/fpubh.2024.1302256",
+      "journal": "Front Public Health",
+      "pmid": "38605874",
+      "relations": [
+        {
+          "id": "38770360",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38609456": {
+      "date": "2024-04-12",
+      "doi": "10.1038/s41598-024-59268-0",
+      "journal": "Sci Rep",
+      "pmid": "38609456",
+      "relations": [
+        {
+          "id": "38710761",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38609917": {
+      "date": "2024-04-12",
+      "doi": "10.1186/s12885-024-12188-8",
+      "journal": "BMC Cancer",
+      "pmid": "38609917",
+      "relations": [
+        {
+          "id": "38711002",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38609949": {
+      "date": "2024-04-12",
+      "doi": "10.1186/s13584-024-00608-w",
+      "journal": "Isr J Health Policy Res",
+      "pmid": "38609949",
+      "relations": [
+        {
+          "id": "38715112",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38622564": {
+      "date": "2024-04-15",
+      "doi": "10.1186/s12889-024-18527-5",
+      "journal": "BMC Public Health",
+      "pmid": "38622564",
+      "relations": [
+        {
+          "id": "38711030",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38625547": {
+      "date": "2024-04-16",
+      "doi": "10.1080/02813432.2024.2335537",
+      "journal": "Scand J Prim Health Care",
+      "pmid": "38625547",
+      "relations": [
+        {
+          "id": "38713632",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38632178": {
+      "date": "2024-04-17",
+      "doi": "10.1208/s12248-024-00921-x",
+      "journal": "AAPS J",
+      "pmid": "38632178",
+      "relations": [
+        {
+          "id": "38710975",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "39251474",
+          "source": "MED",
+          "type": "Comment in"
+        }
+      ]
+    },
+    "38632277": {
+      "date": "2024-04-17",
+      "doi": "10.1038/s41598-024-57504-1",
+      "journal": "Sci Rep",
+      "pmid": "38632277",
+      "relations": [
+        {
+          "id": "38710811",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38633297": {
+      "date": "2024-04-01",
+      "doi": "10.1021/acsanm.4c00094",
+      "journal": "ACS Appl Nano Mater",
+      "pmid": "38633297",
+      "relations": [
+        {
+          "id": "38808307",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38636935": {
+      "date": "2024-04-16",
+      "doi": "10.1016/j.exppara.2024.108754",
+      "journal": "Exp Parasitol",
+      "pmid": "38636935",
+      "relations": [
+        {
+          "id": "38718530",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38637717": {
+      "date": "2024-04-18",
+      "doi": "10.1038/s42003-024-06142-4",
+      "journal": "Commun Biol",
+      "pmid": "38637717",
+      "relations": [
+        {
+          "id": "38710925",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38650692": {
+      "date": "2024-04-22",
+      "doi": "10.1039/d4ra02616k",
+      "journal": "RSC Adv",
+      "pmid": "38650692",
+      "relations": [
+        {
+          "id": "38716107",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38658524": {
+      "date": "2024-04-24",
+      "doi": "10.1038/s41467-024-47764-w",
+      "journal": "Nat Commun",
+      "pmid": "38658524",
+      "relations": [
+        {
+          "id": "38714687",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38658780": {
+      "date": "2024-04-24",
+      "doi": "10.1038/s41598-024-60125-3",
+      "journal": "Sci Rep",
+      "pmid": "38658780",
+      "relations": [
+        {
+          "id": "38714833",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38663947": {
+      "date": "2024-05-01",
+      "doi": "10.1016/s2213-8587(24)00071-8",
+      "journal": "Lancet Diabetes Endocrinol",
+      "pmid": "38663947",
+      "relations": [
+        {
+          "id": "38723648",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "39174156",
+          "source": "MED",
+          "type": "Comment in"
+        }
+      ]
+    },
+    "38692816": {
+      "date": "2024-05-01",
+      "doi": "10.1016/j.hrthm.2024.02.058",
+      "journal": "Heart Rhythm",
+      "pmid": "38692816",
+      "relations": [
+        {
+          "id": "38729216",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38699675": {
+      "date": "2024-04-17",
+      "doi": "10.3389/fnins.2024.1390216",
+      "journal": "Front Neurosci",
+      "pmid": "38699675",
+      "relations": [
+        {
+          "id": "38770240",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "38720950": {
+      "date": "2024-04-16",
+      "doi": "10.1212/cpj.0000000000200313",
+      "journal": "Neurol Clin Pract",
+      "pmid": "38720950",
+      "relations": [
+        {
+          "id": "38726225",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "39279865": {
+      "date": "2024-03-28",
+      "doi": "10.1007/s42994-024-00149-5",
+      "journal": "aBIOTECH",
+      "pmid": "39279865",
+      "relations": [
+        {
+          "id": "39279859",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    }
+  },
+  "crossref": {
+    "10.1002/adma.202109973": {
+      "DOI": "10.1002/adma.202109973",
+      "sha256": "d827756abb25147b14c7c864b4a86a362d205adbd57bfd2ec905307c45fd5c8b",
+      "status": 200,
+      "time": "2026-12-22T03:13:20+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1002/adma.202405169",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1002/adma.202109973"
+    },
+    "10.1002/adma.202301314": {
+      "DOI": "10.1002/adma.202301314",
+      "sha256": "58db13b2b7966337dc4b5d21d0de6fa4698ceda47fc5aaf19dfed42875b46967",
+      "status": 200,
+      "time": "2026-12-22T03:13:22+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1002/adma.202404615",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1002/adma.202301314"
+    },
+    "10.1002/adma.202404615": {
+      "DOI": "10.1002/adma.202404615",
+      "sha256": "9736b060a2e9bb951b2e11f6d72aee2179a1bcc8283014cd01dc9585a44001ed",
+      "status": 200,
+      "time": "2026-12-22T03:13:23+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1002/adma.202301314",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1002/adma.202404615"
+    },
+    "10.1002/adma.202405169": {
+      "DOI": "10.1002/adma.202405169",
+      "sha256": "39fc43504023e675025302f25b488cbdde2e9e8878fefa56a0325beb1d6af137",
+      "status": 200,
+      "time": "2026-12-22T03:13:24+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1002/adma.202109973",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1002/adma.202405169"
+    },
+    "10.1002/ajh.27283": {
+      "DOI": "10.1002/ajh.27283",
+      "sha256": "9c146e4a6f940f53f8437edaec5c051e07d7d794ad978e6d07e54d21bb2b986a",
+      "status": 200,
+      "time": "2026-12-22T03:13:26+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1002/ajh.27356",
+          "source": "publisher",
+          "type": "correction"
+        },
+        {
+          "DOI": "10.1002/ajh.27551",
+          "source": "publisher",
+          "type": "correction"
+        },
+        {
+          "DOI": "10.1002/ajh.27674",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1002/ajh.27283"
+    },
+    "10.1002/ajh.27356": {
+      "DOI": "10.1002/ajh.27356",
+      "sha256": "90d8fb8cbf44f791b6cc828d48e675e97ad18ea966cf4b072b4aeb013a15d2fa",
+      "status": 200,
+      "time": "2026-12-22T03:13:27+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1002/ajh.27283",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1002/ajh.27356"
+    },
+    "10.1002/anie.202005739": {
+      "DOI": "10.1002/anie.202005739",
+      "sha256": "ae9b474df350a3ccea2969e83002faafab021dd0ba28241f6e4382ef3e6d460d",
+      "status": 200,
+      "time": "2026-12-22T03:13:29+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1002/anie.202407358",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1002/anie.202005739"
+    },
+    "10.1002/anie.202315005": {
+      "DOI": "10.1002/anie.202315005",
+      "sha256": "06ddff6e013f19f0a812f9e841bc2c423be787c06c3d8d3cbf8881ae2db62313",
+      "status": 200,
+      "time": "2026-12-22T03:13:30+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1002/anie.202404023",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1002/anie.202315005"
+    },
+    "10.1002/anie.202404023": {
+      "DOI": "10.1002/anie.202404023",
+      "sha256": "f355f857e274974ffaea11f5b6685298c0a940ea34a76999612d313abe6641de",
+      "status": 200,
+      "time": "2026-12-22T03:13:32+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1002/anie.202315005",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1002/anie.202404023"
+    },
+    "10.1002/anie.202407358": {
+      "DOI": "10.1002/anie.202407358",
+      "sha256": "4fa9dd0668af4c22bd4652a0a83b2b6bc2a327cfdc6768e57fa43217fcf592db",
+      "status": 200,
+      "time": "2026-12-22T03:13:33+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1002/anie.202005739",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1002/anie.202407358"
+    },
+    "10.1007/s00701-024-06015-z": {
+      "DOI": "10.1007/s00701-024-06015-z",
+      "sha256": "7b0c869d71d6a95822055f256e39e1253e2a4f1b765a6f713d8f7e3cc5955415",
+      "status": 200,
+      "time": "2026-12-22T03:13:35+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1007/s00701-024-06095-x",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1007/s00701-024-06015-z"
+    },
+    "10.1007/s00701-024-06095-x": {
+      "DOI": "10.1007/s00701-024-06095-x",
+      "sha256": "bf6fe0bc32de7279c4b80cc8b6c293dbcacbd796b06e891029cc1ff248247ec7",
+      "status": 200,
+      "time": "2026-12-22T03:13:36+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1007/s00701-024-06015-z",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1007/s00701-024-06095-x"
+    },
+    "10.1007/s10856-023-06768-6": {
+      "DOI": "10.1007/s10856-023-06768-6",
+      "sha256": "f539f9d709f025c96c801ed1ecfc663f676c8507a88ded71f0b9e98302bbdc59",
+      "status": 200,
+      "time": "2026-12-22T03:13:38+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1007/s10856-024-06787-x",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1007/s10856-023-06768-6"
+    },
+    "10.1007/s10856-024-06787-x": {
+      "DOI": "10.1007/s10856-024-06787-x",
+      "sha256": "c82c326f0a25263e19042e32cd0fee69a01197d76ccf34f628b019d08cdb477f",
+      "status": 200,
+      "time": "2026-12-22T03:13:39+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1007/s10856-023-06768-6",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1007/s10856-024-06787-x"
+    },
+    "10.1007/s11701-024-01840-x": {
+      "DOI": "10.1007/s11701-024-01840-x",
+      "sha256": "0889478b6a31ef1dca1d87424b4e46716d6f4a6caa4dc7e7ae3254cf34909308",
+      "status": 200,
+      "time": "2026-12-22T03:13:41+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1007/s11701-024-01943-5",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1007/s11701-024-01840-x"
+    },
+    "10.1007/s11701-024-01943-5": {
+      "DOI": "10.1007/s11701-024-01943-5",
+      "sha256": "9ba7ec85c2ac44315a5ed47600c6b207e028fbf6a52d0650eeb3287bcba3c51d",
+      "status": 200,
+      "time": "2026-12-22T03:13:42+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1007/s11701-024-01840-x",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1007/s11701-024-01943-5"
+    },
+    "10.1007/s42994-024-00149-5": {
+      "DOI": "10.1007/s42994-024-00149-5",
+      "sha256": "dbf9689a3731c931fffc3e09db2606b2c18d8b9e37f27000c776a4d8cba957ef",
+      "status": 200,
+      "time": "2026-12-22T03:13:43+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1007/s42994-024-00163-7",
+          "source": "publisher",
+          "type": "correction"
+        },
+        {
+          "DOI": "10.1007/s42994-024-00163-7",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1007/s42994-024-00149-5"
+    },
+    "10.1007/s42994-024-00163-7": {
+      "DOI": "10.1007/s42994-024-00163-7",
+      "sha256": "370f622a178d061ac24a14461672782c09089c8eea238f23ea409696b2b127f2",
+      "status": 200,
+      "time": "2026-12-22T03:13:45+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1007/s42994-024-00149-5",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1007/s42994-024-00163-7"
+    },
+    "10.1016/j.cryobiol.2023.104566": {
+      "DOI": "10.1016/j.cryobiol.2023.104566",
+      "sha256": "fa570c15c46b085551e80b018b8fe1586edba474fd3bc5e722e91028082e7ffc",
+      "status": 200,
+      "time": "2026-12-22T03:13:46+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.cryobiol.2024.104900",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.cryobiol.2023.104566"
+    },
+    "10.1016/j.cryobiol.2024.104900": {
+      "DOI": "10.1016/j.cryobiol.2024.104900",
+      "sha256": "3f7804e14d7005740cf7b06d06466926ccdb82e94e45bf3d80836eba033f1d86",
+      "status": 200,
+      "time": "2026-12-22T03:13:48+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.cryobiol.2023.104566",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.cryobiol.2024.104900"
+    },
+    "10.1016/j.diabres.2021.109092": {
+      "DOI": "10.1016/j.diabres.2021.109092",
+      "sha256": "8cfb0916eef9f7a3a4207f8dd6f948d42fea84a3ab065251f2f0337f88e4a738",
+      "status": 200,
+      "time": "2026-12-22T03:13:49+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.diabres.2024.111687",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.diabres.2021.109092"
+    },
+    "10.1016/j.diabres.2024.111687": {
+      "DOI": "10.1016/j.diabres.2024.111687",
+      "sha256": "f03db5a080de2968ac4959d43d828c7e1f3ca453a49f1c30cd3e002bbda17661",
+      "status": 200,
+      "time": "2026-12-22T03:13:51+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.diabres.2021.109092",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.diabres.2024.111687"
+    },
+    "10.1016/j.ekir.2023.01.015": {
+      "DOI": "10.1016/j.ekir.2023.01.015",
+      "sha256": "c4e8d3aa63530d38eaaa7a75f985f9b998a1f96d0031c22ba58823343480b0c0",
+      "status": 200,
+      "time": "2026-12-22T03:13:52+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.ekir.2024.05.001",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.ekir.2023.01.015"
+    },
+    "10.1016/j.ekir.2023.06.022": {
+      "DOI": "10.1016/j.ekir.2023.06.022",
+      "sha256": "34b36cfd812fa8b6e9d7fe8e85793add7d74f2b85c042eca6625a7ee94318336",
+      "status": 200,
+      "time": "2026-12-22T03:13:54+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.ekir.2024.05.002",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.ekir.2023.06.022"
+    },
+    "10.1016/j.ekir.2024.05.001": {
+      "DOI": "10.1016/j.ekir.2024.05.001",
+      "sha256": "2dd4e56304a7f0a1bc91eebc2076696bc5c3014b28a98538cca1895aec6581c2",
+      "status": 200,
+      "time": "2026-12-22T03:13:55+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.ekir.2023.01.015",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.ekir.2024.05.001"
+    },
+    "10.1016/j.ekir.2024.05.002": {
+      "DOI": "10.1016/j.ekir.2024.05.002",
+      "sha256": "7e27c5362b640b979a0cee6e2c2b5bcf4f4e06a0ec44baff32c4e4c8f87867f0",
+      "status": 200,
+      "time": "2026-12-22T03:13:57+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.ekir.2023.06.022",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.ekir.2024.05.002"
+    },
+    "10.1016/j.exppara.2024.108754": {
+      "DOI": "10.1016/j.exppara.2024.108754",
+      "sha256": "356741e83d948b16424293030134665906ed8b3b2cf1d271d172f36b3c057ffa",
+      "status": 200,
+      "time": "2026-12-22T03:13:58+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.exppara.2024.108770",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.exppara.2024.108754"
+    },
+    "10.1016/j.exppara.2024.108770": {
+      "DOI": "10.1016/j.exppara.2024.108770",
+      "sha256": "20b3bf968ea8781d96d793e2e9b967bc7786a2e8bf303e7adc8c29cf4104a648",
+      "status": 200,
+      "time": "2026-12-22T03:14:00+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.exppara.2024.108754",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.exppara.2024.108770"
+    },
+    "10.1016/j.freeradbiomed.2019.10.006": {
+      "DOI": "10.1016/j.freeradbiomed.2019.10.006",
+      "sha256": "8909bd631f8d3106635913b4e7fd9da52870bfc4ee4f2bc2eea4e848918e93e7",
+      "status": 200,
+      "time": "2026-12-22T03:14:01+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.freeradbiomed.2024.05.002",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.freeradbiomed.2019.10.006"
+    },
+    "10.1016/j.freeradbiomed.2024.05.002": {
+      "DOI": "10.1016/j.freeradbiomed.2024.05.002",
+      "sha256": "11bfe16eaa9823d1ca3b8e341741ffe3973454a1bdc4320717ca9c9c2b004388",
+      "status": 200,
+      "time": "2026-12-22T03:14:03+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.freeradbiomed.2019.10.006",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.freeradbiomed.2024.05.002"
+    },
+    "10.1016/j.heliyon.2023.e22187": {
+      "DOI": "10.1016/j.heliyon.2023.e22187",
+      "sha256": "4a9433ca1735fda50288c53f6d41044660b325e92a723165e8bbd8a2d0014bcb",
+      "status": 200,
+      "time": "2026-12-22T03:14:04+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.heliyon.2024.e30645",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.heliyon.2023.e22187"
+    },
+    "10.1016/j.heliyon.2024.e30645": {
+      "DOI": "10.1016/j.heliyon.2024.e30645",
+      "sha256": "ace917dc59a31ecffa252b1fc105617d64fc958901ad7d750d6991b80f50169a",
+      "status": 200,
+      "time": "2026-12-22T03:14:06+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.heliyon.2023.e22187",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.heliyon.2024.e30645"
+    },
+    "10.1016/j.hrthm.2024.02.058": {
+      "DOI": "10.1016/j.hrthm.2024.02.058",
+      "sha256": "d1bc65f8aa82dbc11cc70ac2f4cf836efbd9e118d6af2718f86b6bc700b29fbc",
+      "status": 200,
+      "time": "2026-12-22T03:14:07+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.hrthm.2024.05.003",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.hrthm.2024.02.058"
+    },
+    "10.1016/j.hrthm.2024.05.003": {
+      "DOI": "10.1016/j.hrthm.2024.05.003",
+      "sha256": "e52ace782ffba643315e1697ef5e42504beecacac4f05b446b22ff9ffbb3999c",
+      "status": 200,
+      "time": "2026-12-22T03:14:08+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.hrthm.2024.02.058",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.hrthm.2024.05.003"
+    },
+    "10.1016/j.intimp.2023.109960": {
+      "DOI": "10.1016/j.intimp.2023.109960",
+      "sha256": "0e309b60bb33f2a0a8d74bdce485bad9373a37df1719c8e06812a73a4ab7cf07",
+      "status": 200,
+      "time": "2026-12-22T03:14:10+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.intimp.2024.112213",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.intimp.2023.109960"
+    },
+    "10.1016/j.intimp.2024.112213": {
+      "DOI": "10.1016/j.intimp.2024.112213",
+      "sha256": "8726bf73073515131618c4bb54cc13770bf709b87a0f0db3e22468b23bc00c60",
+      "status": 200,
+      "time": "2026-12-22T03:14:11+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.intimp.2023.109960",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.intimp.2024.112213"
+    },
+    "10.1016/j.jiac.2023.01.007": {
+      "DOI": "10.1016/j.jiac.2023.01.007",
+      "sha256": "84b83c9989592d0eebca63d6e6ea6b5b0b1e014112f607ff5d70d46ebde08c7e",
+      "status": 200,
+      "time": "2026-12-22T03:14:16+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.jiac.2024.05.002",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.jiac.2023.01.007"
+    },
+    "10.1016/j.jiac.2024.05.002": {
+      "DOI": "10.1016/j.jiac.2024.05.002",
+      "sha256": "f4839f2c3a664170ad4e7752a439782482313e7557c925a75df92db58d643c8f",
+      "status": 200,
+      "time": "2026-12-22T03:14:17+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.jiac.2023.01.007",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.jiac.2024.05.002"
+    },
+    "10.1016/j.jormas.2022.09.018": {
+      "DOI": "10.1016/j.jormas.2022.09.018",
+      "sha256": "f4ba7aa8bfa4870266dc13f80fe4a624233c8f2824f5fbfc5795f99e17c18d9a",
+      "status": 200,
+      "time": "2026-12-22T03:14:19+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.jormas.2024.101875",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.jormas.2022.09.018"
+    },
+    "10.1016/j.jormas.2024.101875": {
+      "DOI": "10.1016/j.jormas.2024.101875",
+      "sha256": "81d9f6838fc070f9f6ac51cb702304d7ab46c5fd478ecdcf44d57a5d1f3d3d07",
+      "status": 200,
+      "time": "2026-12-22T03:14:20+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.jormas.2022.09.018",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.jormas.2024.101875"
+    },
+    "10.1016/j.neuro.2023.02.004": {
+      "DOI": "10.1016/j.neuro.2023.02.004",
+      "sha256": "a832bf0e90c41a863aec65fed703b49b94d89d5d5704d40e52e095d1e099c3ab",
+      "status": 200,
+      "time": "2026-12-22T03:14:22+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.neuro.2024.04.006",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.neuro.2023.02.004"
+    },
+    "10.1016/j.neuro.2024.04.006": {
+      "DOI": "10.1016/j.neuro.2024.04.006",
+      "sha256": "360593b742be8055c937c3d4978ee78e5353dc300b6e6225263d31fb7026b5ad",
+      "status": 200,
+      "time": "2026-12-22T03:14:23+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.neuro.2023.02.004",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.neuro.2024.04.006"
+    },
+    "10.1016/j.neuropharm.2018.09.015": {
+      "DOI": "10.1016/j.neuropharm.2018.09.015",
+      "sha256": "8d10c0bbd620473d5430996d92345b58a3ebe893aa8f733852e472fd17112be7",
+      "status": 200,
+      "time": "2026-12-22T03:14:25+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.neuropharm.2024.109980",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.neuropharm.2018.09.015"
+    },
+    "10.1016/j.neuropharm.2024.109980": {
+      "DOI": "10.1016/j.neuropharm.2024.109980",
+      "sha256": "d5c7a6e3225a07f45eb7d2a33e0a09783f7c09056d08d3c960f701eba6a3d839",
+      "status": 200,
+      "time": "2026-12-22T03:14:26+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.neuropharm.2018.09.015",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.neuropharm.2024.109980"
+    },
+    "10.1016/j.visres.2024.108363": {
+      "DOI": "10.1016/j.visres.2024.108363",
+      "sha256": "c421b8bab334565a15e3b254c7df595f87ffbcb6df097b409d5178818fe2dac0",
+      "status": 200,
+      "time": "2026-12-22T03:14:28+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.visres.2024.108415",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.visres.2024.108363"
+    },
+    "10.1016/j.visres.2024.108415": {
+      "DOI": "10.1016/j.visres.2024.108415",
+      "sha256": "282beb19dc81f82cc55ad411f1f6cd557859816f339d5eaf155893e6712cb5d1",
+      "status": 200,
+      "time": "2026-12-22T03:14:29+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.visres.2024.108363",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.visres.2024.108415"
+    },
+    "10.1016/j.xcrm.2024.101477": {
+      "DOI": "10.1016/j.xcrm.2024.101477",
+      "sha256": "18e081bc14c3a82345deae84594a7b6a784bef17f193dd3dc6e85476dc2e5b6e",
+      "status": 200,
+      "time": "2026-12-22T03:14:31+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.xcrm.2024.101563",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/j.xcrm.2024.101477"
+    },
+    "10.1016/j.xcrm.2024.101563": {
+      "DOI": "10.1016/j.xcrm.2024.101563",
+      "sha256": "aed7f397a183898a6a77c7cc28d5659c02ae2b6912afef35d035ac0b7f1d7761",
+      "status": 200,
+      "time": "2026-12-22T03:14:32+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.xcrm.2024.101477",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/j.xcrm.2024.101563"
+    },
+    "10.1016/s1473-3099(24)00142-7": {
+      "DOI": "10.1016/s1473-3099(24)00142-7",
+      "sha256": "ef7ebe1d59e5f9a73d7d4c7edc0d55703f83957afe3011ef39f30be4f18b51b0",
+      "status": 200,
+      "time": "2026-12-22T03:14:34+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/s1473-3099(24)00299-8",
+          "source": "publisher",
+          "type": "erratum"
+        },
+        {
+          "DOI": "10.1016/s1473-3099(26)00181-7",
+          "source": "publisher",
+          "type": "erratum"
+        },
+        {
+          "DOI": "10.1016/s1473-3099(26)00181-7",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/s1473-3099%2824%2900142-7"
+    },
+    "10.1016/s1473-3099(24)00299-8": {
+      "DOI": "10.1016/s1473-3099(24)00299-8",
+      "sha256": "d9e712f1468e3568a01a0abb6fa333620e10f03b0d77838a3aabcd7fb01f5682",
+      "status": 200,
+      "time": "2026-12-22T03:14:35+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/s1473-3099(24)00142-7",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/s1473-3099%2824%2900299-8"
+    },
+    "10.1016/s2213-8587(23)00385-6": {
+      "DOI": "10.1016/s2213-8587(23)00385-6",
+      "sha256": "eaf50fd61dd88389455225ceff1196fda8c5fd2983d971ccd4a54e2fcd6c244e",
+      "status": 200,
+      "time": "2026-12-22T03:14:37+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/s2213-8587(24)00128-1",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/s2213-8587%2823%2900385-6"
+    },
+    "10.1016/s2213-8587(24)00071-8": {
+      "DOI": "10.1016/s2213-8587(24)00071-8",
+      "sha256": "fe02536aeb090e5d5abe8b34acd178437021855537e679f66cc2f4cab2f6a2ab",
+      "status": 200,
+      "time": "2026-12-22T03:14:38+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/s2213-8587(24)00131-1",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1016/s2213-8587%2824%2900071-8"
+    },
+    "10.1016/s2213-8587(24)00128-1": {
+      "DOI": "10.1016/s2213-8587(24)00128-1",
+      "sha256": "756f48caa36647f9c860bf47ce6078cc8766c0526b25473e1a7447424dece7c1",
+      "status": 200,
+      "time": "2026-12-22T03:14:39+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/s2213-8587(23)00385-6",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/s2213-8587%2824%2900128-1"
+    },
+    "10.1016/s2213-8587(24)00131-1": {
+      "DOI": "10.1016/s2213-8587(24)00131-1",
+      "sha256": "145d216e848eb4cdf704e24d3ab1f6d27ef186b8c31a902b923e92ae23a48504",
+      "status": 200,
+      "time": "2026-12-22T03:14:41+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/s2213-8587(24)00071-8",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1016/s2213-8587%2824%2900131-1"
+    },
+    "10.1017/cts.2024.528": {
+      "DOI": "10.1017/cts.2024.528",
+      "sha256": "34a1b976108adc57cc9c888a118daea6b983b1411c1a35e4e20654103b45b52c",
+      "status": 200,
+      "time": "2026-12-22T03:14:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1017/cts.2024.528"
+    },
+    "10.1021/acs.jcim.1c01089": {
+      "DOI": "10.1021/acs.jcim.1c01089",
+      "sha256": "b9402ca35ba0d6a2f1d340de254bb6285b3b2cbb851bb121ba12f46f08633b49",
+      "status": 200,
+      "time": "2026-12-22T03:14:44+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acs.jcim.1c01089"
+    },
+    "10.1021/acs.jcim.4c00686": {
+      "DOI": "10.1021/acs.jcim.4c00686",
+      "sha256": "3c4dadd5d9e4dc38cd3777717482d4686637a202392190478553ff0272d99e4e",
+      "status": 200,
+      "time": "2026-12-22T03:14:45+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acs.jcim.4c00686"
+    },
+    "10.1021/acs.jpcb.3c02970": {
+      "DOI": "10.1021/acs.jpcb.3c02970",
+      "sha256": "a048e97862a46b6916603b94bb297d5d0fbf51d682310604e4faa98aad304952",
+      "status": 200,
+      "time": "2026-12-22T03:14:47+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acs.jpcb.3c02970"
+    },
+    "10.1021/acs.jpcb.4c02624": {
+      "DOI": "10.1021/acs.jpcb.4c02624",
+      "sha256": "c60b059d881102f7adbf48bc5861b459ecaa968244e071c82e373390706c5594",
+      "status": 200,
+      "time": "2026-12-22T03:14:48+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acs.jpcb.4c02624"
+    },
+    "10.1021/acsami.3c04234": {
+      "DOI": "10.1021/acsami.3c04234",
+      "sha256": "b3ddb82393e84586c60f87a732200c0b3f078c7c0829c3f3ab2f746694be9551",
+      "status": 200,
+      "time": "2026-12-22T03:14:49+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acsami.3c04234"
+    },
+    "10.1021/acsami.4c06733": {
+      "DOI": "10.1021/acsami.4c06733",
+      "sha256": "fc753c0cc950b3ad16588f77d300602778004da843ea8c2e12e2d03b419a888e",
+      "status": 200,
+      "time": "2026-12-22T03:14:51+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acsami.4c06733"
+    },
+    "10.1021/acsanm.4c00094": {
+      "DOI": "10.1021/acsanm.4c00094",
+      "sha256": "91d375676af05d279e15766e91707380e53f396cfcdcb61f2b695f211b68fc65",
+      "status": 200,
+      "time": "2026-12-22T03:14:52+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acsanm.4c00094"
+    },
+    "10.1021/acsanm.4c02304": {
+      "DOI": "10.1021/acsanm.4c02304",
+      "sha256": "8a2b02586c4bc26a67645cc4cbcf69317e2613179e204264555e9117dab42fe7",
+      "status": 200,
+      "time": "2026-12-22T03:14:54+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acsanm.4c02304"
+    },
+    "10.1021/acsnano.3c09576": {
+      "DOI": "10.1021/acsnano.3c09576",
+      "sha256": "0ff798218a42594784c68919ad1cc76976fe46992fed5012400cb394d05d4b7a",
+      "status": 200,
+      "time": "2026-12-22T03:14:55+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acsnano.3c09576"
+    },
+    "10.1021/acsnano.4c04993": {
+      "DOI": "10.1021/acsnano.4c04993",
+      "sha256": "025469b3aa6c808ed3faae9a8211921229beb40d0b0ba2bb5c5fafd69b183783",
+      "status": 200,
+      "time": "2026-12-22T03:14:57+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1021/acsnano.4c04993"
+    },
+    "10.1038/s41419-024-06474-3": {
+      "DOI": "10.1038/s41419-024-06474-3",
+      "sha256": "d26630b141b15c98c70e18685a5e713cd6c1ea5c1a870208255db17683811ba9",
+      "status": 200,
+      "time": "2026-12-22T03:14:58+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41419-024-06634-5",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41419-024-06474-3"
+    },
+    "10.1038/s41419-024-06634-5": {
+      "DOI": "10.1038/s41419-024-06634-5",
+      "sha256": "c0da5b040998703c3fc9531fe02ad9c7b318fe4d78a3f9f88f017c0d301944fd",
+      "status": 200,
+      "time": "2026-12-22T03:15:00+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41419-024-06474-3",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41419-024-06634-5"
+    },
+    "10.1038/s41467-021-22784-y": {
+      "DOI": "10.1038/s41467-021-22784-y",
+      "sha256": "75f10d2de1b25e3ea2c91ce312f7609137ba5e0f1c2fc0a591b9c00fc54029a1",
+      "status": 200,
+      "time": "2026-12-22T03:15:01+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41467-024-48325-x",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41467-021-22784-y"
+    },
+    "10.1038/s41467-024-45328-6": {
+      "DOI": "10.1038/s41467-024-45328-6",
+      "sha256": "e5952c1e93d49ed22d112f1238afcf77322e623dd16e07e92636aee33f0557c6",
+      "status": 200,
+      "time": "2026-12-22T03:15:03+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41467-024-47901-5",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41467-024-45328-6"
+    },
+    "10.1038/s41467-024-45693-2": {
+      "DOI": "10.1038/s41467-024-45693-2",
+      "sha256": "9b535944c51e4e233ba279e0d61a31cf58fa2dc47a54426d4caf3baf9a894f94",
+      "status": 200,
+      "time": "2026-12-22T03:15:04+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41467-024-48241-0",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41467-024-45693-2"
+    },
+    "10.1038/s41467-024-47764-w": {
+      "DOI": "10.1038/s41467-024-47764-w",
+      "sha256": "b89b87e08b3ee5e3f95f5216f2adc90b7ec9adea6cd2c277c60fa24fb6b6302d",
+      "status": 200,
+      "time": "2026-12-22T03:15:06+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41467-024-48315-z",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41467-024-47764-w"
+    },
+    "10.1038/s41467-024-47901-5": {
+      "DOI": "10.1038/s41467-024-47901-5",
+      "sha256": "028645620aece54aa42f1d6cf56107c24e75eb30ea32de4e63a7413c746e0460",
+      "status": 200,
+      "time": "2026-12-22T03:15:07+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41467-024-45328-6",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41467-024-47901-5"
+    },
+    "10.1038/s41467-024-48241-0": {
+      "DOI": "10.1038/s41467-024-48241-0",
+      "sha256": "dff205136304fda442673c5b20ebe03c1fa3bde2d58ce0b31fc986a20a2b79d3",
+      "status": 200,
+      "time": "2026-12-22T03:15:09+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41467-024-45693-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41467-024-48241-0"
+    },
+    "10.1038/s41467-024-48315-z": {
+      "DOI": "10.1038/s41467-024-48315-z",
+      "sha256": "e2d26dc2778f491d793c15af0b7cd7c519b3477d31fa5fbff73bf975970152dd",
+      "status": 200,
+      "time": "2026-12-22T03:15:10+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41467-024-47764-w",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41467-024-48315-z"
+    },
+    "10.1038/s41467-024-48325-x": {
+      "DOI": "10.1038/s41467-024-48325-x",
+      "sha256": "9bd28592f6ea9e6d6183655a10749388ab261a5b4cdb1e3dfad6e8f87b4d8cc6",
+      "status": 200,
+      "time": "2026-12-22T03:15:11+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41467-021-22784-y",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41467-024-48325-x"
+    },
+    "10.1038/s41538-024-00261-2": {
+      "DOI": "10.1038/s41538-024-00261-2",
+      "sha256": "bd6c5e3fe07e7777f328dda645aeab9918324be74c5893bdaf2ca3f8b239be1d",
+      "status": 200,
+      "time": "2026-12-22T03:15:14+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41538-024-00267-w",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41538-024-00261-2"
+    },
+    "10.1038/s41538-024-00267-w": {
+      "DOI": "10.1038/s41538-024-00267-w",
+      "sha256": "2c731e0b10867c3a9b7a5434f1cb768f8e80a550e5e8ec57e771afa37e6f681c",
+      "status": 200,
+      "time": "2026-12-22T03:15:16+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41538-024-00261-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41538-024-00267-w"
+    },
+    "10.1038/s41598-022-23972-6": {
+      "DOI": "10.1038/s41598-022-23972-6",
+      "sha256": "e7bf48034974e700c0d09c06aeb1f45d7af09923d84698d8a858e338d029c65b",
+      "status": 200,
+      "time": "2026-12-22T03:15:18+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-61083-6",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-022-23972-6"
+    },
+    "10.1038/s41598-023-32761-8": {
+      "DOI": "10.1038/s41598-023-32761-8",
+      "sha256": "e5697e9042fdf73a7ec067021d6728e74e162230ed4cca9218a2ef88e06998cd",
+      "status": 200,
+      "time": "2026-12-22T03:15:30+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-61280-3",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-023-32761-8"
+    },
+    "10.1038/s41598-023-41980-y": {
+      "DOI": "10.1038/s41598-023-41980-y",
+      "sha256": "8b6a39bce9b69bd1b058e1f288c8d0729172f778aa973a3c7b4300e98974b752",
+      "status": 200,
+      "time": "2026-12-22T03:15:32+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-61082-7",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-023-41980-y"
+    },
+    "10.1038/s41598-023-43227-2": {
+      "DOI": "10.1038/s41598-023-43227-2",
+      "sha256": "d7fad26c529026342b7406a57a8e9b44567de69238f32d0d69ca5c9127d5d779",
+      "status": 200,
+      "time": "2026-12-22T03:15:33+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-61228-7",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-023-43227-2"
+    },
+    "10.1038/s41598-023-48542-2": {
+      "DOI": "10.1038/s41598-023-48542-2",
+      "sha256": "8a0ae1fe22e1c861e7603373a6c8110b4b58ca01501673b82ad85590e02f6663",
+      "status": 200,
+      "time": "2026-12-22T03:15:36+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-60939-1",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-023-48542-2"
+    },
+    "10.1038/s41598-024-55458-y": {
+      "DOI": "10.1038/s41598-024-55458-y",
+      "sha256": "3235fe0bbb8ea6a4754224af223fa1cd8fe2de7e994a8eff06b2966223dc8d44",
+      "status": 200,
+      "time": "2026-12-22T03:15:38+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-60477-w",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-55458-y"
+    },
+    "10.1038/s41598-024-56478-4": {
+      "DOI": "10.1038/s41598-024-56478-4",
+      "sha256": "29bf245444d2452ac0f7f22c7a2e19df10164a04329e3a42ef156cc9ecca281d",
+      "status": 200,
+      "time": "2026-12-22T03:15:47+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-60554-0",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-56478-4"
+    },
+    "10.1038/s41598-024-56840-6": {
+      "DOI": "10.1038/s41598-024-56840-6",
+      "sha256": "3afa91cdbcde690ba688e0da48310a2c99f261083bcb21a520a9a0a279c8a595",
+      "status": 200,
+      "time": "2026-12-22T03:15:49+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-61081-8",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-56840-6"
+    },
+    "10.1038/s41598-024-57503-2": {
+      "DOI": "10.1038/s41598-024-57503-2",
+      "sha256": "316af9034fad8b9f2c6cf32ad90f5db8b536ee0b1945321659a64e6667225660",
+      "status": 200,
+      "time": "2026-12-22T03:15:51+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-60963-1",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-57503-2"
+    },
+    "10.1038/s41598-024-57504-1": {
+      "DOI": "10.1038/s41598-024-57504-1",
+      "sha256": "f4e7f5a5ae11577796e13729b96b1cce1db2622f08d8947f2530f9293ffb0a81",
+      "status": 200,
+      "time": "2026-12-22T03:15:53+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-61046-x",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-57504-1"
+    },
+    "10.1038/s41598-024-59268-0": {
+      "DOI": "10.1038/s41598-024-59268-0",
+      "sha256": "4bd424e40dcd207a780034b50e1139eaf127aa579159e10796c97767046b9094",
+      "status": 200,
+      "time": "2026-12-22T03:15:55+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-60738-8",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-59268-0"
+    },
+    "10.1038/s41598-024-60125-3": {
+      "DOI": "10.1038/s41598-024-60125-3",
+      "sha256": "11a0d0f42618f281b767a1ea120079360743a951534d341a36a46aac520ee870",
+      "status": 200,
+      "time": "2026-12-22T03:15:56+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41598-024-61288-9",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-60125-3"
+    },
+    "10.1038/s41598-024-60477-w": {
+      "DOI": "10.1038/s41598-024-60477-w",
+      "sha256": "2faa927bcc53339c225186450561d983896fd24d413570b9baf5b9bff2d22907",
+      "status": 200,
+      "time": "2026-12-22T03:15:58+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-024-55458-y",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-60477-w"
+    },
+    "10.1038/s41598-024-60554-0": {
+      "DOI": "10.1038/s41598-024-60554-0",
+      "sha256": "7c31ef06451bfdbcc106991cc6aaef4ce90f95b520f1f39c21c31526192347cc",
+      "status": 200,
+      "time": "2026-12-22T03:15:59+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-024-56478-4",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-60554-0"
+    },
+    "10.1038/s41598-024-60738-8": {
+      "DOI": "10.1038/s41598-024-60738-8",
+      "sha256": "f9c6069ae6ce37964ab5b77f61bbd35615667c6331ecf33129b7dbd43b962e80",
+      "status": 200,
+      "time": "2026-12-22T03:16:01+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-024-59268-0",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-60738-8"
+    },
+    "10.1038/s41598-024-60939-1": {
+      "DOI": "10.1038/s41598-024-60939-1",
+      "sha256": "9272df9caa081b9fd367b6eaf379fd77b556f9feb5867566f0928ef694254fd9",
+      "status": 200,
+      "time": "2026-12-22T03:16:02+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-023-48542-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-60939-1"
+    },
+    "10.1038/s41598-024-60963-1": {
+      "DOI": "10.1038/s41598-024-60963-1",
+      "sha256": "d26766cb083f1c64878307f59ab5a49d48746c7589bcaf290990156118872a5f",
+      "status": 200,
+      "time": "2026-12-22T03:16:04+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-024-57503-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-60963-1"
+    },
+    "10.1038/s41598-024-61046-x": {
+      "DOI": "10.1038/s41598-024-61046-x",
+      "sha256": "b369f2f581a1c480f9b81decc3fa9ac8c89713e30e2177d2440642b1a266b124",
+      "status": 200,
+      "time": "2026-12-22T03:16:05+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-024-57504-1",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-61046-x"
+    },
+    "10.1038/s41598-024-61081-8": {
+      "DOI": "10.1038/s41598-024-61081-8",
+      "sha256": "983588cdffa6a203e4f25d7fa495335d6a04834d49e3f7eb3fde6333081976c0",
+      "status": 200,
+      "time": "2026-12-22T03:16:07+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-024-56840-6",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-61081-8"
+    },
+    "10.1038/s41598-024-61082-7": {
+      "DOI": "10.1038/s41598-024-61082-7",
+      "sha256": "1bbeb31213a5d8d9062a42b134fd5c71322f637ac33c357e19971993e648ac2d",
+      "status": 200,
+      "time": "2026-12-22T03:16:08+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-023-41980-y",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-61082-7"
+    },
+    "10.1038/s41598-024-61083-6": {
+      "DOI": "10.1038/s41598-024-61083-6",
+      "sha256": "9f643bd176feb06ef0253c658ae06e605adcfaf5d235f529b837f6d3545fd9af",
+      "status": 200,
+      "time": "2026-12-22T03:16:11+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-022-23972-6",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-61083-6"
+    },
+    "10.1038/s41598-024-61228-7": {
+      "DOI": "10.1038/s41598-024-61228-7",
+      "sha256": "47093325d458aa78a2349ffe25dd107e9d98e710934a1d179d3b869e044bd6b8",
+      "status": 200,
+      "time": "2026-12-22T03:16:13+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-023-43227-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-61228-7"
+    },
+    "10.1038/s41598-024-61280-3": {
+      "DOI": "10.1038/s41598-024-61280-3",
+      "sha256": "22c4ce937bd142fbc390fb20a070425be4a9baea5414e197528390a318c5c6ae",
+      "status": 200,
+      "time": "2026-12-22T03:16:23+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-023-32761-8",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-61280-3"
+    },
+    "10.1038/s41598-024-61288-9": {
+      "DOI": "10.1038/s41598-024-61288-9",
+      "sha256": "1ed651c79b9bb44f9da5c7ffe599cfd743a15f896f0e6af032e1eebd8182ac9a",
+      "status": 200,
+      "time": "2026-12-22T03:16:25+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41598-024-60125-3",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41598-024-61288-9"
+    },
+    "10.1038/s41698-024-00519-8": {
+      "DOI": "10.1038/s41698-024-00519-8",
+      "sha256": "a80f76ce414e31236c69d8f3d73a437045cd683f05668a04a572b90b9fe6e43b",
+      "status": 200,
+      "time": "2026-12-22T03:16:34+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41698-024-00588-9",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41698-024-00519-8"
+    },
+    "10.1038/s41698-024-00561-6": {
+      "DOI": "10.1038/s41698-024-00561-6",
+      "sha256": "71532c9aa86f6f4278ccb8fd6cb56feeb2ec8843cfd7690c356a4e9d16af2d69",
+      "status": 200,
+      "time": "2026-12-22T03:16:37+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41698-024-00587-w",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s41698-024-00561-6"
+    },
+    "10.1038/s41698-024-00587-w": {
+      "DOI": "10.1038/s41698-024-00587-w",
+      "sha256": "061291bccc5a5ad803e0763a390ae4cbbbb4b763724bf6b049660c76a9917456",
+      "status": 200,
+      "time": "2026-12-22T03:16:42+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41698-024-00561-6",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41698-024-00587-w"
+    },
+    "10.1038/s41698-024-00588-9": {
+      "DOI": "10.1038/s41698-024-00588-9",
+      "sha256": "27079d5ea7fc90eb6dcff691a226e642e4402b53daecc6c7de55bae04dae7d0f",
+      "status": 200,
+      "time": "2026-12-22T03:16:43+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s41698-024-00519-8",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s41698-024-00588-9"
+    },
+    "10.1038/s42003-023-05559-7": {
+      "DOI": "10.1038/s42003-023-05559-7",
+      "sha256": "865c3b24ff3f56e8552c209955989e1182f5402a90f0397fa33e790b537e58e7",
+      "status": 200,
+      "time": "2026-12-22T03:16:45+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s42003-024-06257-8",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s42003-023-05559-7"
+    },
+    "10.1038/s42003-024-06142-4": {
+      "DOI": "10.1038/s42003-024-06142-4",
+      "sha256": "d6f4aa3fcb1b10a9d353cf631dcde758b55f49961d1c2deccaf3226bf15b2217",
+      "status": 200,
+      "time": "2026-12-22T03:16:47+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s42003-024-06241-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s42003-024-06142-4"
+    },
+    "10.1038/s42003-024-06241-2": {
+      "DOI": "10.1038/s42003-024-06241-2",
+      "sha256": "fb3ddbe561d13b3249c65e1da8b57034a4c96adac4b585c7abd5542d6284e544",
+      "status": 200,
+      "time": "2026-12-22T03:16:48+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s42003-024-06142-4",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s42003-024-06241-2"
+    },
+    "10.1038/s42003-024-06257-8": {
+      "DOI": "10.1038/s42003-024-06257-8",
+      "sha256": "05f5ad870fe144ae0ce2004a8370d97a4fee3fee1412db217f3a315dda5dfcbe",
+      "status": 200,
+      "time": "2026-12-22T03:16:50+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s42003-023-05559-7",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s42003-024-06257-8"
+    },
+    "10.1038/s43856-024-00458-2": {
+      "DOI": "10.1038/s43856-024-00458-2",
+      "sha256": "c2051ec0e81e46e301b7fbade0d820cb48de3b1888c127f2ffc05a90f995d12e",
+      "status": 200,
+      "time": "2026-12-22T03:16:52+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1038/s43856-024-00509-8",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1038/s43856-024-00458-2"
+    },
+    "10.1038/s43856-024-00509-8": {
+      "DOI": "10.1038/s43856-024-00509-8",
+      "sha256": "500de10df5166ad5726b1356333bca20f78224bee424b1818d5362b5b184d6db",
+      "status": 200,
+      "time": "2026-12-22T03:16:54+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1038/s43856-024-00458-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1038/s43856-024-00509-8"
+    },
+    "10.1039/d3cc04777f": {
+      "DOI": "10.1039/d3cc04777f",
+      "sha256": "b9e5fe1afdf04e1542d2b0a56c83e8ce083c107f9b69342ce0e6a4a2a89769a7",
+      "status": 200,
+      "time": "2026-12-22T03:16:56+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1039/d4cc90124j",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1039/d3cc04777f"
+    },
+    "10.1039/d3dt01357j": {
+      "DOI": "10.1039/d3dt01357j",
+      "sha256": "b867091391447c0ded951effa8b1a181504ee51caff261ef3e85a0fbf58c3082",
+      "status": 200,
+      "time": "2026-12-22T03:16:57+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1039/d4dt90069c",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1039/d3dt01357j"
+    },
+    "10.1039/d3fo00092c": {
+      "DOI": "10.1039/d3fo00092c",
+      "sha256": "a0031149dcf04463577b092be044fbc7d2f7ae0fb24dfe648017bb2e5e1e00f1",
+      "status": 200,
+      "time": "2026-12-22T03:16:59+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1039/d4fo90044h",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1039/d3fo00092c"
+    },
+    "10.1039/d3fo02820h": {
+      "DOI": "10.1039/d3fo02820h",
+      "sha256": "4282a9566091cc56d8d91cd5111b8b93634cd1b8398ad15c22a23b5bd370931d",
+      "status": 200,
+      "time": "2026-12-22T03:17:00+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1039/d4fo90038c",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1039/d3fo02820h"
+    },
+    "10.1039/d3fo05076a": {
+      "DOI": "10.1039/d3fo05076a",
+      "sha256": "ed352c06405527631b25e7774561daad9ab034e147e2719cdd96c79cad735e89",
+      "status": 200,
+      "time": "2026-12-22T03:17:05+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1039/d4fo90039a",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1039/d3fo05076a"
+    },
+    "10.1039/d4cc90124j": {
+      "DOI": "10.1039/d4cc90124j",
+      "sha256": "56b8d688de52d1b8f2e688cfb4b4314a60bafc1e51d953aa011da0946408b0b9",
+      "status": 200,
+      "time": "2026-12-22T03:17:07+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1039/d3cc04777f",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1039/d4cc90124j"
+    },
+    "10.1039/d4dt90069c": {
+      "DOI": "10.1039/d4dt90069c",
+      "sha256": "05872e0e5e002f43b26f0257f5c20c81c0af8e6e1ea4a78d0eddf44be9b58371",
+      "status": 200,
+      "time": "2026-12-22T03:17:09+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1039/d3dt01357j",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1039/d4dt90069c"
+    },
+    "10.1039/d4fo90038c": {
+      "DOI": "10.1039/d4fo90038c",
+      "sha256": "c195967e05674d782e537400a93f22f945d4add72e485fbb40e065c0f6c07017",
+      "status": 200,
+      "time": "2026-12-22T03:17:12+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1039/d3fo02820h",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1039/d4fo90038c"
+    },
+    "10.1039/d4fo90039a": {
+      "DOI": "10.1039/d4fo90039a",
+      "sha256": "ad00cc304768de6f8dcc02a33ea830ee70375976f12e2008035dfdf0170dcf49",
+      "status": 200,
+      "time": "2026-12-22T03:17:13+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1039/d3fo05076a",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1039/d4fo90039a"
+    },
+    "10.1039/d4fo90044h": {
+      "DOI": "10.1039/d4fo90044h",
+      "sha256": "83174b4fa3d94bd87a80aeaac2cdf3f664211541fa38b8c21715d6fffaebc6e8",
+      "status": 200,
+      "time": "2026-12-22T03:17:15+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1039/d3fo00092c",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1039/d4fo90044h"
+    },
+    "10.1039/d4ra02616k": {
+      "DOI": "10.1039/d4ra02616k",
+      "sha256": "80023d47bce7b2b50937739094ec34b1e5ce2c3b3880dfa74e1317710155474f",
+      "status": 200,
+      "time": "2026-12-22T03:17:16+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1039/d4ra90052a",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1039/d4ra02616k"
+    },
+    "10.1039/d4ra90052a": {
+      "DOI": "10.1039/d4ra90052a",
+      "sha256": "d3894bbfc5ffb1605b8476392e2e50558e3b37cb717132768f8ff446237073c0",
+      "status": 200,
+      "time": "2026-12-22T03:17:18+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1039/d4ra02616k",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1039/d4ra90052a"
+    },
+    "10.1073/pnas.2220021120": {
+      "DOI": "10.1073/pnas.2220021120",
+      "sha256": "23b9a7b1db09a8b00691b0c829c8bf87f1167fb32d0d4e29be59e4e65967062f",
+      "status": 200,
+      "time": "2026-12-22T03:17:19+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1073/pnas.2321508121",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1073/pnas.2220021120"
+    },
+    "10.1073/pnas.2321508121": {
+      "DOI": "10.1073/pnas.2321508121",
+      "sha256": "088412a93f364646cdd73a7f17a96df19512eb8e7b4c83544d46fcce25917869",
+      "status": 200,
+      "time": "2026-12-22T03:17:21+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1073/pnas.2220021120",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1073/pnas.2321508121"
+    },
+    "10.1080/02813432.2024.2335537": {
+      "DOI": "10.1080/02813432.2024.2335537",
+      "sha256": "6841a2a2334790631221a3123cb5d0c9bb741ee6d8d4d1ab233c32fd45a4e9e9",
+      "status": 200,
+      "time": "2026-12-22T03:17:23+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1080/02813432.2024.2346386",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1080/02813432.2024.2335537"
+    },
+    "10.1080/02813432.2024.2346386": {
+      "DOI": "10.1080/02813432.2024.2346386",
+      "sha256": "9c766dc0acecdfab1b99c5cd089e5204f0c7b41a2194c8b9c279c4927a426a8a",
+      "status": 200,
+      "time": "2026-12-22T03:17:25+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1080/02813432.2024.2335537",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1080/02813432.2024.2346386"
+    },
+    "10.1080/13607863.2024.2320132": {
+      "DOI": "10.1080/13607863.2024.2320132",
+      "sha256": "d22bf785fd0d445ae814c1e22be179eecf7ae6a8ad6ee195c4437f45f10ff744",
+      "status": 200,
+      "time": "2026-12-22T03:17:26+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1080/13607863.2024.2349864",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1080/13607863.2024.2320132"
+    },
+    "10.1080/13607863.2024.2349864": {
+      "DOI": "10.1080/13607863.2024.2349864",
+      "sha256": "647bb40df50c1617793612066a4d3cd25f19d727ff629016cd361674840b0da4",
+      "status": 200,
+      "time": "2026-12-22T03:17:28+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1080/13607863.2024.2320132",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1080/13607863.2024.2349864"
+    },
+    "10.1084/jem.20232387": {
+      "DOI": "10.1084/jem.20232387",
+      "sha256": "397abe536be7a796198336eaad01a2ddbdad145e832c544002ba047f0774868a",
+      "status": 200,
+      "time": "2026-12-22T03:17:29+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1084/jem.2023238704302024c",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1084/jem.20232387"
+    },
+    "10.1084/jem.2023238704302024c": {
+      "DOI": "10.1084/jem.2023238704302024c",
+      "sha256": "f8ab34c0aaab09a172661cf9b970bc6ffd32f2e4304abb0a404550ab5154c384",
+      "status": 200,
+      "time": "2026-12-22T03:17:31+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1084/jem.20232387",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1084/jem.2023238704302024c"
+    },
+    "10.1093/hr/uhad044": {
+      "DOI": "10.1093/hr/uhad044",
+      "sha256": "597cc08c8916bc660684b323a9d6ec81cf6276dd18d32481ee9e7274c8e506d8",
+      "status": 200,
+      "time": "2026-12-22T03:17:33+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1093/hr/uhad044"
+    },
+    "10.1093/hr/uhae132": {
+      "DOI": "10.1093/hr/uhae132",
+      "sha256": "5d1e2f7064480d49e91785cba0f516b9d3cdd1da96e270da913b267d99e2b823",
+      "status": 200,
+      "time": "2026-12-22T03:17:34+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1093/hr/uhae132"
+    },
+    "10.1097/aap.0000000000000125": {
+      "DOI": "10.1097/aap.0000000000000125",
+      "sha256": "b366eeff0fe5598ad888cfca68c79e3648eef4e0ce9a46678e97f79e953dbdf8",
+      "status": 200,
+      "time": "2026-12-22T03:17:36+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1136/aap.0000000000000125corr1",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1097/aap.0000000000000125"
+    },
+    "10.1111/aos.14543": {
+      "DOI": "10.1111/aos.14543",
+      "sha256": "8a4e9edcacac344c094f3d34c3d0ae72213aa191b0d40af29cd62a75516a8322",
+      "status": 200,
+      "time": "2026-12-22T03:17:37+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1111/aos.16704",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1111/aos.14543"
+    },
+    "10.1111/aos.16704": {
+      "DOI": "10.1111/aos.16704",
+      "sha256": "95b2de190b9eb242f511daf9be26b8c8fb7cce4c04eb007306992aba9564943e",
+      "status": 200,
+      "time": "2026-12-22T03:17:38+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1111/aos.14543",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1111/aos.16704"
+    },
+    "10.1111/ejn.15684": {
+      "DOI": "10.1111/ejn.15684",
+      "sha256": "4cd0e08b437d7abf60ad7331e4683f94a7553fbdc2ffc9eb137db21bb76405ce",
+      "status": 200,
+      "time": "2026-12-22T03:17:40+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1111/ejn.16387",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1111/ejn.15684"
+    },
+    "10.1111/ejn.16387": {
+      "DOI": "10.1111/ejn.16387",
+      "sha256": "1a4fa577ff63a451561fd71aed2b3edfe4fd40b5a5b10b7cd7b4f9df6023fdb5",
+      "status": 200,
+      "time": "2026-12-22T03:17:41+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1111/ejn.15684",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1111/ejn.16387"
+    },
+    "10.1111/jan.15258": {
+      "DOI": "10.1111/jan.15258",
+      "sha256": "ce478d00997188188e0a9892a12616b834d808aa5f7caf956d304d7248c9deae",
+      "status": 200,
+      "time": "2026-12-22T03:17:43+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1111/jan.16208",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1111/jan.15258"
+    },
+    "10.1111/jan.16208": {
+      "DOI": "10.1111/jan.16208",
+      "sha256": "01d009b668bc0f83158316182dc8bc3b417d530bbaa875c304dc09df0c46d3c2",
+      "status": 200,
+      "time": "2026-12-22T03:17:44+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1111/jan.15258",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1111/jan.16208"
+    },
+    "10.1111/trf.15762": {
+      "DOI": "10.1111/trf.15762",
+      "sha256": "0e5cef45aa9197166ad4dd0c017baba832077a11a11cf6daa55dfb47e046d0de",
+      "status": 200,
+      "time": "2026-12-22T03:17:46+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1111/trf.17816",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1111/trf.15762"
+    },
+    "10.1111/trf.17816": {
+      "DOI": "10.1111/trf.17816",
+      "sha256": "8c28619e77ef1cb3c40527c92646d62ac9a16501ee973fb975c203a56e43202c",
+      "status": 200,
+      "time": "2026-12-22T03:17:47+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1111/trf.15762",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1111/trf.17816"
+    },
+    "10.1128/aem.00327-24": {
+      "DOI": "10.1128/aem.00327-24",
+      "sha256": "8c883bc730d482c30a729f239aa6ff193e1cc64aed631aabd65d6ba2cba359eb",
+      "status": 200,
+      "time": "2026-12-22T03:17:49+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1128/aem.01635-22",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1128/aem.00327-24"
+    },
+    "10.1128/aem.01635-22": {
+      "DOI": "10.1128/aem.01635-22",
+      "sha256": "07a164d924467d146227fd2a1bc69c6a71bc09fd0c6b7707b004e6695dd59d40",
+      "status": 200,
+      "time": "2026-12-22T03:17:50+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1128/aem.00327-24",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1128/aem.01635-22"
+    },
+    "10.1128/spectrum.00596-24": {
+      "DOI": "10.1128/spectrum.00596-24",
+      "sha256": "28df4ee93a18a442021d5308d678a3a5dc2a05e4d6fe5a2908628ae8c9f5aa21",
+      "status": 200,
+      "time": "2026-12-22T03:17:51+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1128/spectrum.02866-23",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1128/spectrum.00596-24"
+    },
+    "10.1128/spectrum.00951-24": {
+      "DOI": "10.1128/spectrum.00951-24",
+      "sha256": "f69881707d8a1e493bfeb5a9e5fa88db0a7fd68c89ac85d1900c21028700f436",
+      "status": 200,
+      "time": "2026-12-22T03:17:53+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1128/spectrum.02585-23",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1128/spectrum.00951-24"
+    },
+    "10.1128/spectrum.02585-23": {
+      "DOI": "10.1128/spectrum.02585-23",
+      "sha256": "565abb6e91a5cb555b525cac04b085609cd8f4e07da3ad5fa87db49b261ee45e",
+      "status": 200,
+      "time": "2026-12-22T03:17:54+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1128/spectrum.00951-24",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1128/spectrum.02585-23"
+    },
+    "10.1128/spectrum.02866-23": {
+      "DOI": "10.1128/spectrum.02866-23",
+      "sha256": "891da238860f875854e3866a610ef8b3a61e339f15e3a4cb0d1a1ee3da5abdd3",
+      "status": 200,
+      "time": "2026-12-22T03:17:56+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1128/spectrum.00596-24",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1128/spectrum.02866-23"
+    },
+    "10.1136/aap.0000000000000125corr1": {
+      "DOI": "10.1136/aap.0000000000000125corr1",
+      "sha256": "3de781214b8f353212ad1915b32e0dec009558ae965d4d07155120045a10053c",
+      "status": 200,
+      "time": "2026-12-22T03:17:57+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1097/aap.0000000000000125",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1136/aap.0000000000000125corr1"
+    },
+    "10.1136/bmjpo-2019-000630": {
+      "DOI": "10.1136/bmjpo-2019-000630",
+      "sha256": "c405e9d86909ad556a655beaff8b4ec2dc7237f0405dbd17948ea575b5b2ca34",
+      "status": 200,
+      "time": "2026-12-22T03:17:59+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1136/bmjpo-2019-000630corr1",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1136/bmjpo-2019-000630"
+    },
+    "10.1136/bmjpo-2019-000630corr1": {
+      "DOI": "10.1136/bmjpo-2019-000630corr1",
+      "sha256": "ee3577234bd6dc31865108f42c071cf7fc32a839fae97ff22a1e1f20251ae350",
+      "status": 200,
+      "time": "2026-12-22T03:18:00+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1136/bmjpo-2019-000630",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1136/bmjpo-2019-000630corr1"
+    },
+    "10.1136/rapm-2021-103452": {
+      "DOI": "10.1136/rapm-2021-103452",
+      "sha256": "0c60dfd5232301039e86a7f05fdb946eda44ec1b6afc46e412cc64662a2c2228",
+      "status": 200,
+      "time": "2026-12-22T03:18:02+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1136/rapm-2021-103452corr1",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1136/rapm-2021-103452"
+    },
+    "10.1136/rapm-2021-103452corr1": {
+      "DOI": "10.1136/rapm-2021-103452corr1",
+      "sha256": "aaca0e90c45ac405b15eba1ef16e909bfb942f6c8b075859713370705d3eefc2",
+      "status": 200,
+      "time": "2026-12-22T03:18:03+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1136/rapm-2021-103452",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1136/rapm-2021-103452corr1"
+    },
+    "10.1159/000536586": {
+      "DOI": "10.1159/000536586",
+      "sha256": "0e2590d47b1b30f899a0fccb6a12f1f5b8d0364a15ce408e79241e0c9f8c5800",
+      "status": 200,
+      "time": "2026-12-22T03:18:05+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1159/000538845",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1159/000536586"
+    },
+    "10.1159/000538845": {
+      "DOI": "10.1159/000538845",
+      "sha256": "cd9a4bca446826420f1bc2e0ecc8e09b1578d50d576961963d07e53cbfc4d940",
+      "status": 200,
+      "time": "2026-12-22T03:18:06+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1159/000536586",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1159/000538845"
+    },
+    "10.1161/cir.0000000000001209": {
+      "DOI": "10.1161/cir.0000000000001209",
+      "sha256": "0d992c246348abdf1d55cef95fed6f2637d24ec9cf5b145a52fc70103d182399",
+      "status": 200,
+      "time": "2026-12-22T03:18:08+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1161/cir.0000000000001344",
+          "source": "publisher",
+          "type": "correction"
+        },
+        {
+          "DOI": "10.1161/cir.0000000000001247",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1161/cir.0000000000001209"
+    },
+    "10.1161/cir.0000000000001247": {
+      "DOI": "10.1161/cir.0000000000001247",
+      "sha256": "ce57bd0271d2f1bf6f0ef5bc015e6d2d1005e1dd968ac7758da7e7877df4c8a2",
+      "status": 200,
+      "time": "2026-12-22T03:18:10+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1161/cir.0000000000001209",
+          "source": "publisher",
+          "type": "correction"
+        },
+        {
+          "DOI": "10.1161/cir.0000000000001209",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1161/cir.0000000000001247"
+    },
+    "10.1186/s12885-024-12188-8": {
+      "DOI": "10.1186/s12885-024-12188-8",
+      "sha256": "912b4301a6e9612958a45131978eb86275d7ebab5ae9b1d4df06712014be8d34",
+      "status": 200,
+      "time": "2026-12-22T03:18:11+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1186/s12885-024-12323-5",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1186/s12885-024-12188-8"
+    },
+    "10.1186/s12885-024-12225-6": {
+      "DOI": "10.1186/s12885-024-12225-6",
+      "sha256": "71bcb33af689fb93124fc57378964a4d46ab831e9f7a7c4d1bdf7b0bcd19d407",
+      "status": 200,
+      "time": "2026-12-22T03:18:13+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1186/s12885-024-12328-0",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1186/s12885-024-12225-6"
+    },
+    "10.1186/s12885-024-12323-5": {
+      "DOI": "10.1186/s12885-024-12323-5",
+      "sha256": "79acf072189a373464ed2242c23a5b65b00c703f4d1d67f6b5076b65b4069e13",
+      "status": 200,
+      "time": "2026-12-22T03:18:14+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1186/s12885-024-12188-8",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1186/s12885-024-12323-5"
+    },
+    "10.1186/s12885-024-12328-0": {
+      "DOI": "10.1186/s12885-024-12328-0",
+      "sha256": "893101c60bf7e0caa75a26301aa58274124f5d556e95e14956323643e16aa6d8",
+      "status": 200,
+      "time": "2026-12-22T03:18:16+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1186/s12885-024-12225-6",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1186/s12885-024-12328-0"
+    },
+    "10.1186/s12887-023-03918-1": {
+      "DOI": "10.1186/s12887-023-03918-1",
+      "sha256": "e4a42c0e6aa01f6de88c427a693f71f7a9402c9a38d80a6de6c71c7e2c57a6a4",
+      "status": 200,
+      "time": "2026-12-22T03:18:17+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1186/s12887-024-04802-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1186/s12887-023-03918-1"
+    },
+    "10.1186/s12887-024-04802-2": {
+      "DOI": "10.1186/s12887-024-04802-2",
+      "sha256": "1022a270bc7cc4e98db1b5a410d0afef672d9ab2c77aeb7c0819648efe3e67dc",
+      "status": 200,
+      "time": "2026-12-22T03:18:19+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1186/s12887-023-03918-1",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1186/s12887-024-04802-2"
+    },
+    "10.1186/s12889-024-18527-5": {
+      "DOI": "10.1186/s12889-024-18527-5",
+      "sha256": "731b499bfb3c557c0dee87de2a7c40172db6fb9aa78bbf2d5b1b5b2090e69fad",
+      "status": 200,
+      "time": "2026-12-22T03:18:20+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1186/s12889-024-18632-5",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1186/s12889-024-18527-5"
+    },
+    "10.1186/s12889-024-18632-5": {
+      "DOI": "10.1186/s12889-024-18632-5",
+      "sha256": "eb1ae6ed612e90dac7d59bbb15e64f2628483eb4bd9c430b2ecf4f0e29c889e5",
+      "status": 200,
+      "time": "2026-12-22T03:18:22+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1186/s12889-024-18527-5",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1186/s12889-024-18632-5"
+    },
+    "10.1186/s12903-024-03966-8": {
+      "DOI": "10.1186/s12903-024-03966-8",
+      "sha256": "3f2a3e51802571d2e6ce43345326a0ef30da6359f712587266f2a3d2cd5b89c0",
+      "status": 200,
+      "time": "2026-12-22T03:18:23+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1186/s12903-024-04276-9",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1186/s12903-024-03966-8"
+    },
+    "10.1186/s12903-024-04276-9": {
+      "DOI": "10.1186/s12903-024-04276-9",
+      "sha256": "2be346df0398622d270c415d2c8a08badb0aee4d237a636dce0ec3c3819cfc1a",
+      "status": 200,
+      "time": "2026-12-22T03:18:25+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1186/s12903-024-03966-8",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1186/s12903-024-04276-9"
+    },
+    "10.1186/s12917-024-03895-2": {
+      "DOI": "10.1186/s12917-024-03895-2",
+      "sha256": "8179c31f1e08d0744c62f955c72762130c43866b4d4f35b0d7930f19e0840f47",
+      "status": 200,
+      "time": "2026-12-22T03:18:26+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1186/s12917-024-04038-3",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1186/s12917-024-03895-2"
+    },
+    "10.1186/s12917-024-04038-3": {
+      "DOI": "10.1186/s12917-024-04038-3",
+      "sha256": "aaacaa5ccdadf65694770a3b8a6805c681f2eb93f8f491d7ecdf089a1f6f1f6a",
+      "status": 200,
+      "time": "2026-12-22T03:18:29+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1186/s12917-024-03895-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1186/s12917-024-04038-3"
+    },
+    "10.1186/s13584-024-00608-w": {
+      "DOI": "10.1186/s13584-024-00608-w",
+      "sha256": "bc40b2b8c964fd73872e6d46b67044f0a4b43a5f8ba21cb1860135478735553e",
+      "status": 200,
+      "time": "2026-12-22T03:18:33+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1186/s13584-024-00610-2",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1186/s13584-024-00608-w"
+    },
+    "10.1186/s13584-024-00610-2": {
+      "DOI": "10.1186/s13584-024-00610-2",
+      "sha256": "cea5c4374d9c80b6a06107cde224a4dbd5f11f0e0ac80c70421c1b350692978f",
+      "status": 200,
+      "time": "2026-12-22T03:18:34+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1186/s13584-024-00608-w",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1186/s13584-024-00610-2"
+    },
+    "10.1208/s12248-024-00921-x": {
+      "DOI": "10.1208/s12248-024-00921-x",
+      "sha256": "affed9648e0bab213c446cf32e11f63c69d5767b693448be0ddc534bc21359b2",
+      "status": 200,
+      "time": "2026-12-22T03:18:36+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1208/s12248-024-00927-5",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1208/s12248-024-00921-x"
+    },
+    "10.1208/s12248-024-00927-5": {
+      "DOI": "10.1208/s12248-024-00927-5",
+      "sha256": "47919f1f6fc716db9232463dda6cb21f54e9d4d75123efd50eab7ab9ae170e4e",
+      "status": 200,
+      "time": "2026-12-22T03:18:37+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1208/s12248-024-00921-x",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1208/s12248-024-00927-5"
+    },
+    "10.1212/cpj.0000000000200313": {
+      "DOI": "10.1212/cpj.0000000000200313",
+      "sha256": "d49246a0d6d2121d93b28075f11753da4efe23d3741b6af7d6aded763ae3588c",
+      "status": 200,
+      "time": "2026-12-22T03:18:39+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1212/cpj.0000000000200349",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1212/cpj.0000000000200313"
+    },
+    "10.1212/cpj.0000000000200349": {
+      "DOI": "10.1212/cpj.0000000000200349",
+      "sha256": "87d53d4caab18cffba5b12824052bfc10fb98e0f970811a8761125a1b775c1eb",
+      "status": 200,
+      "time": "2026-12-22T03:18:40+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1212/cpj.0000000000200313",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1212/cpj.0000000000200349"
+    },
+    "10.1371/journal.pone.0232011": {
+      "DOI": "10.1371/journal.pone.0232011",
+      "sha256": "795da554fb84ba41cf91da33a11ac1b8d539bd8fe7408c90f6b58821d520b1ce",
+      "status": 200,
+      "time": "2026-12-22T03:18:42+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.pone.0303546",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0232011"
+    },
+    "10.1371/journal.pone.0253728": {
+      "DOI": "10.1371/journal.pone.0253728",
+      "sha256": "7b0b9ea351d1d414f8b16fd10fbba65d6b3711d522956d5df07b27f7220cf467",
+      "status": 200,
+      "time": "2026-12-22T03:18:44+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.pone.0303548",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0253728"
+    },
+    "10.1371/journal.pone.0277907": {
+      "DOI": "10.1371/journal.pone.0277907",
+      "sha256": "12d9ce6599aa3b4ab78b1fb6e8c966f2c333b93e485c0655b150f4a5c935a7f2",
+      "status": 200,
+      "time": "2026-12-22T03:18:45+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.pone.0303545",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0277907"
+    },
+    "10.1371/journal.pone.0303545": {
+      "DOI": "10.1371/journal.pone.0303545",
+      "sha256": "62182e176eecc9157fad83541ca312304b764ab09062266df9b95b4a022850d0",
+      "status": 200,
+      "time": "2026-12-22T03:18:47+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.pone.0277907",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0303545"
+    },
+    "10.1371/journal.pone.0303546": {
+      "DOI": "10.1371/journal.pone.0303546",
+      "sha256": "92e3cf566312c208d4892dd29c8532c59b9c3b83dc8a2738d05c9134303426f1",
+      "status": 200,
+      "time": "2026-12-22T03:18:48+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.pone.0232011",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0303546"
+    },
+    "10.1371/journal.pone.0303548": {
+      "DOI": "10.1371/journal.pone.0303548",
+      "sha256": "42338be6bbaae45ab4e889007bf299c814b100600f53f6abb0888d1f9f500839",
+      "status": 200,
+      "time": "2026-12-22T03:18:50+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.pone.0253728",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0303548"
+    },
+    "10.1371/journal.ppat.1003231": {
+      "DOI": "10.1371/journal.ppat.1003231",
+      "sha256": "11195465ed7e0dc73621022711c6540df75341af3b9f0d3fd078fd628f8f23b4",
+      "status": 200,
+      "time": "2026-12-22T03:18:51+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.ppat.1006243",
+          "source": "publisher",
+          "type": "correction"
+        },
+        {
+          "DOI": "10.1371/journal.ppat.1012209",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1371/journal.ppat.1003231"
+    },
+    "10.1371/journal.ppat.1008437": {
+      "DOI": "10.1371/journal.ppat.1008437",
+      "sha256": "c079abac99b0d0877376b83e809d30f7694434392501979b2ee8365c2af2bc41",
+      "status": 200,
+      "time": "2026-12-22T03:18:53+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.ppat.1008437",
+          "source": "publisher",
+          "type": "new_version"
+        }
+      ],
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.ppat.1008437",
+          "source": "publisher",
+          "type": "new_version"
+        },
+        {
+          "DOI": "10.1371/journal.ppat.1012210",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.1371/journal.ppat.1008437"
+    },
+    "10.1371/journal.ppat.1012209": {
+      "DOI": "10.1371/journal.ppat.1012209",
+      "sha256": "fa6e1ddff0405a1e98c005acb3dd2eb9ef333c5dd3b96da52f8501e347eb3e88",
+      "status": 200,
+      "time": "2026-12-22T03:18:54+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.ppat.1003231",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1371/journal.ppat.1012209"
+    },
+    "10.1371/journal.ppat.1012210": {
+      "DOI": "10.1371/journal.ppat.1012210",
+      "sha256": "ec6577346204ab0215de2e883f28454a29be89795a4295bf44598e39f7ba4ca9",
+      "status": 200,
+      "time": "2026-12-22T03:18:57+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.ppat.1008437",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1371/journal.ppat.1012210"
+    },
+    "10.14336/ad.2021.0511": {
+      "DOI": "10.14336/ad.2021.0511",
+      "sha256": "2e3a2ad97439f77a0c28462fb655cbe52cda87736853692760316047d8e31888",
+      "status": 200,
+      "time": "2026-12-22T03:18:58+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.14336/ad.2021.0511"
+    },
+    "10.14336/ad.2023.10917": {
+      "DOI": "10.14336/ad.2023.10917",
+      "sha256": "7c41ab384735a1bbfc23d9da15eb18f0e8e16258d801a7c1ad578a9d47e2b365",
+      "status": 200,
+      "time": "2026-12-22T03:19:00+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.14336/ad.2023.10917"
+    },
+    "10.1523/eneuro.0159-24.2024": {
+      "DOI": "10.1523/eneuro.0159-24.2024",
+      "sha256": "9b8452f33400e4e684e8cd668c095abe2d6348eab9918ae3afa03face61bb1db",
+      "status": 200,
+      "time": "2026-12-22T03:19:02+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1523/eneuro.0159-24.2024"
+    },
+    "10.1523/eneuro.0207-22.2022": {
+      "DOI": "10.1523/eneuro.0207-22.2022",
+      "sha256": "4edfb2b9683af4369f9780a2d3cf1146eacfc6271619e62bba663a6275285ad6",
+      "status": 200,
+      "time": "2026-12-22T03:19:03+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.1523/eneuro.0207-22.2022"
+    },
+    "10.18632/oncotarget.28528": {
+      "DOI": "10.18632/oncotarget.28528",
+      "sha256": "ccd71ff178195c3554af2de48eb56d6cb70fc63f83706b70e27cd8e4c675ca8d",
+      "status": 200,
+      "time": "2026-12-22T03:19:04+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.18632/oncotarget.28528"
+    },
+    "10.18632/oncotarget.8583": {
+      "DOI": "10.18632/oncotarget.8583",
+      "sha256": "f0adb3708152f07ded10204db1cab41fea3188b6fb65e301ab5965f7749919b4",
+      "status": 200,
+      "time": "2026-12-22T03:19:06+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.18632/oncotarget.8583"
+    },
+    "10.2147/ijn.s431061": {
+      "DOI": "10.2147/ijn.s431061",
+      "sha256": "2a9a58411125ddd51e87266d6f46169f8c153c7fbc6409e21e873d623e481d47",
+      "status": 200,
+      "time": "2026-12-22T03:19:07+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.2147/ijn.s431061"
+    },
+    "10.2147/ijn.s476266": {
+      "DOI": "10.2147/ijn.s476266",
+      "sha256": "2ca4d88334dc43c7e52e974a2fc26497bb3d15bec54d3c3ae9841e44ed3467cb",
+      "status": 200,
+      "time": "2026-12-22T03:19:09+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.2147/ijn.s476266"
+    },
+    "10.2196/49133": {
+      "DOI": "10.2196/49133",
+      "sha256": "21c1db9f684296f562bf7aee84e93ff48ed6fce970c1dda3504915d260380400",
+      "status": 200,
+      "time": "2026-12-22T03:19:10+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.2196/49133"
+    },
+    "10.2196/59722": {
+      "DOI": "10.2196/59722",
+      "sha256": "9307d0f61f8b2ca66373182972210ffae2cdd8d7c1717a0901b0c31f3b987b76",
+      "status": 200,
+      "time": "2026-12-22T03:19:12+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.2196/59722"
+    },
+    "10.3233/adr-230077": {
+      "DOI": "10.3233/adr-230077",
+      "sha256": "281de47d11820125c899666d8520c1b65ebad97fbd4381e1c5f310be614519ac",
+      "status": 200,
+      "time": "2026-12-22T03:19:13+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3233/adr-249002",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3233/adr-230077"
+    },
+    "10.3233/adr-249002": {
+      "DOI": "10.3233/adr-249002",
+      "sha256": "24956b9348df0cac6dc44c7aed6d5e38e98ae23909bebff85ee4b1e13d557538",
+      "status": 200,
+      "time": "2026-12-22T03:19:14+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3233/adr-230077",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3233/adr-249002"
+    },
+    "10.3389/fnins.2024.1390216": {
+      "DOI": "10.3389/fnins.2024.1390216",
+      "sha256": "bd6e63257a1e93f1a61b4318ed151d547fec6019c6c0addafb8525a7a3fa580a",
+      "status": 200,
+      "time": "2026-12-22T03:19:16+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3389/fnins.2024.1419709",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3389/fnins.2024.1390216"
+    },
+    "10.3389/fnins.2024.1419709": {
+      "DOI": "10.3389/fnins.2024.1419709",
+      "sha256": "ed12b12733918cf3da1d5cc07b6086b44e3cc2f7505c574b97f57071015ee1fb",
+      "status": 200,
+      "time": "2026-12-22T03:19:17+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3389/fnins.2024.1390216",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3389/fnins.2024.1419709"
+    },
+    "10.3389/fpsyg.2022.780059": {
+      "DOI": "10.3389/fpsyg.2022.780059",
+      "sha256": "96596c13fb009f010f32bab5552d726e0e0aa1bf8b852900959ae559499d35bb",
+      "status": 200,
+      "time": "2026-12-22T03:19:19+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3389/fpsyg.2024.1417755",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3389/fpsyg.2022.780059"
+    },
+    "10.3389/fpsyg.2024.1417755": {
+      "DOI": "10.3389/fpsyg.2024.1417755",
+      "sha256": "3c80646bacc7d8f5b67b31d6fa9b543cc83ad46cc20eb29b2becdd6e169b2d20",
+      "status": 200,
+      "time": "2026-12-22T03:19:21+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3389/fpsyg.2022.780059",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3389/fpsyg.2024.1417755"
+    },
+    "10.3389/fpsyt.2024.1323846": {
+      "DOI": "10.3389/fpsyt.2024.1323846",
+      "sha256": "206e26776b16a48d4af91d9203bab2039a9c9f225e3e037909ef71354e57ab9a",
+      "status": 200,
+      "time": "2026-12-22T03:19:22+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3389/fpsyt.2024.1396070",
+          "source": "publisher",
+          "type": "corrigendum"
+        },
+        {
+          "DOI": "10.3389/fpsyt.2026.1834932",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3389/fpsyt.2024.1323846"
+    },
+    "10.3389/fpsyt.2024.1396070": {
+      "DOI": "10.3389/fpsyt.2024.1396070",
+      "sha256": "105fc81bee9cf27060409de593b154b4a475112e41bcc89beedf6b765ec32d93",
+      "status": 200,
+      "time": "2026-12-22T03:19:24+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3389/fpsyt.2024.1323846",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3389/fpsyt.2024.1396070"
+    },
+    "10.3389/fpubh.2023.1082581": {
+      "DOI": "10.3389/fpubh.2023.1082581",
+      "sha256": "2148e95fad8e4e7de0c43d2a4371790e4b716a4b35f18f5e9663caa314af9e75",
+      "status": 200,
+      "time": "2026-12-22T03:19:26+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3389/fpubh.2024.1409963",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3389/fpubh.2023.1082581"
+    },
+    "10.3389/fpubh.2024.1302256": {
+      "DOI": "10.3389/fpubh.2024.1302256",
+      "sha256": "84cb33298f206670f53800c419066793cb9afd7e6c63efc6b2dde7308f550552",
+      "status": 200,
+      "time": "2026-12-22T03:19:28+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3389/fpubh.2024.1421217",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3389/fpubh.2024.1302256"
+    },
+    "10.3389/fpubh.2024.1355384": {
+      "DOI": "10.3389/fpubh.2024.1355384",
+      "sha256": "9329d88b87c6bc76bd3818b8cc0c43a563ad91785f507a3498bef324ebdbd9f4",
+      "status": 200,
+      "time": "2026-12-22T03:19:29+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3389/fpubh.2024.1416627",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3389/fpubh.2024.1355384"
+    },
+    "10.3389/fpubh.2024.1409963": {
+      "DOI": "10.3389/fpubh.2024.1409963",
+      "sha256": "3758c067b755e0be67ca801fec1bd64645272c27ab67630f2e240c5be056e3e5",
+      "status": 200,
+      "time": "2026-12-22T03:19:34+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3389/fpubh.2023.1082581",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3389/fpubh.2024.1409963"
+    },
+    "10.3389/fpubh.2024.1416627": {
+      "DOI": "10.3389/fpubh.2024.1416627",
+      "sha256": "3fd84fb727e316fd8d0665b7a1d28d4e9b2ef207dcf30edaa2b76bfb52b21f4d",
+      "status": 200,
+      "time": "2026-12-22T03:19:35+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3389/fpubh.2024.1355384",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3389/fpubh.2024.1416627"
+    },
+    "10.3389/fpubh.2024.1421217": {
+      "DOI": "10.3389/fpubh.2024.1421217",
+      "sha256": "a46aece78f1c60cca29dc17e555ae404abd9d4ac7c514cf7dc7c72bab80623b5",
+      "status": 200,
+      "time": "2026-12-22T03:19:37+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3389/fpubh.2024.1302256",
+          "source": "publisher",
+          "type": "corrigendum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3389/fpubh.2024.1421217"
+    },
+    "10.3390/jfb13040257": {
+      "DOI": "10.3390/jfb13040257",
+      "sha256": "c4e36dc204a984ff1728abc0f6dcfdd2c1372742aff4373d17a83e10e4682ec5",
+      "status": 200,
+      "time": "2026-12-22T03:19:38+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3390/jfb15050121",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3390/jfb13040257"
+    },
+    "10.3390/jfb15050121": {
+      "DOI": "10.3390/jfb15050121",
+      "sha256": "489ff6c6ae1aefef986c568700d14324641ee02354b8995c5078a0ef399d8590",
+      "status": 200,
+      "time": "2026-12-22T03:19:40+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3390/jfb13040257",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3390/jfb15050121"
+    },
+    "10.3390/neurolint15040078": {
+      "DOI": "10.3390/neurolint15040078",
+      "sha256": "bc8f360ff2eff5ebbd9ede91c6eee6baedbf6c9b6506bf7aee89ee99afbb4786",
+      "status": 200,
+      "time": "2026-12-22T03:19:41+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3390/neurolint16030038",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3390/neurolint15040078"
+    },
+    "10.3390/neurolint16030038": {
+      "DOI": "10.3390/neurolint16030038",
+      "sha256": "0042e146e8cab1f6e5d197440e07a4bb37182c7be43a442c1a910e495255a6fd",
+      "status": 200,
+      "time": "2026-12-22T03:19:43+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3390/neurolint15040078",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3390/neurolint16030038"
+    },
+    "10.3390/polym15061371": {
+      "DOI": "10.3390/polym15061371",
+      "sha256": "3a57ac90a90706acd947ef426676a44903a3968238a39f6b3f6a913efa8e3052",
+      "status": 200,
+      "time": "2026-12-22T03:19:45+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.3390/polym16101301",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.3390/polym15061371"
+    },
+    "10.3390/polym16101301": {
+      "DOI": "10.3390/polym16101301",
+      "sha256": "8d296d96eb2ccd4e22a7c79b7d6178aad56abcc6fe5cff6184d87c7f999f5540",
+      "status": 200,
+      "time": "2026-12-22T03:19:46+00:00",
+      "update-to": [
+        {
+          "DOI": "10.3390/polym15061371",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.3390/polym16101301"
+    },
+    "10.4081/ejh.2023.3535": {
+      "DOI": "10.4081/ejh.2023.3535",
+      "sha256": "6416447396c98f98fa66d20f688c261d7468755e432a415befe5d465dd6ca923",
+      "status": 200,
+      "time": "2026-12-22T03:19:49+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.4081/ejh.2023.3535"
+    },
+    "10.4081/ejh.2024.4058": {
+      "DOI": "10.4081/ejh.2024.4058",
+      "sha256": "dc74627aa594b2253f769423e17fcf127be50fba9020d9974b0cf55cdeb9c3be",
+      "status": 200,
+      "time": "2026-12-22T03:19:51+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.4081/ejh.2024.4058"
+    },
+    "10.4102/hsag.v28i0.2159": {
+      "DOI": "10.4102/hsag.v28i0.2159",
+      "sha256": "6914c9386503007a5b065e94490305d0d47a199a1c0c09b0abed29064da49580",
+      "status": 200,
+      "time": "2026-12-22T03:19:52+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.4102/hsag.v28i0.2159"
+    },
+    "10.4102/hsag.v29i0.2621": {
+      "DOI": "10.4102/hsag.v29i0.2621",
+      "sha256": "c0bca61a33f0aa11c311ff52302a7e3c10cd3d53050be46bade098bb7cbd1f2b",
+      "status": 200,
+      "time": "2026-12-22T03:19:53+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.4102/hsag.v29i0.2621"
+    },
+    "10.7554/elife.66608": {
+      "DOI": "10.7554/elife.66608",
+      "sha256": "8a22d4206fa3b7eb595d6c1441e5e9135641008fd339ae2714af6cd406ff6de2",
+      "status": 200,
+      "time": "2026-12-22T03:19:55+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.7554/elife.99343",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works/10.7554/elife.66608"
+    },
+    "10.7554/elife.99343": {
+      "DOI": "10.7554/elife.99343",
+      "sha256": "d4cc6394a16c217337bb74b1ba83d93d2bf89605cbdf678bc08ffc6e50eab4b3",
+      "status": 200,
+      "time": "2026-12-22T03:19:56+00:00",
+      "update-to": [
+        {
+          "DOI": "10.7554/elife.66608",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works/10.7554/elife.99343"
+    }
+  },
+  "meta": {
+    "first_utc": "2026-12-22T03:13:06+00:00",
+    "n_notices": 111,
+    "query": "PUB_TYPE:\"Published Erratum\" AND FIRST_PDATE:[2024-05-06 TO 2024-05-07] AND SRC:MED",
+    "retrieved_utc": "2026-12-22T03:19:56+00:00"
+  },
+  "notices": {
+    "37728584": {
+      "date": "2024-05-07",
+      "doi": "10.14336/ad.2023.10917",
+      "journal": "Aging Dis",
+      "pmid": "37728584",
+      "relations": [
+        {
+          "id": "34221542",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38623634": {
+      "date": "2024-05-07",
+      "doi": "10.1039/d4fo90038c",
+      "journal": "Food Funct",
+      "pmid": "38623634",
+      "relations": [
+        {
+          "id": "37943075",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38646732": {
+      "date": "2024-05-07",
+      "doi": "10.1039/d4fo90039a",
+      "journal": "Food Funct",
+      "pmid": "38646732",
+      "relations": [
+        {
+          "id": "38323487",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38651997": {
+      "date": "2024-05-07",
+      "doi": "10.1039/d4fo90044h",
+      "journal": "Food Funct",
+      "pmid": "38651997",
+      "relations": [
+        {
+          "id": "37067860",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38655685": {
+      "date": "2024-05-07",
+      "doi": "10.1039/d4dt90069c",
+      "journal": "Dalton Trans",
+      "pmid": "38655685",
+      "relations": [
+        {
+          "id": "37191083",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38683137": {
+      "date": "2024-05-07",
+      "doi": "10.1039/d4cc90124j",
+      "journal": "Chem Commun (Camb)",
+      "pmid": "38683137",
+      "relations": [
+        {
+          "id": "38113085",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38708588": {
+      "date": "2024-05-06",
+      "doi": "10.1111/jan.16208",
+      "journal": "J Adv Nurs",
+      "pmid": "38708588",
+      "relations": [
+        {
+          "id": "35441711",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38708709": {
+      "date": "2024-05-06",
+      "doi": "10.1111/trf.17816",
+      "journal": "Transfusion",
+      "pmid": "38708709",
+      "relations": [
+        {
+          "id": "32181889",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38708773": {
+      "date": "2024-05-06",
+      "doi": "10.1002/adma.202404615",
+      "journal": "Adv Mater",
+      "pmid": "38708773",
+      "relations": [
+        {
+          "id": "37040259",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38708809": {
+      "date": "2024-05-06",
+      "doi": "10.1002/adma.202405169",
+      "journal": "Adv Mater",
+      "pmid": "38708809",
+      "relations": [
+        {
+          "id": "35998517",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38709237": {
+      "date": "2024-05-06",
+      "doi": "10.1084/jem.2023238704302024c",
+      "journal": "J Exp Med",
+      "pmid": "38709237",
+      "relations": [
+        {
+          "id": "38563820",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38709393": {
+      "date": "2024-05-06",
+      "doi": "10.1007/s11701-024-01943-5",
+      "journal": "J Robot Surg",
+      "pmid": "38709393",
+      "relations": [
+        {
+          "id": "38498240",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38709723": {
+      "date": "2024-05-06",
+      "doi": "10.1371/journal.ppat.1012209",
+      "journal": "PLoS Pathog",
+      "pmid": "38709723",
+      "relations": [
+        {
+          "id": "23555247",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38709737": {
+      "date": "2024-05-06",
+      "doi": "10.1371/journal.ppat.1012210",
+      "journal": "PLoS Pathog",
+      "pmid": "38709737",
+      "relations": [
+        {
+          "id": "32176741",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38709844": {
+      "date": "2024-05-06",
+      "doi": "10.1161/cir.0000000000001247",
+      "journal": "Circulation",
+      "pmid": "38709844",
+      "relations": [
+        {
+          "id": "38264914",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38709936": {
+      "date": "2024-05-06",
+      "doi": "10.1073/pnas.2321508121",
+      "journal": "Proc Natl Acad Sci U S A",
+      "pmid": "38709936",
+      "relations": [
+        {
+          "id": "37252959",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710178": {
+      "date": "2024-05-06",
+      "doi": "10.1159/000538845",
+      "journal": "Neuroendocrinology",
+      "pmid": "38710178",
+      "relations": [
+        {
+          "id": "38301617",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710470": {
+      "date": "2024-05-06",
+      "doi": "10.1016/j.jiac.2024.05.002",
+      "journal": "J Infect Chemother",
+      "pmid": "38710470",
+      "relations": [
+        {
+          "id": "36696921",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710681": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41538-024-00267-w",
+      "journal": "NPJ Sci Food",
+      "pmid": "38710681",
+      "relations": [
+        {
+          "id": "38555403",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710710": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-60554-0",
+      "journal": "Sci Rep",
+      "pmid": "38710710",
+      "relations": [
+        {
+          "id": "38486010",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710712": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-60477-w",
+      "journal": "Sci Rep",
+      "pmid": "38710712",
+      "relations": [
+        {
+          "id": "38409583",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710743": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-60963-1",
+      "journal": "Sci Rep",
+      "pmid": "38710743",
+      "relations": [
+        {
+          "id": "38514723",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710761": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-60738-8",
+      "journal": "Sci Rep",
+      "pmid": "38710761",
+      "relations": [
+        {
+          "id": "38609456",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710777": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-61228-7",
+      "journal": "Sci Rep",
+      "pmid": "38710777",
+      "relations": [
+        {
+          "id": "37741884",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710811": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-61046-x",
+      "journal": "Sci Rep",
+      "pmid": "38710811",
+      "relations": [
+        {
+          "id": "38632277",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710816": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-60939-1",
+      "journal": "Sci Rep",
+      "pmid": "38710816",
+      "relations": [
+        {
+          "id": "38066037",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710899": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-61081-8",
+      "journal": "Sci Rep",
+      "pmid": "38710899",
+      "relations": [
+        {
+          "id": "38519507",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710925": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s42003-024-06241-2",
+      "journal": "Commun Biol",
+      "pmid": "38710925",
+      "relations": [
+        {
+          "id": "38637717",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710928": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41598-024-61083-6",
+      "journal": "Sci Rep",
+      "pmid": "38710928",
+      "relations": [
+        {
+          "id": "36385624",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710943": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41698-024-00587-w",
+      "journal": "NPJ Precis Oncol",
+      "pmid": "38710943",
+      "relations": [
+        {
+          "id": "38589664",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710975": {
+      "date": "2024-05-06",
+      "doi": "10.1208/s12248-024-00927-5",
+      "journal": "AAPS J",
+      "pmid": "38710975",
+      "relations": [
+        {
+          "id": "38632178",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710980": {
+      "date": "2024-05-06",
+      "doi": "10.1007/s10856-024-06787-x",
+      "journal": "J Mater Sci Mater Med",
+      "pmid": "38710980",
+      "relations": [
+        {
+          "id": "38206409",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38710993": {
+      "date": "2024-05-06",
+      "doi": "10.1038/s41698-024-00588-9",
+      "journal": "NPJ Precis Oncol",
+      "pmid": "38710993",
+      "relations": [
+        {
+          "id": "38480868",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38711002": {
+      "date": "2024-05-06",
+      "doi": "10.1186/s12885-024-12323-5",
+      "journal": "BMC Cancer",
+      "pmid": "38711002",
+      "relations": [
+        {
+          "id": "38609917",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38711003": {
+      "date": "2024-05-06",
+      "doi": "10.1186/s12885-024-12328-0",
+      "journal": "BMC Cancer",
+      "pmid": "38711003",
+      "relations": [
+        {
+          "id": "38589856",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38711030": {
+      "date": "2024-05-06",
+      "doi": "10.1186/s12889-024-18632-5",
+      "journal": "BMC Public Health",
+      "pmid": "38711030",
+      "relations": [
+        {
+          "id": "38622564",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38711097": {
+      "date": "2024-05-06",
+      "doi": "10.1186/s12887-024-04802-2",
+      "journal": "BMC Pediatr",
+      "pmid": "38711097",
+      "relations": [
+        {
+          "id": "36890500",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38711164": {
+      "date": "2024-05-06",
+      "doi": "10.1111/aos.16704",
+      "journal": "Acta Ophthalmol",
+      "pmid": "38711164",
+      "relations": [
+        {
+          "id": "32701172",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38711350": {
+      "date": "2024-05-06",
+      "doi": "10.1080/13607863.2024.2349864",
+      "journal": "Aging Ment Health",
+      "pmid": "38711350",
+      "relations": [
+        {
+          "id": "38450630",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38712542": {
+      "date": "2024-05-07",
+      "doi": "10.1111/ejn.16387",
+      "journal": "Eur J Neurosci",
+      "pmid": "38712542",
+      "relations": [
+        {
+          "id": "35510299",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38712629": {
+      "date": "2024-05-07",
+      "doi": "10.1021/acs.jpcb.4c02624",
+      "journal": "J Phys Chem B",
+      "pmid": "38712629",
+      "relations": [
+        {
+          "id": "37417885",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38712739": {
+      "date": "2024-05-07",
+      "doi": "10.18632/oncotarget.28528",
+      "journal": "Oncotarget",
+      "pmid": "38712739",
+      "relations": [
+        {
+          "id": "27058413",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38712755": {
+      "date": "2024-05-07",
+      "doi": "10.1002/ajh.27356",
+      "journal": "Am J Hematol",
+      "pmid": "38712755",
+      "relations": [
+        {
+          "id": "38504387",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38712953": {
+      "date": "2024-05-07",
+      "doi": "10.1128/aem.00327-24",
+      "journal": "Appl Environ Microbiol",
+      "pmid": "38712953",
+      "relations": [
+        {
+          "id": "36342139",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38712957": {
+      "date": "2024-05-07",
+      "doi": "10.1128/spectrum.00951-24",
+      "journal": "Microbiol Spectr",
+      "pmid": "38712957",
+      "relations": [
+        {
+          "id": "37791770",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38712958": {
+      "date": "2024-05-07",
+      "doi": "10.1128/spectrum.00596-24",
+      "journal": "Microbiol Spectr",
+      "pmid": "38712958",
+      "relations": [
+        {
+          "id": "38038457",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713031": {
+      "date": "2024-05-07",
+      "doi": "10.4081/ejh.2024.4058",
+      "journal": "Eur J Histochem",
+      "pmid": "38713031",
+      "relations": [
+        {
+          "id": "37254890",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713184": {
+      "date": "2024-05-07",
+      "doi": "10.7554/elife.99343",
+      "journal": "Elife",
+      "pmid": "38713184",
+      "relations": [
+        {
+          "id": "33970103",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713192": {
+      "date": "2024-05-07",
+      "doi": "10.1021/acsnano.4c04993",
+      "journal": "ACS Nano",
+      "pmid": "38713192",
+      "relations": [
+        {
+          "id": "38236046",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713195": {
+      "date": "2024-05-07",
+      "doi": "10.1002/anie.202407358",
+      "journal": "Angew Chem Int Ed Engl",
+      "pmid": "38713195",
+      "relations": [
+        {
+          "id": "32485046",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713199": {
+      "date": "2024-05-07",
+      "doi": "10.1002/anie.202404023",
+      "journal": "Angew Chem Int Ed Engl",
+      "pmid": "38713199",
+      "relations": [
+        {
+          "id": "38095350",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713321": {
+      "date": "2024-05-07",
+      "doi": "10.1007/s00701-024-06095-x",
+      "journal": "Acta Neurochir (Wien)",
+      "pmid": "38713321",
+      "relations": [
+        {
+          "id": "38514521",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713505": {
+      "date": "2024-05-07",
+      "doi": "10.1021/acsami.4c06733",
+      "journal": "ACS Appl Mater Interfaces",
+      "pmid": "38713505",
+      "relations": [
+        {
+          "id": "37222274",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713632": {
+      "date": "2024-05-07",
+      "doi": "10.1080/02813432.2024.2346386",
+      "journal": "Scand J Prim Health Care",
+      "pmid": "38713632",
+      "relations": [
+        {
+          "id": "38625547",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713658": {
+      "date": "2024-05-07",
+      "doi": "10.1371/journal.pone.0303546",
+      "journal": "PLoS One",
+      "pmid": "38713658",
+      "relations": [
+        {
+          "id": "32374731",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713683": {
+      "date": "2024-05-07",
+      "doi": "10.1371/journal.pone.0303548",
+      "journal": "PLoS One",
+      "pmid": "38713683",
+      "relations": [
+        {
+          "id": "34264976",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713703": {
+      "date": "2024-05-07",
+      "doi": "10.1371/journal.pone.0303545",
+      "journal": "PLoS One",
+      "pmid": "38713703",
+      "relations": [
+        {
+          "id": "36490235",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713760": {
+      "date": "2024-05-07",
+      "doi": "10.1021/acs.jcim.4c00686",
+      "journal": "J Chem Inf Model",
+      "pmid": "38713760",
+      "relations": [
+        {
+          "id": "34797660",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38713906": {
+      "date": "2024-05-07",
+      "doi": "10.2196/59722",
+      "journal": "JMIR Form Res",
+      "pmid": "38713906",
+      "relations": [
+        {
+          "id": "38517472",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714368": {
+      "date": "2024-05-06",
+      "doi": "10.1016/j.neuro.2024.04.006",
+      "journal": "Neurotoxicology",
+      "pmid": "38714368",
+      "relations": [
+        {
+          "id": "36792013",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714435": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.jormas.2024.101875",
+      "journal": "J Stomatol Oral Maxillofac Surg",
+      "pmid": "38714435",
+      "relations": [
+        {
+          "id": "36195533",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714647": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s41419-024-06634-5",
+      "journal": "Cell Death Dis",
+      "pmid": "38714647",
+      "relations": [
+        {
+          "id": "38263255",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714655": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s41467-024-48325-x",
+      "journal": "Nat Commun",
+      "pmid": "38714655",
+      "relations": [
+        {
+          "id": "33941781",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714657": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s41467-024-47901-5",
+      "journal": "Nat Commun",
+      "pmid": "38714657",
+      "relations": [
+        {
+          "id": "38296977",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714687": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s41467-024-48315-z",
+      "journal": "Nat Commun",
+      "pmid": "38714687",
+      "relations": [
+        {
+          "id": "38658524",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714723": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s41598-024-61082-7",
+      "journal": "Sci Rep",
+      "pmid": "38714723",
+      "relations": [
+        {
+          "id": "37848462",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714728": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s41598-024-61280-3",
+      "journal": "Sci Rep",
+      "pmid": "38714728",
+      "relations": [
+        {
+          "id": "37016132",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714829": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s41467-024-48241-0",
+      "journal": "Nat Commun",
+      "pmid": "38714829",
+      "relations": [
+        {
+          "id": "38383600",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714833": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s41598-024-61288-9",
+      "journal": "Sci Rep",
+      "pmid": "38714833",
+      "relations": [
+        {
+          "id": "38658780",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714882": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s43856-024-00509-8",
+      "journal": "Commun Med (Lond)",
+      "pmid": "38714882",
+      "relations": [
+        {
+          "id": "38418903",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714887": {
+      "date": "2024-05-07",
+      "doi": "10.1038/s42003-024-06257-8",
+      "journal": "Commun Biol",
+      "pmid": "38714887",
+      "relations": [
+        {
+          "id": "37990058",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714967": {
+      "date": "2024-05-07",
+      "doi": "10.1186/s12903-024-04276-9",
+      "journal": "BMC Oral Health",
+      "pmid": "38714967",
+      "relations": [
+        {
+          "id": "38461300",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38714992": {
+      "date": "2024-05-07",
+      "doi": "10.1186/s12917-024-04038-3",
+      "journal": "BMC Vet Res",
+      "pmid": "38714992",
+      "relations": [
+        {
+          "id": "38341558",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38715112": {
+      "date": "2024-05-07",
+      "doi": "10.1186/s13584-024-00610-2",
+      "journal": "Isr J Health Policy Res",
+      "pmid": "38715112",
+      "relations": [
+        {
+          "id": "38609949",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38716107": {
+      "date": "2024-05-07",
+      "doi": "10.1039/d4ra90052a",
+      "journal": "RSC Adv",
+      "pmid": "38716107",
+      "relations": [
+        {
+          "id": "38650692",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38718530": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.exppara.2024.108770",
+      "journal": "Exp Parasitol",
+      "pmid": "38718530",
+      "relations": [
+        {
+          "id": "38636935",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38718559": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.freeradbiomed.2024.05.002",
+      "journal": "Free Radic Biol Med",
+      "pmid": "38718559",
+      "relations": [
+        {
+          "id": "31606431",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38718619": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.visres.2024.108415",
+      "journal": "Vision Res",
+      "pmid": "38718619",
+      "relations": [
+        {
+          "id": "38295622",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38718795": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.xcrm.2024.101563",
+      "journal": "Cell Rep Med",
+      "pmid": "38718795",
+      "relations": [
+        {
+          "id": "38508143",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38719230": {
+      "date": "2024-05-07",
+      "doi": "10.1136/rapm-2021-103452corr1",
+      "journal": "Reg Anesth Pain Med",
+      "pmid": "38719230",
+      "relations": [
+        {
+          "id": "35977778",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38719231": {
+      "date": "2024-05-07",
+      "doi": "10.1136/aap.0000000000000125corr1",
+      "journal": "Reg Anesth Pain Med",
+      "pmid": "38719231",
+      "relations": [
+        {
+          "id": "25974275",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38719456": {
+      "date": "2024-05-06",
+      "doi": "10.1523/eneuro.0159-24.2024",
+      "journal": "eNeuro",
+      "pmid": "38719456",
+      "relations": [
+        {
+          "id": "36265905",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38719566": {
+      "date": "2024-05-07",
+      "doi": "10.1136/bmjpo-2019-000630corr1",
+      "journal": "BMJ Paediatr Open",
+      "pmid": "38719566",
+      "relations": [
+        {
+          "id": "32411831",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38719728": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.intimp.2024.112213",
+      "journal": "Int Immunopharmacol",
+      "pmid": "38719728",
+      "relations": [
+        {
+          "id": "37012865",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38719732": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.neuropharm.2024.109980",
+      "journal": "Neuropharmacology",
+      "pmid": "38719732",
+      "relations": [
+        {
+          "id": "30218674",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38719761": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.diabres.2024.111687",
+      "journal": "Diabetes Res Clin Pract",
+      "pmid": "38719761",
+      "relations": [
+        {
+          "id": "34653565",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38719766": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.cryobiol.2024.104900",
+      "journal": "Cryobiology",
+      "pmid": "38719766",
+      "relations": [
+        {
+          "id": "37572874",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38723645": {
+      "date": "2024-05-06",
+      "doi": "10.1016/s2213-8587(24)00128-1",
+      "journal": "Lancet Diabetes Endocrinol",
+      "pmid": "38723645",
+      "relations": [
+        {
+          "id": "38423026",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38723648": {
+      "date": "2024-05-06",
+      "doi": "10.1016/s2213-8587(24)00131-1",
+      "journal": "Lancet Diabetes Endocrinol",
+      "pmid": "38723648",
+      "relations": [
+        {
+          "id": "38663947",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38723651": {
+      "date": "2024-05-06",
+      "doi": "10.1016/s1473-3099(24)00299-8",
+      "journal": "Lancet Infect Dis",
+      "pmid": "38723651",
+      "relations": [
+        {
+          "id": "38582089",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38726225": {
+      "date": "2024-05-07",
+      "doi": "10.1212/cpj.0000000000200349",
+      "journal": "Neurol Clin Pract",
+      "pmid": "38726225",
+      "relations": [
+        {
+          "id": "38720950",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38729216": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.hrthm.2024.05.003",
+      "journal": "Heart Rhythm",
+      "pmid": "38729216",
+      "relations": [
+        {
+          "id": "38692816",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38736652": {
+      "date": "2024-05-07",
+      "doi": "10.2147/ijn.s476266",
+      "journal": "Int J Nanomedicine",
+      "pmid": "38736652",
+      "relations": [
+        {
+          "id": "37965279",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38745876": {
+      "date": "2024-05-07",
+      "doi": "10.1017/cts.2024.528",
+      "journal": "J Clin Transl Sci",
+      "pmid": "38745876",
+      "relations": []
+    },
+    "38746642": {
+      "date": "2024-05-07",
+      "doi": "10.3233/adr-249002",
+      "journal": "J Alzheimers Dis Rep",
+      "pmid": "38746642",
+      "relations": [
+        {
+          "id": "38549631",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38770240": {
+      "date": "2024-05-06",
+      "doi": "10.3389/fnins.2024.1419709",
+      "journal": "Front Neurosci",
+      "pmid": "38770240",
+      "relations": [
+        {
+          "id": "38699675",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38770249": {
+      "date": "2024-05-06",
+      "doi": "10.3389/fpsyg.2024.1417755",
+      "journal": "Front Psychol",
+      "pmid": "38770249",
+      "relations": [
+        {
+          "id": "35250719",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38770359": {
+      "date": "2024-05-06",
+      "doi": "10.3389/fpubh.2024.1409963",
+      "journal": "Front Public Health",
+      "pmid": "38770359",
+      "relations": [
+        {
+          "id": "37377556",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38770360": {
+      "date": "2024-05-06",
+      "doi": "10.3389/fpubh.2024.1421217",
+      "journal": "Front Public Health",
+      "pmid": "38770360",
+      "relations": [
+        {
+          "id": "38605874",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38774046": {
+      "date": "2024-05-07",
+      "doi": "10.3389/fpubh.2024.1416627",
+      "journal": "Front Public Health",
+      "pmid": "38774046",
+      "relations": [
+        {
+          "id": "38487192",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38774433": {
+      "date": "2024-05-07",
+      "doi": "10.3389/fpsyt.2024.1396070",
+      "journal": "Front Psychiatry",
+      "pmid": "38774433",
+      "relations": [
+        {
+          "id": "38435979",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38786648": {
+      "date": "2024-05-06",
+      "doi": "10.3390/jfb15050121",
+      "journal": "J Funct Biomater",
+      "pmid": "38786648",
+      "relations": [
+        {
+          "id": "36412898",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38794637": {
+      "date": "2024-05-07",
+      "doi": "10.3390/polym16101301",
+      "journal": "Polymers (Basel)",
+      "pmid": "38794637",
+      "relations": [
+        {
+          "id": "36987152",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38804484": {
+      "date": "2024-05-06",
+      "doi": "10.3390/neurolint16030038",
+      "journal": "Neurol Int",
+      "pmid": "38804484",
+      "relations": [
+        {
+          "id": "37873835",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38808307": {
+      "date": "2024-05-07",
+      "doi": "10.1021/acsanm.4c02304",
+      "journal": "ACS Appl Nano Mater",
+      "pmid": "38808307",
+      "relations": [
+        {
+          "id": "38633297",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38841349": {
+      "date": "2024-05-06",
+      "doi": "10.4102/hsag.v29i0.2621",
+      "journal": "Health SA",
+      "pmid": "38841349",
+      "relations": [
+        {
+          "id": "37064645",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "38887381": {
+      "date": "2024-05-07",
+      "doi": "10.1016/j.heliyon.2024.e30645",
+      "journal": "Heliyon",
+      "pmid": "38887381",
+      "relations": [
+        {
+          "id": "38076079",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "39081751": {
+      "date": "2024-05-06",
+      "doi": "10.1016/j.ekir.2024.05.002",
+      "journal": "Kidney Int Rep",
+      "pmid": "39081751",
+      "relations": [
+        {
+          "id": "37705899",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "39081775": {
+      "date": "2024-05-06",
+      "doi": "10.1016/j.ekir.2024.05.001",
+      "journal": "Kidney Int Rep",
+      "pmid": "39081775",
+      "relations": [
+        {
+          "id": "37069987",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "39279859": {
+      "date": "2024-05-06",
+      "doi": "10.1007/s42994-024-00163-7",
+      "journal": "aBIOTECH",
+      "pmid": "39279859",
+      "relations": [
+        {
+          "id": "39279865",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "39995851": {
+      "date": "2024-05-07",
+      "doi": "10.1093/hr/uhae132",
+      "journal": "Hortic Res",
+      "pmid": "39995851",
+      "relations": [
+        {
+          "id": "37786434",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    }
+  },
+  "requests": [
+    {
+      "hit_count": 111,
+      "page_records": 111,
+      "sha256": "80f7b023649ecb640d95cdc02d9e92f0a3eebf4920db73cc53b993d367fc22cf",
+      "status": 200,
+      "time": "2026-12-22T03:13:06+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Published+Erratum%22+AND+FIRST_PDATE%3A%5B2024-05-06+TO+2024-05-07%5D+AND+SRC%3AMED&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    },
+    {
+      "hit_count": 35,
+      "page_records": 35,
+      "sha256": "b84da1015eebadf9350169a508717380d57226840b9ec2e2639adc58b0291555",
+      "status": 200,
+      "time": "2026-12-22T03:13:09+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A23555247+OR+EXT_ID%3A25974275+OR+EXT_ID%3A27058413+OR+EXT_ID%3A30218674+OR+EXT_ID%3A31606431+OR+EXT_ID%3A32176741+OR+EXT_ID%3A32181889+OR+EXT_ID%3A32374731+OR+EXT_ID%3A32411831+OR+EXT_ID%3A32485046+OR+EXT_ID%3A32701172+OR+EXT_ID%3A33941781+OR+EXT_ID%3A33970103+OR+EXT_ID%3A34221542+OR+EXT_ID%3A34264976+OR+EXT_ID%3A34653565+OR+EXT_ID%3A34797660+OR+EXT_ID%3A35250719+OR+EXT_ID%3A35441711+OR+EXT_ID%3A35510299+OR+EXT_ID%3A35977778+OR+EXT_ID%3A35998517+OR+EXT_ID%3A36195533+OR+EXT_ID%3A36265905+OR+EXT_ID%3A36342139+OR+EXT_ID%3A36385624+OR+EXT_ID%3A36412898+OR+EXT_ID%3A36490235+OR+EXT_ID%3A36696921+OR+EXT_ID%3A36792013+OR+EXT_ID%3A36890500+OR+EXT_ID%3A36987152+OR+EXT_ID%3A37012865+OR+EXT_ID%3A37016132+OR+EXT_ID%3A37040259%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    },
+    {
+      "hit_count": 35,
+      "page_records": 35,
+      "sha256": "132ca1509d9a3d2eb633ab8e9b54540eb135f6b699fe6b39de3b9c7b7cf58dc9",
+      "status": 200,
+      "time": "2026-12-22T03:13:13+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A37064645+OR+EXT_ID%3A37067860+OR+EXT_ID%3A37069987+OR+EXT_ID%3A37191083+OR+EXT_ID%3A37222274+OR+EXT_ID%3A37252959+OR+EXT_ID%3A37254890+OR+EXT_ID%3A37377556+OR+EXT_ID%3A37417885+OR+EXT_ID%3A37572874+OR+EXT_ID%3A37705899+OR+EXT_ID%3A37741884+OR+EXT_ID%3A37786434+OR+EXT_ID%3A37791770+OR+EXT_ID%3A37848462+OR+EXT_ID%3A37873835+OR+EXT_ID%3A37943075+OR+EXT_ID%3A37965279+OR+EXT_ID%3A37990058+OR+EXT_ID%3A38038457+OR+EXT_ID%3A38066037+OR+EXT_ID%3A38076079+OR+EXT_ID%3A38095350+OR+EXT_ID%3A38113085+OR+EXT_ID%3A38206409+OR+EXT_ID%3A38236046+OR+EXT_ID%3A38263255+OR+EXT_ID%3A38264914+OR+EXT_ID%3A38295622+OR+EXT_ID%3A38296977+OR+EXT_ID%3A38301617+OR+EXT_ID%3A38323487+OR+EXT_ID%3A38341558+OR+EXT_ID%3A38383600+OR+EXT_ID%3A38409583%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    },
+    {
+      "hit_count": 35,
+      "page_records": 35,
+      "sha256": "79195bdcf3f651393b7b4e5843cf6a7652435168867ad6541dab48a2de4c3768",
+      "status": 200,
+      "time": "2026-12-22T03:13:16+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A38418903+OR+EXT_ID%3A38423026+OR+EXT_ID%3A38435979+OR+EXT_ID%3A38450630+OR+EXT_ID%3A38461300+OR+EXT_ID%3A38480868+OR+EXT_ID%3A38486010+OR+EXT_ID%3A38487192+OR+EXT_ID%3A38498240+OR+EXT_ID%3A38504387+OR+EXT_ID%3A38508143+OR+EXT_ID%3A38514521+OR+EXT_ID%3A38514723+OR+EXT_ID%3A38517472+OR+EXT_ID%3A38519507+OR+EXT_ID%3A38549631+OR+EXT_ID%3A38555403+OR+EXT_ID%3A38563820+OR+EXT_ID%3A38582089+OR+EXT_ID%3A38589664+OR+EXT_ID%3A38589856+OR+EXT_ID%3A38605874+OR+EXT_ID%3A38609456+OR+EXT_ID%3A38609917+OR+EXT_ID%3A38609949+OR+EXT_ID%3A38622564+OR+EXT_ID%3A38625547+OR+EXT_ID%3A38632178+OR+EXT_ID%3A38632277+OR+EXT_ID%3A38633297+OR+EXT_ID%3A38636935+OR+EXT_ID%3A38637717+OR+EXT_ID%3A38650692+OR+EXT_ID%3A38658524+OR+EXT_ID%3A38658780%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    },
+    {
+      "hit_count": 5,
+      "page_records": 5,
+      "sha256": "54dcd92a860a05dd3cbdbebdf4de1742c2e1a5411771c4c7d113a282feae56de",
+      "status": 200,
+      "time": "2026-12-22T03:13:19+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A38663947+OR+EXT_ID%3A38692816+OR+EXT_ID%3A38699675+OR+EXT_ID%3A38720950+OR+EXT_ID%3A39279865%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    }
+  ],
+  "schema": 1
+}
