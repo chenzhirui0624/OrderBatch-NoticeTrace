@@ -1,0 +1,4 @@
+Tue Dec 22 11:52:20 UTC 2026
+2214b0f636861195e5d3c7032f6b6b4a94a30005d1fa5b271e95cbc513fdb014  docs/status-extension.md
+96d1a9e2bcd811fa3cbeb697f1b6e05d4621911066dd4e76f6eff7ea227509e0  src/noticetrace/flags.py
+bc50c0250e5f732789c8eb7ec6370a5d20ad64096e1031385691a90ef8a61d8f  src/noticetrace/audit.py

@@ -1,0 +1,110 @@
+1
+00:00:00,000 --> 00:00:05,000
+One story cites two quantities from one paper.
+Each column is a separate correction notice.
+
+2
+00:00:05,000 --> 00:00:11,000
+Select the reference amount. The story uses the revised value.
+The first correction predates the displayed update by four days.
+
+3
+00:00:11,000 --> 00:00:16,000
+The first correction concerns the reference amount.
+It supplies no replacement value for the transfer estimate.
+
+4
+00:00:16,000 --> 00:00:22,000
+Select the estimate and the second notice. The story uses 34,700 ng/day.
+The journal revised the estimate under different assumptions.
+
+5
+00:00:22,000 --> 00:00:28,000
+The second notice appeared 196 days after the displayed update.
+The current page alone cannot establish what the editor knew.
+
+6
+00:00:28,000 --> 00:00:34,000
+The first five captures lack both reference amounts.
+On 20 December, the archived page shows both amounts.
+
+7
+00:00:34,000 --> 00:00:40,000
+The last three captures postdate the second correction.
+The earlier estimate is present. This alone cannot establish intent.
+
+8
+00:00:40,000 --> 00:00:46,000
+Record a provisional decision for this passage and notice.
+The note here illustrates the workflow.
+
+9
+00:00:46,000 --> 00:00:51,000
+Save review progress as JSON and export all four comparisons as CSV.
+The files stay on this computer.
+
+10
+00:00:51,000 --> 00:00:56,000
+Start a new case from a published climate digest.
+The form takes transcribed values, dates and source identifiers.
+
+11
+00:00:56,000 --> 00:01:02,000
+The two percentages are unchanged across the supplied versions.
+This local comparison makes no index query.
+
+12
+00:01:02,000 --> 00:01:07,000
+A different check compares XML targets with observed page buttons.
+Filter the 112 documents for paths through another notice.
+
+13
+00:01:07,000 --> 00:01:13,000
+The button on R068 leads to an earlier correction.
+One further XML link reaches the paper named by R068.
+
+14
+00:01:13,000 --> 00:01:19,000
+Inspect the second path and export the filtered records.
+Review the publisher sources before interpreting any discrepancy.
+
+15
+00:01:19,000 --> 00:01:25,000
+For D057, the XML link and its embedded DOI identify different studies.
+Both indexes follow the link to the exercise paper.
+
+16
+00:01:25,000 --> 00:01:31,000
+In M040, the printed DOI names a dialysis paper.
+The action over the word points to a riboflavin paper.
+
+17
+00:01:31,000 --> 00:01:37,000
+The DOI in R006 wraps across two lines.
+The link on each piece returns to the notice itself.
+
+18
+00:01:37,000 --> 00:01:43,000
+The reference paragraph in one digest contains the earlier spelling.
+The link in that paragraph identifies the paper under review.
+
+19
+00:01:43,000 --> 00:01:49,000
+The earlier title is present only inside the longer title.
+This nested match stays visible but contributes no separate hit.
+
+20
+00:01:49,000 --> 00:01:55,000
+Search for the paper in story S043. Both rules put P003 first.
+The published coding assigns this source to P002.
+
+21
+00:01:55,000 --> 00:02:01,000
+Switch to shared terms. P003 shares five title terms with the paper.
+The coded passage shares three. Both lists retain it in second place.
+
+22
+00:02:01,000 --> 00:02:07,000
+Another test hides the citation markers in a PLOS Biology Primer.
+BM25 puts P0007 first. The explicit citation is in P0003, ranked second.
+

@@ -1,0 +1,3627 @@
+{
+  "identity": true,
+  "pages": [
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-07T01:14:35+01:00"
+      ],
+      "file": "8d14f7073d2b076831b3e8d6e9b8e0e78b48ce2318ad8cfd9e4183f155493f14.raw",
+      "item_url": "https://www.muser.press/2025/01/07/climate-science-digest-januar-6-2025/",
+      "links": [
+        "10.1029/2024jd041625",
+        "10.1029/2024jd041625",
+        "10.1038/s41591-024-03358-z",
+        "10.1038/s41477-024-01871-0",
+        "10.1038/s41477-024-01871-0",
+        "10.1007/s40725-024-00240-6",
+        "10.1007/s40725-024-00240-6",
+        "10.1073/pnas.2412162121",
+        "10.1073/pnas.2412162121"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G001",
+      "published": "2025-01-07",
+      "regions": 1,
+      "sha256": "d675e6093147ebaa5a6c6b5d1445606c8a3f374dce10e1f49199b1b99ee586b4",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/07/climate-science-digest-januar-6-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-09T00:05:24+01:00"
+      ],
+      "file": "5b6cd2d97c451e1f1b4feebe04812d54756ed810638706cfc4edab60948d605a.raw",
+      "item_url": "https://www.muser.press/2025/01/09/climate-science-digest-januar-8-2025/",
+      "links": [
+        "10.1002/agg2.70024",
+        "10.1016/j.biocon.2024.110930",
+        "10.1016/j.biocon.2024.110930",
+        "10.1097/qco.0000000000001081",
+        "10.1097/qco.0000000000001081",
+        "10.1038/s41586-024-08383-z",
+        "10.1038/s41586-024-08383-z"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G002",
+      "published": "2025-01-09",
+      "regions": 1,
+      "sha256": "057ccbba56ed3087f37fcb05a325bddafeec5e7b58437fd34f2610dd882bf488",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/09/climate-science-digest-januar-8-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-10T03:17:56+01:00"
+      ],
+      "file": "34205adeda37b4d1673db51d3e843b45501ab41c8e2968d9fb8e6474da49c579.raw",
+      "item_url": "https://www.muser.press/2025/01/10/climate-science-digest-januar-9-2025/",
+      "links": [
+        "10.1016/s1872-2067(24)60147-6",
+        "10.1038/s43017-024-00624-z",
+        "10.1126/science.adp7708",
+        "10.1126/science.adp7708",
+        "10.1126/science.adq4340",
+        "10.1126/science.adq8594",
+        "10.1016/j.devcel.2024.12.025",
+        "10.1016/j.devcel.2024.12.025"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G003",
+      "published": "2025-01-10",
+      "regions": 1,
+      "sha256": "28ca5e41894f12c143c200904fc8e47b135707b4a504be4e5c299fb489c851e1",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/10/climate-science-digest-januar-9-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-11T03:15:27+01:00"
+      ],
+      "file": "b477521314e36cdbfbf10442620a470a65f936c49f5fedd28bbe062eb55d2cbc.raw",
+      "item_url": "https://www.muser.press/2025/01/11/climate-science-digest-januar-10-2025/",
+      "links": [
+        "10.1088/2752-5309/ad976d",
+        "10.1088/2752-5309/ad976d",
+        "10.1016/j.foodpol.2024.102794",
+        "10.1016/j.foodpol.2024.102794",
+        "10.1186/s40645-024-00674-3",
+        "10.1186/s40645-024-00674-3",
+        "10.1038/s41467-024-54944-1",
+        "10.1038/s44221-024-00365-9",
+        "10.1038/s44221-024-00365-9"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G004",
+      "published": "2025-01-11",
+      "regions": 1,
+      "sha256": "3dff47690255ed810284cd9044394ce3834ef7eb4f6e2079d3d6c4defe05ed4b",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/11/climate-science-digest-januar-10-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-14T03:25:11+01:00"
+      ],
+      "file": "6b0b1c053b58640438f695b8f079ca4971a9cf40cbda51d86250cc95e07e4917.raw",
+      "item_url": "https://www.muser.press/2025/01/14/climate-science-digest-january-13-2025/",
+      "links": [
+        "10.1093/nsr/nwae442",
+        "10.1093/nsr/nwae442",
+        "10.1016/j.biocon.2025.110968",
+        "10.1016/j.biocon.2025.110968",
+        "10.1073/pnas.2415155122",
+        "10.1073/pnas.2415155122",
+        "10.1093/gerona/glae286",
+        "10.1093/gerona/glae286"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G005",
+      "published": "2025-01-14",
+      "regions": 1,
+      "sha256": "94823a29e91df4418e0ce070777c96114770b16a458a7f608f06760f4cd543db",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/14/climate-science-digest-january-13-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-15T02:39:32+01:00"
+      ],
+      "file": "85c9f6ed331a9d52d421c8c260d0f6ddc1ef0488b1a38226dc45234e3e3806eb.raw",
+      "item_url": "https://www.muser.press/2025/01/15/climate-science-digest-january-14-2025/",
+      "links": [
+        "10.1080/02508060.2024.2423451",
+        "10.1038/s41467-024-55128-7",
+        "10.1038/s41467-024-55128-7",
+        "10.1016/j.tree.2024.12.007",
+        "10.1016/j.tree.2024.12.007",
+        "10.1038/s41558-024-02167-z",
+        "10.1093/iob/obad009",
+        "10.1038/s41558-024-02167-z"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G006",
+      "published": "2025-01-15",
+      "regions": 1,
+      "sha256": "f8e5640b5c6d05f76396db5efe39510a58029e827212341f6aeb13bc287b1ac3",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/15/climate-science-digest-january-14-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-16T01:30:34+01:00"
+      ],
+      "file": "28d5a93025be73b4a203f918164c3cd9c25d456fbdc2c5ff7c522d87c043d96a.raw",
+      "item_url": "https://www.muser.press/2025/01/16/climate-science-digest-january-15-2025/",
+      "links": [
+        "10.5194/hess-28-5401-2024",
+        "10.1111/gcb.70012",
+        "10.1111/gcb.17556",
+        "10.1038/s41586-024-08403-y",
+        "10.1016/j.ijdrr.2024.105006"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G007",
+      "published": "2025-01-16",
+      "regions": 1,
+      "sha256": "470806e579be99b0c5b04b165c43c9a6a442ca0b97d4e46377bf45d305b54d03",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/16/climate-science-digest-january-15-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-17T03:55:41+01:00"
+      ],
+      "file": "aa496277812953e7fedee6da5ce486cb8797ad50a01fb8971f69f7c54d8d9671.raw",
+      "item_url": "https://www.muser.press/2025/01/17/climate-science-digest-january-16-2025/",
+      "links": [
+        "10.1126/science.adq4372",
+        "10.1126/science.adq4372",
+        "10.1073/pnas.2403707121",
+        "10.1073/pnas.2403707121",
+        "10.1038/s41586-021-03857-w",
+        "10.1016/j.chembiol.2024.12.013",
+        "10.1126/science.ado0734",
+        "10.1126/science.ado0734",
+        "10.1890/0012-9658(2006)87[1153:ddimbc]2.0.co;2",
+        "10.1038/s41598-025-86105-9"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G008",
+      "published": "2025-01-17",
+      "regions": 1,
+      "sha256": "3c92c12e722b7c471df45a1e250f7382f90b47dab63c693758e4c1b5ff84599a",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/17/climate-science-digest-january-16-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-22T02:46:25+01:00"
+      ],
+      "file": "9512fb904af60763b20df6f65ef4cf7ad2094f5d108703fde6fcbf5436cc9873.raw",
+      "item_url": "https://www.muser.press/2025/01/22/climate-science-digest-january-21-2025/",
+      "links": [
+        "10.1109/tgrs.2024.3493763",
+        "10.1109/tgrs.2024.3493763",
+        "10.1002/anie.202419775",
+        "10.1016/j.cj.2024.12.004",
+        "10.1016/j.resconrec.2024.107968"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G009",
+      "published": "2025-01-22",
+      "regions": 1,
+      "sha256": "1ffa4b64df85c32c811fe3959578f82822f788034ad04b1baa0cdeffaf27d794",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/22/climate-science-digest-january-21-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-23T00:42:46+01:00"
+      ],
+      "file": "09454fae49d4206acb9abce3c112eb4c222150726bd7c9e888c48b3df3717f60.raw",
+      "item_url": "https://www.muser.press/2025/01/23/climate-science-digest-january-22-2025/",
+      "links": [
+        "10.1016/j.jacc.2024.11.044",
+        "10.1029/2024gl112154",
+        "10.1371/journal.pclm.0000523",
+        "10.1371/journal.pone.0315012",
+        "10.1371/journal.pone.0315012"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G010",
+      "published": "2025-01-23",
+      "regions": 1,
+      "sha256": "659f18e6795625187caba306721d52885238ced4f03e400b72bbd99022999ece",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/23/climate-science-digest-january-22-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-24T00:24:06+01:00"
+      ],
+      "file": "b615db6a8cef8503743786194e0d301759a329858bc2ffaf7d4392bbffe4ebde.raw",
+      "item_url": "https://www.muser.press/2025/01/24/climate-science-digest-january-23-2025/",
+      "links": [
+        "10.1126/sciadv.adq5020",
+        "10.1016/j.scib.2024.11.021",
+        "10.1111/1365-2745.14477",
+        "10.1111/1365-2745.14477",
+        "10.1038/s41467-024-55322-7",
+        "10.1038/s41467-024-55322-7",
+        "10.1007/s11442-024-2275-2",
+        "10.1007/s11442-024-2275-2"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G011",
+      "published": "2025-01-24",
+      "regions": 1,
+      "sha256": "6ea2f9510716e84ac91d8330b105c60bd7fd29d07632ea7739253485e8330958",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/24/climate-science-digest-january-23-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-28T01:19:16+01:00"
+      ],
+      "file": "06cba3024907d532aec01b69dce543aa03e856c2a77a33fbe9021340a4d56bd6.raw",
+      "item_url": "https://www.muser.press/2025/01/28/climate-science-digest-january-27-2025/",
+      "links": [
+        "10.1029/2024ef005295",
+        "10.1029/2024ef005295",
+        "10.1016/j.atmosres.2024.107893",
+        "10.1016/j.atmosres.2024.107893",
+        "10.1073/pnas.2411406122",
+        "10.1073/pnas.2411406122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G012",
+      "published": "2025-01-28",
+      "regions": 1,
+      "sha256": "d86aedbca63ff286629cd003f5f1b67a249272378dccda1d0e24e6daff0078a5",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/28/climate-science-digest-january-27-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-29T00:07:31+01:00"
+      ],
+      "file": "c789fc52e09ee306481cf771f2df8c094b63d99d562a02a311c546a8fedff2f0.raw",
+      "item_url": "https://www.muser.press/2025/01/29/climate-science-digest-january-28-2025/",
+      "links": [
+        "10.1029/2024gl112235",
+        "10.1088/1748-9326/ad3c58",
+        "10.1029/2024gl112235",
+        "10.1016/j.jobab.2024.11.001",
+        "10.1016/j.jobab.2024.11.001",
+        "10.1088/1748-9326/adaa8a",
+        "10.1088/1748-9326/adaa8a"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G013",
+      "published": "2025-01-29",
+      "regions": 1,
+      "sha256": "cced325d07371b7a6c07a991d7e76037e383763eeb9d5ba0e9adb4f6103d6611",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/29/climate-science-digest-january-28-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-30T03:38:30+01:00"
+      ],
+      "file": "9dcc962ffbdb4e898e55e48c67f03572f3587d92878057d7167c9f1ab949d47e.raw",
+      "item_url": "https://www.muser.press/2025/01/30/climate-science-digest-january-29-2025/",
+      "links": [
+        "10.1111/eva.70071",
+        "10.1111/eva.70071",
+        "10.2151/jmsj.2025-001",
+        "10.2151/jmsj.2025-001",
+        "10.1038/s41586-024-08456-z",
+        "10.1038/s41586-024-08456-z",
+        "10.1111/gcb.17555",
+        "10.1111/gcb.17555"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G014",
+      "published": "2025-01-30",
+      "regions": 1,
+      "sha256": "c1780a2c1892a84b432a52f7d73bc7c1cd9101c727ae4ed4a9c68bdf0903eff3",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/30/climate-science-digest-january-29-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-31T00:09:59+01:00"
+      ],
+      "file": "7b62f7c6d46fa2e3741a23f47f9f86f40d256c73e1c3c1334de5ba259a7be371.raw",
+      "item_url": "https://www.muser.press/2025/01/31/climate-science-digest-january-30-2025/",
+      "links": [
+        "10.3390/su162210018",
+        "10.1021/acs.est.4c09630",
+        "10.1021/acs.est.4c09630",
+        "10.3390/biology14020142",
+        "10.3390/biology14020142",
+        "10.3897/afrinvertebr.66.138082",
+        "10.3897/afrinvertebr.coll.248",
+        "10.3897/afrinvertebr.66.138082",
+        "10.1111/1365-2664.14864",
+        "10.1111/1365-2664.14864"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G015",
+      "published": "2025-01-31",
+      "regions": 1,
+      "sha256": "b83b2db98dacf565454f4ca2e8345f2b3f248d2b89b29da98959f23032eaf489",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/31/climate-science-digest-january-30-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-01-31T20:46:56+01:00"
+      ],
+      "file": "3e1fc00f87edd1285da9d31fbb4315d487cbcd15f634392047091c5ab6b3214e.raw",
+      "item_url": "https://www.muser.press/2025/01/31/climate-science-digest-january-31-2025/",
+      "links": [
+        "10.1029/2024gl109142",
+        "10.1029/2024gl109142",
+        "10.1126/science.adp3752",
+        "10.1126/science.adp3752",
+        "10.1126/science.adk4827",
+        "10.1126/science.adk4827",
+        "10.1038/s41598-025-87792-0"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G016",
+      "published": "2025-01-31",
+      "regions": 1,
+      "sha256": "dc803a129b35d47c8906e4c4afac621328a3ab8930b7e0f93e82c76134fbc3b0",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/01/31/climate-science-digest-january-31-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-06T03:14:39+01:00"
+      ],
+      "file": "0a1df653f7096fc3b199a99d030cd3b1f61ff5ebca35baf5bf6d63e564979610.raw",
+      "item_url": "https://www.muser.press/2025/02/06/climate-science-digest-february-05-2025/",
+      "links": [
+        "10.1126/sciadv.adn1056",
+        "10.1126/sciadv.adn1056",
+        "10.1371/journal.pone.0316271",
+        "10.1371/journal.pone.0316271",
+        "10.1038/s41597-024-04254-4",
+        "10.1038/s41560-025-01703-1"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G017",
+      "published": "2025-02-06",
+      "regions": 1,
+      "sha256": "30f3dfd86336ddd020686694888871bf36faa936da16f91e85ce32f2b3b3ad68",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/06/climate-science-digest-february-05-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-07T02:31:14+01:00"
+      ],
+      "file": "247531ec825511836b157134ae43bf2b3db91b846b6061f6d6a0e220bceeeaf2.raw",
+      "item_url": "https://www.muser.press/2025/02/07/climate-science-digest-february-06-2025/",
+      "links": [
+        "10.1021/acsestwater.4c01234",
+        "10.1021/acsestwater.4c01234",
+        "10.1038/s41467-025-56508-3",
+        "10.1038/s41467-025-56508-3",
+        "10.1126/science.ads1549",
+        "10.1126/science.adt9619",
+        "10.1126/science.adk2118",
+        "10.1126/science.adr7939",
+        "10.1126/science.adw2518",
+        "10.1038/s43247-024-01672-5",
+        "10.1002/lom3.10669",
+        "10.1002/lom3.10669"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G018",
+      "published": "2025-02-07",
+      "regions": 1,
+      "sha256": "f9a7ca42e013cc0f45616034e903831ae0c9d570f9f3647faa136abbf7a84c35",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/07/climate-science-digest-february-06-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-11T23:50:48+01:00"
+      ],
+      "file": "2fd3cab5814ef61ebcea8f65a5267fc4088b9b823f9ea65501c6b0b37da08e58.raw",
+      "item_url": "https://www.muser.press/2025/02/11/climate-science-digest-february-11-2025/",
+      "links": [
+        "10.1007/s10811-025-03454-8",
+        "10.1007/s10811-025-03454-8",
+        "10.1029/2024gl111386",
+        "10.1029/2024gl111386",
+        "10.1038/s41588-025-02079-4",
+        "10.1080/14735903.2023.2247776",
+        "10.1038/s41588-025-02079-4"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G019",
+      "published": "2025-02-11",
+      "regions": 1,
+      "sha256": "824185722dd09d2dc063f1fbe59808a63f6e996c88dc1486531c78e841f51aa5",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/11/climate-science-digest-february-11-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-13T02:35:02+01:00"
+      ],
+      "file": "a9a2f6bb2d894949eee71c89bf47fbbac19db2ea6250efd978a5a3076d8c4074.raw",
+      "item_url": "https://www.muser.press/2025/02/13/climate-science-digest-february-12-2025/",
+      "links": [
+        "10.3389/fclim.2024.1507143",
+        "10.1111/gcb.70073",
+        "10.1126/sciadv.adq1901",
+        "10.1126/sciadv.adq1901",
+        "10.1126/sciadv.adt5088",
+        "10.1126/sciadv.adt5088"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G020",
+      "published": "2025-02-13",
+      "regions": 1,
+      "sha256": "66a75ab4de455ee5649ba4d56a6e02991185e2861719bcde05ca925d1b4bcb47",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/13/climate-science-digest-february-12-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-14T06:41:06+01:00"
+      ],
+      "file": "2c2108146a7be44623b914a44ad3ae6a2888f6d5afc363a51439e8eb05bc9121.raw",
+      "item_url": "https://www.muser.press/2025/02/14/climate-science-digest-february-13-2025/",
+      "links": [
+        "10.1371/journal.pbio.3002976",
+        "10.1371/journal.pbio.3002976",
+        "10.1029/2024jg008254",
+        "10.1029/2024jg008254",
+        "10.1038/s41467-025-56365-0",
+        "10.1038/s41467-025-56365-0",
+        "10.1126/science.ado2860",
+        "10.1126/science.ado2860"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G021",
+      "published": "2025-02-14",
+      "regions": 1,
+      "sha256": "117564fb90d32becc5c74713d6d43fc81adbb1cbe5794d40be94eb5af97beb3e",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/14/climate-science-digest-february-13-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-15T04:15:06+01:00"
+      ],
+      "file": "093faff048c1c1b5e728ed183df1893287487d223c615effc263a7d2dd66cc2b.raw",
+      "item_url": "https://www.muser.press/2025/02/15/climate-science-digest-february-14-2025/",
+      "links": [
+        "10.1038/s43247-025-02072-z",
+        "10.1038/s43247-025-02072-z",
+        "10.1038/s41467-024-55729-2",
+        "10.1021/acs.est.4c10686"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G022",
+      "published": "2025-02-15",
+      "regions": 1,
+      "sha256": "c18861c0ca27752c3c0437fd786ef066c9fcd04e03be53fa8861523d9713cebe",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/15/climate-science-digest-february-14-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-17T23:33:44+01:00"
+      ],
+      "file": "24b8288c09bd4782dc21bd9e632fe903641f8315e700fb2beac8d22f5a258e31.raw",
+      "item_url": "https://www.muser.press/2025/02/17/climate-science-digest-february-17-2025/",
+      "links": [
+        "10.3389/sjss.2025.13983",
+        "10.3389/sjss.2025.13983",
+        "10.1002/2688-8319.70016",
+        "10.1002/2688-8319.70016"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G023",
+      "published": "2025-02-17",
+      "regions": 1,
+      "sha256": "5576d70d2fe75dc56f1a2b2f814ea68b0674e73b423d2263a43c414bdd39d38f",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/17/climate-science-digest-february-17-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-19T02:41:37+01:00"
+      ],
+      "file": "49f0eb9f8754ef3cc754c1700d96f18c78f78d245507a1509b6ea82461cec1ae.raw",
+      "item_url": "https://www.muser.press/2025/02/19/climate-science-digest-february-18-2025/",
+      "links": [
+        "10.1093/jxb/eraf045",
+        "10.1111/ppl.14607",
+        "10.1111/1365-2656.70004",
+        "10.1111/1365-2656.70004",
+        "10.1111/nph.20346",
+        "10.1111/nph.20346"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G024",
+      "published": "2025-02-19",
+      "regions": 1,
+      "sha256": "6445b25f1ccd73bb08004f97110d6de39d966aebac3373c0366a692b539cf81e",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/19/climate-science-digest-february-18-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-20T04:36:40+01:00"
+      ],
+      "file": "6521cae8feefb59c66f70709d7a110c2c759fa25d5c756364f626d9a1f90d75e.raw",
+      "item_url": "https://www.muser.press/2025/02/20/climate-science-digest-february-19-2025/",
+      "links": [
+        "10.1038/s41467-020-20627-w",
+        "10.1038/s41467-025-56664-6",
+        "10.1038/s41586-024-08545-z",
+        "10.1038/s41586-024-08545-z",
+        "10.1001/jamanetworkopen.2024.57666",
+        "10.1001/jamanetworkopen.2024.57666"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G025",
+      "published": "2025-02-20",
+      "regions": 1,
+      "sha256": "eba310092e938e6dede30d7d8205917b7a2ee2310394bd82154082e32713c1f6",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/20/climate-science-digest-february-19-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-20T20:32:34+01:00"
+      ],
+      "file": "9789d8484fab7ed6d6bded0ab47e47a29135bb866ee582a2b64818039da53947.raw",
+      "item_url": "https://www.muser.press/2025/02/20/climate-science-digest-february-20-2025/",
+      "links": [
+        "10.1093/aob/mcaf021",
+        "10.1093/aob/mcaf021",
+        "10.1038/s41565-025-01866-8",
+        "10.1038/s41565-025-01866-8",
+        "10.3389/fenvs.2025.1537058",
+        "10.3389/fenvs.2025.1537058",
+        "10.7717/peerj.18787",
+        "10.7717/peerj.18787/fig-2",
+        "10.7717/peerj.18787"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G026",
+      "published": "2025-02-20",
+      "regions": 1,
+      "sha256": "5f7fd7788b1d29c8e67d7b2e92bb7b976def8d25bc17a29602a19b7c197e9aed",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/20/climate-science-digest-february-20-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-22T00:59:14+01:00"
+      ],
+      "file": "57d9bf237e72e393d85fd70b4825babd3d3d098e4fd88088fb9c9e0752852ee0.raw",
+      "item_url": "https://www.muser.press/2025/02/22/climate-science-digest-february-21-2025/",
+      "links": [
+        "10.1088/1748-9326/adafc6",
+        "10.1088/1748-9326/adafc6",
+        "10.3354/esr01382",
+        "10.1098/rspb.2024.1809",
+        "10.3354/esr01382",
+        "10.3389/fbuil.2024.1514523",
+        "10.3389/fbuil.2024.1514523"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G027",
+      "published": "2025-02-22",
+      "regions": 1,
+      "sha256": "3c57da28de94762b05a4b8124504669eabc5cbb98a6ae5b5d97015d7ad16e234",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/22/climate-science-digest-february-21-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-02-26T06:20:58+01:00"
+      ],
+      "file": "a05bcca97e34327949f85b03cd3863f5b0ed61e2aa1ce1b339a9b03e4bb1576f.raw",
+      "item_url": "https://www.muser.press/2025/02/26/climate-science-digest-february-25-2025/",
+      "links": [
+        "10.1007/s11427-024-2692-5",
+        "10.1007/s11427-024-2692-5",
+        "10.1111/gcb.70089",
+        "10.1111/gcb.70089",
+        "10.1079/cabireviews.2025.0006",
+        "10.1079/cabireviews.2025.0006",
+        "10.1079/cabireviews.2025.0006",
+        "10.1021/acs.est.4c11392",
+        "10.1021/acs.est.4c11392"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G028",
+      "published": "2025-02-26",
+      "regions": 1,
+      "sha256": "5d202602debb481ad451aaea8920ab6c6fadedefb76b9c624d80ec202a056f86",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/02/26/climate-science-digest-february-25-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-05T06:28:20+01:00"
+      ],
+      "file": "3e6c3d2fd4efa538857eb7f978fb88798c6ff1b8fecab1309bdfff8deee8e792.raw",
+      "item_url": "https://www.muser.press/2025/03/05/climate-science-digest-march-4-2025/",
+      "links": [
+        "10.1002/ecy.70030",
+        "10.1002/ecy.70030",
+        "10.1038/s41467-025-56730-z",
+        "10.1038/s41467-025-56730-z",
+        "10.1073/pnas.2320961122",
+        "10.1073/pnas.2320961122",
+        "10.1029/2024gl110121",
+        "10.1029/2024gl110121"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G029",
+      "published": "2025-03-05",
+      "regions": 1,
+      "sha256": "965ce3537f9f2d41488cf134f4e7508f8579eb4e90fe8dc57f92876ec0f72dc5",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/05/climate-science-digest-march-4-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-06T04:21:03+01:00"
+      ],
+      "file": "de19150c6f7bba2516ff7981ea8e2fb6d41241f273a187066c2648c080f03cc5.raw",
+      "item_url": "https://www.muser.press/2025/03/06/climate-science-digest-march-5-2025/",
+      "links": [
+        "10.1038/s41586-025-08640-9",
+        "10.1038/s41586-025-08640-9",
+        "10.1038/s41586-025-08665-0",
+        "10.1038/s41586-025-08665-0",
+        "10.1080/09669582.2024.2439983",
+        "10.1080/09669582.2024.2439983"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G030",
+      "published": "2025-03-06",
+      "regions": 1,
+      "sha256": "250147a9a25f255a038a2c34e08e03a27a492161bc323e0e1c60601bbc1f4cdb",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/06/climate-science-digest-march-5-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-12T12:10:39+01:00"
+      ],
+      "file": "e3853c26dd73ac84b9ec6567d3347a66697fc582e81c221737fd35eff054ffe5.raw",
+      "item_url": "https://www.muser.press/2025/03/12/climate-science-digest-march-12-2025/",
+      "links": [
+        "10.1371/journal.pclm.0000501",
+        "10.1371/journal.pclm.0000501",
+        "10.1371/journal.pclm.0000501",
+        "10.1073/pnas.2408426122",
+        "10.3390/f16020192",
+        "10.3390/f16020192"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G031",
+      "published": "2025-03-12",
+      "regions": 1,
+      "sha256": "81f57a0fb6e9c8d3092ab2b282ec2305841e1cff180dcf8273db5ce959910022",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/12/climate-science-digest-march-12-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-13T19:16:57+01:00"
+      ],
+      "file": "caea16431e1815301d7374eba21605aa05b56c36804ee2f612f68d752868104c.raw",
+      "item_url": "https://www.muser.press/2025/03/13/climate-science-digest-march-13-2025/",
+      "links": [
+        "10.1002/ece3.71086",
+        "10.1002/ece3.71086",
+        "10.1111/pbi.14461",
+        "10.1111/tpj.17101",
+        "10.1111/nph.20443",
+        "10.1371/journal.pone.0317412",
+        "10.1038/s43247-025-02059-w",
+        "10.1038/s43247-025-02059-w"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G032",
+      "published": "2025-03-13",
+      "regions": 1,
+      "sha256": "b9e08330418160203f28aba8a3d984c059cd6948358eb255d28555f73226cffe",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/13/climate-science-digest-march-13-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-16T06:51:29+01:00"
+      ],
+      "file": "cdef3488e9e3824145ba19a318402e41a6a08c39096121ee4530a2aca8a8e1e6.raw",
+      "item_url": "https://www.muser.press/2025/03/16/climate-science-digest-march-16-2025/",
+      "links": [
+        "10.1016/j.jcou.2024.103013",
+        "10.1016/j.jcou.2024.103013",
+        "10.1016/j.dche.2024.100199",
+        "10.1088/1748-9326/adb448",
+        "10.1088/1748-9326/adb448",
+        "10.1007/s10533-025-01219-6",
+        "10.1007/s10533-021-00784-w",
+        "10.1007/s10533-025-01219-6",
+        "10.1038/s41586-025-08647-2",
+        "10.1038/s41586-025-08647-2"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G033",
+      "published": "2025-03-16",
+      "regions": 1,
+      "sha256": "973754c61ebefe8c5c6a5343de94b47444d03eccf509aaad8c7e709ca4d6c08b",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/16/climate-science-digest-march-16-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-19T09:03:38+01:00"
+      ],
+      "file": "1c66d3a83c69a66eda57b0075d65377917a93cc5c3305842a2504f12daf73d1f.raw",
+      "item_url": "https://www.muser.press/2025/03/19/climate-science-digest-march-19-2025/",
+      "links": [
+        "10.1038/s41467-025-56126-z",
+        "10.1038/s41467-025-56126-z",
+        "10.1080/17524032.2025.2477260",
+        "10.1177/10776990221138058",
+        "10.1080/17524032.2025.2477260",
+        "10.1126/sciadv.ado5249",
+        "10.1126/sciadv.ado5249",
+        "10.5194/hess-29-1395-2025",
+        "10.5194/hess-29-1395-2025"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G034",
+      "published": "2025-03-19",
+      "regions": 1,
+      "sha256": "46348827732cea440b24d953f3289f0ca318e61bfa976fac2bcdf8fe34fa2350",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/19/climate-science-digest-march-19-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-20T17:48:15+01:00"
+      ],
+      "file": "30bd5214025d42275a46069bed21687d95710372ef2eb850b1b9d670819f7c7b.raw",
+      "item_url": "https://www.muser.press/2025/03/20/climate-science-digest-march-20-2025/",
+      "links": [
+        "10.1016/j.ecoinf.2024.102940",
+        "10.1016/j.ecoinf.2024.102940",
+        "10.1073/pnas.2402826122",
+        "10.1073/pnas.2402826122",
+        "10.1002/wea.7668",
+        "10.1002/wea.7668",
+        "10.1038/s41558-025-02271-8",
+        "10.1038/s41586-025-08692-x",
+        "10.1038/s41586-025-08692-x"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G035",
+      "published": "2025-03-20",
+      "regions": 1,
+      "sha256": "0b5d0744fbaf1a39150b8ad06fc8c0c37c560ac9e57ed8da5d33c2baa659d508",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/20/climate-science-digest-march-20-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-25T01:38:27+01:00"
+      ],
+      "file": "f828bbda0b462676203082b86d23309d344934ae5bf84aaf00cb00fc0012e1a5.raw",
+      "item_url": "https://www.muser.press/2025/03/25/climate-science-digest-march-24-2025/",
+      "links": [
+        "10.1002/anie.202422888",
+        "10.1002/anie.202422888",
+        "10.1126/sciadv.ads5624",
+        "10.1126/sciadv.ads5624",
+        "10.1038/s41559-024-02626-y",
+        "10.1111/ele.70096",
+        "10.1111/ele.70096"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G036",
+      "published": "2025-03-25",
+      "regions": 1,
+      "sha256": "aecbec6f2c2bf384a41479bf8d47e1da1225a85d1d2fcb8d3bc19fbe0589f250",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/25/climate-science-digest-march-24-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-26T05:42:36+01:00"
+      ],
+      "file": "1b5bd1c15f474f5d6ea3b2728f089652e9e0ab99af92b2e31be3dde263d90552.raw",
+      "item_url": "https://www.muser.press/2025/03/26/climate-science-digest-march-25-2025/",
+      "links": [
+        "10.1111/faf.12893",
+        "10.1111/faf.12893",
+        "10.1016/j.crcon.2025.100310",
+        "10.1016/j.crcon.2025.100310",
+        "10.1016/j.ecolecon.2024.108507",
+        "10.1080/17524032.2025.2464148",
+        "10.1080/17524032.2025.2464148",
+        "10.1093/hr/uhae265",
+        "10.1093/hr/uhae265"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G037",
+      "published": "2025-03-26",
+      "regions": 1,
+      "sha256": "100ab8e442bab97fe6fbb5d635a59c4a99dcd68caed1d4859b52b2478b1c070a",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/26/climate-science-digest-march-25-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-03-27T23:24:56+01:00"
+      ],
+      "file": "f480951e9fc504f9c0e27c0d794fa5a944f5b550086a6fd86f28fcbdec7360df.raw",
+      "item_url": "https://www.muser.press/2025/03/27/climate-science-digest-march-27-2025/",
+      "links": [
+        "10.1016/j.ufug.2024.128584",
+        "10.1016/j.landurbplan.2025.105345",
+        "10.1016/j.landurbplan.2025.105345",
+        "10.1016/j.ufug.2024.128584",
+        "10.1108/jbim-04-2024-0281",
+        "10.1038/s43247-025-02152-0",
+        "10.1038/s43247-025-02152-0",
+        "10.1038/s41467-025-57607-x",
+        "10.1038/s41467-025-57607-x",
+        "10.1111/1365-2664.14846",
+        "10.1111/1365-2664.14846"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G038",
+      "published": "2025-03-27",
+      "regions": 1,
+      "sha256": "123543630bd1ed56fcc5c61bc78baaadfaebe4acf110b853688a42a82e581c61",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/03/27/climate-science-digest-march-27-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-01T23:44:41+02:00"
+      ],
+      "file": "d7a6d6da22237fc0cbfcf933b1183176cc37e5ff6dde343ce5cce9809e0b7c0c.raw",
+      "item_url": "https://www.muser.press/2025/04/01/climate-science-digest-april-1-2025/",
+      "links": [
+        "10.1073/pnas.2421281122",
+        "10.1038/s41559-025-02664-0",
+        "10.1038/s41559-025-02664-0",
+        "10.1007/s10584-025-03904-9",
+        "10.1016/j.scib.2024.12.016"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G039",
+      "published": "2025-04-01",
+      "regions": 1,
+      "sha256": "300e4c1aae6b3647f272028f9a71735180993380e2bff6795fe6fabaa0bd267d",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/01/climate-science-digest-april-1-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-03T00:54:22+02:00"
+      ],
+      "file": "abf2dc1a4630a83dee1093af28e9c03dab3671a06a39891451f05e10af4ead76.raw",
+      "item_url": "https://www.muser.press/2025/04/03/climate-science-digest-april-2-2025/",
+      "links": [
+        "10.1038/s43247-025-02181-9",
+        "10.1038/s43247-025-02181-9",
+        "10.1016/j.devcel.2025.03.007",
+        "10.1016/j.devcel.2025.03.007",
+        "10.1016/j.pld.2025.01.004",
+        "10.1016/j.pld.2025.01.004",
+        "10.1016/j.enbuild.2024.115187"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G040",
+      "published": "2025-04-03",
+      "regions": 1,
+      "sha256": "420c82914187614a7dc0d406518cdcdd36a297110992e707a4b096bfde53a329",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/03/climate-science-digest-april-2-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-04T08:32:32+02:00"
+      ],
+      "file": "a703a5b4cb5610d04bd69de7cbb55053dc760654eaae1eb7776253ead11ba27e.raw",
+      "item_url": "https://www.muser.press/2025/04/04/climate-science-digest-april-3-2025/",
+      "links": [
+        "10.1126/science.adq2110",
+        "10.1126/science.adq2110",
+        "10.1371/journal.pone.0310942",
+        "10.1371/journal.pone.0310942",
+        "10.1038/s41598-025-92171-w",
+        "10.1029/2024gl112914"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G041",
+      "published": "2025-04-04",
+      "regions": 1,
+      "sha256": "5d439a507ce5641a57fa0f40b01e68ff6a43b097927cf3521458837a221bc415",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/04/climate-science-digest-april-3-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-07T21:14:25+02:00"
+      ],
+      "file": "873eb4f0bdc22af69c4939eeb1de1d87430d5af9cfc9f919db54e05680fb4ac8.raw",
+      "item_url": "https://www.muser.press/2025/04/07/climate-science-digest-april-7-2025/",
+      "links": [
+        "10.1038/s44284-025-00204-2",
+        "10.1021/acs.est.4c10006",
+        "10.1021/acs.est.4c10006",
+        "10.1007/s10661-024-13565-3",
+        "10.1093/nsr/nwaf094"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G042",
+      "published": "2025-04-07",
+      "regions": 1,
+      "sha256": "293aab6ba6cea86b0a6479f3f6b8e8fb29b9e46d560a08eb9c9b8b1290b8ebf8",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/07/climate-science-digest-april-7-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-08T20:44:31+02:00"
+      ],
+      "file": "12f7abdc8e925344877afe8c1dc737c9ff8396c14474c25f519f485b26f49dbb.raw",
+      "item_url": "https://www.muser.press/2025/04/08/climate-science-digest-april-8-2025/",
+      "links": [
+        "10.1111/1365-2435.13331",
+        "10.1038/s41559-025-02667-x",
+        "10.1038/s43017-025-00652-3",
+        "10.1111/1365-2656.70040",
+        "10.1080/17496535.2025.2469736",
+        "10.1111/ijsw.12650",
+        "10.1080/17496535.2025.2469736"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G043",
+      "published": "2025-04-08",
+      "regions": 1,
+      "sha256": "4d9ae14f38c6e9bc85199bacc8dc1e21623fb695bd5459aee7f22dd3aae66d21",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/08/climate-science-digest-april-8-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-10T17:28:07+02:00"
+      ],
+      "file": "778dd3cc2ff6008cb39c33f9ae82c1d5eaebbd20ee815c657c6018ad61e420fc.raw",
+      "item_url": "https://www.muser.press/2025/04/10/climate-science-digest-april-10-2025/",
+      "links": [
+        "10.1038/s41561-025-01666-8",
+        "10.1038/s41561-025-01666-8",
+        "10.1038/s41558-025-02305-1",
+        "10.1002/lary.32124",
+        "10.1016/s2542-5196(25)00048-8",
+        "10.1016/s2542-5196(25)00048-8"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G044",
+      "published": "2025-04-10",
+      "regions": 1,
+      "sha256": "95a515ba00060f3e69f9cb6f173a44424493ffe7fdef5fbf12e27294db701397",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/10/climate-science-digest-april-10-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-15T23:54:32+02:00"
+      ],
+      "file": "4e21068a8911bd53effc604f34af0be2ce0960e7335d83585a287ab43d650ba0.raw",
+      "item_url": "https://www.muser.press/2025/04/15/climate-science-digest-april-15-2025/",
+      "links": [
+        "10.1038/s41559-025-02637-3",
+        "10.1093/pnasnexus/pgaf090",
+        "10.1086/735018",
+        "10.1038/s44323-025-00034-4",
+        "10.1038/s44323-025-00034-4"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G045",
+      "published": "2025-04-15",
+      "regions": 1,
+      "sha256": "819f2dea0738073dbef8053444e0dd239724f7afa30d079f53701f8255aa7df4",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/15/climate-science-digest-april-15-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-24T21:39:17+02:00"
+      ],
+      "file": "1f2aed85201877d89b23c8e7a0c20b2646067afdc8467b43f5bdeac09f762be8.raw",
+      "item_url": "https://www.muser.press/2025/04/24/climate-science-digest-april-24-2025/",
+      "links": [
+        "10.1038/s43016-025-01133-y",
+        "10.1038/s41560-024-01693-6",
+        "10.1002/ise3.70003",
+        "10.1093/biosci/biaf019"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G046",
+      "published": "2025-04-24",
+      "regions": 1,
+      "sha256": "23176752042f2ccdba2dd42784c388473e8039ca06938590087e76cba661065b",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/24/climate-science-digest-april-24-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-26T17:19:29+02:00"
+      ],
+      "file": "3adc2d082b75004aa2911d879bb587e32b7aacefd7872d813c092c6b8f7c9fda.raw",
+      "item_url": "https://www.muser.press/2025/04/26/climate-science-digest-april-26-2025/",
+      "links": [
+        "10.1038/s41562-025-02183-9",
+        "10.1038/s41562-025-02183-9",
+        "10.1073/pnas.2411231122",
+        "10.1111/ele.70112",
+        "10.1111/ele.70112",
+        "10.1038/s43247-025-02132-4",
+        "10.1038/s43247-025-02132-4",
+        "10.1126/sciadv.ads6093",
+        "10.1126/sciadv.ads6093"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G047",
+      "published": "2025-04-26",
+      "regions": 1,
+      "sha256": "edd07a2439aa6445dec98d6a5005d5c8ac2e8f412aef7fb4486002b924a5f190",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/26/climate-science-digest-april-26-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-27T18:57:30+02:00"
+      ],
+      "file": "846528453bfc3aa30a00431ce3c98ef7b615b609bca94a6b00df22b50c887c5f.raw",
+      "item_url": "https://www.muser.press/2025/04/27/climate-science-digest-april-27-2025/",
+      "links": [
+        "10.1371/journal.pone.0319712",
+        "10.1371/journal.pone.0319712",
+        "10.1038/s41467-025-57809-3",
+        "10.1038/s41467-025-57809-3",
+        "10.1038/s41586-025-08751-3",
+        "10.1038/s41586-025-08751-3",
+        "10.1371/journal.pone.0321653"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G048",
+      "published": "2025-04-27",
+      "regions": 1,
+      "sha256": "0390c663d84e60c66704ae19ca8728f25977c41e25404513c8d5b1a6cb64074c",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/27/climate-science-digest-april-27-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-29T18:01:10+02:00"
+      ],
+      "file": "a826f9ac424f17c9cec1dcb5eafc019b344f8d82de851622b58f17b4dd3640e7.raw",
+      "item_url": "https://www.muser.press/2025/04/29/climate-science-digest-april-29-2025/",
+      "links": [
+        "10.3390/en18092205",
+        "10.1016/j.marenvres.2025.107158",
+        "10.1016/j.marenvres.2025.107158",
+        "10.1038/s41561-025-01686-4",
+        "10.1038/s41561-025-01686-4",
+        "10.1029/2024ef005567",
+        "10.1007/s00376-024-4350-0",
+        "10.1007/s00376-024-4350-0"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G049",
+      "published": "2025-04-29",
+      "regions": 1,
+      "sha256": "945be8ecc2eeacc6c4d182b12bd1b36aad6f334074b2974f0d6f45baed2dee43",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/29/climate-science-digest-april-29-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-04-30T23:54:14+02:00"
+      ],
+      "file": "8b88e2ede6aee363b01b9dd83da84c2299bb9bd64736f4255d6db2b07a940222.raw",
+      "item_url": "https://www.muser.press/2025/04/30/climate-science-digest-april-30-2025/",
+      "links": [
+        "10.1016/j.ecoleng.2025.107615",
+        "10.1016/j.ecoleng.2025.107615",
+        "10.1016/s2542-5196(25)00062-2",
+        "10.1016/s2542-5196(25)00062-2",
+        "10.3389/frsc.2025.1595280",
+        "10.3389/frsc.2025.1595280",
+        "10.1073/pnas.2410883122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G050",
+      "published": "2025-04-30",
+      "regions": 1,
+      "sha256": "6ae52a6bf685ba881b754fa4e61abc75456eaf91cc687d709b23fa858fd6eaee",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/04/30/climate-science-digest-april-30-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-05-06T19:20:58+02:00"
+      ],
+      "file": "deb63e00b6f0daddf29493b50d2e8cf9efe0bb6c9bd0a833d2d6971863614d61.raw",
+      "item_url": "https://www.muser.press/2025/05/06/climate-science-digest-may-6-2025/",
+      "links": [
+        "10.1126/sciadv.ads4268",
+        "10.1126/sciadv.ads4268",
+        "10.1111/ele.70119",
+        "10.1111/ele.70119",
+        "10.1029/2025eo250163",
+        "10.1038/s42003-025-07912-4"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G051",
+      "published": "2025-05-06",
+      "regions": 1,
+      "sha256": "8b3e62c25acc147ad0836068ae62672db9b016ceb693ff426cf5c532bffa9450",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/05/06/climate-science-digest-may-6-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-05-07T23:10:23+02:00"
+      ],
+      "file": "b03d05222a3bc27f9c7c5135d2df70db28bb35b7f451cdb699587bf5a399b7bc.raw",
+      "item_url": "https://www.muser.press/2025/05/07/climate-science-digest-may-7-2025/",
+      "links": [
+        "10.1038/s41598-025-96607-1",
+        "10.1038/s43247-025-02270-9",
+        "10.1111/gcb.70191",
+        "10.1073/pnas.2502789122",
+        "10.1073/pnas.2502789122",
+        "10.1086/735688"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G052",
+      "published": "2025-05-07",
+      "regions": 1,
+      "sha256": "2a0ad155b0a58604590805c92615b260903ceef59a01dd7fb0548cbeea12da87",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/05/07/climate-science-digest-may-7-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-05-09T16:56:37+02:00"
+      ],
+      "file": "e97236d75142ce780c347dd6a61ab449497eb58836b900b13afc8d14483bd72b.raw",
+      "item_url": "https://www.muser.press/2025/05/09/climate-science-digest-may-9-2025/",
+      "links": [
+        "10.1038/s41586-025-08907-1",
+        "10.1038/s41586-025-08907-1",
+        "10.1038/s43247-025-02314-0",
+        "10.1038/s43247-025-02314-0",
+        "10.1371/journal.pclm.0000541",
+        "10.1038/s41562-024-01928-2",
+        "10.1016/j.jenvp.2025.102609",
+        "10.3389/fpubh.2025.1573767"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G053",
+      "published": "2025-05-09",
+      "regions": 1,
+      "sha256": "09e99d78e684e1308e49f970cd8a61e2f26ff8ca3381392996d0e85ac3454081",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/05/09/climate-science-digest-may-9-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-05-15T05:43:16+02:00"
+      ],
+      "file": "ac4b2fff24a56668347f78cbeb60d75e0f5eefd5bf31013347f22cca6c786f1d.raw",
+      "item_url": "https://www.muser.press/2025/05/15/climate-science-digest-may-14-2025/",
+      "links": [
+        "10.1021/acs.est.3c10922",
+        "10.1038/s43017-022-00306-8",
+        "10.1021/acs.est.1c08302",
+        "10.1021/acs.est.1c01849",
+        "10.1038/s43017-023-00404-1",
+        "10.1016/j.rser.2025.115744",
+        "10.1038/s41561-025-01687-3",
+        "10.1038/s41561-025-01687-3",
+        "10.1038/s41561-025-01687-3",
+        "10.1016/j.earscirev.2025.105150"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G054",
+      "published": "2025-05-15",
+      "regions": 1,
+      "sha256": "4112b11ed31fd4ce53c7914efd3420f32d8caebc92d05e0d6db843257ae9375b",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/05/15/climate-science-digest-may-14-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-05-16T14:05:14+02:00"
+      ],
+      "file": "95ba4d5533e82ae7048f2f188811e44840d296cc7167938805cbe1f571951f46.raw",
+      "item_url": "https://www.muser.press/2025/05/16/climate-science-digest-may-16-2025/",
+      "links": [
+        "10.1016/j.tibtech.2025.03.019",
+        "10.1038/s41586-025-08928-w",
+        "10.1038/s41586-025-08928-w",
+        "10.1126/science.adq6529",
+        "10.1126/science.adq6529",
+        "10.1073/pnas.2426768122",
+        "10.1073/pnas.2426768122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G055",
+      "published": "2025-05-16",
+      "regions": 1,
+      "sha256": "98758c0148e660c911e1686ab606e986ae1e4c5439d67c2a8a282d7ec074bb9e",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/05/16/climate-science-digest-may-16-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-05-21T15:45:05+02:00"
+      ],
+      "file": "3a342d50786042fcb79396cbe7ae96a87b8dc3818d025a9109974aedaf75f1ff.raw",
+      "item_url": "https://www.muser.press/2025/05/21/climate-science-digest-may-21-2025/",
+      "links": [
+        "10.1038/s41559-025-02705-8",
+        "10.1038/s41559-025-02705-8",
+        "10.1016/s0140-6736(25)00503-3",
+        "10.1016/s0140-6736(25)00503-3",
+        "10.1073/pnas.2422162122",
+        "10.1073/pnas.2422162122",
+        "10.1021/acsenergylett.5c00893",
+        "10.1021/acsenergylett.5c00893"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G056",
+      "published": "2025-05-21",
+      "regions": 1,
+      "sha256": "c2e2ce8e795e31446f462c2a819b3dafe9c86a815b78efd8958ca50b5329a5f1",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/05/21/climate-science-digest-may-21-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-05-25T18:59:00+02:00"
+      ],
+      "file": "93e730a7d7a28ca4f63956b01c4fc6f8cf78ae2cbd667a09541dac0e1fb982a2.raw",
+      "item_url": "https://www.muser.press/2025/05/25/climate-science-digest-may-25-2025/",
+      "links": [
+        "10.1016/j.ecolind.2025.113543",
+        "10.1016/j.ecolind.2025.113543",
+        "10.1007/s12237-025-01546-9",
+        "10.1007/s12237-025-01546-9",
+        "10.1126/sciadv.adt9640",
+        "10.1126/sciadv.adt9640",
+        "10.1126/science.adt6788",
+        "10.1126/science.adx8707",
+        "10.1126/science.adt6788"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G057",
+      "published": "2025-05-25",
+      "regions": 1,
+      "sha256": "81fa84a8f3096d736eb9a95fd6fe5dec444c89cf55ac5b15546a407c4f3bfba5",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/05/25/climate-science-digest-may-25-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-03T18:14:49+02:00"
+      ],
+      "file": "79cd9b59526525c562ec575092f24184d7d670ab2882401bf8f04dc7fc5e3edc.raw",
+      "item_url": "https://www.muser.press/2025/06/03/climate-science-digest-june-3-2025/",
+      "links": [
+        "10.1016/j.oneear.2025.101303",
+        "10.1016/j.oneear.2025.101303",
+        "10.1088/1748-9326/add94d",
+        "10.1088/1748-9326/add94d",
+        "10.1038/s43247-025-02326-w",
+        "10.1038/s43247-025-02326-w",
+        "10.1073/pnas.2412625122",
+        "10.1073/pnas.2412625122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G058",
+      "published": "2025-06-03",
+      "regions": 1,
+      "sha256": "cd97601b1e2b3bf7fcb25e03a8200ca788189a9bf7fa3ce2604906399bf2aac2",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/03/climate-science-digest-june-3-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-04T22:25:20+02:00"
+      ],
+      "file": "3bac9ad008690230f572fe93ea9160c11cb1d860c8845c325e1bc3cb1ffb25aa.raw",
+      "item_url": "https://www.muser.press/2025/06/04/climate-science-digest-june-4-2025/",
+      "links": [
+        "10.1016/j.watbs.2025.100366",
+        "10.1371/journal.pclm.0000539",
+        "10.1371/journal.pclm.0000539",
+        "10.1038/s41467-025-60112-w",
+        "10.1002/pei3.70054"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G059",
+      "published": "2025-06-04",
+      "regions": 1,
+      "sha256": "dc082334a451f37e8f85c44f587dd03a13b5ee2bcc110155419c73b771da5462",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/04/climate-science-digest-june-4-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-06T19:01:09+02:00"
+      ],
+      "file": "f01012a6cccef26d25b6c3acb17ca65fca75a4e108bc2ce2494000e38c9512c5.raw",
+      "item_url": "https://www.muser.press/2025/06/06/climate-science-digest-june-6-2025/",
+      "links": [
+        "10.1175/bams-d-23-0297.1",
+        "10.1175/bams-d-23-0297.1",
+        "10.1029/2025ef006325",
+        "10.1029/2025ef006325",
+        "10.1108/cfri-05-2024-0272",
+        "10.1108/cfri-05-2024-0272"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G060",
+      "published": "2025-06-06",
+      "regions": 1,
+      "sha256": "64f1507187e2a316d52a2fcf5cbf3b7761c302051fd4868d0b06a992cca97a33",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/06/climate-science-digest-june-6-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-12T09:43:59+02:00"
+      ],
+      "file": "ed4d0162ea06afc82eab1a799f2c5b93a14ee75cc06eb274b86ba5ca4952613d.raw",
+      "item_url": "https://www.muser.press/2025/06/12/climate-science-digest-june-12-2025/",
+      "links": [
+        "10.1093/pnasnexus/pgaf191",
+        "10.1093/pnasnexus/pgaf191",
+        "10.1016/j.eiar.2025.107922",
+        "10.1073/pnas.2421181122",
+        "10.1073/pnas.2421181122",
+        "10.1080/2159676x.2025.2476151",
+        "10.1080/2159676x.2025.2476151"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G061",
+      "published": "2025-06-12",
+      "regions": 1,
+      "sha256": "fc396be059a62f26aab9d3ddecac85fe703aac9e488353299c521bed90ff15cc",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/12/climate-science-digest-june-12-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-17T19:01:44+02:00"
+      ],
+      "file": "b46b1a181fe884233da68289c5074389334b7ee96be70f7f1490f07e6d1ccca1.raw",
+      "item_url": "https://www.muser.press/2025/06/17/climate-science-digest-june-17-2025/",
+      "links": [
+        "10.1016/j.scitotenv.2025.179416",
+        "10.1016/j.mec.2025.e00262",
+        "10.1175/wcas-d-24-0105.1",
+        "10.1175/waf-d-24-0114.1",
+        "10.1175/wcas-d-24-0081.1",
+        "10.1175/wcas-d-24-0097.1",
+        "10.1175/wcas-d-24-0058.1",
+        "10.1175/jamc-d-24-0184.1",
+        "10.1175/jamc-d-24-0241.1",
+        "10.1175/bams-d-24-0188.1",
+        "10.1175/jamc-d-24-0205.1",
+        "10.1175/jcli-d-24-0559.1",
+        "10.1175/jcli-d-24-0543.1",
+        "10.1175/bams-d-24-0036.1",
+        "10.1175/bams-d-24-0136.1",
+        "10.1175/bams-d-24-0178.1"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G062",
+      "published": "2025-06-17",
+      "regions": 1,
+      "sha256": "fcb2b303dae3863fe6901fdeb647646751177227e888201c3c7ff61b2c75b6c7",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/17/climate-science-digest-june-17-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-23T23:10:44+02:00"
+      ],
+      "file": "ed4921893b64b8119ee8623255d8d5a34130642ff791c662b066cf0c11eedee7.raw",
+      "item_url": "https://www.muser.press/2025/06/23/climate-science-digest-june-23-2025/",
+      "links": [
+        "10.1126/science.adx1950",
+        "10.1126/science.adx8683",
+        "10.1021/acs.est.4c10194",
+        "10.1021/acs.est.4c10194"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G063",
+      "published": "2025-06-23",
+      "regions": 1,
+      "sha256": "3626e849495bee12ea6871db7509819d4449a4454b00ecdb6c77d08f01ce5a1f",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/23/climate-science-digest-june-23-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-24T15:20:20+02:00"
+      ],
+      "file": "cadfec3580e445b111b4153fb3ae9232e3a290f6feb1441e5905429bea942a88.raw",
+      "item_url": "https://www.muser.press/2025/06/24/climate-science-digest-june-24-2025/",
+      "links": [
+        "10.1080/17441692.2025.2503863",
+        "10.1080/17441692.2025.2503863",
+        "10.1007/s13280-025-02153-5",
+        "10.1007/s13280-025-02153-5",
+        "10.1002/wea.7741",
+        "10.1038/s41467-025-58918-9",
+        "10.15302/j-fase-2024585",
+        "10.15302/j-fase-2024585"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G064",
+      "published": "2025-06-24",
+      "regions": 1,
+      "sha256": "872f71c9a723a7975d62b5c91ec4960e0be4b5dff442511db4f42c2f896645ef",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/24/climate-science-digest-june-24-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-25T13:21:21+02:00"
+      ],
+      "file": "0a7a2ae45123e3b7ed7cb9ebb5d456c2482875fb583136cfdd5498731052e147.raw",
+      "item_url": "https://www.muser.press/2025/06/25/climate-science-digest-june-25-2025/",
+      "links": [
+        "10.1088/2752-5295/ade17d",
+        "10.1088/2752-5295/ade17d",
+        "10.1016/j.eng.2025.04.004",
+        "10.1016/j.xcrp.2025.102664",
+        "10.1093/pnasnexus/pgaf173"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G065",
+      "published": "2025-06-25",
+      "regions": 1,
+      "sha256": "6398b373258de84332d7686297571ff597256325fa2f016477b45f68067cfea1",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/25/climate-science-digest-june-25-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-26T19:55:47+02:00"
+      ],
+      "file": "3ffb7dfe75aeb363487a4b819ca284a0bee8a5eceecf24f79f350d2a98b3e084.raw",
+      "item_url": "https://www.muser.press/2025/06/26/climate-science-digest-june-26-2025/",
+      "links": [
+        "10.1038/s41598-025-94565-2",
+        "10.1038/s41598-025-94565-2",
+        "10.1038/s41559-025-02746-z",
+        "10.1038/s41559-025-02746-z",
+        "10.1016/j.gloenvcha.2025.103015",
+        "10.1073/pnas.2420059122",
+        "10.1073/pnas.2420059122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G066",
+      "published": "2025-06-26",
+      "regions": 1,
+      "sha256": "58a77a554abb24fc7b9b75f486a7040079d12aaca74811ee9d2855d8a5459e5e",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/26/climate-science-digest-june-26-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-27T20:46:06+02:00"
+      ],
+      "file": "6b991f0a445945fe13a7944de4f24b588156492b9d8dab67f54c2607a9698753.raw",
+      "item_url": "https://www.muser.press/2025/06/27/climate-science-digest-june-27-2025/",
+      "links": [
+        "10.3389/fcomm.2025.1572947",
+        "10.1002/ecm.70021",
+        "10.1002/eas2.70016",
+        "10.1002/eap.70033",
+        "10.1002/ecs2.70300",
+        "10.1002/ecy.70124",
+        "10.1111/acv.12942",
+        "10.3390/biology14060622"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G067",
+      "published": "2025-06-27",
+      "regions": 1,
+      "sha256": "89c7c51123ff38674fba5d9ba0c65ad1b164f26e07ef78e462a314067a54e032",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/27/climate-science-digest-june-27-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-06-30T17:10:57+02:00"
+      ],
+      "file": "3808db4fe3e851cb1bd10eb3bd6eab70843daedd98d71a89d9d41a303fe0d89c.raw",
+      "item_url": "https://www.muser.press/2025/06/30/climate-science-digest-june-30-2025/",
+      "links": [
+        "10.1126/sciadv.adt5046",
+        "10.1126/sciadv.adt5046",
+        "10.1088/2516-1083/adc370",
+        "10.1088/2516-1083/adc370",
+        "10.1007/s00376-025-4425-6",
+        "10.1007/s00376-025-4425-6",
+        "10.1073/pnas.2426017122",
+        "10.1073/pnas.2426017122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G068",
+      "published": "2025-06-30",
+      "regions": 1,
+      "sha256": "3b375805b830528185008a44841fb5eee22a2f87775375925d66b334d74a3805",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/06/30/climate-science-digest-june-30-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-01T17:52:37+02:00"
+      ],
+      "file": "c0826ce07ccda4900b9dd405af4ea2f17f0aca7b8dd306d492218d01f2b1596a.raw",
+      "item_url": "https://www.muser.press/2025/07/01/climate-science-digest-july-1-2025/",
+      "links": [
+        "10.1093/biosci/biaf086",
+        "10.1029/2024gh001323",
+        "10.1029/2024gh001323",
+        "10.3390/ani15091321",
+        "10.1016/j.marenvres.2025.107001",
+        "10.3390/ani15091321",
+        "10.1073/pnas.2424333122",
+        "10.1073/pnas.2424333122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G069",
+      "published": "2025-07-01",
+      "regions": 1,
+      "sha256": "8386def4f14897433450081fb4aab7b2eadda9437bfb8f5786d210861ca62388",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/01/climate-science-digest-july-1-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-02T22:22:17+02:00"
+      ],
+      "file": "f9652149e36ab28c22ce674c23069270d277284d89d145c88424e26228145c58.raw",
+      "item_url": "https://www.muser.press/2025/07/02/climate-science-digest-july-2-2025/",
+      "links": [
+        "10.1111/ele.70157",
+        "10.1111/ele.70157",
+        "10.1016/j.marpolbul.2025.118294",
+        "10.1175/bams-d-24-0188.1",
+        "10.1175/bams-d-24-0188.1",
+        "10.1016/j.scitotenv.2025.179922",
+        "10.1080/15481603.2025.2507470",
+        "10.1080/15481603.2025.2507470"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G070",
+      "published": "2025-07-02",
+      "regions": 1,
+      "sha256": "42ed2eacd5d48dc16e1398ea09d449b0602d6281ab464ea0b431cda60418acd7",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/02/climate-science-digest-july-2-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-03T20:22:36+02:00"
+      ],
+      "file": "5c2a4930c2ebb0c487c0fb72054a5157b281851e29962514da0f25eada2534d7.raw",
+      "item_url": "https://www.muser.press/2025/07/03/climate-science-digest-july-3-2025/",
+      "links": [
+        "10.1371/journal.pclm.0000569",
+        "10.1038/s41586-025-09198-2",
+        "10.1038/s41586-025-09198-2",
+        "10.1038/s41586-025-09198-2",
+        "10.1093/nsr/nwaf194",
+        "10.1093/nsr/nwaf194",
+        "10.1016/j.oneear.2025.101353",
+        "10.1016/j.oneear.2025.101353",
+        "10.1021/acscatal.5c02415"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G071",
+      "published": "2025-07-03",
+      "regions": 1,
+      "sha256": "1ae8741b130b38b4ba94b8e6e926e84a4344d07066d0e3c4a3865c7fe94955ca",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/03/climate-science-digest-july-3-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-04T15:46:46+02:00"
+      ],
+      "file": "ebe5f2b5cac550d78cd1975e5c9254641b1a09dae49f26acf87c808224c99023.raw",
+      "item_url": "https://www.muser.press/2025/07/04/climate-science-digest-july-4-2025/",
+      "links": [
+        "10.1016/j.jes.2024.06.020",
+        "10.1093/nsr/nwaf229",
+        "10.1038/s41467-025-59293-1",
+        "10.1038/s41467-025-59293-1",
+        "10.1038/s43247-025-02344-8"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G072",
+      "published": "2025-07-04",
+      "regions": 1,
+      "sha256": "046fd252b9905118832dd640c5bc38258c6a9ce15706c6b8d4d1d045b7f98953",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/04/climate-science-digest-july-4-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-08T17:42:44+02:00"
+      ],
+      "file": "712859ce140b2cee8f506d28aadb540501054b796f05480956422dc74bc60b18.raw",
+      "item_url": "https://www.muser.press/2025/07/08/climate-science-digest-july-8-2025/",
+      "links": [
+        "10.1093/ismejo/wraf137",
+        "10.1038/s44359-025-00061-1",
+        "10.1038/s41558-025-02368-0"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G073",
+      "published": "2025-07-08",
+      "regions": 1,
+      "sha256": "017387d81bb6220b873d64f8b4f986d6d8b1b2cddbb55bb04f8a026f77f416e0",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/08/climate-science-digest-july-8-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-09T21:19:42+02:00"
+      ],
+      "file": "91dc7a730f8641af68a59559f40cad636b23c4977ae08a21052e30b31ccb604b.raw",
+      "item_url": "https://www.muser.press/2025/07/09/climate-science-digest-july-9-2025/",
+      "links": [
+        "10.1038/s41467-025-60242-1",
+        "10.1038/s41467-025-60242-1",
+        "10.1016/j.quascirev.2025.109504",
+        "10.1371/journal.pclm.0000659",
+        "10.1371/journal.pclm.0000659"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G074",
+      "published": "2025-07-09",
+      "regions": 1,
+      "sha256": "051cabc325b3c0ea1d9ba17af33e3c4b3b498418e3541b2fcae16a39d3659b87",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/09/climate-science-digest-july-9-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-10T19:30:43+02:00"
+      ],
+      "file": "32df36313df30050223a5be60ad2a19da9c8de7bffe43eac3eef70b7220e24ee.raw",
+      "item_url": "https://www.muser.press/2025/07/10/climate-science-digest-july-10-2025/",
+      "links": [
+        "10.1038/s41561-025-01728-x",
+        "10.1038/s41561-025-01728-x",
+        "10.1016/j.aosl.2025.100663",
+        "10.1016/j.watbs.2025.100376",
+        "10.17863/cam.119617"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G075",
+      "published": "2025-07-10",
+      "regions": 1,
+      "sha256": "4ceb911fd7fec232d165b56dfb2f8afc1ddf83e0dc105f23d8d584d234b932bf",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/10/climate-science-digest-july-10-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-11T19:41:12+02:00"
+      ],
+      "file": "edb3013ff7dbbdfc25c36c1f7fdfcb9166acb2b86e227461fc3e60d5e10f533f.raw",
+      "item_url": "https://www.muser.press/2025/07/11/climate-science-digest-july-11-2025/",
+      "links": [
+        "10.1016/j.eng.2025.03.031",
+        "10.1136/bmjment-2024-301331",
+        "10.1136/bmjment-2024-301331",
+        "10.1126/science.adu1990",
+        "10.1126/science.adu1990",
+        "10.1038/s41598-025-96680-6",
+        "10.1038/s41598-025-96680-6"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G076",
+      "published": "2025-07-11",
+      "regions": 1,
+      "sha256": "fcbe71891d33d9555650f517d93d4bf79848994dbe8a6c394e8afe2b6b8c1f74",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/11/climate-science-digest-july-11-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-15T16:56:26+02:00"
+      ],
+      "file": "ca5a655e96c927ecf838421ece01458925fcbf08e69ce9053874f39b579d72d4.raw",
+      "item_url": "https://www.muser.press/2025/07/15/climate-science-digest-july-15-2025/",
+      "links": [
+        "10.1038/s41467-025-61133-1",
+        "10.1111/gcb.70344",
+        "10.1111/gcb.70344",
+        "10.1038/s42949-025-00196-x",
+        "10.1016/j.autcon.2025.106245",
+        "10.1073/pnas.2503595122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G077",
+      "published": "2025-07-15",
+      "regions": 1,
+      "sha256": "7b484540559e4debc90ef1d8346d7d22f610006a3172855d6a47e9c131805cd1",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/15/climate-science-digest-july-15-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-16T16:06:01+02:00"
+      ],
+      "file": "0c9562af3dd487710e15ebec4278d776aa95d99fc51171f2bed222411c0199a4.raw",
+      "item_url": "https://www.muser.press/2025/07/16/climate-science-digest-july-16-2025/",
+      "links": [
+        "10.1126/sciadv.adq5439",
+        "10.1126/sciadv.adq5439",
+        "10.1038/s41467-025-61492-9",
+        "10.1038/s41467-025-61492-9",
+        "10.1038/s41561-025-01726-z",
+        "10.1038/s41598-025-08419-y"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G078",
+      "published": "2025-07-16",
+      "regions": 1,
+      "sha256": "9472941afc2037bc6489a3ada1157abcd8de833629060da4ed65d985def3fdee",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/16/climate-science-digest-july-16-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-17T09:26:56+02:00"
+      ],
+      "file": "05f255625482f8a9a457e51f68ff4a41571477e735ea67866700d7c52b7659aa.raw",
+      "item_url": "https://www.muser.press/2025/07/17/climate-science-digest-july-17-2025/",
+      "links": [
+        "10.1111/gcb.70331",
+        "10.1111/gcb.70331",
+        "10.1371/journal.pclm.0000534",
+        "10.1371/journal.pclm.0000534",
+        "10.1088/1748-9326/addee0",
+        "10.1088/1748-9326/addee0",
+        "10.1038/s41586-025-09201-w",
+        "10.1038/s41586-025-09201-w"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G079",
+      "published": "2025-07-17",
+      "regions": 1,
+      "sha256": "de75e3f38e93700fcbf0f2bbf625d0dc56dd78a6d4253c829a3a2af08103b027",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/17/climate-science-digest-july-17-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-18T12:02:12+02:00"
+      ],
+      "file": "f75db0b5f2b89f1ec8d32841277ab1704b6d83934b6b65860d1adec101194102.raw",
+      "item_url": "https://www.muser.press/2025/07/18/climate-science-digest-july-18-2025/",
+      "links": [
+        "10.1021/acssusresmgt.5c00056",
+        "10.1021/acssusresmgt.5c00056",
+        "10.1126/science.adp5365",
+        "10.1201/9781003589600-2"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G080",
+      "published": "2025-07-18",
+      "regions": 1,
+      "sha256": "426ac064f32b3e36924992722e8c65bd7202ab0b75f285de49802ca12c8e9618",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/18/climate-science-digest-july-18-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-23T19:35:48+02:00"
+      ],
+      "file": "2ef777e5a424491804875fb225d1d3919d9aa3e313d1e132872e31e3c3ad33df.raw",
+      "item_url": "https://www.muser.press/2025/07/23/climate-science-digest-july-23-2025/",
+      "links": [
+        "10.1016/j.enpol.2025.114634",
+        "10.1016/j.enpol.2025.114634",
+        "10.1111/pbi.70248",
+        "10.1111/pbi.70248",
+        "10.1016/j.tplants.2025.05.006",
+        "10.1111/gcb.70312",
+        "10.1057/s41599-025-05274-0",
+        "10.1057/s41599-025-05274-0"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G081",
+      "published": "2025-07-23",
+      "regions": 1,
+      "sha256": "be86a2adb433dd79a951fdde862b1866b3e23372e965b39004e4a79bf86eb5dc",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/23/climate-science-digest-july-23-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-24T21:10:09+02:00"
+      ],
+      "file": "44c7e91b7f5a181c5d0cb6ae3b21f9ea8dab83ab89d3d050f3db224d325f3abe.raw",
+      "item_url": "https://www.muser.press/2025/07/24/climate-science-digest-july-24-2025/",
+      "links": [
+        "10.1016/j.cub.2023.02.027",
+        "10.1038/s41586-025-09277-4",
+        "10.1073/pnas.2422782122",
+        "10.1073/pnas.2422782122",
+        "10.1126/science.adr0910"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G082",
+      "published": "2025-07-24",
+      "regions": 1,
+      "sha256": "a9a6718949d6869cb317d4a0a2fdc2e8313126ed2ef0dfc746372a85c24c3ba6",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/24/climate-science-digest-july-24-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-28T16:25:44+02:00"
+      ],
+      "file": "45a094ca821993efae9b3a94e0e364f92275a7e76c38015044ff4b865e3425f5.raw",
+      "item_url": "https://www.muser.press/2025/07/28/climate-science-digest-july-28-2025/",
+      "links": [
+        "10.1021/jacs.5c07419",
+        "10.1016/j.jclepro.2025.146234"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G083",
+      "published": "2025-07-28",
+      "regions": 1,
+      "sha256": "452c25d8852905a021c44e1b7176d312533bb01dcab944184e9f57fa9e70f832",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/28/climate-science-digest-july-28-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-29T19:09:54+02:00"
+      ],
+      "file": "f8b21f3a229bbb459d797aae4bfe61be7bf59c84ec84658a4e90ae9c0626abd3.raw",
+      "item_url": "https://www.muser.press/2025/07/29/climate-science-digest-july-29-2025/",
+      "links": [
+        "10.1111/1365-2656.70100",
+        "10.1111/1365-2656.70100",
+        "10.1007/s00376-025-5019-z",
+        "10.1038/s43247-025-02460-5",
+        "10.1038/s43247-025-02460-5",
+        "10.1029/2024jg008508",
+        "10.1029/2024jg008508"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G084",
+      "published": "2025-07-29",
+      "regions": 1,
+      "sha256": "62b0238c21b06d1e2f8d9d05d51fa0dd518af2ad218df51808925ede071b2c1d",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/29/climate-science-digest-july-29-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-30T10:47:56+02:00"
+      ],
+      "file": "d56362b181cdf759eba7f94d6b743086ae77ce2e294bc655105cc577b919538e.raw",
+      "item_url": "https://www.muser.press/2025/07/30/climate-science-digest-july-30-2025/",
+      "links": [
+        "10.1073/pnas.2500951122",
+        "10.1073/pnas.2500951122",
+        "10.1130/g53588.1",
+        "10.1016/j.envres.2025.122412",
+        "10.1016/j.csite.2025.106571"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G085",
+      "published": "2025-07-30",
+      "regions": 1,
+      "sha256": "7e3a9894bdc09eaac1cf9f1ef50c6c0671901b5c41c9ec1a213f9c62aa263d2b",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/30/climate-science-digest-july-30-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-07-31T16:52:54+02:00"
+      ],
+      "file": "17beb4ccb0ec88cffa65bff608b907d16a13d43bcba7a870eda281e617450ad6.raw",
+      "item_url": "https://www.muser.press/2025/07/31/climate-science-digest-july-31-2025/",
+      "links": [
+        "10.1038/s43247-025-02541-5",
+        "10.1371/journal.pclm.0000618",
+        "10.1016/s2542-5196(25)00132-9",
+        "10.1016/s2542-5196(25)00132-9",
+        "10.1126/sciadv.adq5660",
+        "10.1126/sciadv.adq5660",
+        "10.1126/sciadv.adr3070",
+        "10.1038/s41586-025-09116-6"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G086",
+      "published": "2025-07-31",
+      "regions": 1,
+      "sha256": "d45925f23bf7cf68bdd5374a913f2e6c7c98463b7573ec5679a166b68fd33b1a",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/07/31/climate-science-digest-july-31-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-01T18:45:49+02:00"
+      ],
+      "file": "66c0ca95dab972094e8bc2bbb9e21322cc81c456a1ad3acb1a8fc1a0ac66728e.raw",
+      "item_url": "https://www.muser.press/2025/08/01/climate-science-digest-august-1-2025/",
+      "links": [
+        "10.1038/s41586-025-09319-x",
+        "10.1142/s2345737625500034",
+        "10.1002/adma.202502078",
+        "10.1016/j.oneear.2025.101356",
+        "10.1038/s43247-025-02568-8"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G087",
+      "published": "2025-08-01",
+      "regions": 1,
+      "sha256": "05ba9795a478330c16b5fdbd5df1a716b37cc5729501d4d7b4d442e7c889147b",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/01/climate-science-digest-august-1-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-04T22:55:18+02:00"
+      ],
+      "file": "09e8eb6bdf6648b154969644379f684351c9a65b99043faa4d691854a710b1d6.raw",
+      "item_url": "https://www.muser.press/2025/08/04/climate-science-digest-august-4-2025/",
+      "links": [
+        "10.1126/science.adq0174",
+        "10.1126/science.adt5354",
+        "10.1073/pnas.2415008122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G088",
+      "published": "2025-08-04",
+      "regions": 1,
+      "sha256": "3793c5aacbdb6e4b2e6c83f7eac05ed6155845c0713f61f876e929c1616eae9d",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/04/climate-science-digest-august-4-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-07T14:59:12+02:00"
+      ],
+      "file": "5c805deb04cd3544e82a7ac41f9aa49b60a3683b04a78d7019cf888a9b63dd9c.raw",
+      "item_url": "https://www.muser.press/2025/08/07/climate-science-digest-august-7-2025/",
+      "links": [
+        "10.1098/rspb.2025.0774",
+        "10.1098/rspb.2025.0774",
+        "10.1029/2024ef005561",
+        "10.1073/pnas.2417156122",
+        "10.1029/2025gb008639",
+        "10.1007/s11625-025-01704-9",
+        "10.1001/jama.2025.11146"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G089",
+      "published": "2025-08-07",
+      "regions": 1,
+      "sha256": "a861621fef0969ac2017d1c4dc19d8b043bd7e0b373e954a380d5bf70c246439",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/07/climate-science-digest-august-7-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-10T15:43:21+02:00"
+      ],
+      "file": "afdbfb5ffcfa96a6eb1b82142e0f24226e7ab238a7f722e87c69bd627b91aee6.raw",
+      "item_url": "https://www.muser.press/2025/08/10/climate-science-digest-august-10-2025/",
+      "links": [
+        "10.1002/eap.2577",
+        "10.1111/ddi.70041",
+        "10.1038/s44221-025-00467-y",
+        "10.1038/s41561-025-01743-y",
+        "10.1038/s41561-025-01743-y"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G090",
+      "published": "2025-08-10",
+      "regions": 1,
+      "sha256": "4b2955cc65168fd452e68416234cf8ab184556efbdb2506b6425dcf9e25c7de3",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/10/climate-science-digest-august-10-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-11T17:29:21+02:00"
+      ],
+      "file": "50fcef2435dca6863c3a744848098d0a37fb6614a2f326798cea7e4ab12f5277.raw",
+      "item_url": "https://www.muser.press/2025/08/11/climate-science-digest-august-11-2025/",
+      "links": [
+        "10.1371/journal.pgph.0004624",
+        "10.1371/journal.pone.0328011",
+        "10.1038/s43247-025-02515-7",
+        "10.1038/s44221-025-00473-0"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G091",
+      "published": "2025-08-11",
+      "regions": 1,
+      "sha256": "973e6adac715de7aff655a272f93c7a1e823120e4be40e3eac4d4968526707c2",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/11/climate-science-digest-august-11-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-12T11:18:25+02:00"
+      ],
+      "file": "fe882a065c872557efd58cb3b1be104c697d3271bdf0549592960ff3953d2775.raw",
+      "item_url": "https://www.muser.press/2025/08/12/climate-science-digest-august-12-2025/",
+      "links": [
+        "10.1093/nsr/nwaf270",
+        "10.1111/1365-2656.70104",
+        "10.1038/s41559-025-02797-2",
+        "10.1111/risa.70091"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G092",
+      "published": "2025-08-12",
+      "regions": 1,
+      "sha256": "63fd281d38e08db42d462d59adb5743b846f84cc4b25f77dd9ae07faf35e9e19",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/12/climate-science-digest-august-12-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-13T17:30:49+02:00"
+      ],
+      "file": "5484c7183246e2d312a9cbf64ce08168ab3f9c016e084cf174e4be4c2b1bd0af.raw",
+      "item_url": "https://www.muser.press/2025/08/13/climate-science-digest-august-13-2025/",
+      "links": [
+        "10.1371/journal.pone.0320676",
+        "10.1371/journal.pone.0320676",
+        "10.1038/s42003-025-08524-8",
+        "10.1016/j.scitotenv.2025.180220",
+        "10.1016/j.culher.2025.07.004"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G093",
+      "published": "2025-08-13",
+      "regions": 1,
+      "sha256": "edcebbca583675ff934cf79ce0082f547cba07e26ccad1c7e21ad27dcbc62ec9",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/13/climate-science-digest-august-13-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-14T17:32:42+02:00"
+      ],
+      "file": "0809640d559b46be1286c6bd5bb3b6b5821ae398d3eed6a64744fea37e9a0584.raw",
+      "item_url": "https://www.muser.press/2025/08/14/climate-science-digest-august-14-2025/",
+      "links": [
+        "10.1038/s41586-025-09281-8",
+        "10.1007/s11430-025-1635-0",
+        "10.1038/s41467-025-60972-2",
+        "10.1007/s42524-025-4075-5"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G094",
+      "published": "2025-08-14",
+      "regions": 1,
+      "sha256": "ee762e3b13e0c413956f5c74037d2a26db9d6a09b5c1e53b32997d3f66e32565",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/14/climate-science-digest-august-14-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-17T11:40:14+02:00"
+      ],
+      "file": "77688b72a0cef8101019cf0813514ed5861b4965b745362f8b648cb373cfa021.raw",
+      "item_url": "https://www.muser.press/2025/08/17/climate-science-digest-august-17-2025/",
+      "links": [
+        "10.34133/olar.0093",
+        "10.1126/science.adu2098",
+        "10.1126/science.adu2098",
+        "10.1038/s41586-025-09368-2",
+        "10.1038/s41588-025-02246-7"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G095",
+      "published": "2025-08-17",
+      "regions": 1,
+      "sha256": "8bc7c0934560b9ec05cd115367e9415f880308507f801b322cde62e947e45ba0",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/17/climate-science-digest-august-17-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-22T15:34:57+02:00"
+      ],
+      "file": "0fa809e6d0579f88a4dbc47a98f838f38625684fc2d283d32e8b45ce2c25154a.raw",
+      "item_url": "https://www.muser.press/2025/08/22/climate-science-digest-august-22-2025/",
+      "links": [
+        "10.1016/j.oneear.2025.101392",
+        "10.1111/ajae.70008",
+        "10.1007/s40820-025-01812-2"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G096",
+      "published": "2025-08-22",
+      "regions": 1,
+      "sha256": "9ce639aee7c6c54cb2a4cdf77e613097ac6bb75eb0eb94bb68071ba27eb1f7b8",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/22/climate-science-digest-august-22-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-24T16:29:49+02:00"
+      ],
+      "file": "cf665896c9b63881cbe1a7c4d8d0c7b5b82cdceef8e4859cfec87e7be3ad7c0b.raw",
+      "item_url": "https://www.muser.press/2025/08/24/climate-science-digest-august-24-2025/",
+      "links": [
+        "10.1093/nsr/nwaf323",
+        "10.1016/j.lanplh.2025.06.003",
+        "10.1038/s41467-025-62216-9",
+        "10.1038/s43247-025-02574-w"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G097",
+      "published": "2025-08-24",
+      "regions": 1,
+      "sha256": "96f2fca885d7b99f6612a030d5fd233924d29f334af5d86bbc8279ff54b2ce20",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/24/climate-science-digest-august-24-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-25T15:47:11+02:00"
+      ],
+      "file": "6377b2fcf1c063758f6967d52e7549f1115d809ddfa3b91b400e80e843829b74.raw",
+      "item_url": "https://www.muser.press/2025/08/25/climate-science-digest-august-25-2025/",
+      "links": [
+        "10.1038/s43247-025-02578-6",
+        "10.1073/pnas.2419206122",
+        "10.1111/gcb.70414",
+        "10.1038/s43247-025-02606-5"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G098",
+      "published": "2025-08-25",
+      "regions": 1,
+      "sha256": "68d44e02a9da20934617203c37843af9972c9533142723243a79911b011e0f43",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/25/climate-science-digest-august-25-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-26T18:18:58+02:00"
+      ],
+      "file": "428432080dc5208f29c2247de457ca7e529fd68025a9e419dda1b177dd6bba98.raw",
+      "item_url": "https://www.muser.press/2025/08/26/climate-science-digest-august-26-2025/",
+      "links": [
+        "10.1111/gcb.70400",
+        "10.1111/gcb.70430",
+        "10.1103/bg66-976x",
+        "10.3390/life15071088"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G099",
+      "published": "2025-08-26",
+      "regions": 1,
+      "sha256": "0a1006c0883d815376dd8ec4819a69f8fe31d0f6e87fcfbb5c5abe99bc1b6e32",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/26/climate-science-digest-august-26-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-27T15:02:19+02:00"
+      ],
+      "file": "2cc635e45abdc2da0dd4192053db2da98e76e6ab930c7dab62b40df49a010703.raw",
+      "item_url": "https://www.muser.press/2025/08/27/climate-science-digest-august-27-2025/",
+      "links": [
+        "10.5194/essd-17-3807-2025",
+        "10.1038/s41467-025-62535-x",
+        "10.1073/pnas.2504685122",
+        "10.1016/j.oneear.2025.101422",
+        "10.1016/j.oneear.2025.101422"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G100",
+      "published": "2025-08-27",
+      "regions": 1,
+      "sha256": "15f8e29fa44d397f43d21063468cb1f3d7588afc4f17f1df62ce8022e549dd9e",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/27/climate-science-digest-august-27-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-28T22:37:05+02:00"
+      ],
+      "file": "88b3d08c045111d735a07737d39d7ffefbca904b4b2d190502a28888cc5d590d.raw",
+      "item_url": "https://www.muser.press/2025/08/28/climate-science-digest-august-28-2025/",
+      "links": [
+        "10.1016/j.uclim.2025.102564",
+        "10.3389/fmars.2025.1634234",
+        "10.1029/2024ms004619"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G101",
+      "published": "2025-08-28",
+      "regions": 1,
+      "sha256": "caa52f703e77b1ab2f8fb17a51069fa72227b1b7e5327e9d5c012487fd1beaa5",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/28/climate-science-digest-august-28-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-08-31T10:58:04+02:00"
+      ],
+      "file": "af3e558d5d119572957309f62c422c5507d37582517f4f8eac523f00bb191e6a.raw",
+      "item_url": "https://www.muser.press/2025/08/31/climate-science-digest-august-31-2025/",
+      "links": [
+        "10.3389/fmars.2025.1597592",
+        "10.1029/2023gl103814",
+        "10.1029/2023jd040261",
+        "10.3390/aerospace12030165",
+        "10.1175/jas-d-24-0283.1",
+        "10.1038/s43247-025-02676-5",
+        "10.1073/pnas.2504324122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G102",
+      "published": "2025-08-31",
+      "regions": 1,
+      "sha256": "decd7d9aa6169c821f844367ae05d8d06b36ebba3e1dbcf4f28fcddc560feb15",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/08/31/climate-science-digest-august-31-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-01T20:06:36+02:00"
+      ],
+      "file": "39af367ec8e062aad71ac76c3e1724b838ab7d71521546a5c85f50e9a63f33d5.raw",
+      "item_url": "https://www.muser.press/2025/09/01/climate-science-digest-september-1-2025/",
+      "links": [
+        "10.1016/j.geits.2025.100260",
+        "10.1371/journal.pwat.0000413",
+        "10.1371/journal.pone.0330087",
+        "10.1038/s41893-025-01615-8"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G103",
+      "published": "2025-09-01",
+      "regions": 1,
+      "sha256": "5b5d4cd045adae767cc52fcdee252b7d11b79f41314cb4ee1c91522affa89bc5",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/01/climate-science-digest-september-1-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-02T17:31:47+02:00"
+      ],
+      "file": "68f1a5e708e547773a98b9180b2f3da12d89695bfd6e3de6f0a5573419eb1ffb.raw",
+      "item_url": "https://www.muser.press/2025/09/02/climate-science-digest-september-2-2025/",
+      "links": [
+        "10.1073/pnas.2512056122",
+        "10.1126/sciadv.adt6231",
+        "10.1093/plphys/kiaf276"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G104",
+      "published": "2025-09-02",
+      "regions": 1,
+      "sha256": "cd61ab373505d58d9b7c8fa96d8c08120ae0614b0e492e4cd4ee966b36515992",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/02/climate-science-digest-september-2-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-03T23:50:36+02:00"
+      ],
+      "file": "d12f556d4e5065821fe27b18077984d118b699e3ab7708246dc3019cc4f619a8.raw",
+      "item_url": "https://www.muser.press/2025/09/03/climate-science-digest-september-3-2025/",
+      "links": [
+        "10.1126/sciadv.ady3575",
+        "10.1175/jcli-d-25-0113.1",
+        "10.1001/jamanetworkopen.2025.30335"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G105",
+      "published": "2025-09-03",
+      "regions": 1,
+      "sha256": "b5706b7d44279857b76dc6c5aaba5cbe75143d2c882f14fcda4245e56c9ecfde",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/03/climate-science-digest-september-3-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-04T12:39:16+02:00"
+      ],
+      "file": "89a17f5be568adcc1d19f16a7cee1a08489476fcd2a65b412ee6758a5b3fbac0.raw",
+      "item_url": "https://www.muser.press/2025/09/04/climate-science-digest-september-4-2025/",
+      "links": [
+        "10.1038/s41586-025-09480-3",
+        "10.1038/s41586-025-09447-4",
+        "10.1021/acs.est.5c00633"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G106",
+      "published": "2025-09-04",
+      "regions": 1,
+      "sha256": "c1d6eadb203198ab150e12c924396532e7a5172307cf0429386d67f0a3978829",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/04/climate-science-digest-september-4-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-06T13:47:28+02:00"
+      ],
+      "file": "e5944c690c26defe0d6fe7dabbfb15951e03232aa6ca48e431a924362ed9c7f8.raw",
+      "item_url": "https://www.muser.press/2025/09/06/climate-science-digest-september-6-2025/",
+      "links": [
+        "10.1126/sciadv.adv5906",
+        "10.1126/sciadv.adu8589",
+        "10.1038/s41467-025-62947-9",
+        "10.1038/s41467-025-63383-5"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G107",
+      "published": "2025-09-06",
+      "regions": 1,
+      "sha256": "07036b1e8d67f0b7335146427270fe25a5db09e870372359a45d207dc121011f",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/06/climate-science-digest-september-6-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-08T23:36:34+02:00"
+      ],
+      "file": "305e854eb8907c9ba62e21e17bc3f3be0002354bf693726ff3e8d160cc0bf826.raw",
+      "item_url": "https://www.muser.press/2025/09/08/climate-science-digest-september-8-2025/",
+      "links": [
+        "10.1038/s41477-025-02091-w",
+        "10.1038/s41598-025-12362-3",
+        "10.1016/j.isci.2025.113395",
+        "10.1088/1748-9326/adf130"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G108",
+      "published": "2025-09-08",
+      "regions": 1,
+      "sha256": "3df7e7cf144518a14f5c55cabbaa135e9c2e1b536a169271ab4fa7be391ff9f1",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/08/climate-science-digest-september-8-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-10T11:50:45+02:00"
+      ],
+      "file": "2180df8f196fd537cdd49f0aa582ee0655374c09af8c0de00a3bfce62aba6afa.raw",
+      "item_url": "https://www.muser.press/2025/09/10/climate-science-digest-sept-10-2025/",
+      "links": [
+        "10.1002/agj2.70146",
+        "10.1038/s41564-025-02106-4",
+        "10.1038/s41597-025-05664-8",
+        "10.1038/s41467-025-61919-3"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G109",
+      "published": "2025-09-10",
+      "regions": 1,
+      "sha256": "720440669231ad505f0e7492c7ee48362acc93adbd1f22eb8f550755e4f38c04",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/10/climate-science-digest-sept-10-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-11T23:43:07+02:00"
+      ],
+      "file": "7d84183e236b0dbf7dd6adcc8c1fc93b2befa5bbe6d6b0b0fed1d75dbe009f48.raw",
+      "item_url": "https://www.muser.press/2025/09/11/climate-science-digest-sept-11-2025/",
+      "links": [
+        "10.1038/s41467-025-62969-3",
+        "10.1021/acs.est.5c05709",
+        "10.1021/acs.est.5c05709",
+        "10.1111/ele.70200",
+        "10.1126/science.ads3004"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G110",
+      "published": "2025-09-11",
+      "regions": 1,
+      "sha256": "1769235f775f181b464f04eacac573375e796b7316ac7f90f581a0c4347c0116",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/11/climate-science-digest-sept-11-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-12T21:40:13+02:00"
+      ],
+      "file": "d10bf8860063b05dfda2bace986e74304a3d8223c7085d6bda703395079556df.raw",
+      "item_url": "https://www.muser.press/2025/09/12/climate-science-digest-sept-12-2025/",
+      "links": [
+        "10.1126/science.aea7430",
+        "10.1126/science.ads1957",
+        "10.1038/s41558-025-02389-9",
+        "10.1126/sciadv.adw2240",
+        "10.1038/s44358-025-00068-3"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G111",
+      "published": "2025-09-12",
+      "regions": 1,
+      "sha256": "05c77bc44d8dae3ea055fa4f342da99029ca6234f4de2e0cffebdf4f800784ac",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/12/climate-science-digest-sept-12-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-15T17:03:33+02:00"
+      ],
+      "file": "10d50f0813c7883feddb5ab7fc83628d3a7466a291d1854b0e22c6b836bc89ef.raw",
+      "item_url": "https://www.muser.press/2025/09/15/climate-science-digest-sept-15-2025/",
+      "links": [
+        "10.1073/pnas.2423725122",
+        "10.1371/journal.pntd.0013464",
+        "10.1073/pnas.2425248122",
+        "10.1038/s41586-025-09351-x"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G112",
+      "published": "2025-09-15",
+      "regions": 1,
+      "sha256": "bce6603db639d8f1fab601e3598dcd9031b422fd21e17b2e42ef149c9a29b6a8",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/15/climate-science-digest-sept-15-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-16T17:19:43+02:00"
+      ],
+      "file": "3d1d1f17dae1c683b1610354e1963a4429cd5ce13b17c7b56b815422d4658acc.raw",
+      "item_url": "https://www.muser.press/2025/09/16/climate-science-digest-sept-16-2025/",
+      "links": [
+        "10.1103/rc7r-h66q",
+        "10.1016/j.jas.2025.106360",
+        "10.4324/9781032637174"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G113",
+      "published": "2025-09-16",
+      "regions": 1,
+      "sha256": "7406dc8b84241e28afac56e4d70a38e9cfea50647bf2bfd94a9fc8a6214f09d9",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/16/climate-science-digest-sept-16-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-17T19:58:57+02:00"
+      ],
+      "file": "4e7a1d1c1afcb9cb7479145bff03465cdbc6445ee503d03564b1b938ddf3bdfb.raw",
+      "item_url": "https://www.muser.press/2025/09/17/climate-science-digest-sept-17-2025/",
+      "links": [
+        "10.1021/acsami.5c13121",
+        "10.1038/s41467-025-62065-6",
+        "10.1007/s10533-025-01265-0"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G114",
+      "published": "2025-09-17",
+      "regions": 1,
+      "sha256": "5554b2754417e3f875b0da15a07eb2d192131156b4e4dae679d6f15e62a4c8e8",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/17/climate-science-digest-sept-17-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-19T17:46:30+02:00"
+      ],
+      "file": "41bfd0c204ea8c3cb46efcbc6456a6d40c11da9ad24158a985e9840e994eacec.raw",
+      "item_url": "https://www.muser.press/2025/09/19/climate-science-digest-sept-19-2025/",
+      "links": [
+        "10.1038/s41558-025-02408-9",
+        "10.1126/science.adt9536",
+        "10.1038/s41586-025-09611-w"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G115",
+      "published": "2025-09-19",
+      "regions": 1,
+      "sha256": "80582f24dada1cec56c8a813297aac203f43bb5cd02848520673432f59680c9b",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/19/climate-science-digest-sept-19-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-22T19:40:23+02:00"
+      ],
+      "file": "b83aaa3437097629f6ee739261c42910e47d3f529c710dad7fce3d02a81732e8.raw",
+      "item_url": "https://www.muser.press/2025/09/22/climate-science-digest-sept-22-2025/",
+      "links": [
+        "10.1016/j.atmosenv.2025.121404",
+        "10.1073/pnas.2507588122",
+        "10.3389/fclim.2025.1581001",
+        "10.21273/hortsci18868-25",
+        "10.3389/fhort.2025.1633097",
+        "10.1038/s41598-025-17131-w"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G116",
+      "published": "2025-09-22",
+      "regions": 1,
+      "sha256": "c1e3998cb6d485601e0b7fece249dab22306002bdbd913697483e69067d62e6d",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/22/climate-science-digest-sept-22-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-24T12:11:26+02:00"
+      ],
+      "file": "046940680af4cc5628bcc62186b888a3b402ac9d3bf172d01f5187e89ca7bb07.raw",
+      "item_url": "https://www.muser.press/2025/09/24/climate-science-digest-sept-24-2025/",
+      "links": [
+        "10.1038/s43247-025-02366-2",
+        "10.1016/j.ejim.2025.106449",
+        "10.1016/j.ejim.2025.106449",
+        "10.1038/s41467-025-63093-y",
+        "10.1002/ece3.72148"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G117",
+      "published": "2025-09-24",
+      "regions": 1,
+      "sha256": "68e8e40fe748cf87c764e359179d80df6d569134d543929c480e652cfdd39dcf",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/24/climate-science-digest-sept-24-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-09-28T12:05:05+02:00"
+      ],
+      "file": "b932bf7d2e3c878144e694a1e47e02233601041f2227a1f6a7816a5b2513ee38.raw",
+      "item_url": "https://www.muser.press/2025/09/28/climate-science-digest-sept-28-2025/",
+      "links": [
+        "10.1021/acsagscitech.4c00723",
+        "10.1038/s41558-025-02372-4",
+        "10.1007/s11111-025-00506-6",
+        "10.1371/journal.pmed.1004735",
+        "10.1371/journal.pstr.0000197"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G118",
+      "published": "2025-09-28",
+      "regions": 1,
+      "sha256": "e99a3a24a09cbfa20e9129e6b3cfa9810c45e9fbecd2430686a4639183d31d6d",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/09/28/climate-science-digest-sept-28-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-01T13:02:27+02:00"
+      ],
+      "file": "4c8cf0c5e03646692ed9e02543c718386ccbffc7828dc93f12ffee0117049269.raw",
+      "item_url": "https://www.muser.press/2025/10/01/climate-science-digest-october-1-2025/",
+      "links": [
+        "10.1371/journal.pbio.3003387",
+        "10.1038/s41612-025-01202-w",
+        "10.1111/pre.70013",
+        "10.1111/pre.70013",
+        "10.1111/1462-2920.70159"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G119",
+      "published": "2025-10-01",
+      "regions": 1,
+      "sha256": "ff7eb8617398b1cd1cdee4c366d287b664427a6819a3ea435a221cd2ad32a262",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/01/climate-science-digest-october-1-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-03T14:03:45+02:00"
+      ],
+      "file": "86a97b74330174707f35412dab308185b4cc9e0fcf8a4a96a838767df9d9bcb0.raw",
+      "item_url": "https://www.muser.press/2025/10/03/climate-science-digest-october-3-2025/",
+      "links": [
+        "10.3354/esr01433",
+        "10.1098/rsbl.2025.0151",
+        "10.3389/fsci.2025.1599300"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G120",
+      "published": "2025-10-03",
+      "regions": 1,
+      "sha256": "34ca636de84dce0fa854e10417e1d44fde753642dc298b38b27c4611a5b35b35",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/03/climate-science-digest-october-3-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-06T14:52:41+02:00"
+      ],
+      "file": "2edaac89842689333bb187aa4695449e81124741a1a1f8214c5e467e2800bf50.raw",
+      "item_url": "https://www.muser.press/2025/10/06/climate-science-digest-october-6-2025/",
+      "links": [
+        "10.1016/j.indic.2025.100957",
+        "10.1002/ece3.72091",
+        "10.48130/nc-0025-0002"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G121",
+      "published": "2025-10-06",
+      "regions": 1,
+      "sha256": "ec6208a8e39d0d9aa468dcb65b28c265b72ec0494a262c0ccede465fa116de2b",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/06/climate-science-digest-october-6-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-14T11:08:30+02:00"
+      ],
+      "file": "6035d6242e5372b952205eea4181e97ce52f607ab38af40b108273acafbb51f9.raw",
+      "item_url": "https://www.muser.press/2025/10/14/climate-science-digest-october-14-2025/",
+      "links": [
+        "10.1038/s43247-025-02802-3",
+        "10.1038/s44168-025-00296-5",
+        "10.1136/bmjph-2025-003073"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G122",
+      "published": "2025-10-14",
+      "regions": 1,
+      "sha256": "9392ee5e0eace7030b24fe817c6befe55424a21460b4007764a80ff5f3734b40",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/14/climate-science-digest-october-14-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-15T08:52:16+02:00"
+      ],
+      "file": "a76b0500dc3c39a708961d0fd087071d521b42a767d338f5d35000042964d552.raw",
+      "item_url": "https://www.muser.press/2025/10/15/climate-science-digest-october-15-2025/",
+      "links": [
+        "10.1016/j.envint.2025.109678",
+        "10.1016/j.crsus.2025.100531",
+        "10.5194/acp-25-12513-2025"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G123",
+      "published": "2025-10-15",
+      "regions": 1,
+      "sha256": "1a0c6476739875bf5e5e99d79c7ea96e2b971d94bb619e8ec862134bc433a7ba",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/15/climate-science-digest-october-15-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-26T09:58:02+01:00"
+      ],
+      "file": "07835a71c18ce69071202ba74c20eddd399c0f4d7733467c3ed9bf85f59240d3.raw",
+      "item_url": "https://www.muser.press/2025/10/26/climate-science-digest-october-26-2025/",
+      "links": [
+        "10.1038/s41467-025-64614-5",
+        "10.1002/fes3.70113",
+        "10.1126/science.adx7825",
+        "10.1111/gcb.17143",
+        "10.1111/gcb.70562"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G124",
+      "published": "2025-10-26",
+      "regions": 1,
+      "sha256": "096568e53a00dd2ca0398110d23d379e91ad424ad10d43e141882db8308d9557",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/26/climate-science-digest-october-26-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-29T08:47:11+01:00"
+      ],
+      "file": "c99d1b9eb00d1b7b11c1ef2ce3131abd680b9f97187d9dc95593fbaae7dbcd94.raw",
+      "item_url": "https://www.muser.press/2025/10/29/climate-science-digest-october-29-2025/",
+      "links": [
+        "10.1016/j.cub.2025.09.067",
+        "10.1038/s41598-025-24486-7",
+        "10.1002/oik.11628",
+        "10.1016/j.ufug.2025.129117",
+        "10.1029/2025gl117911"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G125",
+      "published": "2025-10-29",
+      "regions": 1,
+      "sha256": "0d719acb93e49e83a11abd5fc6a00f9f432b98ee6c743f5dcf739e77bb2cb248",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/29/climate-science-digest-october-29-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-30T15:25:37+01:00"
+      ],
+      "file": "ca0ea93fc164a0b280b4151b04cece7ae9c664bd9417f1634b8a1cf57c33508b.raw",
+      "item_url": "https://www.muser.press/2025/10/30/climate-science-digest-october-30-2025/",
+      "links": [
+        "10.1016/j.cattod.2025.115569",
+        "10.1021/acs.est.5c04780",
+        "10.1016/s0140-6736(25)01919-1",
+        "10.1371/journal.pclm.0000714"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G126",
+      "published": "2025-10-30",
+      "regions": 1,
+      "sha256": "97ded140a8767e0f238e1551c06399575cea277dd2bbed69ea37287f46afeb44",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/30/climate-science-digest-october-30-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-10-31T16:03:06+01:00"
+      ],
+      "file": "944c87d018ac1eafa34693c631679ca8af0d416e9ae664a88600e1dea7e0a807.raw",
+      "item_url": "https://www.muser.press/2025/10/31/climate-science-digest-october-31-2025/",
+      "links": [
+        "10.1097/ede.0000000000001241",
+        "10.1093/pnasnexus/pgac210",
+        "10.1038/s41597-025-06104-3",
+        "10.48130/nc-0025-0007",
+        "10.1093/ismeco/ycaf150",
+        "10.1093/nsr/nwaf422"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G127",
+      "published": "2025-10-31",
+      "regions": 1,
+      "sha256": "c8bc28af1cc162af26b68fa5ef6df4ba30fb34fc4b4be18251b130ae88b1460d",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/10/31/climate-science-digest-october-31-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-03T21:34:17+01:00"
+      ],
+      "file": "b399875745a88159d7e1e99526db6937fc621810d1157ebb219bfc0cd373b4a4.raw",
+      "item_url": "https://www.muser.press/2025/11/03/climate-science-digest-nov-3-2025/",
+      "links": [
+        "10.1038/s41467-025-63005-0",
+        "10.1007/s12665-015-5191-z",
+        "10.1130/abs/2025am-10087",
+        "10.1016/j.cell.2025.09.027"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G128",
+      "published": "2025-11-03",
+      "regions": 1,
+      "sha256": "0e7de8b0cd167e44df1cbd92957c6da00979786fe2c60c708d2c526241ac1eba",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/03/climate-science-digest-nov-3-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-04T19:34:09+01:00"
+      ],
+      "file": "99391e29c3432b80f7041a7a4532f268fde8a8652ffdd4a465dc1750d82c367e.raw",
+      "item_url": "https://www.muser.press/2025/11/04/climate-science-digest-nov-4-2025/",
+      "links": [
+        "10.1021/acssuschemeng.5c04472",
+        "10.1038/s41598-021-85890-3",
+        "10.1371/journal.pone.0245087",
+        "10.1016/j.actatropica.2025.107757",
+        "10.1007/s11430-025-1642-3"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G129",
+      "published": "2025-11-04",
+      "regions": 1,
+      "sha256": "28cd6f74273979c052d15f0b3b1246af4e5d7e473848befb482ea3ccf127c6cc",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/04/climate-science-digest-nov-4-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-05T22:45:59+01:00"
+      ],
+      "file": "114a96658aad4ffa5bfc0804d60077c041edad670ee7aa86cbcf068763934bf9.raw",
+      "item_url": "https://www.muser.press/2025/11/05/climate-science-digest-nov-5-2025/",
+      "links": [
+        "10.1038/s41893-025-01659-w",
+        "10.1038/s41893-025-01659-w",
+        "10.1111/gcb.70584",
+        "10.1038/s44271-025-00332-4",
+        "10.1038/s41467-025-65015-4"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G130",
+      "published": "2025-11-05",
+      "regions": 1,
+      "sha256": "11ff032ae9c9dd6c53f5d02e1e63fa845bcd63ec4c40b2364a187ac66c5fdf4d",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/05/climate-science-digest-nov-5-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-07T09:03:04+01:00"
+      ],
+      "file": "ec720d98ba1a283bb8cde3f21ebc22004715aa6fc59cc4fb1d3c236f498b458c.raw",
+      "item_url": "https://www.muser.press/2025/11/07/climate-science-digest-nov-7-2025/",
+      "links": [
+        "10.1038/s41467-025-64619-0",
+        "10.1016/j.foodqual.2025.105718",
+        "10.1038/s41586-025-09657-w",
+        "10.1038/s41467-025-64438-3"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G131",
+      "published": "2025-11-07",
+      "regions": 1,
+      "sha256": "5d83bfe327b845804068a40c90d781427fec58bffa8e0b1deb0a4273ec55b673",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/07/climate-science-digest-nov-7-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-09T16:15:33+01:00"
+      ],
+      "file": "c7b3a303721485f6f13f4109297d0dd607a05bb19121488eb17932c8b8e438e7.raw",
+      "item_url": "https://www.muser.press/2025/11/09/climate-science-digest-nov-9-2025/",
+      "links": [
+        "10.1038/s43017-025-00730-6",
+        "10.1038/s41561-025-01829-7",
+        "10.1126/science.adr4029"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G132",
+      "published": "2025-11-09",
+      "regions": 1,
+      "sha256": "5d9ca39db637fafcd2dfc11248cf0e91ef59fede55091010cbfa752b4b67b864",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/09/climate-science-digest-nov-9-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-11T23:20:06+01:00"
+      ],
+      "file": "1459a37272e6caf70e01f5b243a8f10dd71bf4fb9d5ec58ac75be66ec1b62e91.raw",
+      "item_url": "https://www.muser.press/2025/11/11/climate-science-digest-nov-11-2025/",
+      "links": [
+        "10.1126/sciadv.adt3374",
+        "10.1007/s13280-025-02255-0",
+        "10.1175/jcli-d-24-0540.1",
+        "10.1073/pnas.2420355122"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G133",
+      "published": "2025-11-11",
+      "regions": 1,
+      "sha256": "8659d4faea92a84a8b4350e55ddb9a40b4068fde585afbf114b5f2ceece0fe3a",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/11/climate-science-digest-nov-11-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-13T11:01:58+01:00"
+      ],
+      "file": "e48a73e222118175c254f5d3ad4eea711eb6fc44ac8074238a4751393bffd4e3.raw",
+      "item_url": "https://www.muser.press/2025/11/13/climate-science-digest-nov-13-2025/",
+      "links": [
+        "10.1038/s41561-025-01847-5",
+        "10.1126/sciadv.adx0286",
+        "10.1038/s41598-025-15514-7",
+        "10.1371/journal.pclm.0000736"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G134",
+      "published": "2025-11-13",
+      "regions": 1,
+      "sha256": "90d8e79a4163e27e6919d3d0ab509175c1381a11778a39990bbbed7093247be7",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/13/climate-science-digest-nov-13-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-17T15:39:16+01:00"
+      ],
+      "file": "9cfb342dc769d86ba6ca88cbaefedf26ed5b7c08a89d8aeda8aeb863eb80cb8c.raw",
+      "item_url": "https://www.muser.press/2025/11/17/climate-science-digest-nov-17-2025/",
+      "links": [
+        "10.1038/s41586-025-09730-4",
+        "10.1126/sciadv.adx7799",
+        "10.1016/j.marpolbul.2022.113962",
+        "10.3389/fmars.2023.1270490",
+        "10.1038/s41467-025-63207-6"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G135",
+      "published": "2025-11-17",
+      "regions": 1,
+      "sha256": "855e888a469c138ad52466dfb4844a67c1ab50f1682027e863728f0758e520b9",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/17/climate-science-digest-nov-17-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-19T17:11:29+01:00"
+      ],
+      "file": "59c75e68048b8e30b738201905efc1213ba333dde45f2923ba69e8a9f879e85b.raw",
+      "item_url": "https://www.muser.press/2025/11/19/climate-science-digest-nov-19-2025/",
+      "links": [
+        "10.1038/s41561-025-01842-w",
+        "10.1080/15230430.2025.2570526",
+        "10.1126/science.adv5767",
+        "10.1093/pnasnexus/pgaf332"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G136",
+      "published": "2025-11-19",
+      "regions": 1,
+      "sha256": "0bd375ed7e307d4cecfe1e349d97b7626a4e7f367543a5af9357b6610f3d218c",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/19/climate-science-digest-nov-19-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-24T14:04:16+01:00"
+      ],
+      "file": "1a13f0c8ed9a4f5ad7f057867554f377e8a1b1d71f5996fcc830cbc76452f072.raw",
+      "item_url": "https://www.muser.press/2025/11/24/climate-science-digest-nov-24-2025/",
+      "links": [
+        "10.1029/2024jg008495",
+        "10.1126/sciadv.adw8328",
+        "10.1093/zoolinnean/zlaf158",
+        "10.1175/jamc-d-25-0049.1",
+        "10.1175/bams-d-24-0311.1",
+        "10.1175/jamc-d-24-0243.1",
+        "10.1175/jamc-d-25-0060.1",
+        "10.1175/bams-d-25-0158.1",
+        "10.1175/wcas-d-25-0026.1",
+        "10.1175/wcas-d-25-0073.1",
+        "10.1175/jamc-d-25-0032.1",
+        "10.1175/jcli-d-24-0768.1",
+        "10.1175/waf-d-25-0034.1"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G137",
+      "published": "2025-11-24",
+      "regions": 1,
+      "sha256": "b7e577851d36d1ff0a118d4c5868c13aa394dc8f4b173796a48eceef452f7de5",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/24/climate-science-digest-nov-24-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-26T19:06:06+01:00"
+      ],
+      "file": "c3747459e711dbd7d61db65edf6e97a57964af8a18877a33100c7a20b00b98bc.raw",
+      "item_url": "https://www.muser.press/2025/11/26/climate-science-digest-nov-26-2025/",
+      "links": [
+        "10.1002/pan3.70201",
+        "10.1038/s41598-025-19699-9",
+        "10.3389/fmars.2025.1661288",
+        "10.1088/1748-9326/ae198b"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G138",
+      "published": "2025-11-26",
+      "regions": 1,
+      "sha256": "690f5f09665eab10367ae344b82c261287d048f8ddf0fc8c8a9b91dbe112c951",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/26/climate-science-digest-nov-26-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-11-28T13:05:00+01:00"
+      ],
+      "file": "99703a7aebbf8f4a0bd4140d448ae3ed104b1fd07ff08d3d1c7b1cafbfc6ba46.raw",
+      "item_url": "https://www.muser.press/2025/11/28/climate-science-digest-nov-28-2025/",
+      "links": [
+        "10.1093/plphys/kiaf410",
+        "10.1111/gcb.70610",
+        "10.1111/1365-2745.70180",
+        "10.1038/s41558-025-02435-6"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G139",
+      "published": "2025-11-28",
+      "regions": 1,
+      "sha256": "e1ed421041d97324886d56732188665ac1e756760db37a331ff5f7005605b16e",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/11/28/climate-science-digest-nov-28-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-12-03T11:01:40+01:00"
+      ],
+      "file": "50766d63299c77a95139fc7ff7feddcb8bf75375e964cb151c76a31f25e2ccc2.raw",
+      "item_url": "https://www.muser.press/2025/12/03/climate-science-digest-dec-3-2025/",
+      "links": [
+        "10.1016/j.ocecoaman.2025.107971",
+        "10.1038/s41467-025-66679-8",
+        "10.1016/j.oneear.2025.101489",
+        "10.1111/ajae.70019"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G140",
+      "published": "2025-12-03",
+      "regions": 1,
+      "sha256": "93cabd264a8ac1e1402f33e98729235c372a330bcaa84f79b5176907deae2887",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/12/03/climate-science-digest-dec-3-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-12-05T10:59:23+01:00"
+      ],
+      "file": "5569a6e54bbfcec4243e6f38ebeecbc078c871702df9ebe06fa1b6c2667f5cdd.raw",
+      "item_url": "https://www.muser.press/2025/12/05/climate-science-digest-dec-5-2025/",
+      "links": [
+        "10.1038/s43247-025-02845-6",
+        "10.1073/pnas.2511549122",
+        "10.1111/nph.70751",
+        "10.1038/s43247-025-02924-8"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G141",
+      "published": "2025-12-05",
+      "regions": 1,
+      "sha256": "e9c9add3005b22063007aaf712f2cabb986e2a58fd41e1a8ffaff9db9589fc8e",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/12/05/climate-science-digest-dec-5-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-12-08T13:24:30+01:00"
+      ],
+      "file": "db842b7bb211776c5af3680857ef65052f0dbc71e067d5763f3a8511d6731036.raw",
+      "item_url": "https://www.muser.press/2025/12/08/climate-science-digest-dec-8-2025/",
+      "links": [
+        "10.1016/j.envint.2025.109942",
+        "10.1016/j.envint.2025.109942",
+        "10.1016/j.oneear.2025.101526",
+        "10.1016/j.oneear.2025.101526",
+        "10.1016/j.oneear.2025.101526",
+        "10.1038/s41598-025-26815-2"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G142",
+      "published": "2025-12-08",
+      "regions": 1,
+      "sha256": "00119c6c0598bb451132f61969a45c150a70be1e584a215279a1b6eabcd42e7e",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/12/08/climate-science-digest-dec-8-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-12-10T13:19:35+01:00"
+      ],
+      "file": "51fbdeea85c757cb79ded33d286125f904b53fb645724224198f2869b78136a9.raw",
+      "item_url": "https://www.muser.press/2025/12/10/climate-science-digest-dec-10-2025/",
+      "links": [
+        "10.1098/rspb.2025.1912",
+        "10.5194/os-21-3341-2025",
+        "10.1016/j.ijdrr.2025.105878",
+        "10.1002/eap.70156"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G143",
+      "published": "2025-12-10",
+      "regions": 1,
+      "sha256": "df7e584fbef9a1e817ab6a090e448ecb66429a62e53f08eaf7fe9807e66cea90",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/12/10/climate-science-digest-dec-10-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-12-15T19:00:13+01:00"
+      ],
+      "file": "2308b4233b10ee4f695a94945c7a509804c693ff733ad48e3b2a4b9e4a919ffa.raw",
+      "item_url": "https://www.muser.press/2025/12/15/climate-science-digest-dec-15-2025/",
+      "links": [
+        "10.1038/s44286-025-00313-8",
+        "10.1186/s13100-025-00387-4",
+        "10.1186/s12940-025-01245-9"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G144",
+      "published": "2025-12-15",
+      "regions": 1,
+      "sha256": "b5d747495794b5a48f21613fa11ef921d5bff0b806bde37dc5595c97977b5fa1",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/12/15/climate-science-digest-dec-15-2025/"
+      ]
+    },
+    {
+      "articles": 1,
+      "dates": [
+        "2025-12-28T12:07:41+01:00"
+      ],
+      "file": "ac7a76a32fc76896595ee2705adec07aa9136e6de1fdbe493d1a7d122dd0a3d6.raw",
+      "item_url": "https://www.muser.press/2025/12/28/climate-science-digest-dec-27-2025/",
+      "links": [
+        "10.1093/pnasnexus/pgaf384",
+        "10.1371/journal.pbio.3003253",
+        "10.1086/738351",
+        "10.48130/biocontam-0025-0019"
+      ],
+      "outlet": "Muser Press",
+      "page_id": "G145",
+      "published": "2025-12-28",
+      "regions": 1,
+      "sha256": "c154c4cf5779afd72a38d35c71749bcaaf4b6c6e016028618904f12876ed439c",
+      "status": "parsed",
+      "urls": [
+        "https://www.muser.press/2025/12/28/climate-science-digest-dec-27-2025/"
+      ]
+    }
+  ],
+  "schema": "noticetrace.intake.1",
+  "scope": "post-content"
+}

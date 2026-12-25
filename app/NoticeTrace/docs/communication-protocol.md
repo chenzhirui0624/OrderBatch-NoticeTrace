@@ -1,0 +1,7 @@
+# Discipline-specific examples
+
+Additional challenge cases identified after the main validation. This is an exploratory selection, fixed before these DOI lookups. Searches of publisher material on 22 December 2026 used journal titles and phrases such as correction, erratum, corrigendum and “this is a correction to”. They sought concrete examples from communication journals where a publisher document could supply both identifiers. There is no enumerated sampling frame, no assumption of exhaustive retrieval and no historical coverage estimate.
+
+The analyst used AI-assisted inspection of indexed publisher HTML or PDF to transcribe the associations. Retain the selected cases with an explicit notice identifier and article DOI. One Public Opinion Quarterly item identifies seven publication DOIs, retained separately. The resulting list includes 22 notices and 28 article pairs across six titles. See examples/communication/publisher_cases.json for all URLs, identifiers, formats and the observation day. No social science articles were selected from either discovery index for this exercise.
+
+Run the same follow command on article identifiers only, evaluate against the separate list, and independently collect both endpoints in pairs mode. Report what did and did not resolve, including records with a publisher association and no qualifying indexed link. Distinguish this from the two publisher XML samples. Check a source before reusing a case, especially if the indexed view is stale. Page associations are not validated through independent human coding.

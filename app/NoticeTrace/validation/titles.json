@@ -1,0 +1,290 @@
+{
+  "screen": {
+    "records": 11921,
+    "missing_titles": 0,
+    "distinct_original_titles": 11338,
+    "repeated_original_titles": 61,
+    "prefixed_records": 131,
+    "leads": 72,
+    "abstentions": 59,
+    "status": {
+      "lead": 72,
+      "short": 2,
+      "generic": 48,
+      "absent": 9
+    },
+    "meaning": "Unverified title leads only. Check the publisher before using any pair."
+  },
+  "unique_proposed_articles": 71,
+  "retrieved_candidates": 3,
+  "all": {
+    "records": 11921,
+    "prefixed": 131,
+    "leads": 72,
+    "no_proposal": 59,
+    "typed": 30,
+    "both": 3,
+    "typed_only": 27,
+    "supported": 69,
+    "supported_no_index": 67,
+    "status": {
+      "lead": 72,
+      "short": 2,
+      "generic": 48,
+      "absent": 9
+    },
+    "evidence": {
+      "supported": 69,
+      "uncertain": 1,
+      "unavailable": 2
+    }
+  },
+  "journals": {
+    "Digital Journalism": {
+      "records": 1220,
+      "prefixed": 9,
+      "leads": 0,
+      "no_proposal": 9,
+      "typed": 9,
+      "both": 0,
+      "typed_only": 9,
+      "supported": 0,
+      "supported_no_index": 0,
+      "status": {
+        "generic": 9
+      },
+      "evidence": {}
+    },
+    "Journalism Studies": {
+      "records": 1745,
+      "prefixed": 11,
+      "leads": 0,
+      "no_proposal": 11,
+      "typed": 10,
+      "both": 0,
+      "typed_only": 10,
+      "supported": 0,
+      "supported_no_index": 0,
+      "status": {
+        "generic": 11
+      },
+      "evidence": {}
+    },
+    "Communication Theory": {
+      "records": 462,
+      "prefixed": 12,
+      "leads": 9,
+      "no_proposal": 3,
+      "typed": 0,
+      "both": 0,
+      "typed_only": 0,
+      "supported": 7,
+      "supported_no_index": 7,
+      "status": {
+        "lead": 9,
+        "short": 1,
+        "generic": 2
+      },
+      "evidence": {
+        "supported": 7,
+        "uncertain": 1,
+        "unavailable": 1
+      }
+    },
+    "Journal of Computer-Mediated Communication": {
+      "records": 575,
+      "prefixed": 15,
+      "leads": 13,
+      "no_proposal": 2,
+      "typed": 0,
+      "both": 0,
+      "typed_only": 0,
+      "supported": 13,
+      "supported_no_index": 13,
+      "status": {
+        "lead": 13,
+        "absent": 1,
+        "generic": 1
+      },
+      "evidence": {
+        "supported": 13
+      }
+    },
+    "Journal of Communication": {
+      "records": 1027,
+      "prefixed": 18,
+      "leads": 12,
+      "no_proposal": 6,
+      "typed": 0,
+      "both": 0,
+      "typed_only": 0,
+      "supported": 12,
+      "supported_no_index": 12,
+      "status": {
+        "lead": 12,
+        "absent": 2,
+        "generic": 4
+      },
+      "evidence": {
+        "supported": 12
+      }
+    },
+    "Public Opinion Quarterly": {
+      "records": 1227,
+      "prefixed": 24,
+      "leads": 12,
+      "no_proposal": 12,
+      "typed": 0,
+      "both": 0,
+      "typed_only": 0,
+      "supported": 12,
+      "supported_no_index": 12,
+      "status": {
+        "lead": 12,
+        "absent": 5,
+        "generic": 7
+      },
+      "evidence": {
+        "supported": 12
+      }
+    },
+    "Human Communication Research": {
+      "records": 456,
+      "prefixed": 6,
+      "leads": 2,
+      "no_proposal": 4,
+      "typed": 0,
+      "both": 0,
+      "typed_only": 0,
+      "supported": 2,
+      "supported_no_index": 2,
+      "status": {
+        "absent": 1,
+        "lead": 2,
+        "short": 1,
+        "generic": 2
+      },
+      "evidence": {
+        "supported": 2
+      }
+    },
+    "Communication, Culture and Critique": {
+      "records": 733,
+      "prefixed": 13,
+      "leads": 9,
+      "no_proposal": 4,
+      "typed": 0,
+      "both": 0,
+      "typed_only": 0,
+      "supported": 9,
+      "supported_no_index": 9,
+      "status": {
+        "generic": 4,
+        "lead": 9
+      },
+      "evidence": {
+        "supported": 9
+      }
+    },
+    "International Journal of Public Opinion Research": {
+      "records": 782,
+      "prefixed": 12,
+      "leads": 12,
+      "no_proposal": 0,
+      "typed": 0,
+      "both": 0,
+      "typed_only": 0,
+      "supported": 12,
+      "supported_no_index": 12,
+      "status": {
+        "lead": 12
+      },
+      "evidence": {
+        "supported": 12
+      }
+    },
+    "Journalism Practice": {
+      "records": 1811,
+      "prefixed": 8,
+      "leads": 0,
+      "no_proposal": 8,
+      "typed": 8,
+      "both": 0,
+      "typed_only": 8,
+      "supported": 0,
+      "supported_no_index": 0,
+      "status": {
+        "generic": 8
+      },
+      "evidence": {}
+    },
+    "Journalism & Mass Communication Quarterly": {
+      "records": 1883,
+      "prefixed": 3,
+      "leads": 3,
+      "no_proposal": 0,
+      "typed": 3,
+      "both": 3,
+      "typed_only": 0,
+      "supported": 2,
+      "supported_no_index": 0,
+      "status": {
+        "lead": 3
+      },
+      "evidence": {
+        "unavailable": 1,
+        "supported": 2
+      }
+    }
+  },
+  "overlap": {
+    "in_catalogue": 28,
+    "typed": 8,
+    "leads": 7,
+    "leads_among_misses": 7,
+    "missed_by_both": 13
+  },
+  "exploration": {
+    "records": 6256,
+    "prefixed": 89,
+    "leads": 46,
+    "no_proposal": 43,
+    "typed": 19,
+    "both": 0,
+    "typed_only": 19,
+    "supported": 44,
+    "supported_no_index": 44,
+    "status": {
+      "lead": 46,
+      "short": 1,
+      "generic": 34,
+      "absent": 8
+    },
+    "evidence": {
+      "supported": 44,
+      "uncertain": 1,
+      "unavailable": 1
+    }
+  },
+  "extension": {
+    "records": 5665,
+    "prefixed": 42,
+    "leads": 26,
+    "no_proposal": 16,
+    "typed": 11,
+    "both": 3,
+    "typed_only": 8,
+    "supported": 25,
+    "supported_no_index": 23,
+    "status": {
+      "generic": 14,
+      "lead": 26,
+      "absent": 1,
+      "short": 1
+    },
+    "evidence": {
+      "supported": 25,
+      "unavailable": 1
+    }
+  }
+}

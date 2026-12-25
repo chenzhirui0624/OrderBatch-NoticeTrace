@@ -1,0 +1,1343 @@
+[
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2018.00033/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "cc7884c791f5c5d418a36a133aadc5cffb69eb665ed3dd532f2343e2fc12dee0",
+      "status": 200,
+      "time": "2026-12-22T07:54:46+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2018.00033/full"
+    },
+    "id": "F001",
+    "notice": "10.3389/fcomm.2018.00033",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2018.00033/xml",
+      "mime": "text/xml",
+      "sha256": "b416eac0df8dca1a02090d2357908eb3848340fc1ec682360b389aa60be26f39",
+      "status": 200,
+      "time": "2026-12-22T07:54:43+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2018.00033/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.00022/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "9daad2234630fa400d18856e284a9c32e286a981a008b716940adaaea3013d43",
+      "status": 200,
+      "time": "2026-12-22T07:54:51+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.00022/full"
+    },
+    "id": "F002",
+    "notice": "10.3389/fcomm.2020.00022",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.00022/xml",
+      "mime": "text/xml",
+      "sha256": "135418703530ae00b07cd9ed7a8470137b2487aa9c5c8b274f6c8dc1e2aa952b",
+      "status": 200,
+      "time": "2026-12-22T07:54:48+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.00022/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.00030/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "4c6e9f504ad0815d82dbf6d97b272616d8a781da3a705d45ad2852feb56ed789",
+      "status": 200,
+      "time": "2026-12-22T07:54:58+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.00030/full"
+    },
+    "id": "F003",
+    "notice": "10.3389/fcomm.2020.00030",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.00030/xml",
+      "mime": "text/xml",
+      "sha256": "18f20bf7464de5e4eaecbf3f3100086911c80372825ea12a6ec891cc5774c5f3",
+      "status": 200,
+      "time": "2026-12-22T07:54:53+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.00030/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.597560/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "be7f4600b07263c4edd479561ab2866091311d59eb42fe1d8a6266305912037b",
+      "status": 200,
+      "time": "2026-12-22T07:55:05+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.597560/full"
+    },
+    "id": "F004",
+    "notice": "10.3389/fcomm.2020.597560",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.597560/xml",
+      "mime": "text/xml",
+      "sha256": "a87e9557cd92ef42f6007c9a253f605d41678150d776a9c73043743e9a5c530c",
+      "status": 200,
+      "time": "2026-12-22T07:55:00+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2020.597560/xml"
+    }
+  },
+  {
+    "cues": [
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.721053/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "b02587a8ff4641f273f53aa62de77d7262a3e7da3e636568bac1dca27822dfd2",
+      "status": 200,
+      "time": "2026-12-22T07:55:11+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.721053/full"
+    },
+    "id": "F005",
+    "notice": "10.3389/fcomm.2021.721053",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.721053/xml",
+      "mime": "text/xml",
+      "sha256": "608c611f580ad1d951cfe76367e30cf3f5fdd67d7598af47fa02e9e4c9401129",
+      "status": 200,
+      "time": "2026-12-22T07:55:07+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.721053/xml"
+    }
+  },
+  {
+    "cues": [
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.748991/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "313ea03e0d2543c9064a3f772cd382bb86be2e942634efe5727af8cf3d53dcc2",
+      "status": 200,
+      "time": "2026-12-22T07:55:16+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.748991/full"
+    },
+    "id": "F006",
+    "notice": "10.3389/fcomm.2021.748991",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.748991/xml",
+      "mime": "text/xml",
+      "sha256": "5586c816cb77502d95378beeae196aac165afdc3ec323d74fa2a58a7f7a5f41f",
+      "status": 200,
+      "time": "2026-12-22T07:55:13+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.748991/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.773156/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "1dd4a869c4b86637202dafe575143c31f343454fdf267c2e56c8af823ba9c245",
+      "status": 200,
+      "time": "2026-12-22T07:55:20+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.773156/full"
+    },
+    "id": "F007",
+    "notice": "10.3389/fcomm.2021.773156",
+    "status": "unsupported_document",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.773156/xml",
+      "mime": "text/xml",
+      "sha256": "92aa8064956d671f0a60e563e8158917fdcd65c3ce495aaf4d4020fcdbad97b7",
+      "status": 200,
+      "time": "2026-12-22T07:55:18+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.773156/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1122358/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "7fb47906261187a0b291a140b9ff7ffecb6c50a39f000030f47c5b840eff6d02",
+      "status": 200,
+      "time": "2026-12-22T07:55:25+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1122358/full"
+    },
+    "id": "F008",
+    "notice": "10.3389/fcomm.2022.1122358",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1122358/xml",
+      "mime": "text/xml",
+      "sha256": "c0197eac1ea3a6474479ebe4b969d813366b89d2f74817f65e28039ab0a78fc4",
+      "status": 200,
+      "time": "2026-12-22T07:55:23+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1122358/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1127007/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "8443d8cf59c35c092c79c40eebed6fd582a94cfb75a4ff1fe2c5e19fedb27249",
+      "status": 200,
+      "time": "2026-12-22T07:55:30+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1127007/full"
+    },
+    "id": "F009",
+    "notice": "10.3389/fcomm.2022.1127007",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1127007/xml",
+      "mime": "text/xml",
+      "sha256": "909c2ab07eb5e3f73cf40a0115691e98536532e0fe87a0b6b9bf41b05e1cd28d",
+      "status": 200,
+      "time": "2026-12-22T07:55:27+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1127007/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.901133/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "1987ec8f78a386300145850e5c1d217ff9d23d6414c68444370b631f6d8079fb",
+      "status": 200,
+      "time": "2026-12-22T07:55:34+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.901133/full"
+    },
+    "id": "F010",
+    "notice": "10.3389/fcomm.2022.901133",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.901133/xml",
+      "mime": "text/xml",
+      "sha256": "23dc92a2884d2f930759c5dd0a6ecdcc6664fe21afb6272c52bd95c6a5d100a9",
+      "status": 200,
+      "time": "2026-12-22T07:55:31+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.901133/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.983839/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "d35e904ee81fbafc5abbb16225acb2e16eb01ec27591f3dd68c5817bae1f9881",
+      "status": 200,
+      "time": "2026-12-22T07:55:38+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.983839/full"
+    },
+    "id": "F011",
+    "notice": "10.3389/fcomm.2022.983839",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.983839/xml",
+      "mime": "text/xml",
+      "sha256": "09df88c70c27bf0263341020b510dcc7c94e4fc971ae54728e8fc3881f739b4b",
+      "status": 200,
+      "time": "2026-12-22T07:55:36+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.983839/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1120237/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "bdb47dcd51452472f38ce0255f4fc07f3aa836b4967736e511c84541739bde01",
+      "status": 200,
+      "time": "2026-12-22T07:55:43+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1120237/full"
+    },
+    "id": "F012",
+    "notice": "10.3389/fcomm.2023.1120237",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1120237/xml",
+      "mime": "text/xml",
+      "sha256": "f67cc8fa81f9e84fa645b7e021a9597620ffe21dae468cbdcfe349bd682138a3",
+      "status": 200,
+      "time": "2026-12-22T07:55:40+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1120237/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1148003/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "5758b6e78cccd9690a899cdcbea9b17e7362701999ac7d6d5948af70a7f09aa2",
+      "status": 200,
+      "time": "2026-12-22T07:55:47+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1148003/full"
+    },
+    "id": "F013",
+    "notice": "10.3389/fcomm.2023.1148003",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1148003/xml",
+      "mime": "text/xml",
+      "sha256": "f147c185983fbfb0823a7d532ae1bef6a73e49fd674ab70c4110d42296587e85",
+      "status": 200,
+      "time": "2026-12-22T07:55:45+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1148003/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1232027/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "ae2fe4c0bb601f61f8a02c0591b12dfb9a4a3f1bfe49de6b0637c4be224a4942",
+      "status": 200,
+      "time": "2026-12-22T07:55:52+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1232027/full"
+    },
+    "id": "F014",
+    "notice": "10.3389/fcomm.2023.1232027",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1232027/xml",
+      "mime": "text/xml",
+      "sha256": "ec5ff1584b428907e5736f8da5fb3023dfab91d4ce36eba631333271996a4a19",
+      "status": 200,
+      "time": "2026-12-22T07:55:49+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1232027/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1233802/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "c5ca0f20ecfd8c15f415f7ddbf394a87a957a916de1818ef5e86866760e2f5fb",
+      "status": 200,
+      "time": "2026-12-22T07:55:56+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1233802/full"
+    },
+    "id": "F015",
+    "notice": "10.3389/fcomm.2023.1233802",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1233802/xml",
+      "mime": "text/xml",
+      "sha256": "ad2d0e399eaa8c06d78f83be5aa344f34cc784b36292504ac461f177dfddc876",
+      "status": 200,
+      "time": "2026-12-22T07:55:54+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1233802/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1280881/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "bab56026430db8a8923f884258313678ed7111902541db98e5c30aec8e53e05d",
+      "status": 200,
+      "time": "2026-12-22T07:56:01+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1280881/full"
+    },
+    "id": "F016",
+    "notice": "10.3389/fcomm.2023.1280881",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1280881/xml",
+      "mime": "text/xml",
+      "sha256": "bcbe4a6bc6c3ea5a722afc03dc018c17145563b9d171499f24ae9bb36bfbbd1b",
+      "status": 200,
+      "time": "2026-12-22T07:55:58+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1280881/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1346800/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "79d84b562700b1bb3484a31d313d615847968eb2847de013793d7d84ae836b90",
+      "status": 200,
+      "time": "2026-12-22T07:56:07+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1346800/full"
+    },
+    "id": "F017",
+    "notice": "10.3389/fcomm.2024.1346800",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1346800/xml",
+      "mime": "text/xml",
+      "sha256": "eb065d7ced54fe3f1839af99e8f9da2fa8b38c6b1794f4fb2725d7f8dd88b10b",
+      "status": 200,
+      "time": "2026-12-22T07:56:04+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1346800/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1356258/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "2b8c16376bd8684af719560d5fd9d107d0b670a792c2421dd56f3382e78f6549",
+      "status": 200,
+      "time": "2026-12-22T07:56:12+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1356258/full"
+    },
+    "id": "F018",
+    "notice": "10.3389/fcomm.2024.1356258",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1356258/xml",
+      "mime": "text/xml",
+      "sha256": "433e9788bef93952df4f5595bd43c7b0d0b3934c3758d55d08b10ba46c1692fd",
+      "status": 200,
+      "time": "2026-12-22T07:56:09+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1356258/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1371597/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "b40b2e79438495ff6b5c7e9a96b6625f53435c00685c1f6938c48c2b715a147a",
+      "status": 200,
+      "time": "2026-12-22T07:56:17+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1371597/full"
+    },
+    "id": "F019",
+    "notice": "10.3389/fcomm.2024.1371597",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1371597/xml",
+      "mime": "text/xml",
+      "sha256": "b88f8ee1d368c374b053c64e3adc5120cf685d99287bc31a4c3dfc2753a8c7bb",
+      "status": 200,
+      "time": "2026-12-22T07:56:14+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1371597/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1380550/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "b75a152b4c79bdf058583fa8f1e440d43f518289057d880bf057745e55a3a8e8",
+      "status": 200,
+      "time": "2026-12-22T07:56:23+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1380550/full"
+    },
+    "id": "F020",
+    "notice": "10.3389/fcomm.2024.1380550",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1380550/xml",
+      "mime": "text/xml",
+      "sha256": "edfee724b59d18582c00f2a27406261814a121db152ab0650858b9d5c3dfe091",
+      "status": 200,
+      "time": "2026-12-22T07:56:19+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1380550/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1383240/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "b267d39cc0498e9920a8e94e0ef1b1ba2fda14afc6d8a78bf17a128ebf02de01",
+      "status": 200,
+      "time": "2026-12-22T07:56:27+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1383240/full"
+    },
+    "id": "F021",
+    "notice": "10.3389/fcomm.2024.1383240",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1383240/xml",
+      "mime": "text/xml",
+      "sha256": "dc3a5c716ae1916f99437aae4c9a3f5375a36fcb8e13c1461d0942c0b2477bea",
+      "status": 200,
+      "time": "2026-12-22T07:56:25+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1383240/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1412740/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "e25dcefb7dd5e3a7b1a3253484520579a86d6e6319fd88cdca779309e96da9b1",
+      "status": 200,
+      "time": "2026-12-22T07:56:32+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1412740/full"
+    },
+    "id": "F022",
+    "notice": "10.3389/fcomm.2024.1412740",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1412740/xml",
+      "mime": "text/xml",
+      "sha256": "61eeec2284004f4fa01383eb37657a7b92f596732e763641d4987c82d3dd261b",
+      "status": 200,
+      "time": "2026-12-22T07:56:29+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1412740/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1444454/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "da718a302710cd277279062bd244bbc0529e4c959c0ade045dfb12e42fa90aee",
+      "status": 200,
+      "time": "2026-12-22T07:56:37+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1444454/full"
+    },
+    "id": "F023",
+    "notice": "10.3389/fcomm.2024.1444454",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1444454/xml",
+      "mime": "text/xml",
+      "sha256": "ee82b653166007676f8cc177e3c26a8f5142096c0d582321ad255e8ea0e5ef17",
+      "status": 200,
+      "time": "2026-12-22T07:56:34+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1444454/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1453857/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "5906ae9a4e795e4bf7b6c4f5173cab34c44adb8cc0629247e0b73b015e712681",
+      "status": 200,
+      "time": "2026-12-22T07:56:43+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1453857/full"
+    },
+    "id": "F024",
+    "notice": "10.3389/fcomm.2024.1453857",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1453857/xml",
+      "mime": "text/xml",
+      "sha256": "e523a0f407b9674351c4f9ea837726a22028632879e0b14d8582336cbf9c3f03",
+      "status": 200,
+      "time": "2026-12-22T07:56:40+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1453857/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1508448/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "140f26ce660e04d147dc69e14e3e22b0a52c83af25efb906f665504be81e46fd",
+      "status": 200,
+      "time": "2026-12-22T07:56:50+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1508448/full"
+    },
+    "id": "F025",
+    "notice": "10.3389/fcomm.2024.1508448",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1508448/xml",
+      "mime": "text/xml",
+      "sha256": "bbfa7440e356fef4f6b49e8779792bc7cb08f3d8cad3080469bc1685c5df6dc3",
+      "status": 200,
+      "time": "2026-12-22T07:56:46+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1508448/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1524639/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "26151454321dcd7b23c2125e89d85a227e3605351440c02742b557ca85a7a1be",
+      "status": 200,
+      "time": "2026-12-22T07:56:55+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1524639/full"
+    },
+    "id": "F026",
+    "notice": "10.3389/fcomm.2024.1524639",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1524639/xml",
+      "mime": "text/xml",
+      "sha256": "7ac53af0dd64b219526323947a77a16c0f83c718c07529ece79df04bb75dabb5",
+      "status": 200,
+      "time": "2026-12-22T07:56:52+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2024.1524639/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1670525/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "93fd6cac6364e699a9426034d58f8821b23d22951ea2e335cf2260d27fd57e5f",
+      "status": 200,
+      "time": "2026-12-22T07:57:00+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1670525/full"
+    },
+    "id": "F027",
+    "notice": "10.3389/fcomm.2025.1670525",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1670525/xml",
+      "mime": "text/xml",
+      "sha256": "ecb6999397856f445291076523205236783fccf2e022b5ddfa651e16aa1e8235",
+      "status": 200,
+      "time": "2026-12-22T07:56:56+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1670525/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1681409/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "f943215e20dcb9913b697435581934a4f3047dd2f543da875f1d774f3fa76687",
+      "status": 200,
+      "time": "2026-12-22T07:57:05+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1681409/full"
+    },
+    "id": "F028",
+    "notice": "10.3389/fcomm.2025.1681409",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1681409/xml",
+      "mime": "text/xml",
+      "sha256": "c227ac5e2fda3c498f6770c2d34cb496c4f006c4e56c26245b635835ec2abc2b",
+      "status": 200,
+      "time": "2026-12-22T07:57:02+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1681409/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1699250/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "76a40144dcc91cb04fbae1068f342192bc24eb7da8ca23fb4ea6173e46638268",
+      "status": 200,
+      "time": "2026-12-22T07:57:10+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1699250/full"
+    },
+    "id": "F029",
+    "notice": "10.3389/fcomm.2025.1699250",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1699250/xml",
+      "mime": "text/xml",
+      "sha256": "30b221bd70f409956baa936317812657020950dba1ef9aa6f623786172526eb3",
+      "status": 200,
+      "time": "2026-12-22T07:57:07+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1699250/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1710901/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "1e810e0e11801943aad37781c5c3a663dd4578c9ddcc9b2f1581db7e20417a00",
+      "status": 200,
+      "time": "2026-12-22T07:57:14+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1710901/full"
+    },
+    "id": "F030",
+    "notice": "10.3389/fcomm.2025.1710901",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1710901/xml",
+      "mime": "text/xml",
+      "sha256": "0c64a812f5d8bdb1cef1d3ff2d482ffec796a9984e22133a24f3efbcec58154d",
+      "status": 200,
+      "time": "2026-12-22T07:57:12+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1710901/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1725286/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "03905d548e7f6b439eedf33d9633aa25a01e6009795066d90976d15b0e36d324",
+      "status": 200,
+      "time": "2026-12-22T07:57:20+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1725286/full"
+    },
+    "id": "F031",
+    "notice": "10.3389/fcomm.2025.1725286",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1725286/xml",
+      "mime": "text/xml",
+      "sha256": "c3c776e80b1680ab93e0d21b61c2747b9349d4ac98c5abe3fa57a58748804996",
+      "status": 200,
+      "time": "2026-12-22T07:57:17+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1725286/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1770816/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "2c0f9a1692aafa55eddcc33e49044608e957b98abe3d8ebfcc856bef7f744b31",
+      "status": 200,
+      "time": "2026-12-22T07:57:26+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1770816/full"
+    },
+    "id": "F032",
+    "notice": "10.3389/fcomm.2026.1770816",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1770816/xml",
+      "mime": "text/xml",
+      "sha256": "dd21195e121fe673f3b5778673bd8ce0fc16c62fb439e7ea7cc505a575600a81",
+      "status": 200,
+      "time": "2026-12-22T07:57:23+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1770816/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1832106/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "7f92e1e6e944e4c4853d6c09f58c2b389c64d910a82be0d01086cc72e5d09884",
+      "status": 200,
+      "time": "2026-12-22T07:57:32+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1832106/full"
+    },
+    "id": "F033",
+    "notice": "10.3389/fcomm.2026.1832106",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1832106/xml",
+      "mime": "text/xml",
+      "sha256": "3117026b99e30ec1ca726e547dce14e31f31f187306aefb10dbc2ded4e2d7496",
+      "status": 200,
+      "time": "2026-12-22T07:57:28+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1832106/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1842760/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "149d0a4355b4ceb768330073b41d01ef70cab1fb472b0a5aa689cbe45fe7749c",
+      "status": 200,
+      "time": "2026-12-22T07:57:37+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1842760/full"
+    },
+    "id": "F034",
+    "notice": "10.3389/fcomm.2026.1842760",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1842760/xml",
+      "mime": "text/xml",
+      "sha256": "81b3ef1c2bafe816000307020d3b109a6ac36d87cc096dc4c83eff6aa9acfbaa",
+      "status": 200,
+      "time": "2026-12-22T07:57:34+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1842760/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1855826/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "2cddd7ee533eb963718da1af7d04ccbf620ff5671f6fac682ad258d24bedf4ec",
+      "status": 200,
+      "time": "2026-12-22T07:57:43+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1855826/full"
+    },
+    "id": "F035",
+    "notice": "10.3389/fcomm.2026.1855826",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1855826/xml",
+      "mime": "text/xml",
+      "sha256": "ef6f724da3d88e68a65039c8b31cb19e743be4d783045566e8cad0bc03fbee0e",
+      "status": 200,
+      "time": "2026-12-22T07:57:39+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1855826/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1866709/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "d501dfba20317773c4de34b83e3dec75b5f5dd47e9cdcfa4f86a6d890f1f090f",
+      "status": 200,
+      "time": "2026-12-22T07:57:52+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1866709/full"
+    },
+    "id": "F036",
+    "notice": "10.3389/fcomm.2026.1866709",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1866709/xml",
+      "mime": "text/xml",
+      "sha256": "41b14bde130944dfe9b2b53513c0ef29c7ce8ce96b793e0b930aa6d37071b973",
+      "status": 200,
+      "time": "2026-12-22T07:57:45+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1866709/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1871589/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "551160130ad67d548d8ee8e0542086f67361f823b767129a5785367fc30c000e",
+      "status": 200,
+      "time": "2026-12-22T07:58:03+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1871589/full"
+    },
+    "id": "F037",
+    "notice": "10.3389/fcomm.2026.1871589",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1871589/xml",
+      "mime": "text/xml",
+      "sha256": "9e11c30a65c8a57615305fa9ca0d444bb9263e48e8b5a2ee9172d867f4a46590",
+      "status": 200,
+      "time": "2026-12-22T07:57:59+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1871589/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1892045/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "3b246beef4ab4f752f9815b1e0763305d9c532bb7d651af76ec0ad0a9f60f23e",
+      "status": 200,
+      "time": "2026-12-22T07:58:09+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1892045/full"
+    },
+    "id": "F038",
+    "notice": "10.3389/fcomm.2026.1892045",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1892045/xml",
+      "mime": "text/xml",
+      "sha256": "70bfff4e3129a2292a5234e9a797e72ce2eac6202a414e2f2def1a1b54350d93",
+      "status": 200,
+      "time": "2026-12-22T07:58:06+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1892045/xml"
+    }
+  },
+  {
+    "cues": [
+      "text"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1895103/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "be58391c315a715e26b4f31e0ca5d5071375429eedd71440a98b835289799ca2",
+      "status": 200,
+      "time": "2026-12-22T07:59:09+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1895103/full"
+    },
+    "id": "F039",
+    "notice": "10.3389/fcomm.2026.1895103",
+    "status": "unsupported_document",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1895103/xml",
+      "mime": "text/xml",
+      "sha256": "5df383464a3b1fe335cd12868c5ebf3d21ba440ffb0c7ce8f783cc4be8a2abe4",
+      "status": 200,
+      "time": "2026-12-22T07:58:12+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1895103/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1915985/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "37520af8061c4898610be2aa9191baeef13aa5ee4dd43dc57fe8bd7770d27e9e",
+      "status": 200,
+      "time": "2026-12-22T07:58:23+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1915985/full"
+    },
+    "id": "F040",
+    "notice": "10.3389/fcomm.2026.1915985",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1915985/xml",
+      "mime": "text/xml",
+      "sha256": "118629d30dbb83a570c1085f51460156a5887b13983ac73ad54fa35e48c7b89a",
+      "status": 200,
+      "time": "2026-12-22T07:58:20+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1915985/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1930882/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "18f0c70d56bd9492cd2a5446e8985b55bdcf86ccf5ddb194465b6e0c3310b104",
+      "status": 200,
+      "time": "2026-12-22T07:58:29+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1930882/full"
+    },
+    "id": "F041",
+    "notice": "10.3389/fcomm.2026.1930882",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1930882/xml",
+      "mime": "text/xml",
+      "sha256": "ccacc2120b5584c950558a58e244f3fe16224bcafe43a2866e62de3756b94633",
+      "status": 200,
+      "time": "2026-12-22T07:58:26+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1930882/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1938346/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "2ecf2c4f9f402562c256ca413297ae4ab7cd9bb8acdc87529f3bf65987917932",
+      "status": 200,
+      "time": "2026-12-22T07:59:12+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1938346/full"
+    },
+    "id": "F042",
+    "notice": "10.3389/fcomm.2026.1938346",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1938346/xml",
+      "mime": "text/xml",
+      "sha256": "b2a91356cd953d167028927bec9c75b9c2c925e1c5ffc31d4881a3c6ba5c7eaa",
+      "status": 200,
+      "time": "2026-12-22T07:58:32+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1938346/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1947018/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "babf52586c41c74d35da0d7fb304f684f9cf6a58fef83cd4894d9e3d87ea8514",
+      "status": 200,
+      "time": "2026-12-22T07:58:47+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1947018/full"
+    },
+    "id": "F043",
+    "notice": "10.3389/fcomm.2026.1947018",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1947018/xml",
+      "mime": "text/xml",
+      "sha256": "7fcfcdc297398852695880283b6b35c5c7820f2acb9041a22e9b06f4a1761dbe",
+      "status": 200,
+      "time": "2026-12-22T07:59:14+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1947018/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1947024/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "4091ee15037dcc7252ed698980f47048e2faca3df2e57d73f93b7523ecd7a4f7",
+      "status": 200,
+      "time": "2026-12-22T07:58:52+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1947024/full"
+    },
+    "id": "F044",
+    "notice": "10.3389/fcomm.2026.1947024",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1947024/xml",
+      "mime": "text/xml",
+      "sha256": "43a1857db36103285e9aafc930bcf860ac85f72be65e5568afa11287362b7945",
+      "status": 200,
+      "time": "2026-12-22T07:58:50+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1947024/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1977908/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "b426a9bd37ceb04ebe0b575c6fcb4612a86f313eed22f555f6aeb05b6c698ca9",
+      "status": 200,
+      "time": "2026-12-22T07:58:58+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1977908/full"
+    },
+    "id": "F045",
+    "notice": "10.3389/fcomm.2026.1977908",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1977908/xml",
+      "mime": "text/xml",
+      "sha256": "94470896e7584e3f0fedde8a32fdc390eabdeb444ad59bc9e759b2cb174ecd2c",
+      "status": 200,
+      "time": "2026-12-22T07:58:55+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1977908/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1991467/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "55e5924e2863f3f3762c7614671dd78b3e171e8abb6aba33ddfa00de9ce2a6ab",
+      "status": 200,
+      "time": "2026-12-22T07:59:03+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1991467/full"
+    },
+    "id": "F046",
+    "notice": "10.3389/fcomm.2026.1991467",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1991467/xml",
+      "mime": "text/xml",
+      "sha256": "f0c2f9e888234410046ed4d7d8466cccc36efed51262b3be239e94c6c50ee11a",
+      "status": 200,
+      "time": "2026-12-22T07:59:00+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1991467/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1994749/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "b371e0b7c303ff07dedbeb06aa1826d540d790150bd67be264646d2e767983f9",
+      "status": 200,
+      "time": "2026-12-22T07:59:07+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1994749/full"
+    },
+    "id": "F047",
+    "notice": "10.3389/fcomm.2026.1994749",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1994749/xml",
+      "mime": "text/xml",
+      "sha256": "e201fc8cfe66d194b0bd9014a6eade336a67e86a17e93b80235d3bef41cdd3a2",
+      "status": 200,
+      "time": "2026-12-22T07:59:05+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1994749/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2008141/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "c373ffcad0d0cec53ff63ae931e594a8d7e8a1b0f78574a9727f057a50c7e7a3",
+      "status": 200,
+      "time": "2026-12-22T07:59:12+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2008141/full"
+    },
+    "id": "F048",
+    "notice": "10.3389/fcomm.2026.2008141",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2008141/xml",
+      "mime": "text/xml",
+      "sha256": "e85917081a9429c4314707b1a2bb843b8bac2b0263aaf0305a500425a305ba0c",
+      "status": 200,
+      "time": "2026-12-22T07:59:09+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2008141/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2019050/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "bb1376ead0fdddc3b50c869d1fabcbbd5cb21da133bd835fd8eea952f926c79f",
+      "status": 200,
+      "time": "2026-12-22T07:59:17+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2019050/full"
+    },
+    "id": "F049",
+    "notice": "10.3389/fcomm.2026.2019050",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2019050/xml",
+      "mime": "text/xml",
+      "sha256": "5f6cdbad69eb67a8653107341588e8b02be862da668869e019e114e2f9211be5",
+      "status": 200,
+      "time": "2026-12-22T07:59:14+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2019050/xml"
+    }
+  },
+  {
+    "cues": [
+      "screen",
+      "text",
+      "update-to",
+      "updated-by"
+    ],
+    "html": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2050109/full",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "5eb17f382ec56550e0563847d00d2a1de2a71da7d9fa068634ebfc9c71ae02c3",
+      "status": 200,
+      "time": "2026-12-22T07:59:22+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2050109/full"
+    },
+    "id": "F050",
+    "notice": "10.3389/fcomm.2026.2050109",
+    "status": "included",
+    "xml": {
+      "final": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2050109/xml",
+      "mime": "text/xml",
+      "sha256": "1898b79c74c7bd17b091da3f482ef05987d364fb99a8a3484684412f9b0e6dfa",
+      "status": 200,
+      "time": "2026-12-22T07:59:19+00:00",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.2050109/xml"
+    }
+  }
+]

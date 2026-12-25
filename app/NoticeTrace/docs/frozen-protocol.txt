@@ -1,0 +1,5 @@
+Tue Dec 22 08:09:21 UTC 2026
+897022bd7ec0814fd5b7b153d9ee1e5c76ac2ee6af384cc6acdfb2953b9cc2ce  docs/genre-plan.md
+55627cad55b4be42df86fa7f3d7d591bd54318928b865c40f8137ca866ee8b29  src/noticetrace/jats.py
+a15aa4041ef9ffabd90cc58eb23b49decb763cacdf1d46cbed9b785368c167fb  src/noticetrace/genres.py
+9db8ce7c5073da3af7737e3cb89e76759a924ca51e316c3d658eb11bfc65dd5a  src/noticetrace/leads.py

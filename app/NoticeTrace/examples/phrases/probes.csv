@@ -1,0 +1,11 @@
+﻿probe_id,item_id,article_doi,notice_doi,before,after
+credit,G029-005,10.1073/pnas.2320961122,10.1073/pnas.2536297123,Aglonucci,Agnolucci
+title,G061-004,10.1073/pnas.2421181122,10.1073/pnas.2515237122,Southeast Atlantic Coast of the United States,"Subfossil bald cypress trees suggest localized, enduring effects of major climatic episodes on the Southeast Atlantic Coast of the United States"
+series,G014-005,10.1038/s41586-024-08456-z,10.1038/s41586-025-08857-8,"42,225 time series","42,255 time series"
+reaction,G018-003,10.1038/s41467-025-56508-3,10.1038/s41467-025-57017-z,ΔRT = −1 ms,ΔRT = 1 ms
+light,G018-011,10.1002/lom3.10669,10.1002/lom3.10707,700 lm,700 μmol m−2 s−1
+unit,G042-002,10.1021/acs.est.4c10006,10.1021/acs.est.6c06564,μm/L,μg/L
+axis,G057-007,10.1126/science.adt6788,10.1126/science.aen4323,Change in Survival (%),Change in Mortality (%)
+grant,G068-007,10.1073/pnas.2426017122,10.1073/pnas.2622614123,2024YFF1701404 and 2023YFF0805800,2023YFF0805800
+label,G075-001,10.1038/s41561-025-01728-x,10.1038/s41561-025-01774-5,SST fixed (10),fixed SST (RF-only; 10)
+equation,G091-004,10.1038/s44221-025-00473-0,10.1038/s44221-025-00513-9,CaCO3 + 2HNO3,CaCO3 + HNO3

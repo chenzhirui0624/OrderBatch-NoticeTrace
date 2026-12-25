@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://api.plos.org/search?q=doc_type%3Afull+AND+journal%3A%22PLOS+Climate%22+AND+article_type%3A%22Research+Article%22+AND+publication_date%3A%5B2023-01-01T00%3A00%3A00Z+TO+2025-12-31T23%3A59%3A59Z%5D&fl=id%2Cjournal%2Cpublication_date%2Ctitle&rows=1000&wt=json&sort=id+asc",
+    "time": "2026-12-22T07:20:58+00:00",
+    "status": 200,
+    "sha256": "c65f3acc5fd7a26243e86bd24234cc3d08f87732572185d11936632626cd4bbf",
+    "total": 310
+  },
+  {
+    "url": "https://api.plos.org/search?q=doc_type%3Afull+AND+journal%3A%22PLOS+Digital+Health%22+AND+article_type%3A%22Research+Article%22+AND+publication_date%3A%5B2023-01-01T00%3A00%3A00Z+TO+2025-12-31T23%3A59%3A59Z%5D&fl=id%2Cjournal%2Cpublication_date%2Ctitle&rows=1000&wt=json&sort=id+asc",
+    "time": "2026-12-22T07:21:03+00:00",
+    "status": 200,
+    "sha256": "db996ddf978a2bec927a17c536051d114182af3affaf26e0f443a770ca7773a6",
+    "total": 665
+  },
+  {
+    "url": "https://api.plos.org/search?q=doc_type%3Afull+AND+journal%3A%22PLOS+Climate%22+AND+article_type%3A%22Correction%22+AND+publication_date%3A%5B2023-01-01T00%3A00%3A00Z+TO+2026-12-21T23%3A59%3A59Z%5D&fl=id%2Cjournal%2Cpublication_date%2Ctitle&rows=1000&wt=json&sort=id+asc",
+    "time": "2026-12-22T07:21:05+00:00",
+    "status": 200,
+    "sha256": "6f42a00aa04cf9e2c16ae294d9747e192d810c47c6fff272bf77cfd4e650da6f",
+    "total": 24
+  },
+  {
+    "url": "https://api.plos.org/search?q=doc_type%3Afull+AND+journal%3A%22PLOS+Digital+Health%22+AND+article_type%3A%22Correction%22+AND+publication_date%3A%5B2023-01-01T00%3A00%3A00Z+TO+2026-12-21T23%3A59%3A59Z%5D&fl=id%2Cjournal%2Cpublication_date%2Ctitle&rows=1000&wt=json&sort=id+asc",
+    "time": "2026-12-22T07:21:08+00:00",
+    "status": 200,
+    "sha256": "7e231f247669d73300dd5ccc38d6e3b6b60ec7cfd5fbebcad17b6854b54059f8",
+    "total": 26
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "crossref": {
+    "10.3389/fcomm.2021.650382": {
+      "DOI": "10.3389/fcomm.2021.650382",
+      "sha256": "a0610b088125e8b87fc96839476bf70d35b2beb7d7a2e29113c842180bbbb07c",
+      "status": 200,
+      "time": "2026-12-22T08:04:49+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.3389%2Ffcomm.2021.650382&rows=1&select=DOI%2Cupdated-by%2Cupdate-to"
+    }
+  },
+  "discovery": [],
+  "med": {},
+  "meta": {
+    "first_utc": "2026-12-22T08:04:42+00:00",
+    "mode": "pairs",
+    "n_notices": 0,
+    "origin": "article_doi",
+    "query": "Frontiers in Communication title-only article outside the XML reference set",
+    "retrieved_utc": "2026-12-22T08:04:49+00:00",
+    "seed_count": 1
+  },
+  "pairs": [],
+  "requests": [
+    {
+      "hit_count": 0,
+      "page_records": 0,
+      "sha256": "eeb066a24dccba837485688e1201ee934f39dfb2cde43a7ca018251327eed6f6",
+      "status": 200,
+      "time": "2026-12-22T08:04:42+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.3389%2Ffcomm.2021.650382%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    }
+  ],
+  "schema": 1,
+  "seeds": [
+    {
+      "article_doi": "10.3389/fcomm.2021.650382",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "crossref": {
+    "10.1371/journal.pclm.0000541": {
+      "DOI": "10.1371/journal.pclm.0000541",
+      "sha256": "7efaf988aae5be450f3658c5d22f8c15ec8b35eb0517c4f1a22e83815700107c",
+      "status": 200,
+      "time": "2026-12-22T05:40:42+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.pclm.0000657",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1371%2Fjournal.pclm.0000541%2Cdoi%3A10.7554%2Felife.75345&rows=2&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1371/journal.pclm.0000657": {
+      "DOI": "10.1371/journal.pclm.0000657",
+      "sha256": "c0a629aa8bf509b76b440020bd9ad6fffac8f4e4c439455e52fc011def5b84a3",
+      "status": 200,
+      "time": "2026-12-22T05:40:52+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.pclm.0000541",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1371%2Fjournal.pclm.0000657%2Cdoi%3A10.7554%2Felife.108912&rows=2&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.7554/elife.108912": {
+      "DOI": "10.7554/elife.108912",
+      "sha256": "c0a629aa8bf509b76b440020bd9ad6fffac8f4e4c439455e52fc011def5b84a3",
+      "status": 200,
+      "time": "2026-12-22T05:40:52+00:00",
+      "update-to": [
+        {
+          "DOI": "10.7554/elife.75345",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1371%2Fjournal.pclm.0000657%2Cdoi%3A10.7554%2Felife.108912&rows=2&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.7554/elife.75345": {
+      "DOI": "10.7554/elife.75345",
+      "sha256": "7efaf988aae5be450f3658c5d22f8c15ec8b35eb0517c4f1a22e83815700107c",
+      "status": 200,
+      "time": "2026-12-22T05:40:42+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.7554/elife.108912",
+          "source": "publisher",
+          "type": "correction"
+        }
+      ],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1371%2Fjournal.pclm.0000541%2Cdoi%3A10.7554%2Felife.75345&rows=2&select=DOI%2Cupdated-by%2Cupdate-to"
+    }
+  },
+  "discovery": [
+    {
+      "article_doi": "10.1371/journal.pclm.0000541",
+      "notice_doi": "10.1371/journal.pclm.0000657",
+      "via": [
+        "Crossref"
+      ]
+    },
+    {
+      "article_doi": "10.7554/elife.75345",
+      "notice_doi": "10.7554/elife.108912",
+      "via": [
+        "Crossref",
+        "MED"
+      ]
+    }
+  ],
+  "med": {
+    "35437145": {
+      "date": "2022-04-19",
+      "doi": "10.7554/elife.75345",
+      "journal": "Elife",
+      "pmid": "35437145",
+      "relations": [
+        {
+          "id": "40833253",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "PPR434139",
+          "source": "PPR",
+          "type": "Preprint in"
+        }
+      ]
+    },
+    "40833253": {
+      "date": "2025-08-20",
+      "doi": "10.7554/elife.108912",
+      "journal": "Elife",
+      "pmid": "40833253",
+      "relations": [
+        {
+          "id": "35437145",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "first_utc": "2026-12-22T05:40:37+00:00",
+    "mode": "pairs",
+    "n_notices": 2,
+    "origin": "article_doi",
+    "query": "Editorial example, two unique public source DOIs",
+    "retrieved_utc": "2026-12-22T05:40:52+00:00",
+    "seed_count": 2
+  },
+  "pairs": [
+    [
+      "10.1371/journal.pclm.0000541",
+      "10.1371/journal.pclm.0000657"
+    ],
+    [
+      "10.7554/elife.75345",
+      "10.7554/elife.108912"
+    ]
+  ],
+  "requests": [
+    {
+      "hit_count": 1,
+      "page_records": 1,
+      "sha256": "4712fc0de43d2dee295e545c60d96d25d966ee61f0c40ddd8168e9cb2114f4db",
+      "status": 200,
+      "time": "2026-12-22T05:40:37+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1371%2Fjournal.pclm.0000541%22+OR+DOI%3A%2210.7554%2Felife.75345%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    },
+    {
+      "hit_count": 1,
+      "page_records": 1,
+      "sha256": "159a8af7f935c7e4bbc24bd8fdd9dfc91f841af071f89d6215755a84641eabb4",
+      "status": 200,
+      "time": "2026-12-22T05:40:44+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A40833253%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    },
+    {
+      "hit_count": 1,
+      "page_records": 1,
+      "sha256": "eb499b0ea5263effd06cf82a8dccc34c7946459fd41c0ac52ff5682049d29206",
+      "status": 200,
+      "time": "2026-12-22T05:40:46+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1371%2Fjournal.pclm.0000657%22+OR+DOI%3A%2210.7554%2Felife.108912%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    }
+  ],
+  "schema": 1,
+  "seeds": [
+    {
+      "article_doi": "10.1371/journal.pclm.0000541",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [
+        "10.1371/journal.pclm.0000657"
+      ],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.7554/elife.75345",
+      "article_pmid": "35437145",
+      "cr_usable": true,
+      "med_matches": 1,
+      "target_dois": [
+        "10.7554/elife.108912"
+      ],
+      "target_pmids": [
+        "40833253"
+      ],
+      "unresolved_target_pmids": []
+    }
+  ]
+}

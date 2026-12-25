@@ -1,0 +1,74 @@
+{
+  "334": {
+    "flagged": [
+      "R006.pdf"
+    ],
+    "joined": {
+      "assessable_documents": 304,
+      "assessable_words": 310,
+      "counts": {
+        "different": 1,
+        "same": 309,
+        "unobserved": 7
+      },
+      "documents": 334,
+      "documents_to_check": 1,
+      "in_profile": 317,
+      "layout": {
+        "joined": 2,
+        "single": 336
+      },
+      "non_self": 338,
+      "observed_continuations": 2,
+      "profile": "frontiers",
+      "statuses": {
+        "read": 333,
+        "unsupported": 1
+      }
+    },
+    "joined_only": {
+      "different": 1,
+      "same": 1
+    },
+    "points": 340,
+    "reader": {
+      "both_empty": 10,
+      "equal": 330
+    }
+  },
+  "74": {
+    "flagged": [
+      "M040.pdf"
+    ],
+    "joined": {
+      "assessable_documents": 63,
+      "assessable_words": 65,
+      "counts": {
+        "different": 1,
+        "same": 64,
+        "unobserved": 1
+      },
+      "documents": 74,
+      "documents_to_check": 1,
+      "in_profile": 66,
+      "layout": {
+        "joined": 4,
+        "single": 64
+      },
+      "non_self": 68,
+      "observed_continuations": 4,
+      "profile": "frontiers",
+      "statuses": {
+        "read": 74
+      }
+    },
+    "joined_only": {
+      "same": 4
+    },
+    "points": 72,
+    "reader": {
+      "both_empty": 1,
+      "equal": 71
+    }
+  }
+}

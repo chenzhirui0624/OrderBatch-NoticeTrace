@@ -1,0 +1,10 @@
+Data attribution for the editorial-record comparison
+
+Ursić L, Vitlov N, Paloš AP, Marušić SL, Marušić A, Čudina K (2026).
+How authors react to editorial prompts about corrections to cited literature: a cross-sectional study.
+Open Science Framework, data files of 22 January 2026, https://osf.io/mw3uh/
+Study article https://doi.org/10.1002/leap.2073
+
+The adapted data are licensed under Creative Commons Attribution-ShareAlike 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. We retained cited-paper and notice DOI fields, normalized, excluded a non-DOI target and a self-link, reordered, de-duplicated, counted repeated pairs and compared the result with later index records. Original study decision fields were summarized in aggregate. No endorsement is implied.
+
+This notice accompanies the OSF-derived information in origins.txt, reference.csv, frequencies.csv, different.csv, prompt_pairs.csv and prompt_methods.csv, and adaptations of that information in summaries and displays. The related lookup records retain their respective providers' terms. Neither the original manuscripts nor their authors' responses are reproduced. The code licence does not replace these terms. See docs/editorial-prompts.md and docs/data.md.

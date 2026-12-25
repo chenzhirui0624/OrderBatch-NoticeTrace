@@ -1,0 +1,2089 @@
+[
+  {
+    "assigned": {
+      "10.1038/ng910": [
+        "P0002"
+      ],
+      "10.1073/pnas.1220813110": [
+        "P0003"
+      ],
+      "10.1073/pnas.2114401119": [
+        "P0004"
+      ],
+      "10.1093/molbev/msaa003": [
+        "P0005"
+      ],
+      "10.1126/science.adj7026": [
+        "P0005"
+      ],
+      "10.1371/journal.pbio.3002950": [
+        "P0006"
+      ],
+      "10.1371/journal.pgen.1006146": [
+        "P0001"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 7,
+      "mapped": 7,
+      "markers": 7
+    },
+    "credit": "Linda Odenthal-Hesse",
+    "document_doi": "10.1371/journal.pbio.3002959",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 9,
+    "references": 7,
+    "story_id": "J001",
+    "title": "Conserved features of recombination control in vertebrates"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cell.2022.07.024": [
+        "P0005"
+      ],
+      "10.1016/j.foodhyd.2023.109095": [
+        "P0002"
+      ],
+      "10.1016/j.foodp.2023.100003": [
+        "P0006"
+      ],
+      "10.1038/ncomms10687": [
+        "P0004"
+      ],
+      "10.1038/ncomms12872": [
+        "P0004"
+      ],
+      "10.1242/jeb.196329": [
+        "P0003"
+      ],
+      "10.1371/journal.pbio.3002730": [
+        "P0003",
+        "P0004",
+        "P0005"
+      ],
+      "10.3389/fnbeh.2014.00011": [
+        "P0003"
+      ],
+      "10.7554/elife.27057": [
+        "P0003"
+      ],
+      "10.7554/elife.72599": [
+        "P0005"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 13,
+      "mapped": 13,
+      "markers": 13
+    },
+    "credit": "Katrin Vogt",
+    "document_doi": "10.1371/journal.pbio.3003000",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 6,
+    "references": 10,
+    "story_id": "J002",
+    "title": "The texture-taste connection: Multimodal sensory neurons in fly larvae"
+  },
+  {
+    "assigned": {
+      "10.1016/j.devcel.2004.12.016": [
+        "P0004"
+      ],
+      "10.1016/j.devcel.2005.02.001": [
+        "P0004"
+      ],
+      "10.1016/j.devcel.2022.11.003": [
+        "P0005",
+        "P0006",
+        "P0007"
+      ],
+      "10.1016/j.devcel.2024.03.003": [
+        "P0002",
+        "P0004"
+      ],
+      "10.1016/j.stem.2008.01.001": [
+        "P0004",
+        "P0009"
+      ],
+      "10.1098/rstb.2014.0066": [
+        "P0003",
+        "P0004"
+      ],
+      "10.1182/blood-2008-08-078220": [
+        "P0001",
+        "P0009"
+      ],
+      "10.1242/dev.040998": [
+        "P0001",
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3003003": [
+        "P0005",
+        "P0006",
+        "P0007",
+        "P0010"
+      ],
+      "10.3389/fcell.2020.606642": [
+        "P0010"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 26,
+      "mapped": 26,
+      "markers": 26
+    },
+    "credit": "Chen, Loh",
+    "document_doi": "10.1371/journal.pbio.3003021",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 10,
+    "references": 10,
+    "story_id": "J003",
+    "title": "The placenta as a cradle, but not source, of blood?"
+  },
+  {
+    "assigned": {
+      "10.1002/j.1460-2075.1990.tb07536.x": [
+        "P0002",
+        "P0007"
+      ],
+      "10.1016/j.cell.2017.12.022": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006",
+        "P0007"
+      ],
+      "10.1016/j.cell.2018.03.024": [
+        "P0003",
+        "P0004"
+      ],
+      "10.1016/j.cell.2024.01.009": [
+        "P0004",
+        "P0007"
+      ],
+      "10.1038/nn.2708": [
+        "P0003"
+      ],
+      "10.1038/nrg.2016.139": [
+        "P0003"
+      ],
+      "10.1101/2024.03.25.586437": [
+        "P0004"
+      ],
+      "10.1101/gr.145000": [
+        "P0002",
+        "P0007"
+      ],
+      "10.1146/annurev-neuro-082823-020615": [
+        "P0003"
+      ],
+      "10.1146/annurev-pathmechdis-012419-032633": [
+        "P0003"
+      ],
+      "10.1371/journal.pbio.3002983": [
+        "P0001",
+        "P0007"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 21,
+      "mapped": 21,
+      "markers": 21
+    },
+    "credit": "Chang, Dubnau",
+    "document_doi": "10.1371/journal.pbio.3003032",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 7,
+    "references": 11,
+    "story_id": "J004",
+    "title": "Neural development goes retro: Gags as essential modulators of synapse formation"
+  },
+  {
+    "assigned": {
+      "10.1006/dbio.1999.9241": [
+        "P0002"
+      ],
+      "10.1016/s0012-1606(02)00022-2": [
+        "P0002"
+      ],
+      "10.1016/s0092-8674(01)00222-7": [
+        "P0002"
+      ],
+      "10.1097/brs.0b013e3181913e98": [
+        "P0002"
+      ],
+      "10.1101/2024.12.12.628180": [
+        "P0004"
+      ],
+      "10.1172/jci22263": [
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3002990": [
+        "P0001"
+      ],
+      "10.7554/elife.16415": [
+        "P0001",
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 11,
+      "mapped": 9,
+      "markers": 11,
+      "no_doi": 2
+    },
+    "credit": "J. Gage Crump",
+    "document_doi": "10.1371/journal.pbio.3003044",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 2,
+    "paragraphs": 4,
+    "references": 10,
+    "story_id": "J005",
+    "title": "Evolutionary origin of lubricated joints at the dawn of jawed vertebrates"
+  },
+  {
+    "assigned": {
+      "10.1002/cne.20830": [
+        "P0006"
+      ],
+      "10.1016/j.cub.2018.08.051": [
+        "P0004"
+      ],
+      "10.1038/nature07285": [
+        "P0001"
+      ],
+      "10.1038/s41467-021-23026-x": [
+        "P0003"
+      ],
+      "10.1098/rspb.2019.1607": [
+        "P0007"
+      ],
+      "10.1098/rstb.2021.0288": [
+        "P0001"
+      ],
+      "10.1101/cshperspect.a041439": [
+        "P0003"
+      ],
+      "10.1126/science.1179141": [
+        "P0002",
+        "P0004"
+      ],
+      "10.1126/science.adj9201": [
+        "P0004"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 11,
+      "mapped": 10,
+      "markers": 11,
+      "no_doi": 1
+    },
+    "credit": "Richard M. Merrill",
+    "document_doi": "10.1371/journal.pbio.3003054",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 7,
+    "references": 10,
+    "story_id": "J006",
+    "title": "Is beauty beyond the eye of the butterfly?"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cell.2021.01.029": [
+        "P0002"
+      ],
+      "10.1016/j.celrep.2020.108142": [
+        "P0002",
+        "P0005"
+      ],
+      "10.1016/j.chom.2023.03.016": [
+        "P0001"
+      ],
+      "10.1038/nmicrobiol.2017.26": [
+        "P0001"
+      ],
+      "10.1038/s41467-024-55215-9": [
+        "P0001"
+      ],
+      "10.1038/s41564-020-0746-5": [
+        "P0001",
+        "P0002"
+      ],
+      "10.1128/jb.00860-16": [
+        "P0001"
+      ],
+      "10.1186/s40168-018-0573-6": [
+        "P0003"
+      ],
+      "10.1186/s40168-020-00935-5": [
+        "P0007"
+      ],
+      "10.1186/s40168-021-01017-w": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3002787": [
+        "P0003",
+        "P0008"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 15,
+      "mapped": 15,
+      "markers": 15
+    },
+    "credit": "Shkoporov, Hill",
+    "document_doi": "10.1371/journal.pbio.3003071",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 8,
+    "references": 11,
+    "story_id": "J007",
+    "title": "A hypermobile prophage in the genome of a key human gut bacterium"
+  },
+  {
+    "assigned": {
+      "10.1038/ncomms12860": [
+        "P0005"
+      ],
+      "10.1146/annurev-marine-032320-095045": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3003038": [
+        "P0001"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 6,
+      "mapped": 3,
+      "markers": 6,
+      "no_doi": 3
+    },
+    "credit": "Andreas Sichert",
+    "document_doi": "10.1371/journal.pbio.3003072",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 3,
+    "paragraphs": 6,
+    "references": 6,
+    "story_id": "J008",
+    "title": "A single enzyme becomes a Swiss Army knife"
+  },
+  {
+    "assigned": {
+      "10.1016/j.ijantimicag.2023.107010": [
+        "P0002",
+        "P0006"
+      ],
+      "10.1016/s2666-5247(23)00294-x": [
+        "P0006"
+      ],
+      "10.1038/nature11865": [
+        "P0005"
+      ],
+      "10.1038/s41467-018-07779-6": [
+        "P0006"
+      ],
+      "10.1038/s41586-024-08419-4": [
+        "P0001"
+      ],
+      "10.1093/mmy/myae040": [
+        "P0002"
+      ],
+      "10.1111/j.1365-2958.2008.06176.x": [
+        "P0006"
+      ],
+      "10.1128/ec.00128-13": [
+        "P0004"
+      ],
+      "10.1371/journal.pbio.0060110": [
+        "P0004"
+      ],
+      "10.1371/journal.ppat.1009138": [
+        "P0005"
+      ],
+      "10.3201/eid3011.240545": [
+        "P0002"
+      ],
+      "10.3389/ffunb.2022.957021": [
+        "P0002"
+      ],
+      "10.7554/elife.58556": [
+        "P0007"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 16,
+      "mapped": 15,
+      "markers": 16,
+      "no_doi": 1
+    },
+    "credit": "Sanyal, Narayanan",
+    "document_doi": "10.1371/journal.pbio.3003083",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 7,
+    "references": 14,
+    "story_id": "J009",
+    "title": "Ploidy plasticity drives fungal resistance to azoles used in agriculture and clinics"
+  },
+  {
+    "assigned": {
+      "10.1016/j.devcel.2010.05.014": [
+        "P0001",
+        "P0005"
+      ],
+      "10.1016/j.devcel.2018.08.001": [
+        "P0001"
+      ],
+      "10.1038/nature14298": [
+        "P0001",
+        "P0005"
+      ],
+      "10.1038/s41568-021-00387-5": [
+        "P0001"
+      ],
+      "10.1093/emboj/cdg548": [
+        "P0001"
+      ],
+      "10.1101/2025.01.07.631515": [
+        "P0004"
+      ],
+      "10.1126/science.1088474": [
+        "P0001"
+      ],
+      "10.1126/science.1258236": [
+        "P0001"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 16,
+      "mapped": 10,
+      "markers": 16,
+      "no_doi": 6
+    },
+    "credit": "Andersen, Colombani",
+    "document_doi": "10.1371/journal.pbio.3003088",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 3,
+    "paragraphs": 6,
+    "references": 11,
+    "story_id": "J010",
+    "title": "The innate immune system: A double-edged sword"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cub.2023.07.043": [
+        "P0004",
+        "P0005",
+        "P0006"
+      ],
+      "10.1016/j.neuron.2017.12.016": [
+        "P0004",
+        "P0006"
+      ],
+      "10.1038/nature19055": [],
+      "10.1038/s41586-021-03954-w": [
+        "P0005"
+      ],
+      "10.1101/2023.10.30.564733": [
+        "P0005"
+      ],
+      "10.1126/sciadv.adg9836": [
+        "P0006"
+      ],
+      "10.1371/journal.pbio.3002012": [
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3003014": [
+        "P0002",
+        "P0005",
+        "P0006"
+      ],
+      "10.7554/elife.37105": [
+        "P0005"
+      ],
+      "10.7554/elife.40487": [
+        "P0004",
+        "P0006"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 21,
+      "mapped": 21,
+      "markers": 21
+    },
+    "credit": "Giorgio F. Gilestro",
+    "document_doi": "10.1371/journal.pbio.3003101",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 7,
+    "references": 10,
+    "story_id": "J011",
+    "title": "Refining the sleep circuits one neuron at a time"
+  },
+  {
+    "assigned": {
+      "10.1007/s12016-021-08866-1": [
+        "P0005"
+      ],
+      "10.1016/j.immuni.2019.01.020": [
+        "P0001",
+        "P0005"
+      ],
+      "10.1038/s41418-024-01353-y": [
+        "P0002",
+        "P0003",
+        "P0004",
+        "P0005"
+      ],
+      "10.1038/s41590-025-02090-1": [
+        "P0005"
+      ],
+      "10.3389/fimmu.2019.03100": [
+        "P0001",
+        "P0005"
+      ],
+      "10.3389/fimmu.2024.1374621": [
+        "P0002",
+        "P0003",
+        "P0004"
+      ],
+      "10.4049/jimmunol.0801143": [
+        "P0004"
+      ],
+      "10.4049/jimmunol.1100710": [
+        "P0001",
+        "P0004"
+      ],
+      "10.4049/jimmunol.1202071": [
+        "P0001"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 30,
+      "mapped": 23,
+      "markers": 30,
+      "no_doi": 7
+    },
+    "credit": "Saxena, He",
+    "document_doi": "10.1371/journal.pbio.3003109",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 7,
+    "references": 10,
+    "story_id": "J012",
+    "title": "Vps34 puts the ‘e’ in eTreg cells"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cell.2023.08.002": [
+        "P0006"
+      ],
+      "10.1016/j.neuron.2016.12.024": [
+        "P0001"
+      ],
+      "10.1038/s41467-023-38722-z": [
+        "P0001"
+      ],
+      "10.1038/s41583-022-00644-y": [
+        "P0002"
+      ],
+      "10.1038/s41586-020-2073-7": [],
+      "10.1038/s41593-023-01549-4": [
+        "P0006"
+      ],
+      "10.1101/2025.02.25.639765": [
+        "P0006"
+      ],
+      "10.1126/science.aat0473": [
+        "P0006"
+      ],
+      "10.1371/journal.pbio.3003120": [
+        "P0001",
+        "P0002",
+        "P0003",
+        "P0005"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 12,
+      "mapped": 12,
+      "markers": 12
+    },
+    "credit": "Jiao, Sorrells",
+    "document_doi": "10.1371/journal.pbio.3003136",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 7,
+    "references": 9,
+    "story_id": "J013",
+    "title": "Glial cells diverge in fly brain evolution"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cell.2024.03.045": [
+        "P0002"
+      ],
+      "10.1016/j.fbr.2020.07.001": [
+        "P0004"
+      ],
+      "10.1038/s41477-017-0017-5": [
+        "P0007"
+      ],
+      "10.1111/mpp.70071": [
+        "P0005"
+      ],
+      "10.1146/annurev.phyto.010708.154114": [
+        "P0004"
+      ],
+      "10.1146/annurev.phyto.40.120501.101443": [
+        "P0003"
+      ],
+      "10.1186/s12915-023-01786-w": [
+        "P0001"
+      ],
+      "10.1371/journal.pgen.1000987": [
+        "P0005"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 10,
+      "mapped": 8,
+      "markers": 10,
+      "no_doi": 2
+    },
+    "credit": "Sergio M. Latorre",
+    "document_doi": "10.1371/journal.pbio.3003151",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 2,
+    "paragraphs": 9,
+    "references": 10,
+    "story_id": "J014",
+    "title": "Population genetics of plant fungal threats: Insights from wheat powdery mildew"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cell.2013.08.005": [
+        "P0003"
+      ],
+      "10.1016/j.celrep.2019.12.006": [
+        "P0004",
+        "P0006"
+      ],
+      "10.1016/j.molcel.2018.05.030": [
+        "P0002"
+      ],
+      "10.1016/j.ydbio.2009.06.012": [
+        "P0001"
+      ],
+      "10.1038/nature04979": [
+        "P0001"
+      ],
+      "10.1038/s41467-021-23016-z": [
+        "P0002"
+      ],
+      "10.1038/s41467-023-36465-5": [
+        "P0003"
+      ],
+      "10.1038/s41580-020-0262-8": [
+        "P0003"
+      ],
+      "10.1093/nar/gkad738": [
+        "P0002"
+      ],
+      "10.1186/s13072-022-00467-2": [
+        "P0003"
+      ],
+      "10.1371/journal.pbio.3003059": [
+        "P0004",
+        "P0006"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 18,
+      "mapped": 15,
+      "markers": 18,
+      "no_doi": 3
+    },
+    "credit": "Blaine Bartholomew",
+    "document_doi": "10.1371/journal.pbio.3003160",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 7,
+    "references": 12,
+    "story_id": "J015",
+    "title": "Gene promoters are genomically encoded to facilitate histone exchange/incorporation"
+  },
+  {
+    "assigned": {
+      "10.1007/s11325-024-03129-7": [
+        "P0003",
+        "P0005",
+        "P0008"
+      ],
+      "10.1093/nar/gkac1139": [
+        "P0006",
+        "P0007",
+        "P0009"
+      ],
+      "10.1097/ede.0b013e31828264be": [
+        "P0002"
+      ],
+      "10.1136/tc-2024-058987": [
+        "P0003"
+      ],
+      "10.1186/s12944-024-02284-w": [
+        "P0003"
+      ],
+      "10.1210/clinem/dgaf036": [
+        "P0003",
+        "P0005"
+      ],
+      "10.1371/journal.pbio.3003152": [
+        "P0001"
+      ],
+      "10.1371/journal.pone.0065602": [
+        "P0002"
+      ],
+      "10.3389/fmed.2025.1557024": [
+        "P0003",
+        "P0005"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 19,
+      "mapped": 19,
+      "markers": 19
+    },
+    "credit": "Byrne, Stender",
+    "document_doi": "10.1371/journal.pbio.3003167",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 9,
+    "references": 9,
+    "story_id": "J016",
+    "title": "More science friction for less science fiction"
+  },
+  {
+    "assigned": {
+      "10.1016/j.ajhg.2023.12.004": [
+        "P0006"
+      ],
+      "10.1016/j.molcel.2018.12.007": [],
+      "10.1038/nature13908": [
+        "P0006"
+      ],
+      "10.1038/s41467-021-23116-w": [],
+      "10.1038/s41586-020-2942-0": [
+        "P0001"
+      ],
+      "10.1038/s41593-024-01592-9": [
+        "P0001"
+      ],
+      "10.1073/pnas.1719012115": [
+        "P0001"
+      ],
+      "10.1126/sciadv.ade7804": [
+        "P0008"
+      ],
+      "10.1371/journal.pbio.3002817": [
+        "P0001"
+      ],
+      "10.15252/embr.202357758": [
+        "P0001"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 8,
+      "mapped": 8,
+      "markers": 8
+    },
+    "credit": "Lützkendorf, Sigrist",
+    "document_doi": "10.1371/journal.pbio.3003201",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 11,
+    "references": 10,
+    "story_id": "J017",
+    "title": "Condensate dynamics at the synapse: Phase separation tunes presynaptic function"
+  },
+  {
+    "assigned": {
+      "10.1016/j.chembiol.2012.11.011": [
+        "P0003"
+      ],
+      "10.1038/s41586-024-07298-z": [
+        "P0001"
+      ],
+      "10.1046/j.1365-2958.1999.01579.x": [
+        "P0005"
+      ],
+      "10.1093/nar/gkr466": [
+        "P0001"
+      ],
+      "10.1128/jb.00305-07": [
+        "P0005"
+      ],
+      "10.1186/1471-2164-11-1": [
+        "P0005"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 11,
+      "mapped": 6,
+      "markers": 11,
+      "no_doi": 5
+    },
+    "credit": "Justin R. Nodwell",
+    "document_doi": "10.1371/journal.pbio.3003205",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 6,
+    "references": 7,
+    "story_id": "J018",
+    "title": "Regulation to function: A computational approach to specialized metabolism"
+  },
+  {
+    "assigned": {
+      "10.1002/pd.5927": [
+        "P0007"
+      ],
+      "10.1016/j.cell.2006.05.033": [
+        "P0003"
+      ],
+      "10.1016/s0092-8674(01)00603-1": [
+        "P0002"
+      ],
+      "10.1038/s41580-023-00593-z": [
+        "P0001"
+      ],
+      "10.1038/s41580-023-00609-8": [
+        "P0001"
+      ],
+      "10.1038/s41586-020-2182-3": [
+        "P0002",
+        "P0004",
+        "P0006"
+      ],
+      "10.1038/s41586-021-03764-0": [
+        "P0002"
+      ],
+      "10.1042/bst20221400": [
+        "P0001"
+      ],
+      "10.1371/journal.pbio.3003131": [
+        "P0004",
+        "P0005",
+        "P0007"
+      ],
+      "10.3390/cells11213399": [
+        "P0003"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 14,
+      "mapped": 14,
+      "markers": 14
+    },
+    "credit": "Martin Anger",
+    "document_doi": "10.1371/journal.pbio.3003206",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 7,
+    "references": 10,
+    "story_id": "J019",
+    "title": "Nuances in the control of separase activity between mitosis and meiosis"
+  },
+  {
+    "assigned": {
+      "10.1016/j.ccr.2013.04.011": [
+        "P0003"
+      ],
+      "10.1038/ng.518": [
+        "P0003"
+      ],
+      "10.1038/nm.3940": [
+        "P0004"
+      ],
+      "10.1038/nm.3943": [
+        "P0004"
+      ],
+      "10.1038/s41568-021-00357-x": [
+        "P0001"
+      ],
+      "10.1073/pnas.1012525107": [
+        "P0003"
+      ],
+      "10.1111/imr.12755": [
+        "P0002",
+        "P0004"
+      ],
+      "10.1182/blood-2010-04-280149": [
+        "P0003"
+      ],
+      "10.1182/blood-2017-11-764332": [
+        "P0002",
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3003191": [
+        "P0006"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 15,
+      "mapped": 15,
+      "markers": 15
+    },
+    "credit": "Holoch, Margueron",
+    "document_doi": "10.1371/journal.pbio.3003211",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 11,
+    "references": 10,
+    "story_id": "J020",
+    "title": "EZH2 mutations increase the heterogeneity of chromatin states in lymphoma"
+  },
+  {
+    "assigned": {
+      "10.1006/dbio.1999.9396": [
+        "P0003"
+      ],
+      "10.1006/dbio.2002.0600": [
+        "P0005"
+      ],
+      "10.1016/b978-0-12-416024-8.00010-6": [
+        "P0001",
+        "P0002",
+        "P0003"
+      ],
+      "10.1016/j.ceca.2012.11.001": [
+        "P0005"
+      ],
+      "10.1083/jcb.135.1.181": [
+        "P0006"
+      ],
+      "10.1098/rsob.200118": [
+        "P0001"
+      ],
+      "10.1254/jphs.fmj04005x2": [
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3003181": [
+        "P0001",
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0007"
+      ],
+      "10.1530/rep-21-0480": [
+        "P0003",
+        "P0004",
+        "P0005"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 21,
+      "mapped": 19,
+      "markers": 21,
+      "no_doi": 2
+    },
+    "credit": "Fissore et al",
+    "document_doi": "10.1371/journal.pbio.3003214",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 2,
+    "paragraphs": 7,
+    "references": 11,
+    "story_id": "J021",
+    "title": "Zebrafish sperm outsource activation to eggs’ protease-activated receptors"
+  },
+  {
+    "assigned": {
+      "10.1016/j.ajpath.2019.02.006": [
+        "P0002"
+      ],
+      "10.1016/j.imbio.2020.151952": [
+        "P0002"
+      ],
+      "10.1093/gerona/glu057": [
+        "P0001"
+      ],
+      "10.1126/sciadv.abn4564": [
+        "P0001"
+      ],
+      "10.1210/er.2009-0006": [
+        "P0001"
+      ],
+      "10.1371/journal.pbio.3003204": [
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006"
+      ],
+      "10.1530/rep-16-0129": [
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 11,
+      "mapped": 10,
+      "markers": 11,
+      "no_doi": 1
+    },
+    "credit": "Ahmed, Pangas",
+    "document_doi": "10.1371/journal.pbio.3003216",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 7,
+    "references": 8,
+    "story_id": "J022",
+    "title": "The aging ovary stands on the shoulders of giant multinucleated cells"
+  },
+  {
+    "assigned": {
+      "10.1016/0169-5347(88)90117-6": [
+        "P0002",
+        "P0003"
+      ],
+      "10.1093/biosci/biad008": [
+        "P0003"
+      ],
+      "10.1093/biosci/biu216": [
+        "P0001",
+        "P0005"
+      ],
+      "10.1093/biosci/bix147": [
+        "P0007"
+      ],
+      "10.1111/1365-2435.13265": [
+        "P0001",
+        "P0004",
+        "P0006"
+      ],
+      "10.1111/1365-2664.13743": [
+        "P0006"
+      ],
+      "10.1111/ele.12874": [
+        "P0002"
+      ],
+      "10.1146/annurev.ecolsys.39.110707.173418": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3003222": [
+        "P0001",
+        "P0003",
+        "P0005",
+        "P0007"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 28,
+      "mapped": 27,
+      "markers": 28,
+      "no_doi": 1
+    },
+    "credit": "Tebbett, Ling",
+    "document_doi": "10.1371/journal.pbio.3003251",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 7,
+    "references": 10,
+    "story_id": "J023",
+    "title": "A functional approach reveals cross-system bottom-up control on coral reefs"
+  },
+  {
+    "assigned": {
+      "10.1016/j.neubiorev.2020.07.019": [],
+      "10.1016/j.tics.2016.03.009": [
+        "P0001"
+      ],
+      "10.1016/j.tics.2024.01.010": [
+        "P0004"
+      ],
+      "10.1073/pnas.1418730112": [
+        "P0002",
+        "P0003"
+      ],
+      "10.1073/pnas.2312898121": [
+        "P0004"
+      ],
+      "10.1093/brain/awu141": [
+        "P0001",
+        "P0002",
+        "P0003"
+      ],
+      "10.1146/annurev-neuro-100219-105424": [
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3002009": [
+        "P0003"
+      ],
+      "10.1371/journal.pbio.3003217": [
+        "P0002",
+        "P0003"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 23,
+      "mapped": 20,
+      "markers": 23,
+      "no_doi": 3
+    },
+    "credit": "Simon van Gaal",
+    "document_doi": "10.1371/journal.pbio.3003252",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 4,
+    "references": 10,
+    "story_id": "J024",
+    "title": "Neural activity patterns stabilize during wakefulness and conscious experience"
+  },
+  {
+    "assigned": {
+      "10.1016/j.molcel.2022.01.024": [
+        "P0002"
+      ],
+      "10.1038/nature07388": [
+        "P0002"
+      ],
+      "10.1038/nature12632": [
+        "P0002"
+      ],
+      "10.1038/ng.3844": [
+        "P0002"
+      ],
+      "10.1038/s41467-021-27125-7": [
+        "P0002",
+        "P0006"
+      ],
+      "10.1038/s41588-019-0418-7": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3003239": [
+        "P0003"
+      ],
+      "10.7554/elife.66668": [
+        "P0002"
+      ],
+      "10.7554/elife.69937": [],
+      "10.7554/elife.95856": [
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 11,
+      "mapped": 10,
+      "markers": 11,
+      "no_doi": 1
+    },
+    "credit": "Maziak, Vaquerizas",
+    "document_doi": "10.1371/journal.pbio.3003257",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 6,
+    "references": 11,
+    "story_id": "J025",
+    "title": "H3K4me2 marks the enhancer: Enhancer logic in the zebrafish embryo"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cobeha.2021.02.011": [
+        "P0004"
+      ],
+      "10.1016/j.conb.2012.05.007": [
+        "P0006"
+      ],
+      "10.1016/j.conb.2012.06.001": [
+        "P0002",
+        "P0003"
+      ],
+      "10.1016/j.neuron.2011.08.011": [
+        "P0004"
+      ],
+      "10.1016/j.neuron.2017.09.031": [
+        "P0003"
+      ],
+      "10.1098/rstb.2018.0139": [
+        "P0007"
+      ],
+      "10.1146/annurev-psych-120709-145346": [
+        "P0005"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 13,
+      "mapped": 9,
+      "markers": 13,
+      "no_doi": 4
+    },
+    "credit": "Benjamin Y. Hayden",
+    "document_doi": "10.1371/journal.pbio.3003295",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 3,
+    "paragraphs": 7,
+    "references": 10,
+    "story_id": "J026",
+    "title": "Compare first, evaluate later: Upending the neuroscience of choice"
+  },
+  {
+    "assigned": {
+      "10.1007/bf02450335": [
+        "P0002"
+      ],
+      "10.1007/s10827-022-00839-3": [
+        "P0003"
+      ],
+      "10.1016/j.neuroimage.2021.118657": [
+        "P0002"
+      ],
+      "10.1016/j.neuron.2012.03.031": [
+        "P0004"
+      ],
+      "10.1037//0096-1523.21.4.719": [
+        "P0002"
+      ],
+      "10.1037/h0063796": [
+        "P0002"
+      ],
+      "10.1073/pnas.98.2.676": [
+        "P0004"
+      ],
+      "10.1162/jocn_a_01707": [
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3003268": [
+        "P0001"
+      ],
+      "10.1523/jneurosci.3335-10.2011": [
+        "P0004"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 10,
+      "mapped": 10,
+      "markers": 10
+    },
+    "credit": "Imamizu, Kondo",
+    "document_doi": "10.1371/journal.pbio.3003310",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 6,
+    "references": 10,
+    "story_id": "J027",
+    "title": "Key role of the default mode network in transfer of motor learning from previous experience"
+  },
+  {
+    "assigned": {
+      "10.1038/mi.2011.41": [
+        "P0002"
+      ],
+      "10.1038/nature17940": [
+        "P0004"
+      ],
+      "10.1038/s41564-024-01887-4": [
+        "P0007"
+      ],
+      "10.1038/s41587-023-01988-1": [
+        "P0007"
+      ],
+      "10.1186/s40168-018-0415-6": [
+        "P0006"
+      ],
+      "10.1371/journal.pbio.3003263": [
+        "P0001"
+      ],
+      "10.47363/jidscr/2022(3)159": [
+        "P0004"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 7,
+      "mapped": 7,
+      "markers": 7
+    },
+    "credit": "Ghadermazi, Olm",
+    "document_doi": "10.1371/journal.pbio.3003314",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 8,
+    "references": 7,
+    "story_id": "J028",
+    "title": "Teaching right from wrong: Developing a model of early immune education"
+  },
+  {
+    "assigned": {
+      "10.1007/978-1-4684-2646-5_1": [
+        "P0004"
+      ],
+      "10.1016/s0169-5347(97)01274-3": [
+        "P0001",
+        "P0005"
+      ],
+      "10.1038/s41559-017-0373-6": [
+        "P0005"
+      ],
+      "10.1086/661250": [
+        "P0001"
+      ],
+      "10.1111/evo.14464": [
+        "P0005"
+      ],
+      "10.1111/j.1420-9101.2008.01520.x": [
+        "P0001"
+      ],
+      "10.1111/j.1469-8137.2007.02090.x": [
+        "P0006"
+      ],
+      "10.1196/annals.1438.008": [
+        "P0001"
+      ],
+      "10.1371/journal.pbio.3003280": [
+        "P0001",
+        "P0002",
+        "P0003",
+        "P0005",
+        "P0006",
+        "P0007"
+      ],
+      "10.1890/0012-9658(2002)083[0176:maosov]2.0.co;2": [
+        "P0005"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 19,
+      "mapped": 19,
+      "markers": 19
+    },
+    "credit": "Ethan Bass",
+    "document_doi": "10.1371/journal.pbio.3003317",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 7,
+    "references": 10,
+    "story_id": "J029",
+    "title": "Cutting the defense budget: How allocation costs shape induced resistance in plants"
+  },
+  {
+    "assigned": {
+      "10.1007/s40588-023-00204-7": [
+        "P0002"
+      ],
+      "10.1016/j.cell.2024.05.013": [
+        "P0006"
+      ],
+      "10.1016/j.sbi.2018.02.007": [
+        "P0007"
+      ],
+      "10.1021/acs.chemrev.1c00260": [
+        "P0007"
+      ],
+      "10.1038/s41559-020-01299-7": [
+        "P0003"
+      ],
+      "10.1038/s41564-022-01066-3": [
+        "P0003",
+        "P0007"
+      ],
+      "10.1038/s41564-024-01696-9": [
+        "P0001"
+      ],
+      "10.1038/s41587-024-02127-0": [
+        "P0007"
+      ],
+      "10.1128/mbio.00715-19": [
+        "P0002"
+      ],
+      "10.1128/mbio.03102-23": [
+        "P0002"
+      ],
+      "10.1186/s12934-015-0302-9": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3003235": [
+        "P0001"
+      ],
+      "10.3389/fmicb.2019.00331": [
+        "P0001"
+      ],
+      "10.7554/elife.04266": [
+        "P0003"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 15,
+      "mapped": 15,
+      "markers": 15
+    },
+    "credit": "Papageorgiou, Adam",
+    "document_doi": "10.1371/journal.pbio.3003323",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 7,
+    "references": 14,
+    "story_id": "J030",
+    "title": "Archaea appropriate weaponry to breach the bacterial cell wall"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cpr.2018.08.005": [
+        "P0001"
+      ],
+      "10.1037/a0033722": [
+        "P0001"
+      ],
+      "10.1080/09658210444000025": [
+        "P0001"
+      ],
+      "10.1093/cercor/bhae080": [
+        "P0002",
+        "P0007"
+      ],
+      "10.1126/sciadv.adh5292": [
+        "P0009"
+      ],
+      "10.1177/0963721417689881": [
+        "P0009"
+      ],
+      "10.1371/journal.pbio.3003258": [
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 11,
+      "mapped": 8,
+      "markers": 11,
+      "no_doi": 3
+    },
+    "credit": "Hu, Zeng",
+    "document_doi": "10.1371/journal.pbio.3003328",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 3,
+    "paragraphs": 10,
+    "references": 10,
+    "story_id": "J031",
+    "title": "How does the brain remember? Distinct pathways for voluntary and involuntary recall"
+  },
+  {
+    "assigned": {
+      "10.1016/j.repbio.2021.100505": [
+        "P0006"
+      ],
+      "10.1016/j.stemcr.2018.07.004": [
+        "P0003"
+      ],
+      "10.1038/s41586-018-0753-3": [],
+      "10.1038/s41586-023-05869-0": [
+        "P0003",
+        "P0005"
+      ],
+      "10.1038/s41591-024-03489-3": [
+        "P0003"
+      ],
+      "10.1089/scd.2021.0001": [
+        "P0006"
+      ],
+      "10.1093/biolre/ioz025": [
+        "P0006"
+      ],
+      "10.1093/humrep/dead085": [
+        "P0003"
+      ],
+      "10.1242/dev.156273": [
+        "P0003",
+        "P0005"
+      ],
+      "10.1242/jcs.261528": [
+        "P0003",
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3003302": [
+        "P0001"
+      ],
+      "10.3389/fimmu.2024.1385762": [
+        "P0001",
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 17,
+      "mapped": 16,
+      "markers": 17,
+      "no_doi": 1
+    },
+    "credit": "Francesca Soncin",
+    "document_doi": "10.1371/journal.pbio.3003346",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 7,
+    "references": 13,
+    "story_id": "J032",
+    "title": "Advancing comparative placentation through spatial transcriptomics and organoid models"
+  },
+  {
+    "assigned": {
+      "10.1016/0092-8674(83)90063-6": [
+        "P0002"
+      ],
+      "10.1021/bi00512a013": [
+        "P0002"
+      ],
+      "10.1111/j.1365-2958.2010.07436.x": [
+        "P0006"
+      ],
+      "10.1128/jb.163.3.1210-1214.1985": [
+        "P0002"
+      ],
+      "10.1128/jb.179.10.3127-3132.1997": [
+        "P0003"
+      ],
+      "10.1128/jb.179.18.5756-5767.1997": [
+        "P0004"
+      ],
+      "10.1128/jb.185.7.2080-2095.2003": [
+        "P0002"
+      ],
+      "10.15252/embr.202254742": [
+        "P0006"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 11,
+      "mapped": 8,
+      "markers": 11,
+      "no_doi": 3
+    },
+    "credit": "Frando et al",
+    "document_doi": "10.1371/journal.pbio.3003347",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 2,
+    "paragraphs": 7,
+    "references": 10,
+    "story_id": "J033",
+    "title": "Better together: Reciprocal activation of quorum sensing circuits enhances bacterial communication"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cub.2012.03.068": [
+        "P0004"
+      ],
+      "10.1016/j.devcel.2024.09.022": [
+        "P0002"
+      ],
+      "10.1038/nature01618": [
+        "P0001",
+        "P0004"
+      ],
+      "10.1038/s41556-023-01332-4": [],
+      "10.1073/pnas.1216209110": [
+        "P0004"
+      ],
+      "10.1073/pnas.1222341110": [
+        "P0001"
+      ],
+      "10.1126/science.adg5579": [
+        "P0002"
+      ],
+      "10.1242/dev.02874": [
+        "P0005"
+      ],
+      "10.1242/dev.162263": [
+        "P0001"
+      ],
+      "10.1371/journal.pbio.3003350": [
+        "P0001",
+        "P0002"
+      ],
+      "10.1523/jneurosci.4698-05.2005": [
+        "P0001"
+      ],
+      "10.3389/fncel.2015.00066": [
+        "P0001"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 13,
+      "mapped": 13,
+      "markers": 13
+    },
+    "credit": "Kishimoto, Cheng",
+    "document_doi": "10.1371/journal.pbio.3003360",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 5,
+    "references": 12,
+    "story_id": "J034",
+    "title": "How compartments talk: Compartment coupling guides cochlear development"
+  },
+  {
+    "assigned": {
+      "10.1007/s40675-014-0004-6": [
+        "P0002"
+      ],
+      "10.1016/j.conb.2017.02.008": [
+        "P0005"
+      ],
+      "10.1016/j.neuron.2008.11.024": [
+        "P0001",
+        "P0008"
+      ],
+      "10.1038/s41380-024-02851-8": [
+        "P0008"
+      ],
+      "10.1038/s41467-020-14378-x": [
+        "P0002"
+      ],
+      "10.1038/s41598-019-52623-6": [
+        "P0009"
+      ],
+      "10.1093/sleep/zsae314": [
+        "P0001"
+      ],
+      "10.1093/sleep/zsy183": [
+        "P0002"
+      ],
+      "10.1111/febs.16424": [
+        "P0001",
+        "P0004"
+      ],
+      "10.1126/science.adq5729": [
+        "P0003",
+        "P0007"
+      ],
+      "10.1371/journal.pbio.3003376": [
+        "P0002"
+      ],
+      "10.1523/jneurosci.0016-17.2017": [
+        "P0008"
+      ],
+      "10.1523/jneurosci.0017-17.2017": [
+        "P0008"
+      ],
+      "10.7554/elife.63329": [
+        "P0006"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 18,
+      "mapped": 18,
+      "markers": 18
+    },
+    "credit": "Ashley M. Ingiosi",
+    "document_doi": "10.1371/journal.pbio.3003389",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 10,
+    "references": 14,
+    "story_id": "J035",
+    "title": "Astrocytes serve as integrative hubs regulating sleep and arousal"
+  },
+  {
+    "assigned": {
+      "10.1016/j.celrep.2023.113471": [],
+      "10.1016/s0092-8674(00)81387-2": [
+        "P0002"
+      ],
+      "10.1113/jphysiol.2005.084632": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3003374": [
+        "P0001",
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3003375": [
+        "P0001",
+        "P0006"
+      ],
+      "10.1523/jneurosci.3497-09.2010": [
+        "P0002"
+      ],
+      "10.1523/jneurosci.3607-12.2013": [],
+      "10.7554/elife.80470": [
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 8,
+      "mapped": 8,
+      "markers": 8
+    },
+    "credit": "Moss, Arenkiel",
+    "document_doi": "10.1371/journal.pbio.3003405",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 9,
+    "references": 8,
+    "story_id": "J036",
+    "title": "Adaptive filters at the first olfactory synapse"
+  },
+  {
+    "assigned": {
+      "10.1111/2041-210x.70138": [
+        "P0006"
+      ],
+      "10.1111/csp2.70035": [
+        "P0001"
+      ],
+      "10.1111/geb.70003": [
+        "P0001"
+      ],
+      "10.1126/sciadv.abb6026": [
+        "P0004"
+      ],
+      "10.1371/journal.pbio.3003432": [
+        "P0001",
+        "P0003",
+        "P0004",
+        "P0005"
+      ],
+      "10.3389/fmars.2023.1219799": [
+        "P0002"
+      ],
+      "10.6084/m9.figshare.7413365.v1": [
+        "P0004"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 10,
+      "mapped": 10,
+      "markers": 10
+    },
+    "credit": "Jonathan Belmaker",
+    "document_doi": "10.1371/journal.pbio.3003440",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 6,
+    "references": 7,
+    "story_id": "J037",
+    "title": "New extensive sampling transforms our understanding of global marine diversity"
+  },
+  {
+    "assigned": {
+      "10.1007/s001140100216": [
+        "P0001"
+      ],
+      "10.1016/j.cbpa.2015.10.020": [
+        "P0003",
+        "P0004"
+      ],
+      "10.1016/j.scitotenv.2024.173837": [
+        "P0006"
+      ],
+      "10.1111/faf.12522": [
+        "P0002"
+      ],
+      "10.1111/jfb.15368": [
+        "P0002"
+      ],
+      "10.1126/sciadv.aax1814": [
+        "P0002",
+        "P0003"
+      ],
+      "10.1152/physiol.00027.2022": [
+        "P0003",
+        "P0005"
+      ],
+      "10.1242/jeb.084251": [
+        "P0001"
+      ],
+      "10.1242/jeb.134585": [
+        "P0001",
+        "P0003"
+      ],
+      "10.1242/jeb.169615": [
+        "P0001",
+        "P0003"
+      ],
+      "10.1371/journal.pbio.3003413": [
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 18,
+      "mapped": 17,
+      "markers": 18,
+      "no_doi": 1
+    },
+    "credit": "Diana Madeira",
+    "document_doi": "10.1371/journal.pbio.3003441",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 6,
+    "references": 12,
+    "story_id": "J038",
+    "title": "Does oxygen limitation set thermal limits in aquatic ectotherms?"
+  },
+  {
+    "assigned": {
+      "10.1016/j.cub.2020.07.065": [
+        "P0002",
+        "P0004"
+      ],
+      "10.1016/j.neuron.2020.04.026": [
+        "P0002"
+      ],
+      "10.1016/j.neuron.2024.04.012": [
+        "P0002"
+      ],
+      "10.1016/s0074-7696(08)60874-8": [
+        "P0002"
+      ],
+      "10.1038/nrn2331": [
+        "P0001"
+      ],
+      "10.1038/s41586-022-05270-3": [
+        "P0002"
+      ],
+      "10.1146/annurev-vision-102122-104700": [
+        "P0001"
+      ],
+      "10.1371/journal.pbio.3003406": [
+        "P0003"
+      ],
+      "10.7554/elife.78005": [
+        "P0004"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 13,
+      "mapped": 10,
+      "markers": 13,
+      "no_doi": 3
+    },
+    "credit": "Gonschorek, Euler",
+    "document_doi": "10.1371/journal.pbio.3003454",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 5,
+    "references": 10,
+    "story_id": "J039",
+    "title": "When the brain talks back to the eye"
+  },
+  {
+    "assigned": {
+      "10.1002/cbic.201800255": [
+        "P0003"
+      ],
+      "10.1038/nature12354": [],
+      "10.1038/s42003-018-0269-2": [
+        "P0002"
+      ],
+      "10.1073/pnas.96.20.11241": [
+        "P0002"
+      ],
+      "10.1126/science.1208592": [
+        "P0002",
+        "P0003"
+      ],
+      "10.1186/s12915-018-0480-0": [
+        "P0002",
+        "P0003"
+      ],
+      "10.1371/journal.pbio.3002993": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3003048": [
+        "P0002"
+      ],
+      "10.3390/ijms22010111": [
+        "P0003"
+      ],
+      "10.7554/elife.12727": [
+        "P0004",
+        "P0008"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 13,
+      "mapped": 13,
+      "markers": 13
+    },
+    "credit": "Geng, Li",
+    "document_doi": "10.1371/journal.pbio.3003460",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 0,
+    "paragraphs": 8,
+    "references": 10,
+    "story_id": "J040",
+    "title": "Illuminating calcium and potassium dynamics with red fluorescent sensors"
+  },
+  {
+    "assigned": {
+      "10.1016/j.drudis.2024.104241": [
+        "P0001"
+      ],
+      "10.1021/acs.bioconjchem.2c00334": [
+        "P0002"
+      ],
+      "10.1021/acschembio.2c00407": [
+        "P0002"
+      ],
+      "10.1038/s41467-020-15884-8": [
+        "P0003"
+      ],
+      "10.1038/s41467-024-49068-5": [
+        "P0003"
+      ],
+      "10.1073/pnas.2423931122": [
+        "P0006"
+      ],
+      "10.1124/molpharm.123.000797": [
+        "P0003"
+      ],
+      "10.1186/s13059-025-03616-4": [
+        "P0006"
+      ],
+      "10.1371/journal.pbio.3003424": [
+        "P0001",
+        "P0006"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 12,
+      "mapped": 10,
+      "markers": 12,
+      "no_doi": 2
+    },
+    "credit": "Huang, Roth",
+    "document_doi": "10.1371/journal.pbio.3003483",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 2,
+    "paragraphs": 6,
+    "references": 11,
+    "story_id": "J041",
+    "title": "Nanobody-drug conjugates for targeting specific GPCR pairs"
+  },
+  {
+    "assigned": {
+      "10.1002/anie.200902490": [
+        "P0001"
+      ],
+      "10.1016/j.jbc.2022.101873": [
+        "P0004"
+      ],
+      "10.1016/s0014-5793(03)01008-1": [
+        "P0005"
+      ],
+      "10.1017/s0033583500003826": [
+        "P0001"
+      ],
+      "10.1038/nmicrobiol.2017.70": [],
+      "10.1073/pnas.2302580120": [
+        "P0002"
+      ],
+      "10.1146/annurev-biophys-111622-091232": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3001823": [
+        "P0002"
+      ],
+      "10.1371/journal.pbio.3003427": [
+        "P0001"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 9,
+      "mapped": 8,
+      "markers": 9,
+      "no_doi": 1
+    },
+    "credit": "Ben F. Luisi",
+    "document_doi": "10.1371/journal.pbio.3003485",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 5,
+    "references": 10,
+    "story_id": "J042",
+    "title": "The details and entropy demons in a transmembrane allosteric machine"
+  },
+  {
+    "assigned": {
+      "10.1038/nature25741": [
+        "P0003",
+        "P0005"
+      ],
+      "10.1101/gad.13.22.2996": [
+        "P0002"
+      ],
+      "10.1182/blood-2004-02-0703": [
+        "P0002"
+      ],
+      "10.1182/blood-2006-04-016154": [
+        "P0002"
+      ],
+      "10.1182/blood.2021011044": [
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 8,
+      "mapped": 6,
+      "markers": 8,
+      "no_doi": 2
+    },
+    "credit": "Nicola K. Wilson",
+    "document_doi": "10.1371/journal.pbio.3003512",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 5,
+    "references": 6,
+    "story_id": "J043",
+    "title": "When two signals are better than one: Synergistic control of erythropoiesis"
+  },
+  {
+    "assigned": {
+      "10.1016/j.ceb.2010.09.006": [
+        "P0002"
+      ],
+      "10.1016/j.cell.2009.11.021": [
+        "P0001"
+      ],
+      "10.1016/j.cois.2025.101414": [
+        "P0002"
+      ],
+      "10.1016/j.devcel.2014.10.004": [
+        "P0001",
+        "P0002"
+      ],
+      "10.1016/j.tig.2023.10.007": [
+        "P0003",
+        "P0004"
+      ],
+      "10.1016/j.ydbio.2013.01.016": [
+        "P0001"
+      ],
+      "10.1038/nature10239": [
+        "P0001"
+      ],
+      "10.1093/nar/gkab448": [
+        "P0004"
+      ],
+      "10.1126/sciadv.aaw7006": [
+        "P0001",
+        "P0004"
+      ],
+      "10.1242/bio.050054": [
+        "P0001"
+      ],
+      "10.1371/journal.pgen.1007203": [
+        "P0001",
+        "P0002"
+      ]
+    },
+    "citation_links": {
+      "explicit_ids": 21,
+      "mapped": 18,
+      "markers": 21,
+      "no_doi": 3
+    },
+    "credit": "Artyom Kopp",
+    "document_doi": "10.1371/journal.pbio.3003530",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "missing_ids": 1,
+    "paragraphs": 4,
+    "references": 12,
+    "story_id": "J044",
+    "title": "Maintaining sexual identity in adult flies is an ongoing commitment"
+  }
+]

@@ -1,0 +1,278 @@
+{
+  "engine": "159.0.4402.72",
+  "playwright": "1.59.1",
+  "rows": [
+    {
+      "capture_id": "H01",
+      "sha256": "6f5ce166bf3739cc5af07a87e65bbe3f7c531a2bf7324f5adf20853dbb06c7aa",
+      "displayed": "2024-10-17T15:05:00Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 0,
+        "link1": 0,
+        "reference_before": 0,
+        "reference_after": 0,
+        "link2": 0,
+        "estimate_before": 0,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H02",
+      "sha256": "d6fa4043c7f514345e99d2302c62f4b179a70f0389194b9be678c40740342819",
+      "displayed": "2024-10-17T15:05:00Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 0,
+        "link1": 0,
+        "reference_before": 0,
+        "reference_after": 0,
+        "link2": 0,
+        "estimate_before": 0,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H03",
+      "sha256": "1816da9211e2ad2df77d5b8b56f9de184e5cb14204974bbebf00898810864010",
+      "displayed": "2024-10-17T15:05:00Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 0,
+        "link1": 0,
+        "reference_before": 0,
+        "reference_after": 0,
+        "link2": 0,
+        "estimate_before": 0,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H04",
+      "sha256": "207eb83523c6161be396fcfeeb4d9dc0d94f1c8615a3345e065c3f1e97a85ea5",
+      "displayed": "2024-10-17T15:05:00Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 0,
+        "link1": 0,
+        "reference_before": 0,
+        "reference_after": 0,
+        "link2": 0,
+        "estimate_before": 0,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H05",
+      "sha256": "ac667e179eeb1d13c66f17920777248614d73552585e484d30806e7b8624e5c3",
+      "displayed": "2024-10-17T15:05:00Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 0,
+        "link1": 0,
+        "reference_before": 0,
+        "reference_after": 0,
+        "link2": 0,
+        "estimate_before": 0,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H06",
+      "sha256": "7bcff41562dcf167856a5c122b084aada26c640c5efcdeca19e44b1785e2e2ba",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H07",
+      "sha256": "7bcff41562dcf167856a5c122b084aada26c640c5efcdeca19e44b1785e2e2ba",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H08",
+      "sha256": "7684e24039a6cecd36b01bbfbac7b3a9865666326cbff26aab04528f83f96abc",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H09",
+      "sha256": "7684e24039a6cecd36b01bbfbac7b3a9865666326cbff26aab04528f83f96abc",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H10",
+      "sha256": "c6ca659d9688cb070dd2a812b4c905dd67cb8c52985b241ef8b16d5d9e24f951",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H11",
+      "sha256": "9ed354e0fe4617632d936eebb861115408a61d16454e268b8ac41fa52b2e25a7",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H12",
+      "sha256": "e8a234c18bbfbae14d87fa62313d423d1095f0ec41748bfde7eef0f6225edd14",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H13",
+      "sha256": "3935f2cd9e00520e92e14ad84f4fe66d6f6fdf3ab415e707a5e830e5665f2604",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H14",
+      "sha256": "7b1bb4dae9ca3c38d13bed0ca40bb36ac13c5d2c1906000b72e4c7803f17eae1",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H15",
+      "sha256": "6273d557f38efab542201ec56ccc5c5a2af1b94e6cf615b899642eab5c7e26ef",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H16",
+      "sha256": "fa00204738d6999468773aa0a56580eabf2d3c867c235cf5bc78f7219da0ad37",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    },
+    {
+      "capture_id": "H17",
+      "sha256": "0c67879f19d0d9ff4fbe86080c6fbd651f79e91113735320e7e83fd258621e83",
+      "displayed": "2024-12-19T21:24:17Z",
+      "canonical": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants",
+      "counts": {
+        "paper": 1,
+        "note": 1,
+        "link1": 2,
+        "reference_before": 1,
+        "reference_after": 1,
+        "link2": 0,
+        "estimate_before": 1,
+        "estimate_after": 0
+      }
+    }
+  ]
+}

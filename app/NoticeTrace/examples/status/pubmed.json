@@ -1,0 +1,768 @@
+{
+ "records": {
+  "15534106": {
+   "doi": [
+    "10.1158/1078-0432.ccr-04-0806"
+   ],
+   "relations": [
+    [
+     "CommentIn",
+     "15958650"
+    ],
+    [
+     "ExpressionOfConcernIn",
+     "33060290"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "16702020": {
+   "doi": [
+    "10.1016/j.biocel.2006.03.019"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "34001432"
+    ],
+    [
+     "RetractionIn",
+     "42963237"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ]
+  },
+  "17693120": {
+   "doi": [
+    "10.1016/j.biocel.2007.06.007"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "33685851"
+    ],
+    [
+     "RetractionIn",
+     "42850136"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ]
+  },
+  "18922979": {
+   "doi": [
+    "10.1158/1541-7786.mcr-08-0052"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "34083431"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "18980980": {
+   "doi": [
+    "10.1158/1078-0432.ccr-08-0903"
+   ],
+   "relations": [
+    [
+     "ExpressionOfConcernIn",
+     "31900311"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "20884621": {
+   "doi": [
+    "10.1158/1078-0432.ccr-09-3174"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "36239016"
+    ],
+    [
+     "ExpressionOfConcernIn",
+     "32169965"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "25320013": {
+   "doi": [
+    "10.1158/0008-5472.can-13-2994"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "35180309"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26385179": {
+   "doi": [
+    "10.1016/j.bbrc.2015.09.045"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "34392958"
+    ],
+    [
+     "RetractionIn",
+     "42816239"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ]
+  },
+  "28257846": {
+   "doi": [
+    "10.1016/j.bbrc.2017.02.118"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "32921410"
+    ],
+    [
+     "RetractionIn",
+     "42020289"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retracted Publication"
+   ]
+  },
+  "29035833": {
+   "doi": [
+    "10.1016/j.biopha.2017.10.052"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "37380524"
+    ],
+    [
+     "RetractionIn",
+     "42049625"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retracted Publication"
+   ]
+  },
+  "29282102": {
+   "doi": [
+    "10.1186/s13046-017-0666-2"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "32787877"
+    ],
+    [
+     "RetractionIn",
+     "42571009"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ]
+  },
+  "29454790": {
+   "doi": [
+    "10.1053/j.gastro.2018.02.018"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "34560030"
+    ],
+    [
+     "RetractionIn",
+     "42687469"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ]
+  },
+  "31325729": {
+   "doi": [
+    "10.1016/j.intimp.2019.105759"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "33418247"
+    ],
+    [
+     "RetractionIn",
+     "40533338"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retracted Publication"
+   ]
+  },
+  "31900311": {
+   "doi": [
+    "10.1158/1078-0432.ccr-19-3596"
+   ],
+   "relations": [
+    [
+     "ExpressionOfConcernFor",
+     "18980980"
+    ]
+   ],
+   "types": [
+    "Editorial",
+    "Expression of Concern"
+   ]
+  },
+  "32169965": {
+   "doi": [
+    "10.1158/1078-0432.ccr-20-0310"
+   ],
+   "relations": [
+    [
+     "ExpressionOfConcernFor",
+     "20884621"
+    ]
+   ],
+   "types": [
+    "Editorial",
+    "Expression of Concern"
+   ]
+  },
+  "32787877": {
+   "doi": [
+    "10.1186/s13046-020-01656-1"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "29282102"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Published Erratum"
+   ]
+  },
+  "32921410": {
+   "doi": [
+    "10.1016/j.bbrc.2020.09.001"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "28257846"
+    ],
+    [
+     "RetractionIn",
+     "42055858"
+    ]
+   ],
+   "types": [
+    "Published Erratum",
+    "Retracted Publication"
+   ]
+  },
+  "33060290": {
+   "doi": [
+    "10.1158/1078-0432.ccr-20-3505"
+   ],
+   "relations": [
+    [
+     "ExpressionOfConcernFor",
+     "15534106"
+    ]
+   ],
+   "types": [
+    "Editorial",
+    "Expression of Concern"
+   ]
+  },
+  "33338551": {
+   "doi": [
+    "10.1016/j.neuro.2020.12.005"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "38135581"
+    ],
+    [
+     "ErratumIn",
+     "38143152"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "33418247": {
+   "doi": [
+    "10.1016/j.intimp.2020.107344"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "31325729"
+    ],
+    [
+     "RetractionIn",
+     "41421954"
+    ]
+   ],
+   "types": [
+    "Published Erratum",
+    "Retracted Publication"
+   ]
+  },
+  "34083431": {
+   "doi": [
+    "10.1158/1541-7786.mcr-21-0318"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "18922979"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Published Erratum"
+   ]
+  },
+  "34392958": {
+   "doi": [
+    "10.1016/j.bbrc.2021.08.016"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "26385179"
+    ],
+    [
+     "RetractionIn",
+     "42810896"
+    ]
+   ],
+   "types": [
+    "Published Erratum",
+    "Retracted Publication"
+   ]
+  },
+  "34628054": {
+   "doi": [
+    "10.1016/j.ymthe.2021.10.005"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "38118444"
+    ],
+    [
+     "RetractionIn",
+     "42066768"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ]
+  },
+  "34763094": {
+   "doi": [
+    "10.1016/j.phrs.2021.105973"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "38458899"
+    ],
+    [
+     "RetractionIn",
+     "40707324"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Retracted Publication"
+   ]
+  },
+  "35180309": {
+   "doi": [
+    "10.1158/0008-5472.can-21-4292"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "25320013"
+    ]
+   ],
+   "types": [
+    "Published Erratum"
+   ]
+  },
+  "35613529": {
+   "doi": [
+    "10.1016/j.biopha.2022.113119"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "39500696"
+    ],
+    [
+     "RetractionIn",
+     "42665523"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retracted Publication",
+    "Review"
+   ]
+  },
+  "37180930": {
+   "doi": [
+    "10.1016/j.heliyon.2023.e15450"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "38332872"
+    ],
+    [
+     "RetractionIn",
+     "42581871"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retracted Publication"
+   ]
+  },
+  "37380524": {
+   "doi": [
+    "10.1016/j.biopha.2023.115061"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "29035833"
+    ],
+    [
+     "RetractionIn",
+     "42049628"
+    ]
+   ],
+   "types": [
+    "Published Erratum",
+    "Retracted Publication"
+   ]
+  },
+  "37924601": {
+   "doi": [
+    "10.1016/j.envint.2023.108279"
+   ],
+   "relations": [
+    [
+     "ErratumIn",
+     "38670876"
+    ],
+    [
+     "ErratumIn",
+     "42309888"
+    ],
+    [
+     "RetractionIn",
+     "42692912"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ]
+  },
+  "38118444": {
+   "doi": [
+    "10.1016/j.ymthe.2023.12.013"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "34628054"
+    ],
+    [
+     "RetractionIn",
+     "42066766"
+    ]
+   ],
+   "types": [
+    "Published Erratum",
+    "Retracted Publication"
+   ]
+  },
+  "38143152": {
+   "doi": [
+    "10.1016/j.neuro.2023.12.014"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "33338551"
+    ]
+   ],
+   "types": [
+    "Published Erratum"
+   ]
+  },
+  "39500696": {
+   "doi": [
+    "10.1016/j.biopha.2024.117629"
+   ],
+   "relations": [
+    [
+     "ErratumFor",
+     "35613529"
+    ],
+    [
+     "RetractionIn",
+     "42665524"
+    ]
+   ],
+   "types": [
+    "Published Erratum",
+    "Retracted Publication"
+   ]
+  },
+  "40533338": {
+   "doi": [
+    "10.1016/j.intimp.2025.115091"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "31325729"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "40707324": {
+   "doi": [
+    "10.1016/j.phrs.2025.107842"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "34763094"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42020289": {
+   "doi": [
+    "10.1016/j.bbrc.2026.153800"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "28257846"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42049625": {
+   "doi": [
+    "10.1016/j.biopha.2026.119428"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "29035833"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42066768": {
+   "doi": [
+    "10.1016/j.ymthe.2026.04.048"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "34628054"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42581871": {
+   "doi": [
+    "10.1016/j.heliyon.2025.e44364"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "37180930"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42665523": {
+   "doi": [
+    "10.1016/j.biopha.2026.119879"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "35613529"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42687469": {
+   "doi": [
+    "10.1053/j.gastro.2026.08.018"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "29454790"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42692912": {
+   "doi": [
+    "10.1016/j.envint.2026.110443"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "37924601"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42816239": {
+   "doi": [
+    "10.1016/j.bbrc.2026.154656"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "26385179"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42850136": {
+   "doi": [
+    "10.1016/j.biocel.2026.107017"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "17693120"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  },
+  "42963237": {
+   "doi": [
+    "10.1016/j.biocel.2026.107019"
+   ],
+   "relations": [
+    [
+     "RetractionOf",
+     "16702020"
+    ]
+   ],
+   "types": [
+    "Journal Article",
+    "Retraction Notice"
+   ]
+  }
+ },
+ "retrieved_utc": "2026-12-22T11:50:48+00:00",
+ "sha256": "9752cc739ddda3adba203378f065a9a54e40d395cc221cc8dcb6b83be88d9acd",
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=15534106%2C16702020%2C17693120%2C18922979%2C18980980%2C20884621%2C25320013%2C26385179%2C28257846%2C29035833%2C29282102%2C29454790%2C31325729%2C31900311%2C32169965%2C32787877%2C32921410%2C33060290%2C33338551%2C33418247%2C34083431%2C34392958%2C34628054%2C34763094%2C35180309%2C35613529%2C37180930%2C37380524%2C37924601%2C38118444%2C38143152%2C39500696%2C40533338%2C40707324%2C42020289%2C42049625%2C42066768%2C42581871%2C42665523%2C42687469%2C42692912%2C42816239%2C42850136%2C42963237&tool=NoticeTrace"
+}

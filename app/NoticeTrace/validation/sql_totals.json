@@ -1,0 +1,209 @@
+{
+  "budget": {
+    "calendar_discovery": {
+      "combined": 846,
+      "limits": [
+        {
+          "candidates": 749,
+          "cap": 1,
+          "received": 732,
+          "reversed": 735
+        },
+        {
+          "candidates": 781,
+          "cap": 2,
+          "received": 749,
+          "reversed": 748
+        },
+        {
+          "candidates": 782,
+          "cap": 3,
+          "received": 749,
+          "reversed": 749
+        }
+      ],
+      "med": 846,
+      "reference": 846
+    },
+    "cohort": {
+      "combined": 25,
+      "limits": [
+        {
+          "candidates": 25,
+          "cap": 1,
+          "received": 25,
+          "reversed": 25
+        }
+      ],
+      "med": 18,
+      "reference": 25
+    },
+    "communication": {
+      "combined": 8,
+      "limits": [
+        {
+          "candidates": 8,
+          "cap": 1,
+          "received": 8,
+          "reversed": 8
+        }
+      ],
+      "med": 0,
+      "reference": 28
+    },
+    "publisher": {
+      "combined": 93,
+      "limits": [
+        {
+          "candidates": 93,
+          "cap": 1,
+          "received": 90,
+          "reversed": 92
+        },
+        {
+          "candidates": 97,
+          "cap": 2,
+          "received": 93,
+          "reversed": 93
+        }
+      ],
+      "med": 79,
+      "reference": 93
+    },
+    "visibility": {
+      "combined": 3166,
+      "limits": [
+        {
+          "candidates": 3168,
+          "cap": 1,
+          "received": 3073,
+          "reversed": 3031
+        },
+        {
+          "candidates": 3390,
+          "cap": 2,
+          "received": 3162,
+          "reversed": 3160
+        },
+        {
+          "candidates": 3396,
+          "cap": 3,
+          "received": 3162,
+          "reversed": 3163
+        },
+        {
+          "candidates": 3397,
+          "cap": 4,
+          "received": 3163,
+          "reversed": 3163
+        }
+      ],
+      "med": 2810,
+      "reference": 3177
+    }
+  },
+  "snapshots": {
+    "abstentions/follow.json": {
+      "crossref": 0,
+      "med": 0,
+      "queries": 10,
+      "union": 0
+    },
+    "calendar_discovery/follow.json": {
+      "crossref": 782,
+      "med": 880,
+      "queries": 846,
+      "union": 881
+    },
+    "captions/follow.json": {
+      "crossref": 0,
+      "med": 0,
+      "queries": 1,
+      "union": 0
+    },
+    "cohort/follow.json": {
+      "crossref": 25,
+      "med": 18,
+      "queries": 975,
+      "union": 25
+    },
+    "communication/follow.json": {
+      "crossref": 8,
+      "med": 0,
+      "queries": 28,
+      "union": 8
+    },
+    "digest/follow.json": {
+      "crossref": 23,
+      "med": 18,
+      "queries": 638,
+      "union": 25
+    },
+    "editorial/follow.json": {
+      "crossref": 2,
+      "med": 1,
+      "queries": 2,
+      "union": 2
+    },
+    "follow.json": {
+      "crossref": 40,
+      "med": 37,
+      "queries": 37,
+      "union": 41
+    },
+    "frontiers/follow.json": {
+      "crossref": 49,
+      "med": 0,
+      "queries": 48,
+      "union": 49
+    },
+    "frontiers/title_follow.json": {
+      "crossref": 0,
+      "med": 0,
+      "queries": 1,
+      "union": 0
+    },
+    "identifiers/follow.json": {
+      "crossref": 304,
+      "med": 171,
+      "queries": 330,
+      "union": 304
+    },
+    "news/follow.json": {
+      "crossref": 2,
+      "med": 2,
+      "queries": 1,
+      "union": 2
+    },
+    "pathways/follow.json": {
+      "crossref": 65,
+      "med": 66,
+      "queries": 43,
+      "union": 66
+    },
+    "publisher/follow.json": {
+      "crossref": 97,
+      "med": 82,
+      "queries": 93,
+      "union": 97
+    },
+    "titles/follow.json": {
+      "crossref": 3,
+      "med": 0,
+      "queries": 71,
+      "union": 3
+    },
+    "visibility/follow.json": {
+      "crossref": 3397,
+      "med": 2987,
+      "queries": 3177,
+      "union": 3407
+    }
+  },
+  "sum_including_repeated_inputs": {
+    "crossref": 4797,
+    "med": 4262,
+    "queries": 6301,
+    "union": 4910
+  }
+}

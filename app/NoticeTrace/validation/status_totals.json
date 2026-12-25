@@ -1,0 +1,425 @@
+{
+  "extension": {
+    "absent_xml": 0,
+    "all": {
+      "article_warning": 398,
+      "articles": 594,
+      "both_cr_types": 27,
+      "cr_correction": 234,
+      "cr_from_article": 232,
+      "cr_missing": 1,
+      "cr_no_eligible_label": 104,
+      "cr_status": 284,
+      "flags_title": 71,
+      "marked_articles": 72,
+      "marked_duplicated": 57,
+      "marked_journals": {
+        "Biochim Biophys Acta Gen Subj": 1,
+        "Biomed Pharmacother": 1,
+        "Cancer Cell": 1,
+        "Cancer Discov": 1,
+        "Cell Rep": 1,
+        "Cell Signal": 3,
+        "Clin Cancer Res": 1,
+        "Environ Res": 5,
+        "Food Chem Toxicol": 1,
+        "Int J Biol Macromol": 20,
+        "J Oral Maxillofac Surg": 1,
+        "J Vasc Nurs": 1,
+        "Leuk Res": 1,
+        "Microbiol Res": 1,
+        "Mol Ther Oncol": 2,
+        "Obes Res Clin Pract": 1,
+        "Poult Sci": 1,
+        "Sci Total Environ": 24,
+        "Soc Sci Med": 1,
+        "Talanta": 1,
+        "Toxicol Appl Pharmacol": 1,
+        "iScience": 2
+      },
+      "marked_notice_sources": {
+        "correction (publisher)": 2,
+        "erratum (publisher)": 43,
+        "erratum (publisher) | retraction (retraction-watch)": 27
+      },
+      "marked_prefixes": {
+        "10.1016": {
+          "marked": 70,
+          "total": 137
+        },
+        "10.1158": {
+          "marked": 2,
+          "total": 4
+        }
+      },
+      "med_correction": 199,
+      "med_status": 396,
+      "mixed_crossref": 27,
+      "n": 595,
+      "old_warning": 398,
+      "pubmed_doi": 595,
+      "pubmed_inverse": 595,
+      "pubmed_present": 595,
+      "pubmed_target": 595,
+      "pubmed_type": 595,
+      "signal": 72,
+      "title_cue": 372,
+      "titles": {
+        "editorial expression of concern": 30,
+        "expression of concern": 156,
+        "missing": 1,
+        "other": 219,
+        "retracted": 22,
+        "retraction": 162,
+        "several_titles": 3,
+        "withdrawal": 1,
+        "withdrawn": 1
+      }
+    },
+    "by_group": {
+      "concern": {
+        "article_warning": 199,
+        "articles": 199,
+        "both_cr_types": 0,
+        "cr_correction": 2,
+        "cr_from_article": 2,
+        "cr_missing": 0,
+        "cr_no_eligible_label": 46,
+        "cr_status": 151,
+        "flags_title": 1,
+        "marked_articles": 2,
+        "marked_duplicated": 0,
+        "marked_journals": {
+          "Cancer Discov": 1,
+          "Clin Cancer Res": 1
+        },
+        "marked_notice_sources": {
+          "correction (publisher)": 2
+        },
+        "marked_prefixes": {
+          "10.1158": {
+            "marked": 2,
+            "total": 2
+          }
+        },
+        "med_correction": 0,
+        "med_status": 199,
+        "mixed_crossref": 0,
+        "n": 199,
+        "old_warning": 199,
+        "pubmed_doi": 199,
+        "pubmed_inverse": 199,
+        "pubmed_present": 199,
+        "pubmed_target": 199,
+        "pubmed_type": 199,
+        "signal": 2,
+        "title_cue": 187,
+        "titles": {
+          "editorial expression of concern": 30,
+          "expression of concern": 156,
+          "other": 12,
+          "withdrawn": 1
+        }
+      },
+      "erratum": {
+        "article_warning": 2,
+        "articles": 198,
+        "both_cr_types": 0,
+        "cr_correction": 162,
+        "cr_from_article": 160,
+        "cr_missing": 0,
+        "cr_no_eligible_label": 37,
+        "cr_status": 0,
+        "flags_title": 0,
+        "marked_articles": 0,
+        "marked_duplicated": 0,
+        "marked_journals": {},
+        "marked_notice_sources": {},
+        "marked_prefixes": {},
+        "med_correction": 199,
+        "med_status": 0,
+        "mixed_crossref": 0,
+        "n": 199,
+        "old_warning": 2,
+        "pubmed_doi": 199,
+        "pubmed_inverse": 199,
+        "pubmed_present": 199,
+        "pubmed_target": 199,
+        "pubmed_type": 199,
+        "signal": 0,
+        "title_cue": 0,
+        "titles": {
+          "other": 199
+        }
+      },
+      "retraction": {
+        "article_warning": 197,
+        "articles": 197,
+        "both_cr_types": 27,
+        "cr_correction": 70,
+        "cr_from_article": 70,
+        "cr_missing": 1,
+        "cr_no_eligible_label": 21,
+        "cr_status": 133,
+        "flags_title": 70,
+        "marked_articles": 70,
+        "marked_duplicated": 57,
+        "marked_journals": {
+          "Biochim Biophys Acta Gen Subj": 1,
+          "Biomed Pharmacother": 1,
+          "Cancer Cell": 1,
+          "Cell Rep": 1,
+          "Cell Signal": 3,
+          "Environ Res": 5,
+          "Food Chem Toxicol": 1,
+          "Int J Biol Macromol": 20,
+          "J Oral Maxillofac Surg": 1,
+          "J Vasc Nurs": 1,
+          "Leuk Res": 1,
+          "Microbiol Res": 1,
+          "Mol Ther Oncol": 2,
+          "Obes Res Clin Pract": 1,
+          "Poult Sci": 1,
+          "Sci Total Environ": 24,
+          "Soc Sci Med": 1,
+          "Talanta": 1,
+          "Toxicol Appl Pharmacol": 1,
+          "iScience": 2
+        },
+        "marked_notice_sources": {
+          "erratum (publisher)": 43,
+          "erratum (publisher) | retraction (retraction-watch)": 27
+        },
+        "marked_prefixes": {
+          "10.1016": {
+            "marked": 70,
+            "total": 71
+          }
+        },
+        "med_correction": 0,
+        "med_status": 197,
+        "mixed_crossref": 27,
+        "n": 197,
+        "old_warning": 197,
+        "pubmed_doi": 197,
+        "pubmed_inverse": 197,
+        "pubmed_present": 197,
+        "pubmed_target": 197,
+        "pubmed_type": 197,
+        "signal": 70,
+        "title_cue": 185,
+        "titles": {
+          "missing": 1,
+          "other": 8,
+          "retracted": 22,
+          "retraction": 162,
+          "several_titles": 3,
+          "withdrawal": 1
+        }
+      }
+    },
+    "matched_also_article": 72,
+    "matched_also_mixed": 27,
+    "n_pmids": 1189,
+    "no_cr_type_available": 103,
+    "only_correction": 207,
+    "only_status": 257,
+    "repeated_papers": 1,
+    "selection": {
+      "concern": {
+        "eligible": 269,
+        "exclusions": {
+          "target_pmid_not_unique": 1
+        },
+        "frame": 270,
+        "post_selection": {
+          "earlier_article": 1
+        },
+        "retained": 199,
+        "selected": 200
+      },
+      "erratum": {
+        "eligible": 6470,
+        "exclusions": {
+          "earlier_notice": 11,
+          "missing_notice_doi": 11,
+          "target_pmid_not_unique": 75
+        },
+        "frame": 6567,
+        "post_selection": {
+          "missing_article_doi": 1
+        },
+        "retained": 199,
+        "selected": 200
+      },
+      "retraction": {
+        "eligible": 1277,
+        "exclusions": {
+          "earlier_notice": 4,
+          "target_pmid_not_unique": 22
+        },
+        "frame": 1303,
+        "post_selection": {
+          "earlier_article": 2,
+          "missing_article_doi": 1
+        },
+        "retained": 197,
+        "selected": 200
+      }
+    }
+  },
+  "external": {
+    "by_med_label": {
+      "concern": {
+        "article_warning": 3,
+        "articles": 3,
+        "both_cr_types": 1,
+        "cr_correction": 3,
+        "cr_from_article": 3,
+        "cr_missing": 0,
+        "cr_status": 1,
+        "marked_articles": 3,
+        "med_correction": 0,
+        "med_status": 3,
+        "mixed_crossref": 1,
+        "n": 3,
+        "old_warning": 3,
+        "pubmed_doi": 3,
+        "pubmed_inverse": 3,
+        "pubmed_present": 3,
+        "pubmed_target": 3,
+        "pubmed_type": 3,
+        "signal": 3
+      },
+      "erratum": {
+        "article_warning": 10,
+        "articles": 10,
+        "both_cr_types": 9,
+        "cr_correction": 9,
+        "cr_from_article": 9,
+        "cr_missing": 0,
+        "cr_status": 10,
+        "marked_articles": 10,
+        "med_correction": 10,
+        "med_status": 0,
+        "mixed_crossref": 9,
+        "n": 10,
+        "old_warning": 10,
+        "pubmed_doi": 10,
+        "pubmed_inverse": 10,
+        "pubmed_present": 10,
+        "pubmed_target": 10,
+        "pubmed_type": 10,
+        "signal": 10
+      },
+      "retraction": {
+        "article_warning": 12,
+        "articles": 12,
+        "both_cr_types": 3,
+        "cr_correction": 12,
+        "cr_from_article": 12,
+        "cr_missing": 0,
+        "cr_status": 3,
+        "marked_articles": 12,
+        "med_correction": 0,
+        "med_status": 12,
+        "mixed_crossref": 3,
+        "n": 12,
+        "old_warning": 12,
+        "pubmed_doi": 12,
+        "pubmed_inverse": 12,
+        "pubmed_present": 12,
+        "pubmed_target": 12,
+        "pubmed_type": 12,
+        "signal": 12
+      }
+    },
+    "cooccurrence": {
+      "flagged_also_article": 25,
+      "flagged_also_mixed": 13,
+      "matched_prefix_and_pair": 18,
+      "neither": 3336,
+      "pair_alone": 6,
+      "prefix_alone": 37
+    },
+    "crossref_candidates": {
+      "article_warning": 126,
+      "articles": 3168,
+      "both_cr_types": 31,
+      "cr_correction": 3397,
+      "cr_from_article": 3397,
+      "cr_missing": 2,
+      "cr_status": 31,
+      "marked_articles": 18,
+      "med_correction": 2977,
+      "med_status": 15,
+      "mixed_crossref": 32,
+      "n": 3397,
+      "old_warning": 141,
+      "signal": 24
+    },
+    "crossref_titles": {
+      "expression of concern": 1,
+      "missing": 2,
+      "no_title": 3,
+      "other": 3336,
+      "retracted": 22,
+      "retraction": 32,
+      "several_titles": 1
+    },
+    "cue_with_neither": 0,
+    "frame": {
+      "article_warning": 127,
+      "articles": 3170,
+      "both_cr_types": 31,
+      "cr_correction": 3397,
+      "cr_from_article": 3397,
+      "cr_missing": 2,
+      "cr_status": 32,
+      "marked_articles": 19,
+      "med_correction": 2987,
+      "med_status": 15,
+      "mixed_crossref": 32,
+      "n": 3407,
+      "old_warning": 142,
+      "signal": 25
+    },
+    "mismatched_title_doi": 2,
+    "pubmed": {
+      "pubmed_doi": 25,
+      "pubmed_inverse": 25,
+      "pubmed_present": 25,
+      "pubmed_target": 25,
+      "pubmed_type": 25
+    },
+    "same_type_list": 21,
+    "title_cues": {
+      "article_warning": 55,
+      "articles": 33,
+      "both_cr_types": 27,
+      "cr_correction": 55,
+      "cr_from_article": 55,
+      "cr_missing": 0,
+      "cr_status": 27,
+      "marked_articles": 12,
+      "med_correction": 7,
+      "med_status": 12,
+      "mixed_crossref": 27,
+      "n": 55,
+      "old_warning": 55,
+      "signal": 18
+    }
+  },
+  "inputs": {
+    "status/cr_title_prefix.json": "6acafda14a124a2ff53a2aefa6d434261924500f5a7af29dc7dd2d504f8e695e",
+    "status/med_types.json": "9ff820b5510433879853d33019c9dccfc66c339fef528ef12255802e86f3ee2b",
+    "status/pubmed.json": "df59bb5bb9d6e2d45016ae0983be87ae99472c5e6701f1de4c3a667f8e1098fd",
+    "status_frame/concern.json": "3727bd4173db72cdd7fbfd944f38fa52ae1514ada7a5119b887e1eb990bf6e07",
+    "status_frame/erratum.json": "576648ade43318018b30e1d42030eb266263eeb436d7d78c8c859fd866e583df",
+    "status_frame/known.json": "22e2c0224f43efc4f6dad33ad33dd2797fe6068818e6b749aa0ea0312b0f77d4",
+    "status_frame/pubmed.json": "947700d60c6e006013c88547971c9b25d7cca59e7cfa7c9aeeb347780c793a61",
+    "status_frame/retraction.json": "0b7a250c975082125dfd1da4506f8534206b33c3d562a169fcb6c4b29cc52f57",
+    "status_frame/targets.json": "499b74d1c1a1d851517aae5d0f91b15f88c0e80bf9d1e30673a42c6929ac6704",
+    "status_frame/title_prefix.json": "f81441513ec48272e1a9e8b66f4cd9f5050ccddd6d52823820a69fab277e3011"
+  }
+}

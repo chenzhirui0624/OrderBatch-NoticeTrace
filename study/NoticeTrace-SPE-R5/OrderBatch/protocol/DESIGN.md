@@ -1,0 +1,26 @@
+Recorded before new scores, 2026-12-23 11:05:26 UTC
+
+# R5 local design record | before scoring the new traces
+
+This extension follows inspection of the reported R4 results. It is exploratory. This is an editable local design record, not an external registration. The extension does not reuse the old observations as new samples. Preserve initial choices and record any changes in CHANGES.md.
+
+## Algorithm
+
+The structural input is an ordered sequence. Every singleton must be feasible. Deleting either end of a legal interval must preserve feasibility. For each start, all ends through its furthest reach are legal. Repeated keys, arbitrary order and competing positive discounts are allowed. Each replay reads a frozen cache. A cached response may be reused at every matching occurrence. A miss cannot populate that cache partway through a lookup. No miss request, compression call or CPU time is assigned an inferred monetary value.
+
+Use a nonnegative flat cost per group plus an additive item charge, reduced by a positive saving for an exact match. Ties use group count and then the longest first difference. Check the old restricted cap with a three-record diagnostic, the two-charge-per-mark bound, a single-pass test for saturation, and the need for the crossing test. Compare entire cut vectors to direct enumeration and to an all-successor recurrence. Run the unit special case on all archived Ordered growth inputs. The standard current selection problem is one-step. Never assume lower cost on a fixed cache implies lower cumulative cost after policies change the history.
+
+## Workloads
+
+Use all available two- or three-component numeric release tags in the public Flask and pytest repositories, sorted by committer timestamp and tag, during calendar years 2018 through 2025 UTC. If two tags refer to the same commit keep one. Use path order of regular git ls-tree -r results, all blobs incl. repeated object names by content. Do not evaluate or check out repository code. Read the actual objects through a persistent git cat-file --batch-command --buffer child. Compare ordered response bytes with a fresh reference batch. Include a per-object cache and a single uncached stream outside the whole-reply model.
+
+Use consecutive IANA tzdata releases and the published npm mime-db releases over those same calendar years. For tzdata concatenate the files africa, antarctica, asia, australasia, europe, northamerica, southamerica and etcetera in that order, retaining their lines. For MIME use the original db.json bytes. Encode output as consecutive gzip members, level 6 and fixed header time. Compare decoded content with the original. Also use stock consumers on the resulting streams. Compare against one full gzip member. These workloads use authentic histories with controlled client settings. They are not traces of observed user requests.
+
+Use a primary group limit of 32 objects for Git. Use up to 16 KiB uncompressed for gzip, extending the effective limit only for an oversized singleton. Keep 4 preceding successful lists with two extra groups. Primary endpoints are fresh reply bytes in Git and source bytes passed to the compressor for gzip. Also collect fresh group count, emitted bytes, peak cache payload, output identity and measured local wall time. Treat network, storage latency, remote deployment and human end-user impact as out of scope.
+
+1. Compare weighted vs unit cuts on identical states supplied by the count policy, with explicit reference checks. Use all snapshots including the initial cold state. Report wins, ties and losses with totals and by history. Treat chronological dependence as a reason for descriptive summaries.
+2. Replay separately with each method retaining its own choices. Include maximum fill with exact reuse, a content-aware feasible boundary baseline, count minimization, and byte minimization. Time preparation and execution together with preloaded source descriptors, excluding validation and one-off data loading. Use one warmup per method and seven paired rounds in shuffled order. Report timing distributions separately from operation counts. Do not equate fewer bytes with faster execution.
+3. Check history depths 1 and 4, budgets 0, 2 and 8 and half/double group caps as sensitivity, together with the saturation decision on identical inputs. Use a byte-limited cache sensitivity to test the dependence on retention.
+4. Return to the 1,002 prior growth decisions. Keep the same ordered histories, services, actual encoder and exact reach limits. Compare the prior choices against minimizing encoded request-target octets. For MED a fixed base and additive charges give the exact wire length. For Crossref the count-field digit term can invalidate the affine model. Check an additive lower approximation and its residual against an exact direct solution. Report discrepancies even if small. No fresh provider requests.
+
+The objective in all transfer checks is a volume that is exactly observable in that adapter. These exercises do not turn an ordered pipeline into a requirement of an application that can assemble arbitrary cached objects. Keep disconfirming cases. Store timing, issues, environment and all raw counts in an auditable package.

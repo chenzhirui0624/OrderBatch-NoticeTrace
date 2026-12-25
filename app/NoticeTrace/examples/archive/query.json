@@ -1,0 +1,7 @@
+{
+  "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.livescience.com%2Fhealth%2Fspatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants&from=2024&to=2025&output=json&fl=timestamp%2Cdigest%2Cstatuscode%2Coriginal&filter=statuscode%3A200",
+  "retrieved_utc": "2026-12-22T09:31:52+00:00",
+  "sha256": "c8c075840d28e3c26b535dcf889650c433b29688fea515adf5fb34f433d5da69",
+  "source": "Internet Archive, Wayback Machine CDX server",
+  "selection": "First timestamp per distinct payload digest in the returned 200 entries for the exact story URL, 2024\u20132025. Excludes repeats, not gaps."
+}

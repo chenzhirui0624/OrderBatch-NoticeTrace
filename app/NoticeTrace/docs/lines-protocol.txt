@@ -1,0 +1,4 @@
+Tue Dec 22 10:24:11 UTC 2026
+b5c4b627e466b118b3c5ffeb0d7441bbe60ce7fc215c423ab849f6af5dad34d9  docs/line-breaks.md
+420c62a6b023c901c34fc1fc33f3fcf955bbca956cf2ce7d70dd9d36d4688c37  validation/geometry_totals.json
+c20428c8aa202d468d6baedac9f3c32d9c4632eaa629607881dc3f5c0b42a8e6  examples/pathways/geometry_334.json

@@ -1,0 +1,3278 @@
+{
+ "crossref": {
+  "10.1002/adma.202106996": {
+   "DOI": "10.1002/adma.202106996",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1002/adma.202305225",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1002/adma.202305225": {
+   "DOI": "10.1002/adma.202305225",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1002/adma.202106996",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1002/ajh.27283": {
+   "DOI": "10.1002/ajh.27283",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1002/ajh.27356",
+     "source": "publisher",
+     "type": "correction"
+    },
+    {
+     "DOI": "10.1002/ajh.27551",
+     "source": "publisher",
+     "type": "correction"
+    },
+    {
+     "DOI": "10.1002/ajh.27674",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1002/ajh.27356": {
+   "DOI": "10.1002/ajh.27356",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1002/ajh.27283",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1002/ajh.27551": {
+   "DOI": "10.1002/ajh.27551",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1002/ajh.27283",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1002/ajh.27674": {
+   "DOI": "10.1002/ajh.27674",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1002/ajh.27283",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1002/hep.29312": {
+   "DOI": "10.1002/hep.29312",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1002/hep.31546",
+     "source": "publisher",
+     "type": "correction"
+    },
+    {
+     "DOI": "10.1002/hep.32796",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1002/hep.31546": {
+   "DOI": "10.1002/hep.31546",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1002/hep.29312",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1002/hep.32796": {
+   "DOI": "10.1002/hep.32796",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1002/hep.29312",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1007/s00299-009-0764-5": {
+   "DOI": "10.1007/s00299-009-0764-5",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1007/s00299-023-03122-6",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1007/s00299-023-03122-6": {
+   "DOI": "10.1007/s00299-023-03122-6",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1007/s00299-009-0764-5",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.ajpath.2017.11.011": {
+   "DOI": "10.1016/j.ajpath.2017.11.011",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.ajpath.2024.10.009",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.ajpath.2024.10.009": {
+   "DOI": "10.1016/j.ajpath.2024.10.009",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.ajpath.2017.11.011",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.cell.2020.02.011": {
+   "DOI": "10.1016/j.cell.2020.02.011",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.cell.2020.10.020",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.cell.2020.10.020": {
+   "DOI": "10.1016/j.cell.2020.10.020",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.cell.2020.02.011",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.celrep.2017.11.112": {
+   "DOI": "10.1016/j.celrep.2017.11.112",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.celrep.2021.109498",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.celrep.2021.109498": {
+   "DOI": "10.1016/j.celrep.2021.109498",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.celrep.2017.11.112",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.chest.2016.11.036": {
+   "DOI": "10.1016/j.chest.2016.11.036",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.chest.2023.04.021",
+     "source": "publisher",
+     "type": "addendum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.cimid.2018.06.004": {
+   "DOI": "10.1016/j.cimid.2018.06.004",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.cimid.2020.101518",
+     "source": "retraction-watch",
+     "type": "correction"
+    },
+    {
+     "DOI": "10.1016/j.cimid.2020.101518",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.cimid.2020.101518": {
+   "DOI": "10.1016/j.cimid.2020.101518",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.cimid.2018.06.004",
+     "source": "retraction-watch",
+     "type": "correction"
+    },
+    {
+     "DOI": "10.1016/j.cimid.2018.06.004",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.conbuildmat.2018.12.161": {
+   "DOI": "10.1016/j.conbuildmat.2018.12.161",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.conbuildmat.2018.12.161",
+     "source": "publisher",
+     "type": "retraction"
+    }
+   ],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.conbuildmat.2021.123293",
+     "source": "publisher",
+     "type": "erratum"
+    },
+    {
+     "DOI": "10.1016/j.conbuildmat.2018.12.161",
+     "source": "publisher",
+     "type": "retraction"
+    },
+    {
+     "DOI": "10.1016/j.conbuildmat.2026.146065",
+     "source": "publisher",
+     "type": "erratum"
+    },
+    {
+     "DOI": "10.1016/j.conbuildmat.2026.146065",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.conbuildmat.2021.123293": {
+   "DOI": "10.1016/j.conbuildmat.2021.123293",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.conbuildmat.2018.12.161",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.conbuildmat.2026.146065": {
+   "DOI": "10.1016/j.conbuildmat.2026.146065",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.conbuildmat.2018.12.161",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.ebiom.2019.02.012": {
+   "DOI": "10.1016/j.ebiom.2019.02.012",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.ebiom.2019.05.001",
+     "source": "publisher",
+     "type": "erratum"
+    },
+    {
+     "DOI": "10.1016/j.ebiom.2020.103041",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.ebiom.2019.05.001": {
+   "DOI": "10.1016/j.ebiom.2019.05.001",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.ebiom.2019.02.012",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.ebiom.2020.103041": {
+   "DOI": "10.1016/j.ebiom.2020.103041",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.ebiom.2019.02.012",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.fuel.2023.128753": {
+   "DOI": "10.1016/j.fuel.2023.128753",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.fuel.2024.131358",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.fuel.2024.131358": {
+   "DOI": "10.1016/j.fuel.2024.131358",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.fuel.2023.128753",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.gene.2019.02.030": {
+   "DOI": "10.1016/j.gene.2019.02.030",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.gene.2022.146710",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.gene.2022.146710": {
+   "DOI": "10.1016/j.gene.2022.146710",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.gene.2019.02.030",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.imlet.2020.06.009": {
+   "DOI": "10.1016/j.imlet.2020.06.009",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.imlet.2021.03.005",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.imlet.2021.03.005": {
+   "DOI": "10.1016/j.imlet.2021.03.005",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.imlet.2020.06.009",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.omtn.2017.07.007": {
+   "DOI": "10.1016/j.omtn.2017.07.007",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.omtn.2020.05.016",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.omtn.2020.05.016": {
+   "DOI": "10.1016/j.omtn.2020.05.016",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.omtn.2017.07.007",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.scs.2023.104748": {
+   "DOI": "10.1016/j.scs.2023.104748",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.scs.2023.105035",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.scs.2023.105035": {
+   "DOI": "10.1016/j.scs.2023.105035",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.scs.2023.104748",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.smrv.2021.101451": {
+   "DOI": "10.1016/j.smrv.2021.101451",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1016/j.smrv.2023.101751",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.smrv.2023.101751": {
+   "DOI": "10.1016/j.smrv.2023.101751",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1016/j.smrv.2021.101451",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.softx.2019.100263": {
+   "DOI": "10.1016/j.softx.2019.100263",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1016/j.softx.2022.101207": {
+   "DOI": "10.1016/j.softx.2022.101207",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41388-020-1309-1": {
+   "DOI": "10.1038/s41388-020-1309-1",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1038/sj.onc.1210729",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41416-023-02433-5": {
+   "DOI": "10.1038/s41416-023-02433-5",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1038/sj.bjc.6602453",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41419-019-1871-z": {
+   "DOI": "10.1038/s41419-019-1871-z",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1038/s41419-022-04543-z",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41419-022-04543-z": {
+   "DOI": "10.1038/s41419-022-04543-z",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1038/s41419-019-1871-z",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41556-017-0022-y": {
+   "DOI": "10.1038/s41556-017-0022-y",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1038/s41556-024-01455-2",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41556-024-01455-2": {
+   "DOI": "10.1038/s41556-024-01455-2",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1038/s41556-017-0022-y",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41596-020-0375-8": {
+   "DOI": "10.1038/s41596-020-0375-8",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1038/s41596-023-00940-6",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41596-023-00940-6": {
+   "DOI": "10.1038/s41596-023-00940-6",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1038/s41596-020-0375-8",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/s41598-021-88549-1": {
+   "DOI": "10.1038/s41598-021-88549-1",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1038/srep20077",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/sj.bjc.6602453": {
+   "DOI": "10.1038/sj.bjc.6602453",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1038/s41416-023-02433-5",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/sj.onc.1210729": {
+   "DOI": "10.1038/sj.onc.1210729",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1038/s41388-020-1309-1",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/srep20077": {
+   "DOI": "10.1038/srep20077",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1038/s41598-021-88549-1",
+     "source": "publisher",
+     "type": "correction"
+    },
+    {
+     "DOI": "10.1038/srep46389",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1038/srep46389": {
+   "DOI": "10.1038/srep46389",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1038/srep20077",
+     "source": "publisher",
+     "type": "erratum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1039/c3dt50955a": {
+   "DOI": "10.1039/c3dt50955a",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1039/d2dt90159e",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1039/d2dt90159e": {
+   "DOI": "10.1039/d2dt90159e",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1039/c3dt50955a",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1080/15384101.2020.1853405": {
+   "DOI": "10.1080/15384101.2020.1853405",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.4161/cc.27546",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1080/15548627.2020.1728082": {
+   "DOI": "10.1080/15548627.2020.1728082",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.4161/auto.6.6.12397",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1126/science.aan6414": {
+   "DOI": "10.1126/science.aan6414",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1126/science.adi0634",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1126/science.adi0634": {
+   "DOI": "10.1126/science.adi0634",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1126/science.aan6414",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1158/0008-5472.can-20-3827": {
+   "DOI": "10.1158/0008-5472.can-20-3827",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1158/0008-5472.can-22-1136",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1158/0008-5472.can-22-1136": {
+   "DOI": "10.1158/0008-5472.can-22-1136",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1158/0008-5472.can-20-3827",
+     "source": "publisher",
+     "type": "correction"
+    },
+    {
+     "DOI": "10.1158/0008-5472.can-20-3827",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1186/s13046-019-1262-4": {
+   "DOI": "10.1186/s13046-019-1262-4",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1186/s13046-021-02194-0",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1186/s13046-021-02194-0": {
+   "DOI": "10.1186/s13046-021-02194-0",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1186/s13046-019-1262-4",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1371/journal.ppat.1003231": {
+   "DOI": "10.1371/journal.ppat.1003231",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1371/journal.ppat.1006243",
+     "source": "publisher",
+     "type": "correction"
+    },
+    {
+     "DOI": "10.1371/journal.ppat.1012209",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1371/journal.ppat.1006243": {
+   "DOI": "10.1371/journal.ppat.1006243",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1371/journal.ppat.1003231",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.1371/journal.ppat.1012209": {
+   "DOI": "10.1371/journal.ppat.1012209",
+   "sha256": "fa69dfe8c9809f11ed40cf3540e842db90bdc76acf388ca521acfc8baabc57be",
+   "status": 200,
+   "time": "2026-12-22T04:38:53+00:00",
+   "update-to": [
+    {
+     "DOI": "10.1371/journal.ppat.1003231",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202305225%2Cdoi%3A10.1002%2Fajh.27356%2Cdoi%3A10.1002%2Fajh.27551%2Cdoi%3A10.1002%2Fajh.27674%2Cdoi%3A10.1002%2Fhep.31546%2Cdoi%3A10.1002%2Fhep.32796%2Cdoi%3A10.1007%2Fs00299-023-03122-6%2Cdoi%3A10.1016%2Fj.ajpath.2024.10.009%2Cdoi%3A10.1016%2Fj.cell.2020.10.020%2Cdoi%3A10.1016%2Fj.celrep.2021.109498%2Cdoi%3A10.1016%2Fj.cimid.2020.101518%2Cdoi%3A10.1016%2Fj.conbuildmat.2021.123293%2Cdoi%3A10.1016%2Fj.conbuildmat.2026.146065%2Cdoi%3A10.1016%2Fj.ebiom.2019.05.001%2Cdoi%3A10.1016%2Fj.ebiom.2020.103041%2Cdoi%3A10.1016%2Fj.fuel.2024.131358%2Cdoi%3A10.1016%2Fj.gene.2022.146710%2Cdoi%3A10.1016%2Fj.imlet.2021.03.005%2Cdoi%3A10.1016%2Fj.omtn.2020.05.016%2Cdoi%3A10.1016%2Fj.scs.2023.105035%2Cdoi%3A10.1016%2Fj.smrv.2023.101751%2Cdoi%3A10.1038%2Fs41388-020-1309-1%2Cdoi%3A10.1038%2Fs41416-023-02433-5%2Cdoi%3A10.1038%2Fs41419-022-04543-z%2Cdoi%3A10.1038%2Fs41556-024-01455-2%2Cdoi%3A10.1038%2Fs41596-023-00940-6%2Cdoi%3A10.1038%2Fs41598-021-88549-1%2Cdoi%3A10.1038%2Fsrep46389%2Cdoi%3A10.1039%2Fd2dt90159e%2Cdoi%3A10.1080%2F15384101.2020.1853405%2Cdoi%3A10.1080%2F15548627.2020.1728082%2Cdoi%3A10.1126%2Fscience.adi0634%2Cdoi%3A10.1158%2F0008-5472.can-22-1136%2Cdoi%3A10.1186%2Fs13046-021-02194-0%2Cdoi%3A10.1371%2Fjournal.ppat.1006243%2Cdoi%3A10.1371%2Fjournal.ppat.1012209&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.2196/49133": {
+   "DOI": "10.2196/49133",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.2196/59722": {
+   "DOI": "10.2196/59722",
+   "sha256": "50776b200f6d9544046c8d731f5a608568a18d46e2de66f51233c3a1a53e696b",
+   "status": 200,
+   "time": "2026-12-22T04:38:57+00:00",
+   "update-to": [],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.2196%2F59722%2Cdoi%3A10.2337%2Fdb21-er01a%2Cdoi%3A10.3389%2Ffmicb.2020.621067%2Cdoi%3A10.3390%2Fijms21020594%2Cdoi%3A10.3390%2Fmolecules28237814&rows=5&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.2337/db11-0816": {
+   "DOI": "10.2337/db11-0816",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.2337/db21-er01a",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.2337/db21-er01a": {
+   "DOI": "10.2337/db21-er01a",
+   "sha256": "50776b200f6d9544046c8d731f5a608568a18d46e2de66f51233c3a1a53e696b",
+   "status": 200,
+   "time": "2026-12-22T04:38:57+00:00",
+   "update-to": [
+    {
+     "DOI": "10.2337/db11-0816",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.2196%2F59722%2Cdoi%3A10.2337%2Fdb21-er01a%2Cdoi%3A10.3389%2Ffmicb.2020.621067%2Cdoi%3A10.3390%2Fijms21020594%2Cdoi%3A10.3390%2Fmolecules28237814&rows=5&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.3389/fmicb.2018.02469": {
+   "DOI": "10.3389/fmicb.2018.02469",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.3389/fmicb.2020.621067",
+     "source": "publisher",
+     "type": "corrigendum"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.3389/fmicb.2020.621067": {
+   "DOI": "10.3389/fmicb.2020.621067",
+   "sha256": "50776b200f6d9544046c8d731f5a608568a18d46e2de66f51233c3a1a53e696b",
+   "status": 200,
+   "time": "2026-12-22T04:38:57+00:00",
+   "update-to": [
+    {
+     "DOI": "10.3389/fmicb.2018.02469",
+     "source": "publisher",
+     "type": "corrigendum"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.2196%2F59722%2Cdoi%3A10.2337%2Fdb21-er01a%2Cdoi%3A10.3389%2Ffmicb.2020.621067%2Cdoi%3A10.3390%2Fijms21020594%2Cdoi%3A10.3390%2Fmolecules28237814&rows=5&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.3390/ijms20092255": {
+   "DOI": "10.3390/ijms20092255",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.3390/ijms21020594",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.3390/ijms21020594": {
+   "DOI": "10.3390/ijms21020594",
+   "sha256": "50776b200f6d9544046c8d731f5a608568a18d46e2de66f51233c3a1a53e696b",
+   "status": 200,
+   "time": "2026-12-22T04:38:57+00:00",
+   "update-to": [
+    {
+     "DOI": "10.3390/ijms20092255",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.2196%2F59722%2Cdoi%3A10.2337%2Fdb21-er01a%2Cdoi%3A10.3389%2Ffmicb.2020.621067%2Cdoi%3A10.3390%2Fijms21020594%2Cdoi%3A10.3390%2Fmolecules28237814&rows=5&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.3390/molecules21050549": {
+   "DOI": "10.3390/molecules21050549",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.3390/molecules28237814",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.3390/molecules28237814": {
+   "DOI": "10.3390/molecules28237814",
+   "sha256": "50776b200f6d9544046c8d731f5a608568a18d46e2de66f51233c3a1a53e696b",
+   "status": 200,
+   "time": "2026-12-22T04:38:57+00:00",
+   "update-to": [
+    {
+     "DOI": "10.3390/molecules21050549",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "updated-by": [],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.2196%2F59722%2Cdoi%3A10.2337%2Fdb21-er01a%2Cdoi%3A10.3389%2Ffmicb.2020.621067%2Cdoi%3A10.3390%2Fijms21020594%2Cdoi%3A10.3390%2Fmolecules28237814&rows=5&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.4161/auto.6.6.12397": {
+   "DOI": "10.4161/auto.6.6.12397",
+   "sha256": "98261700cf392a3845dae9382d70f99cb3510d8224c30597722bed6a23f3405c",
+   "status": 200,
+   "time": "2026-12-22T04:38:20+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1080/15548627.2020.1728082",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Fadma.202106996%2Cdoi%3A10.1002%2Fajh.27283%2Cdoi%3A10.1002%2Fhep.29312%2Cdoi%3A10.1007%2Fs00299-009-0764-5%2Cdoi%3A10.1016%2Fj.ajpath.2017.11.011%2Cdoi%3A10.1016%2Fj.cell.2020.02.011%2Cdoi%3A10.1016%2Fj.celrep.2017.11.112%2Cdoi%3A10.1016%2Fj.chest.2016.11.036%2Cdoi%3A10.1016%2Fj.cimid.2018.06.004%2Cdoi%3A10.1016%2Fj.conbuildmat.2018.12.161%2Cdoi%3A10.1016%2Fj.ebiom.2019.02.012%2Cdoi%3A10.1016%2Fj.fuel.2023.128753%2Cdoi%3A10.1016%2Fj.gene.2019.02.030%2Cdoi%3A10.1016%2Fj.imlet.2020.06.009%2Cdoi%3A10.1016%2Fj.omtn.2017.07.007%2Cdoi%3A10.1016%2Fj.scs.2023.104748%2Cdoi%3A10.1016%2Fj.smrv.2021.101451%2Cdoi%3A10.1016%2Fj.softx.2019.100263%2Cdoi%3A10.1016%2Fj.softx.2022.101207%2Cdoi%3A10.1038%2Fs41419-019-1871-z%2Cdoi%3A10.1038%2Fs41556-017-0022-y%2Cdoi%3A10.1038%2Fs41596-020-0375-8%2Cdoi%3A10.1038%2Fsj.bjc.6602453%2Cdoi%3A10.1038%2Fsj.onc.1210729%2Cdoi%3A10.1038%2Fsrep20077%2Cdoi%3A10.1039%2Fc3dt50955a%2Cdoi%3A10.1126%2Fscience.aan6414%2Cdoi%3A10.1158%2F0008-5472.can-20-3827%2Cdoi%3A10.1186%2Fs13046-019-1262-4%2Cdoi%3A10.1371%2Fjournal.ppat.1003231%2Cdoi%3A10.2196%2F49133%2Cdoi%3A10.2337%2Fdb11-0816%2Cdoi%3A10.3389%2Ffmicb.2018.02469%2Cdoi%3A10.3390%2Fijms20092255%2Cdoi%3A10.3390%2Fmolecules21050549%2Cdoi%3A10.4161%2Fauto.6.6.12397&rows=36&select=DOI%2Cupdated-by%2Cupdate-to"
+  },
+  "10.4161/cc.27546": {
+   "DOI": "10.4161/cc.27546",
+   "sha256": "043628e311a39090d068bc019f3bf15485ec8c8417f211228934dd35f21f15b1",
+   "status": 200,
+   "time": "2026-12-22T04:38:24+00:00",
+   "update-to": [],
+   "updated-by": [
+    {
+     "DOI": "10.1080/15384101.2020.1853405",
+     "source": "publisher",
+     "type": "correction"
+    }
+   ],
+   "url": "https://api.crossref.org/works?filter=doi%3A10.4161%2Fcc.27546&rows=1&select=DOI%2Cupdated-by%2Cupdate-to"
+  }
+ },
+ "discovery": [
+  {
+   "article_doi": "10.1002/adma.202106996",
+   "notice_doi": "10.1002/adma.202305225",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1002/ajh.27283",
+   "notice_doi": "10.1002/ajh.27356",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1002/ajh.27283",
+   "notice_doi": "10.1002/ajh.27551",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1002/ajh.27283",
+   "notice_doi": "10.1002/ajh.27674",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1002/hep.29312",
+   "notice_doi": "10.1002/hep.31546",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1002/hep.29312",
+   "notice_doi": "10.1002/hep.32796",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1007/s00299-009-0764-5",
+   "notice_doi": "10.1007/s00299-023-03122-6",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.ajpath.2017.11.011",
+   "notice_doi": "10.1016/j.ajpath.2024.10.009",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.cell.2020.02.011",
+   "notice_doi": "10.1016/j.cell.2020.10.020",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.celrep.2017.11.112",
+   "notice_doi": "10.1016/j.celrep.2021.109498",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.cimid.2018.06.004",
+   "notice_doi": "10.1016/j.cimid.2020.101518",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.conbuildmat.2018.12.161",
+   "notice_doi": "10.1016/j.conbuildmat.2021.123293",
+   "via": [
+    "Crossref"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.conbuildmat.2018.12.161",
+   "notice_doi": "10.1016/j.conbuildmat.2026.146065",
+   "via": [
+    "Crossref"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.ebiom.2019.02.012",
+   "notice_doi": "10.1016/j.ebiom.2019.05.001",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.ebiom.2019.02.012",
+   "notice_doi": "10.1016/j.ebiom.2020.103041",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.fuel.2023.128753",
+   "notice_doi": "10.1016/j.fuel.2024.131358",
+   "via": [
+    "Crossref"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.gene.2019.02.030",
+   "notice_doi": "10.1016/j.gene.2022.146710",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.imlet.2020.06.009",
+   "notice_doi": "10.1016/j.imlet.2021.03.005",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.omtn.2017.07.007",
+   "notice_doi": "10.1016/j.omtn.2020.05.016",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.scs.2023.104748",
+   "notice_doi": "10.1016/j.scs.2023.105035",
+   "via": [
+    "Crossref"
+   ]
+  },
+  {
+   "article_doi": "10.1016/j.smrv.2021.101451",
+   "notice_doi": "10.1016/j.smrv.2023.101751",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1038/s41419-019-1871-z",
+   "notice_doi": "10.1038/s41419-022-04543-z",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1038/s41556-017-0022-y",
+   "notice_doi": "10.1038/s41556-024-01455-2",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1038/s41596-020-0375-8",
+   "notice_doi": "10.1038/s41596-023-00940-6",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1038/sj.bjc.6602453",
+   "notice_doi": "10.1038/s41416-023-02433-5",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1038/sj.onc.1210729",
+   "notice_doi": "10.1038/s41388-020-1309-1",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1038/srep20077",
+   "notice_doi": "10.1038/s41598-021-88549-1",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1038/srep20077",
+   "notice_doi": "10.1038/srep46389",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1039/c3dt50955a",
+   "notice_doi": "10.1039/d2dt90159e",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1126/science.aan6414",
+   "notice_doi": "10.1126/science.adi0634",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1158/0008-5472.can-20-3827",
+   "notice_doi": "10.1158/0008-5472.can-22-1136",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1186/s13046-019-1262-4",
+   "notice_doi": "10.1186/s13046-021-02194-0",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1371/journal.ppat.1003231",
+   "notice_doi": "10.1371/journal.ppat.1006243",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.1371/journal.ppat.1003231",
+   "notice_doi": "10.1371/journal.ppat.1012209",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.2196/49133",
+   "notice_doi": "10.2196/59722",
+   "via": [
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.2337/db11-0816",
+   "notice_doi": "10.2337/db21-er01a",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.3389/fmicb.2018.02469",
+   "notice_doi": "10.3389/fmicb.2020.621067",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.3390/ijms20092255",
+   "notice_doi": "10.3390/ijms21020594",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.3390/molecules21050549",
+   "notice_doi": "10.3390/molecules28237814",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.4161/auto.6.6.12397",
+   "notice_doi": "10.1080/15548627.2020.1728082",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  },
+  {
+   "article_doi": "10.4161/cc.27546",
+   "notice_doi": "10.1080/15384101.2020.1853405",
+   "via": [
+    "Crossref",
+    "MED"
+   ]
+  }
+ ],
+ "med": {
+  "15756274": {
+   "date": "2005-03-01",
+   "doi": "10.1038/sj.bjc.6602453",
+   "journal": "Br J Cancer",
+   "pmid": "15756274",
+   "relations": [
+    {
+     "id": "37723318",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "17700519": {
+   "date": "2007-08-13",
+   "doi": "10.1038/sj.onc.1210729",
+   "journal": "Oncogene",
+   "pmid": "17700519",
+   "relations": [
+    {
+     "id": "32427987",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "19697038": {
+   "date": "2009-08-21",
+   "doi": "10.1007/s00299-009-0764-5",
+   "journal": "Plant Cell Rep",
+   "pmid": "19697038",
+   "relations": [
+    {
+     "id": "38200200",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "20543569": {
+   "date": "2010-08-17",
+   "doi": "10.4161/auto.6.6.12397",
+   "journal": "Autophagy",
+   "pmid": "20543569",
+   "relations": [
+    {
+     "id": "32050845",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "21933988": {
+   "date": "2011-09-20",
+   "doi": "10.2337/db11-0816",
+   "journal": "Diabetes",
+   "pmid": "21933988",
+   "relations": [
+    {
+     "id": "33208401",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "23555247": {
+   "date": "2013-03-21",
+   "doi": "10.1371/journal.ppat.1003231",
+   "journal": "PLoS Pathog",
+   "pmid": "23555247",
+   "relations": [
+    {
+     "id": "28253362",
+     "source": "MED",
+     "type": "Erratum in"
+    },
+    {
+     "id": "38709723",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "23743481": {
+   "date": "2013-10-01",
+   "doi": "10.1039/c3dt50955a",
+   "journal": "Dalton Trans",
+   "pmid": "23743481",
+   "relations": [
+    {
+     "id": "36239286",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "24345738": {
+   "date": "2013-12-17",
+   "doi": "10.4161/cc.27546",
+   "journal": "Cell Cycle",
+   "pmid": "24345738",
+   "relations": [
+    {
+     "id": "33249987",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "26822278": {
+   "date": "2016-01-29",
+   "doi": "10.1038/srep20077",
+   "journal": "Sci Rep",
+   "pmid": "26822278",
+   "relations": [
+    {
+     "id": "28753198",
+     "source": "MED",
+     "type": "Erratum in"
+    },
+    {
+     "id": "33883669",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "27128890": {
+   "date": "2016-04-26",
+   "doi": "10.3390/molecules21050549",
+   "journal": "Molecules",
+   "pmid": "27128890",
+   "relations": [
+    {
+     "id": "38067667",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "27940189": {
+   "date": "2016-12-06",
+   "doi": "10.1016/j.chest.2016.11.036",
+   "journal": "Chest",
+   "pmid": "27940189",
+   "relations": [
+    {
+     "id": "28599924",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28693775",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28693776",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28797393",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28797394",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28889881",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28889882",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28889883",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28889884",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28889894",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28889895",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28991549",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "28991550",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "30044741",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "30044742",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "31362775",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "32252799",
+     "source": "MED",
+     "type": "Comment in"
+    }
+   ]
+  },
+  "28253362": {
+   "date": "2017-03-02",
+   "doi": "10.1371/journal.ppat.1006243",
+   "journal": "PLoS Pathog",
+   "pmid": "28253362",
+   "relations": [
+    {
+     "id": "23555247",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "28605041": {
+   "date": "2017-09-29",
+   "doi": "10.1002/hep.29312",
+   "journal": "Hepatology",
+   "pmid": "28605041",
+   "relations": [
+    {
+     "id": "33464579",
+     "source": "MED",
+     "type": "Erratum in"
+    },
+    {
+     "id": "36285458",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "28753198": {
+   "date": "2017-06-30",
+   "doi": "10.1038/srep46389",
+   "journal": "Sci Rep",
+   "pmid": "28753198",
+   "relations": [
+    {
+     "id": "26822278",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "28918035": {
+   "date": "2017-07-08",
+   "doi": "10.1016/j.omtn.2017.07.007",
+   "journal": "Mol Ther Nucleic Acids",
+   "pmid": "28918035",
+   "relations": [
+    {
+     "id": "32464550",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "29192133": {
+   "date": "2017-11-30",
+   "doi": "10.1126/science.aan6414",
+   "journal": "Science",
+   "pmid": "29192133",
+   "relations": [
+    {
+     "id": "37023207",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "29248459": {
+   "date": "2017-12-15",
+   "doi": "10.1016/j.ajpath.2017.11.011",
+   "journal": "Am J Pathol",
+   "pmid": "29248459",
+   "relations": [
+    {
+     "id": "39522558",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "29298430": {
+   "date": "2018-01-01",
+   "doi": "10.1016/j.celrep.2017.11.112",
+   "journal": "Cell Rep",
+   "pmid": "29298430",
+   "relations": [
+    {
+     "id": "34380044",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "29358703": {
+   "date": "2018-01-22",
+   "doi": "10.1038/s41556-017-0022-y",
+   "journal": "Nat Cell Biol",
+   "pmid": "29358703",
+   "relations": [
+    {
+     "id": "29523873",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "38877086",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "30245046": {
+   "date": "2018-06-15",
+   "doi": "10.1016/j.cimid.2018.06.004",
+   "journal": "Comp Immunol Microbiol Infect Dis",
+   "pmid": "30245046",
+   "relations": [
+    {
+     "id": "32693195",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "30515134": {
+   "date": "2018-11-20",
+   "doi": "10.3389/fmicb.2018.02469",
+   "journal": "Front Microbiol",
+   "pmid": "30515134",
+   "relations": [
+    {
+     "id": "33552031",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "30772517": {
+   "date": "2019-02-15",
+   "doi": "10.1016/j.gene.2019.02.030",
+   "journal": "Gene",
+   "pmid": "30772517",
+   "relations": [
+    {
+     "id": "35816929",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "30876762": {
+   "date": "2019-03-12",
+   "doi": "10.1016/j.ebiom.2019.02.012",
+   "journal": "EBioMedicine",
+   "pmid": "30876762",
+   "relations": [
+    {
+     "id": "31097408",
+     "source": "MED",
+     "type": "Erratum in"
+    },
+    {
+     "id": "33418498",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "31067781": {
+   "date": "2019-05-07",
+   "doi": "10.3390/ijms20092255",
+   "journal": "Int J Mol Sci",
+   "pmid": "31067781",
+   "relations": [
+    {
+     "id": "31963372",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "31097408": {
+   "date": "2019-05-14",
+   "doi": "10.1016/j.ebiom.2019.05.001",
+   "journal": "EBioMedicine",
+   "pmid": "31097408",
+   "relations": [
+    {
+     "id": "30876762",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "31200745": {
+   "date": "2019-06-14",
+   "doi": "10.1186/s13046-019-1262-4",
+   "journal": "J Exp Clin Cancer Res",
+   "pmid": "31200745",
+   "relations": [
+    {
+     "id": "34886900",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "31511498": {
+   "date": "2019-09-11",
+   "doi": "10.1038/s41419-019-1871-z",
+   "journal": "Cell Death Dis",
+   "pmid": "31511498",
+   "relations": [
+    {
+     "id": "35078992",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "31963372": {
+   "date": "2020-01-16",
+   "doi": "10.3390/ijms21020594",
+   "journal": "Int J Mol Sci",
+   "pmid": "31963372",
+   "relations": [
+    {
+     "id": "31067781",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "32050845": {
+   "date": "2020-02-12",
+   "doi": "10.1080/15548627.2020.1728082",
+   "journal": "Autophagy",
+   "pmid": "32050845",
+   "relations": [
+    {
+     "id": "20543569",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "32109416": {
+   "date": "2020-02-27",
+   "doi": "10.1016/j.cell.2020.02.011",
+   "journal": "Cell",
+   "pmid": "32109416",
+   "relations": [
+    {
+     "id": "32242157",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "33125894",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "32427987": {
+   "date": "2020-06-01",
+   "doi": "10.1038/s41388-020-1309-1",
+   "journal": "Oncogene",
+   "pmid": "32427987",
+   "relations": [
+    {
+     "id": "17700519",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "32464550": {
+   "date": "2020-05-25",
+   "doi": "10.1016/j.omtn.2020.05.016",
+   "journal": "Mol Ther Nucleic Acids",
+   "pmid": "32464550",
+   "relations": [
+    {
+     "id": "28918035",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "32554050": {
+   "date": "2020-06-15",
+   "doi": "10.1016/j.imlet.2020.06.009",
+   "journal": "Immunol Lett",
+   "pmid": "32554050",
+   "relations": [
+    {
+     "id": "33863598",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "32693195": {
+   "date": "2020-07-18",
+   "doi": "10.1016/j.cimid.2020.101518",
+   "journal": "Comp Immunol Microbiol Infect Dis",
+   "pmid": "32693195",
+   "relations": [
+    {
+     "id": "30245046",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "32807906": {
+   "date": "2020-08-17",
+   "doi": "10.1038/s41596-020-0375-8",
+   "journal": "Nat Protoc",
+   "pmid": "32807906",
+   "relations": [
+    {
+     "id": "38030942",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "33125894": {
+   "date": "2020-10-01",
+   "doi": "10.1016/j.cell.2020.10.020",
+   "journal": "Cell",
+   "pmid": "33125894",
+   "relations": [
+    {
+     "id": "32109416",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "33208401": {
+   "date": "2020-11-18",
+   "doi": "10.2337/db21-er01a",
+   "journal": "Diabetes",
+   "pmid": "33208401",
+   "relations": [
+    {
+     "id": "21933988",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "33249987": {
+   "date": "2020-11-29",
+   "doi": "10.1080/15384101.2020.1853405",
+   "journal": "Cell Cycle",
+   "pmid": "33249987",
+   "relations": [
+    {
+     "id": "24345738",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "33418498": {
+   "date": "2021-01-06",
+   "doi": "10.1016/j.ebiom.2020.103041",
+   "journal": "EBioMedicine",
+   "pmid": "33418498",
+   "relations": [
+    {
+     "id": "30876762",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "33464579": {
+   "date": "2020-09-24",
+   "doi": "10.1002/hep.31546",
+   "journal": "Hepatology",
+   "pmid": "33464579",
+   "relations": [
+    {
+     "id": "28605041",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "33552031": {
+   "date": "2021-01-20",
+   "doi": "10.3389/fmicb.2020.621067",
+   "journal": "Front Microbiol",
+   "pmid": "33552031",
+   "relations": [
+    {
+     "id": "30515134",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "33618187": {
+   "date": "2021-01-23",
+   "doi": "10.1016/j.smrv.2021.101451",
+   "journal": "Sleep Med Rev",
+   "pmid": "33618187",
+   "relations": [
+    {
+     "id": "36702726",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "33863598": {
+   "date": "2021-04-15",
+   "doi": "10.1016/j.imlet.2021.03.005",
+   "journal": "Immunol Lett",
+   "pmid": "33863598",
+   "relations": [
+    {
+     "id": "32554050",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "33883669": {
+   "date": "2021-04-21",
+   "doi": "10.1038/s41598-021-88549-1",
+   "journal": "Sci Rep",
+   "pmid": "33883669",
+   "relations": [
+    {
+     "id": "26822278",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "34003774": {
+   "date": "2021-03-18",
+   "doi": "10.1158/0008-5472.can-20-3827",
+   "journal": "Cancer Res",
+   "pmid": "34003774",
+   "relations": [
+    {
+     "id": "35661201",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "34380044": {
+   "date": "2021-08-01",
+   "doi": "10.1016/j.celrep.2021.109498",
+   "journal": "Cell Rep",
+   "pmid": "34380044",
+   "relations": [
+    {
+     "id": "29298430",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "34626026": {
+   "date": "2021-10-19",
+   "doi": "10.1002/adma.202106996",
+   "journal": "Adv Mater",
+   "pmid": "34626026",
+   "relations": [
+    {
+     "id": "37534385",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "34886900": {
+   "date": "2021-12-09",
+   "doi": "10.1186/s13046-021-02194-0",
+   "journal": "J Exp Clin Cancer Res",
+   "pmid": "34886900",
+   "relations": [
+    {
+     "id": "31200745",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "35078992": {
+   "date": "2022-01-25",
+   "doi": "10.1038/s41419-022-04543-z",
+   "journal": "Cell Death Dis",
+   "pmid": "35078992",
+   "relations": [
+    {
+     "id": "31511498",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "35661201": {
+   "date": "2022-06-01",
+   "doi": "10.1158/0008-5472.can-22-1136",
+   "journal": "Cancer Res",
+   "pmid": "35661201",
+   "relations": [
+    {
+     "id": "34003774",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "35816929": {
+   "date": "2022-07-08",
+   "doi": "10.1016/j.gene.2022.146710",
+   "journal": "Gene",
+   "pmid": "35816929",
+   "relations": [
+    {
+     "id": "30772517",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "36239286": {
+   "date": "2022-10-25",
+   "doi": "10.1039/d2dt90159e",
+   "journal": "Dalton Trans",
+   "pmid": "36239286",
+   "relations": [
+    {
+     "id": "23743481",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "36285458": {
+   "date": "2022-10-26",
+   "doi": "10.1002/hep.32796",
+   "journal": "Hepatology",
+   "pmid": "36285458",
+   "relations": [
+    {
+     "id": "28605041",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "36702726": {
+   "date": "2023-01-24",
+   "doi": "10.1016/j.smrv.2023.101751",
+   "journal": "Sleep Med Rev",
+   "pmid": "36702726",
+   "relations": [
+    {
+     "id": "33618187",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "37023207": {
+   "date": "2023-04-06",
+   "doi": "10.1126/science.adi0634",
+   "journal": "Science",
+   "pmid": "37023207",
+   "relations": [
+    {
+     "id": "29192133",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "37534385": {
+   "date": "2023-08-01",
+   "doi": "10.1002/adma.202305225",
+   "journal": "Adv Mater",
+   "pmid": "37534385",
+   "relations": [
+    {
+     "id": "34626026",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "37723318": {
+   "date": "2023-10-01",
+   "doi": "10.1038/s41416-023-02433-5",
+   "journal": "Br J Cancer",
+   "pmid": "37723318",
+   "relations": [
+    {
+     "id": "15756274",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "38030942": {
+   "date": "2024-04-01",
+   "doi": "10.1038/s41596-023-00940-6",
+   "journal": "Nat Protoc",
+   "pmid": "38030942",
+   "relations": [
+    {
+     "id": "32807906",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "38067667": {
+   "date": "2023-11-28",
+   "doi": "10.3390/molecules28237814",
+   "journal": "Molecules",
+   "pmid": "38067667",
+   "relations": [
+    {
+     "id": "27128890",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "38200200": {
+   "date": "2024-01-11",
+   "doi": "10.1007/s00299-023-03122-6",
+   "journal": "Plant Cell Rep",
+   "pmid": "38200200",
+   "relations": [
+    {
+     "id": "19697038",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "38504387": {
+   "date": "2024-03-19",
+   "doi": "10.1002/ajh.27283",
+   "journal": "Am J Hematol",
+   "pmid": "38504387",
+   "relations": [
+    {
+     "id": "38712755",
+     "source": "MED",
+     "type": "Erratum in"
+    },
+    {
+     "id": "39665297",
+     "source": "MED",
+     "type": "Erratum in"
+    },
+    {
+     "id": "40183142",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "38517472": {
+   "date": "2024-03-22",
+   "doi": "10.2196/49133",
+   "journal": "JMIR Form Res",
+   "pmid": "38517472",
+   "relations": [
+    {
+     "id": "38713906",
+     "source": "MED",
+     "type": "Erratum in"
+    }
+   ]
+  },
+  "38709723": {
+   "date": "2024-05-06",
+   "doi": "10.1371/journal.ppat.1012209",
+   "journal": "PLoS Pathog",
+   "pmid": "38709723",
+   "relations": [
+    {
+     "id": "23555247",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "38712755": {
+   "date": "2024-05-07",
+   "doi": "10.1002/ajh.27356",
+   "journal": "Am J Hematol",
+   "pmid": "38712755",
+   "relations": [
+    {
+     "id": "38504387",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "38713906": {
+   "date": "2024-05-07",
+   "doi": "10.2196/59722",
+   "journal": "JMIR Form Res",
+   "pmid": "38713906",
+   "relations": [
+    {
+     "id": "38517472",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "38877086": {
+   "date": "2024-07-01",
+   "doi": "10.1038/s41556-024-01455-2",
+   "journal": "Nat Cell Biol",
+   "pmid": "38877086",
+   "relations": [
+    {
+     "id": "29358703",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "39522558": {
+   "date": "2024-11-07",
+   "doi": "10.1016/j.ajpath.2024.10.009",
+   "journal": "Am J Pathol",
+   "pmid": "39522558",
+   "relations": [
+    {
+     "id": "29248459",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "39665297": {
+   "date": "2024-12-12",
+   "doi": "10.1002/ajh.27551",
+   "journal": "Am J Hematol",
+   "pmid": "39665297",
+   "relations": [
+    {
+     "id": "38504387",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "40183142": {
+   "date": "2025-04-04",
+   "doi": "10.1002/ajh.27674",
+   "journal": "Am J Hematol",
+   "pmid": "40183142",
+   "relations": [
+    {
+     "id": "38504387",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "first_utc": "2026-12-22T04:38:03+00:00",
+  "mode": "pairs",
+  "n_notices": 41,
+  "origin": "article_doi",
+  "query": "From 37 article DOIs including 32 selected from W. Hepkema (2026), doi:10.5281/zenodo.21133475, CC BY 4.0. Normalized, hash sampled.",
+  "retrieved_utc": "2026-12-22T04:38:57+00:00",
+  "seed_count": 37
+ },
+ "pairs": [
+  [
+   "10.1002/adma.202106996",
+   "10.1002/adma.202305225"
+  ],
+  [
+   "10.1002/ajh.27283",
+   "10.1002/ajh.27356"
+  ],
+  [
+   "10.1002/ajh.27283",
+   "10.1002/ajh.27551"
+  ],
+  [
+   "10.1002/ajh.27283",
+   "10.1002/ajh.27674"
+  ],
+  [
+   "10.1002/hep.29312",
+   "10.1002/hep.31546"
+  ],
+  [
+   "10.1002/hep.29312",
+   "10.1002/hep.32796"
+  ],
+  [
+   "10.1007/s00299-009-0764-5",
+   "10.1007/s00299-023-03122-6"
+  ],
+  [
+   "10.1016/j.ajpath.2017.11.011",
+   "10.1016/j.ajpath.2024.10.009"
+  ],
+  [
+   "10.1016/j.cell.2020.02.011",
+   "10.1016/j.cell.2020.10.020"
+  ],
+  [
+   "10.1016/j.celrep.2017.11.112",
+   "10.1016/j.celrep.2021.109498"
+  ],
+  [
+   "10.1016/j.cimid.2018.06.004",
+   "10.1016/j.cimid.2020.101518"
+  ],
+  [
+   "10.1016/j.conbuildmat.2018.12.161",
+   "10.1016/j.conbuildmat.2021.123293"
+  ],
+  [
+   "10.1016/j.conbuildmat.2018.12.161",
+   "10.1016/j.conbuildmat.2026.146065"
+  ],
+  [
+   "10.1016/j.ebiom.2019.02.012",
+   "10.1016/j.ebiom.2019.05.001"
+  ],
+  [
+   "10.1016/j.ebiom.2019.02.012",
+   "10.1016/j.ebiom.2020.103041"
+  ],
+  [
+   "10.1016/j.fuel.2023.128753",
+   "10.1016/j.fuel.2024.131358"
+  ],
+  [
+   "10.1016/j.gene.2019.02.030",
+   "10.1016/j.gene.2022.146710"
+  ],
+  [
+   "10.1016/j.imlet.2020.06.009",
+   "10.1016/j.imlet.2021.03.005"
+  ],
+  [
+   "10.1016/j.omtn.2017.07.007",
+   "10.1016/j.omtn.2020.05.016"
+  ],
+  [
+   "10.1016/j.scs.2023.104748",
+   "10.1016/j.scs.2023.105035"
+  ],
+  [
+   "10.1016/j.smrv.2021.101451",
+   "10.1016/j.smrv.2023.101751"
+  ],
+  [
+   "10.1038/s41419-019-1871-z",
+   "10.1038/s41419-022-04543-z"
+  ],
+  [
+   "10.1038/s41556-017-0022-y",
+   "10.1038/s41556-024-01455-2"
+  ],
+  [
+   "10.1038/s41596-020-0375-8",
+   "10.1038/s41596-023-00940-6"
+  ],
+  [
+   "10.1038/sj.bjc.6602453",
+   "10.1038/s41416-023-02433-5"
+  ],
+  [
+   "10.1038/sj.onc.1210729",
+   "10.1038/s41388-020-1309-1"
+  ],
+  [
+   "10.1038/srep20077",
+   "10.1038/s41598-021-88549-1"
+  ],
+  [
+   "10.1038/srep20077",
+   "10.1038/srep46389"
+  ],
+  [
+   "10.1039/c3dt50955a",
+   "10.1039/d2dt90159e"
+  ],
+  [
+   "10.1126/science.aan6414",
+   "10.1126/science.adi0634"
+  ],
+  [
+   "10.1158/0008-5472.can-20-3827",
+   "10.1158/0008-5472.can-22-1136"
+  ],
+  [
+   "10.1186/s13046-019-1262-4",
+   "10.1186/s13046-021-02194-0"
+  ],
+  [
+   "10.1371/journal.ppat.1003231",
+   "10.1371/journal.ppat.1006243"
+  ],
+  [
+   "10.1371/journal.ppat.1003231",
+   "10.1371/journal.ppat.1012209"
+  ],
+  [
+   "10.2196/49133",
+   "10.2196/59722"
+  ],
+  [
+   "10.2337/db11-0816",
+   "10.2337/db21-er01a"
+  ],
+  [
+   "10.3389/fmicb.2018.02469",
+   "10.3389/fmicb.2020.621067"
+  ],
+  [
+   "10.3390/ijms20092255",
+   "10.3390/ijms21020594"
+  ],
+  [
+   "10.3390/molecules21050549",
+   "10.3390/molecules28237814"
+  ],
+  [
+   "10.4161/auto.6.6.12397",
+   "10.1080/15548627.2020.1728082"
+  ],
+  [
+   "10.4161/cc.27546",
+   "10.1080/15384101.2020.1853405"
+  ]
+ ],
+ "requests": [
+  {
+   "hit_count": 13,
+   "page_records": 13,
+   "sha256": "03503d22c495db5dfa5910bb44ffd243de02dc03472fa8319f549be6d1c865ba",
+   "status": 200,
+   "time": "2026-12-22T04:38:03+00:00",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1002%2Fadma.202106996%22+OR+DOI%3A%2210.1002%2Fajh.27283%22+OR+DOI%3A%2210.1002%2Fhep.29312%22+OR+DOI%3A%2210.1007%2Fs00299-009-0764-5%22+OR+DOI%3A%2210.1016%2Fj.ajpath.2017.11.011%22+OR+DOI%3A%2210.1016%2Fj.cell.2020.02.011%22+OR+DOI%3A%2210.1016%2Fj.celrep.2017.11.112%22+OR+DOI%3A%2210.1016%2Fj.chest.2016.11.036%22+OR+DOI%3A%2210.1016%2Fj.cimid.2018.06.004%22+OR+DOI%3A%2210.1016%2Fj.conbuildmat.2018.12.161%22+OR+DOI%3A%2210.1016%2Fj.ebiom.2019.02.012%22+OR+DOI%3A%2210.1016%2Fj.fuel.2023.128753%22+OR+DOI%3A%2210.1016%2Fj.gene.2019.02.030%22+OR+DOI%3A%2210.1016%2Fj.imlet.2020.06.009%22+OR+DOI%3A%2210.1016%2Fj.omtn.2017.07.007%22+OR+DOI%3A%2210.1016%2Fj.scs.2023.104748%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+  },
+  {
+   "hit_count": 14,
+   "page_records": 14,
+   "sha256": "923fb8d3562d4737f8b49abea9c9c0d7b39e68a1a13647047cf748ab55851f3d",
+   "status": 200,
+   "time": "2026-12-22T04:38:10+00:00",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1016%2Fj.smrv.2021.101451%22+OR+DOI%3A%2210.1016%2Fj.softx.2019.100263%22+OR+DOI%3A%2210.1016%2Fj.softx.2022.101207%22+OR+DOI%3A%2210.1038%2Fs41419-019-1871-z%22+OR+DOI%3A%2210.1038%2Fs41556-017-0022-y%22+OR+DOI%3A%2210.1038%2Fs41596-020-0375-8%22+OR+DOI%3A%2210.1038%2Fsj.bjc.6602453%22+OR+DOI%3A%2210.1038%2Fsj.onc.1210729%22+OR+DOI%3A%2210.1038%2Fsrep20077%22+OR+DOI%3A%2210.1039%2Fc3dt50955a%22+OR+DOI%3A%2210.1126%2Fscience.aan6414%22+OR+DOI%3A%2210.1158%2F0008-5472.can-20-3827%22+OR+DOI%3A%2210.1186%2Fs13046-019-1262-4%22+OR+DOI%3A%2210.1371%2Fjournal.ppat.1003231%22+OR+DOI%3A%2210.2196%2F49133%22+OR+DOI%3A%2210.2337%2Fdb11-0816%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+  },
+  {
+   "hit_count": 5,
+   "page_records": 5,
+   "sha256": "0790810f5b40f56f49ffc0396e9c687f62f21fa036775476ee5f739bdc4a4cda",
+   "status": 200,
+   "time": "2026-12-22T04:38:15+00:00",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.3389%2Ffmicb.2018.02469%22+OR+DOI%3A%2210.3390%2Fijms20092255%22+OR+DOI%3A%2210.3390%2Fmolecules21050549%22+OR+DOI%3A%2210.4161%2Fauto.6.6.12397%22+OR+DOI%3A%2210.4161%2Fcc.27546%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+  },
+  {
+   "hit_count": 35,
+   "page_records": 35,
+   "sha256": "b8e212b9ca913707ff65e314287e2f107b9507ba961d50e0c2a80aebb2064093",
+   "status": 200,
+   "time": "2026-12-22T04:38:30+00:00",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A28253362+OR+EXT_ID%3A28753198+OR+EXT_ID%3A31097408+OR+EXT_ID%3A31963372+OR+EXT_ID%3A32050845+OR+EXT_ID%3A32427987+OR+EXT_ID%3A32464550+OR+EXT_ID%3A32693195+OR+EXT_ID%3A33125894+OR+EXT_ID%3A33208401+OR+EXT_ID%3A33249987+OR+EXT_ID%3A33418498+OR+EXT_ID%3A33464579+OR+EXT_ID%3A33552031+OR+EXT_ID%3A33863598+OR+EXT_ID%3A33883669+OR+EXT_ID%3A34380044+OR+EXT_ID%3A34886900+OR+EXT_ID%3A35078992+OR+EXT_ID%3A35661201+OR+EXT_ID%3A35816929+OR+EXT_ID%3A36239286+OR+EXT_ID%3A36285458+OR+EXT_ID%3A36702726+OR+EXT_ID%3A37023207+OR+EXT_ID%3A37534385+OR+EXT_ID%3A37723318+OR+EXT_ID%3A38030942+OR+EXT_ID%3A38067667+OR+EXT_ID%3A38200200+OR+EXT_ID%3A38709723+OR+EXT_ID%3A38712755+OR+EXT_ID%3A38713906+OR+EXT_ID%3A38877086+OR+EXT_ID%3A39522558%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+  },
+  {
+   "hit_count": 2,
+   "page_records": 2,
+   "sha256": "c575ec1e9b7eb51dff643f80885c16e05a9d513b84f08cddcf89689410c88292",
+   "status": 200,
+   "time": "2026-12-22T04:38:33+00:00",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A39665297+OR+EXT_ID%3A40183142%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+  },
+  {
+   "hit_count": 13,
+   "page_records": 13,
+   "sha256": "109d7df24b4ca08b20b1f1ac220d4b50842b8fbd14b86b543fc0405717595d36",
+   "status": 200,
+   "time": "2026-12-22T04:38:37+00:00",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1002%2Fadma.202305225%22+OR+DOI%3A%2210.1002%2Fajh.27356%22+OR+DOI%3A%2210.1002%2Fajh.27551%22+OR+DOI%3A%2210.1002%2Fajh.27674%22+OR+DOI%3A%2210.1002%2Fhep.31546%22+OR+DOI%3A%2210.1002%2Fhep.32796%22+OR+DOI%3A%2210.1007%2Fs00299-023-03122-6%22+OR+DOI%3A%2210.1016%2Fj.ajpath.2024.10.009%22+OR+DOI%3A%2210.1016%2Fj.cell.2020.10.020%22+OR+DOI%3A%2210.1016%2Fj.celrep.2021.109498%22+OR+DOI%3A%2210.1016%2Fj.cimid.2020.101518%22+OR+DOI%3A%2210.1016%2Fj.conbuildmat.2021.123293%22+OR+DOI%3A%2210.1016%2Fj.conbuildmat.2026.146065%22+OR+DOI%3A%2210.1016%2Fj.ebiom.2019.05.001%22+OR+DOI%3A%2210.1016%2Fj.ebiom.2020.103041%22+OR+DOI%3A%2210.1016%2Fj.fuel.2024.131358%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+  },
+  {
+   "hit_count": 15,
+   "page_records": 15,
+   "sha256": "2f05a6588e4232362b86c6e616f4a104dc63be890c213586e24afc1acf99dcc0",
+   "status": 200,
+   "time": "2026-12-22T04:38:42+00:00",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1016%2Fj.gene.2022.146710%22+OR+DOI%3A%2210.1016%2Fj.imlet.2021.03.005%22+OR+DOI%3A%2210.1016%2Fj.omtn.2020.05.016%22+OR+DOI%3A%2210.1016%2Fj.scs.2023.105035%22+OR+DOI%3A%2210.1016%2Fj.smrv.2023.101751%22+OR+DOI%3A%2210.1038%2Fs41388-020-1309-1%22+OR+DOI%3A%2210.1038%2Fs41416-023-02433-5%22+OR+DOI%3A%2210.1038%2Fs41419-022-04543-z%22+OR+DOI%3A%2210.1038%2Fs41556-024-01455-2%22+OR+DOI%3A%2210.1038%2Fs41596-023-00940-6%22+OR+DOI%3A%2210.1038%2Fs41598-021-88549-1%22+OR+DOI%3A%2210.1038%2Fsrep46389%22+OR+DOI%3A%2210.1039%2Fd2dt90159e%22+OR+DOI%3A%2210.1080%2F15384101.2020.1853405%22+OR+DOI%3A%2210.1080%2F15548627.2020.1728082%22+OR+DOI%3A%2210.1126%2Fscience.adi0634%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+  },
+  {
+   "hit_count": 9,
+   "page_records": 9,
+   "sha256": "ecd43b503319fd44fa0cd5778f8cdf4049d694f64b541098ca761d7e73545465",
+   "status": 200,
+   "time": "2026-12-22T04:38:46+00:00",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1158%2F0008-5472.can-22-1136%22+OR+DOI%3A%2210.1186%2Fs13046-021-02194-0%22+OR+DOI%3A%2210.1371%2Fjournal.ppat.1006243%22+OR+DOI%3A%2210.1371%2Fjournal.ppat.1012209%22+OR+DOI%3A%2210.2196%2F59722%22+OR+DOI%3A%2210.2337%2Fdb21-er01a%22+OR+DOI%3A%2210.3389%2Ffmicb.2020.621067%22+OR+DOI%3A%2210.3390%2Fijms21020594%22+OR+DOI%3A%2210.3390%2Fmolecules28237814%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+  }
+ ],
+ "schema": 1,
+ "seeds": [
+  {
+   "article_doi": "10.1002/adma.202106996",
+   "article_pmid": "34626026",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1002/adma.202305225"
+   ],
+   "target_pmids": [
+    "37534385"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1002/ajh.27283",
+   "article_pmid": "38504387",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1002/ajh.27356",
+    "10.1002/ajh.27551",
+    "10.1002/ajh.27674"
+   ],
+   "target_pmids": [
+    "38712755",
+    "39665297",
+    "40183142"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1002/hep.29312",
+   "article_pmid": "28605041",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1002/hep.31546",
+    "10.1002/hep.32796"
+   ],
+   "target_pmids": [
+    "33464579",
+    "36285458"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1007/s00299-009-0764-5",
+   "article_pmid": "19697038",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1007/s00299-023-03122-6"
+   ],
+   "target_pmids": [
+    "38200200"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.ajpath.2017.11.011",
+   "article_pmid": "29248459",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.ajpath.2024.10.009"
+   ],
+   "target_pmids": [
+    "39522558"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.cell.2020.02.011",
+   "article_pmid": "32109416",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.cell.2020.10.020"
+   ],
+   "target_pmids": [
+    "33125894"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.celrep.2017.11.112",
+   "article_pmid": "29298430",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.celrep.2021.109498"
+   ],
+   "target_pmids": [
+    "34380044"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.chest.2016.11.036",
+   "article_pmid": "27940189",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [],
+   "target_pmids": [],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.cimid.2018.06.004",
+   "article_pmid": "30245046",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.cimid.2020.101518"
+   ],
+   "target_pmids": [
+    "32693195"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.conbuildmat.2018.12.161",
+   "article_pmid": "",
+   "cr_usable": true,
+   "med_matches": 0,
+   "target_dois": [
+    "10.1016/j.conbuildmat.2021.123293",
+    "10.1016/j.conbuildmat.2026.146065"
+   ],
+   "target_pmids": [],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.ebiom.2019.02.012",
+   "article_pmid": "30876762",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.ebiom.2019.05.001",
+    "10.1016/j.ebiom.2020.103041"
+   ],
+   "target_pmids": [
+    "31097408",
+    "33418498"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.fuel.2023.128753",
+   "article_pmid": "",
+   "cr_usable": true,
+   "med_matches": 0,
+   "target_dois": [
+    "10.1016/j.fuel.2024.131358"
+   ],
+   "target_pmids": [],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.gene.2019.02.030",
+   "article_pmid": "30772517",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.gene.2022.146710"
+   ],
+   "target_pmids": [
+    "35816929"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.imlet.2020.06.009",
+   "article_pmid": "32554050",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.imlet.2021.03.005"
+   ],
+   "target_pmids": [
+    "33863598"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.omtn.2017.07.007",
+   "article_pmid": "28918035",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.omtn.2020.05.016"
+   ],
+   "target_pmids": [
+    "32464550"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.scs.2023.104748",
+   "article_pmid": "",
+   "cr_usable": true,
+   "med_matches": 0,
+   "target_dois": [
+    "10.1016/j.scs.2023.105035"
+   ],
+   "target_pmids": [],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.smrv.2021.101451",
+   "article_pmid": "33618187",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1016/j.smrv.2023.101751"
+   ],
+   "target_pmids": [
+    "36702726"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.softx.2019.100263",
+   "article_pmid": "",
+   "cr_usable": true,
+   "med_matches": 0,
+   "target_dois": [],
+   "target_pmids": [],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1016/j.softx.2022.101207",
+   "article_pmid": "",
+   "cr_usable": true,
+   "med_matches": 0,
+   "target_dois": [],
+   "target_pmids": [],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1038/s41419-019-1871-z",
+   "article_pmid": "31511498",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1038/s41419-022-04543-z"
+   ],
+   "target_pmids": [
+    "35078992"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1038/s41556-017-0022-y",
+   "article_pmid": "29358703",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1038/s41556-024-01455-2"
+   ],
+   "target_pmids": [
+    "38877086"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1038/s41596-020-0375-8",
+   "article_pmid": "32807906",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1038/s41596-023-00940-6"
+   ],
+   "target_pmids": [
+    "38030942"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1038/sj.bjc.6602453",
+   "article_pmid": "15756274",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1038/s41416-023-02433-5"
+   ],
+   "target_pmids": [
+    "37723318"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1038/sj.onc.1210729",
+   "article_pmid": "17700519",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1038/s41388-020-1309-1"
+   ],
+   "target_pmids": [
+    "32427987"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1038/srep20077",
+   "article_pmid": "26822278",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1038/s41598-021-88549-1",
+    "10.1038/srep46389"
+   ],
+   "target_pmids": [
+    "28753198",
+    "33883669"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1039/c3dt50955a",
+   "article_pmid": "23743481",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1039/d2dt90159e"
+   ],
+   "target_pmids": [
+    "36239286"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1126/science.aan6414",
+   "article_pmid": "29192133",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1126/science.adi0634"
+   ],
+   "target_pmids": [
+    "37023207"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1158/0008-5472.can-20-3827",
+   "article_pmid": "34003774",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1158/0008-5472.can-22-1136"
+   ],
+   "target_pmids": [
+    "35661201"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1186/s13046-019-1262-4",
+   "article_pmid": "31200745",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1186/s13046-021-02194-0"
+   ],
+   "target_pmids": [
+    "34886900"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.1371/journal.ppat.1003231",
+   "article_pmid": "23555247",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1371/journal.ppat.1006243",
+    "10.1371/journal.ppat.1012209"
+   ],
+   "target_pmids": [
+    "28253362",
+    "38709723"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.2196/49133",
+   "article_pmid": "38517472",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [],
+   "target_pmids": [
+    "38713906"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.2337/db11-0816",
+   "article_pmid": "21933988",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.2337/db21-er01a"
+   ],
+   "target_pmids": [
+    "33208401"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.3389/fmicb.2018.02469",
+   "article_pmid": "30515134",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.3389/fmicb.2020.621067"
+   ],
+   "target_pmids": [
+    "33552031"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.3390/ijms20092255",
+   "article_pmid": "31067781",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.3390/ijms21020594"
+   ],
+   "target_pmids": [
+    "31963372"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.3390/molecules21050549",
+   "article_pmid": "27128890",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.3390/molecules28237814"
+   ],
+   "target_pmids": [
+    "38067667"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.4161/auto.6.6.12397",
+   "article_pmid": "20543569",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1080/15548627.2020.1728082"
+   ],
+   "target_pmids": [
+    "32050845"
+   ],
+   "unresolved_target_pmids": []
+  },
+  {
+   "article_doi": "10.4161/cc.27546",
+   "article_pmid": "24345738",
+   "cr_usable": true,
+   "med_matches": 1,
+   "target_dois": [
+    "10.1080/15384101.2020.1853405"
+   ],
+   "target_pmids": [
+    "33249987"
+   ],
+   "unresolved_target_pmids": []
+  }
+ ]
+}

@@ -1,0 +1,771 @@
+{
+  "attribution": "W. Hepkema, 2026, https://doi.org/10.5281/zenodo.21133475, CC BY 4.0. Adapted identifiers and publisher visibility variables.",
+  "digests": {
+    "follow.json": "8e6488ff1dc139b03c8fd82e6e8f8b0f87a843159276b2002a1ad1c7e1a9e2ef",
+    "origins.txt": "68ae8799f9c38fbd845c0c30018e227611fce6953147b94abf41b523fe267d8f",
+    "reference.csv": "b93342f474ffbcbe382d77d73fa1082cd42c90a180e800183bbd16bc5ccac3bd",
+    "visibility.csv": "75c6e917e4994e972428265a29f7a2baf790a7588cacd3797f45c96d31639826",
+    "visibility_comparator.json": "90ef01eca092c0b803bcd59f3522f71633f8cdea2e2e259c5bc4af499d7171f8"
+  },
+  "full": {
+    "alert_difference": 0,
+    "both_two_or_more": 112,
+    "changed": 219,
+    "crossref_unavailable": 0,
+    "explicit": 152,
+    "label_counts": {
+      "no": 177,
+      "page not found": 1,
+      "yes": 2846,
+      "yes, multiple": 1,
+      "yes, three": 3,
+      "yes, two": 149
+    },
+    "marked": 153,
+    "med_cardinality": {
+      "0": 324,
+      "1": 2852,
+      "2": 1
+    },
+    "neither_but_union": 0,
+    "orphan": 21,
+    "papers": 3177,
+    "reversed_exact": 3031,
+    "routes": {
+      "crossref": {
+        "alerts": 3168,
+        "among_marked": [
+          1,
+          22,
+          128,
+          2
+        ],
+        "by_label": {
+          "no": [
+            2,
+            163,
+            11,
+            1
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            6,
+            2760,
+            77,
+            3
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "yes, three": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "yes, two": [
+            1,
+            22,
+            126,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 128,
+          "fewer": 24
+        },
+        "exact": 3163,
+        "marked_exact": 151,
+        "marked_two_plus": 130,
+        "multiple": 222,
+        "n": 3397
+      },
+      "med": {
+        "alerts": 2814,
+        "among_marked": [
+          11,
+          27,
+          111,
+          4
+        ],
+        "by_label": {
+          "no": [
+            12,
+            156,
+            9,
+            0
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            340,
+            2462,
+            43,
+            1
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "yes, three": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "yes, two": [
+            11,
+            27,
+            111,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 114,
+          "fewer": 38
+        },
+        "exact": 2810,
+        "marked_exact": 141,
+        "marked_two_plus": 115,
+        "multiple": 168,
+        "n": 2987
+      },
+      "union": {
+        "alerts": 3170,
+        "among_marked": [
+          1,
+          19,
+          129,
+          4
+        ],
+        "by_label": {
+          "no": [
+            2,
+            163,
+            11,
+            1
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            4,
+            2759,
+            80,
+            3
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "yes, three": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "yes, two": [
+            1,
+            19,
+            129,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 132,
+          "fewer": 20
+        },
+        "exact": 3166,
+        "marked_exact": 152,
+        "marked_two_plus": 133,
+        "multiple": 228,
+        "n": 3407
+      }
+    },
+    "single_alerts": 3168,
+    "single_exact": 3073,
+    "unresolved": 5,
+    "with_extra_addendum": 13
+  },
+  "marked": {
+    "alert_difference": 0,
+    "both_two_or_more": 112,
+    "changed": 129,
+    "crossref_unavailable": 0,
+    "explicit": 152,
+    "label_counts": {
+      "yes, multiple": 1,
+      "yes, three": 3,
+      "yes, two": 149
+    },
+    "marked": 153,
+    "med_cardinality": {
+      "0": 10,
+      "1": 143
+    },
+    "neither_but_union": 0,
+    "orphan": 8,
+    "papers": 153,
+    "reversed_exact": 82,
+    "routes": {
+      "crossref": {
+        "alerts": 152,
+        "among_marked": [
+          1,
+          22,
+          128,
+          2
+        ],
+        "by_label": {
+          "yes, multiple": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "yes, three": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "yes, two": [
+            1,
+            22,
+            126,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 128,
+          "fewer": 24
+        },
+        "exact": 151,
+        "marked_exact": 151,
+        "marked_two_plus": 130,
+        "multiple": 130,
+        "n": 284
+      },
+      "med": {
+        "alerts": 142,
+        "among_marked": [
+          11,
+          27,
+          111,
+          4
+        ],
+        "by_label": {
+          "yes, multiple": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "yes, three": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "yes, two": [
+            11,
+            27,
+            111,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 114,
+          "fewer": 38
+        },
+        "exact": 141,
+        "marked_exact": 141,
+        "marked_two_plus": 115,
+        "multiple": 115,
+        "n": 261
+      },
+      "union": {
+        "alerts": 152,
+        "among_marked": [
+          1,
+          19,
+          129,
+          4
+        ],
+        "by_label": {
+          "yes, multiple": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "yes, three": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "yes, two": [
+            1,
+            19,
+            129,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 132,
+          "fewer": 20
+        },
+        "exact": 152,
+        "marked_exact": 152,
+        "marked_two_plus": 133,
+        "multiple": 133,
+        "n": 289
+      }
+    },
+    "single_alerts": 152,
+    "single_exact": 88,
+    "unresolved": 1,
+    "with_extra_addendum": 2
+  },
+  "new_articles": {
+    "alert_difference": 0,
+    "both_two_or_more": 107,
+    "changed": 211,
+    "crossref_unavailable": 0,
+    "explicit": 147,
+    "label_counts": {
+      "no": 172,
+      "page not found": 1,
+      "yes": 2797,
+      "yes, multiple": 1,
+      "yes, three": 3,
+      "yes, two": 144
+    },
+    "marked": 148,
+    "med_cardinality": {
+      "0": 321,
+      "1": 2796,
+      "2": 1
+    },
+    "neither_but_union": 0,
+    "orphan": 21,
+    "papers": 3118,
+    "reversed_exact": 2977,
+    "routes": {
+      "crossref": {
+        "alerts": 3110,
+        "among_marked": [
+          1,
+          22,
+          123,
+          2
+        ],
+        "by_label": {
+          "no": [
+            2,
+            158,
+            11,
+            1
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            5,
+            2715,
+            74,
+            3
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "yes, three": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "yes, two": [
+            1,
+            22,
+            121,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 123,
+          "fewer": 24
+        },
+        "exact": 3105,
+        "marked_exact": 146,
+        "marked_two_plus": 125,
+        "multiple": 214,
+        "n": 3331
+      },
+      "med": {
+        "alerts": 2759,
+        "among_marked": [
+          11,
+          27,
+          106,
+          4
+        ],
+        "by_label": {
+          "no": [
+            12,
+            151,
+            9,
+            0
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            336,
+            2419,
+            41,
+            1
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "yes, three": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "yes, two": [
+            11,
+            27,
+            106,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 109,
+          "fewer": 38
+        },
+        "exact": 2755,
+        "marked_exact": 136,
+        "marked_two_plus": 110,
+        "multiple": 161,
+        "n": 2925
+      },
+      "union": {
+        "alerts": 3112,
+        "among_marked": [
+          1,
+          19,
+          124,
+          4
+        ],
+        "by_label": {
+          "no": [
+            2,
+            158,
+            11,
+            1
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            3,
+            2714,
+            77,
+            3
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "yes, three": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "yes, two": [
+            1,
+            19,
+            124,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 127,
+          "fewer": 20
+        },
+        "exact": 3108,
+        "marked_exact": 147,
+        "marked_two_plus": 128,
+        "multiple": 220,
+        "n": 3341
+      }
+    },
+    "single_alerts": 3110,
+    "single_exact": 3019,
+    "unresolved": 5,
+    "with_extra_addendum": 12
+  },
+  "no_addenda": {
+    "alert_difference": 0,
+    "both_two_or_more": 112,
+    "changed": 218,
+    "crossref_unavailable": 0,
+    "explicit": 150,
+    "label_counts": {
+      "no": 173,
+      "page not found": 1,
+      "yes": 2840,
+      "yes, multiple": 1,
+      "yes, three": 3,
+      "yes, two": 147
+    },
+    "marked": 151,
+    "med_cardinality": {
+      "0": 323,
+      "1": 2841,
+      "2": 1
+    },
+    "neither_but_union": 0,
+    "orphan": 20,
+    "papers": 3165,
+    "reversed_exact": 3031,
+    "routes": {
+      "crossref": {
+        "alerts": 3165,
+        "among_marked": [
+          0,
+          21,
+          128,
+          2
+        ],
+        "by_label": {
+          "no": [
+            0,
+            162,
+            10,
+            1
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            0,
+            2760,
+            77,
+            3
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "yes, three": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "yes, two": [
+            0,
+            21,
+            126,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 128,
+          "fewer": 22
+        },
+        "exact": 3163,
+        "marked_exact": 151,
+        "marked_two_plus": 130,
+        "multiple": 221,
+        "n": 3393
+      },
+      "med": {
+        "alerts": 2810,
+        "among_marked": [
+          10,
+          27,
+          110,
+          4
+        ],
+        "by_label": {
+          "no": [
+            9,
+            156,
+            8,
+            0
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            336,
+            2460,
+            43,
+            1
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "yes, three": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "yes, two": [
+            10,
+            27,
+            110,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 113,
+          "fewer": 37
+        },
+        "exact": 2807,
+        "marked_exact": 140,
+        "marked_two_plus": 114,
+        "multiple": 166,
+        "n": 2981
+      },
+      "union": {
+        "alerts": 3165,
+        "among_marked": [
+          0,
+          19,
+          128,
+          4
+        ],
+        "by_label": {
+          "no": [
+            0,
+            162,
+            10,
+            1
+          ],
+          "page not found": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "yes": [
+            0,
+            2757,
+            80,
+            3
+          ],
+          "yes, multiple": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "yes, three": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "yes, two": [
+            0,
+            19,
+            128,
+            0
+          ]
+        },
+        "count_diff": {
+          "equal": 131,
+          "fewer": 19
+        },
+        "exact": 3163,
+        "marked_exact": 151,
+        "marked_two_plus": 132,
+        "multiple": 226,
+        "n": 3400
+      }
+    },
+    "single_alerts": 3165,
+    "single_exact": 3073,
+    "unresolved": 5,
+    "with_extra_addendum": 1
+  },
+  "overlap_by_frame": {
+    "abstentions/follow.json": 0,
+    "calendar_discovery/follow.json": 26,
+    "challenge/xml": 0,
+    "cohort/follow.json": 0,
+    "communication/follow.json": 0,
+    "earlier_32": 32,
+    "editorial/follow.json": 0,
+    "follow.json": 33,
+    "frontiers/follow.json": 0,
+    "frontiers/title_follow.json": 0,
+    "identifiers/follow.json": 0,
+    "news/follow.json": 0,
+    "pathways/follow.json": 2,
+    "publisher/follow.json": 0,
+    "replication/xml": 0,
+    "titles/follow.json": 0
+  },
+  "types": [
+    "correction",
+    "corrigendum",
+    "erratum"
+  ]
+}

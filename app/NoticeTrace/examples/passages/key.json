@@ -1,0 +1,2512 @@
+[
+  {
+    "item_id": "F001",
+    "passage_id": "P001",
+    "story_id": "S001"
+  },
+  {
+    "item_id": "F002",
+    "passage_id": "P001",
+    "story_id": "S002"
+  },
+  {
+    "item_id": "F003",
+    "passage_id": "P001",
+    "story_id": "S003"
+  },
+  {
+    "item_id": "F004",
+    "passage_id": "P001",
+    "story_id": "S004"
+  },
+  {
+    "item_id": "F005",
+    "passage_id": "P001",
+    "story_id": "S005"
+  },
+  {
+    "item_id": "F006",
+    "passage_id": "P001",
+    "story_id": "S006"
+  },
+  {
+    "item_id": "F007",
+    "passage_id": "P001",
+    "story_id": "S007"
+  },
+  {
+    "item_id": "F008",
+    "passage_id": "P002",
+    "story_id": "S007"
+  },
+  {
+    "item_id": "F009",
+    "passage_id": "P001",
+    "story_id": "S008"
+  },
+  {
+    "item_id": "F010",
+    "passage_id": "P001",
+    "story_id": "S009"
+  },
+  {
+    "item_id": "F012",
+    "passage_id": "P001",
+    "story_id": "S010"
+  },
+  {
+    "item_id": "F013",
+    "passage_id": "P001",
+    "story_id": "S011"
+  },
+  {
+    "item_id": "F014",
+    "passage_id": "P001",
+    "story_id": "S012"
+  },
+  {
+    "item_id": "F017",
+    "passage_id": "P001",
+    "story_id": "S013"
+  },
+  {
+    "item_id": "F020",
+    "passage_id": "P001",
+    "story_id": "S014"
+  },
+  {
+    "item_id": "F021",
+    "passage_id": "P001",
+    "story_id": "S015"
+  },
+  {
+    "item_id": "F022",
+    "passage_id": "P001",
+    "story_id": "S016"
+  },
+  {
+    "item_id": "F023",
+    "passage_id": "P001",
+    "story_id": "S017"
+  },
+  {
+    "item_id": "F024",
+    "passage_id": "P001",
+    "story_id": "S018"
+  },
+  {
+    "item_id": "F025",
+    "passage_id": "P001",
+    "story_id": "S019"
+  },
+  {
+    "item_id": "F027",
+    "passage_id": "P001",
+    "story_id": "S020"
+  },
+  {
+    "item_id": "F028",
+    "passage_id": "P001",
+    "story_id": "S021"
+  },
+  {
+    "item_id": "F029",
+    "passage_id": "P002",
+    "story_id": "S022"
+  },
+  {
+    "item_id": "F030",
+    "passage_id": "P001",
+    "story_id": "S022"
+  },
+  {
+    "item_id": "F031",
+    "passage_id": "P001",
+    "story_id": "S023"
+  },
+  {
+    "item_id": "F032",
+    "passage_id": "P001",
+    "story_id": "S024"
+  },
+  {
+    "item_id": "F033",
+    "passage_id": "P001",
+    "story_id": "S025"
+  },
+  {
+    "item_id": "F036",
+    "passage_id": "P001",
+    "story_id": "S026"
+  },
+  {
+    "item_id": "F042",
+    "passage_id": "P001",
+    "story_id": "S027"
+  },
+  {
+    "item_id": "F043",
+    "passage_id": "P001",
+    "story_id": "S028"
+  },
+  {
+    "item_id": "F044",
+    "passage_id": "P001",
+    "story_id": "S029"
+  },
+  {
+    "item_id": "F045",
+    "passage_id": "P001",
+    "story_id": "S030"
+  },
+  {
+    "item_id": "F052",
+    "passage_id": "P001",
+    "story_id": "S031"
+  },
+  {
+    "item_id": "F053",
+    "passage_id": "P001",
+    "story_id": "S032"
+  },
+  {
+    "item_id": "F055",
+    "passage_id": "P001",
+    "story_id": "S033"
+  },
+  {
+    "item_id": "F056",
+    "passage_id": "P001",
+    "story_id": "S034"
+  },
+  {
+    "item_id": "F057",
+    "passage_id": "P002",
+    "story_id": "S035"
+  },
+  {
+    "item_id": "F058",
+    "passage_id": "P001",
+    "story_id": "S035"
+  },
+  {
+    "item_id": "F060",
+    "passage_id": "P001",
+    "story_id": "S036"
+  },
+  {
+    "item_id": "F062",
+    "passage_id": "P001",
+    "story_id": "S037"
+  },
+  {
+    "item_id": "F064",
+    "passage_id": "P001",
+    "story_id": "S038"
+  },
+  {
+    "item_id": "F065",
+    "passage_id": "P001",
+    "story_id": "S039"
+  },
+  {
+    "item_id": "F067",
+    "passage_id": "P001",
+    "story_id": "S040"
+  },
+  {
+    "item_id": "F068",
+    "passage_id": "P001",
+    "story_id": "S041"
+  },
+  {
+    "item_id": "F069",
+    "passage_id": "P001",
+    "story_id": "S042"
+  },
+  {
+    "item_id": "F070",
+    "passage_id": "P002",
+    "story_id": "S042"
+  },
+  {
+    "item_id": "F072",
+    "passage_id": "P003",
+    "story_id": "S043"
+  },
+  {
+    "item_id": "F073",
+    "passage_id": "P002",
+    "story_id": "S043"
+  },
+  {
+    "item_id": "F074",
+    "passage_id": "P001",
+    "story_id": "S043"
+  },
+  {
+    "item_id": "F075",
+    "passage_id": "P002",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F076",
+    "passage_id": "P011",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F077",
+    "passage_id": "P001",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F078",
+    "passage_id": "P003",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F079",
+    "passage_id": "P005",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F080",
+    "passage_id": "P011",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F081",
+    "passage_id": "P009",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F082",
+    "passage_id": "P007",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F083",
+    "passage_id": "P010",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F084",
+    "passage_id": "P004",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F085",
+    "passage_id": "P011",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F086",
+    "passage_id": "P006",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F087",
+    "passage_id": "P008",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F088",
+    "passage_id": "P003",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F089",
+    "passage_id": "P001",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F090",
+    "passage_id": "P002",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F091",
+    "passage_id": "P005",
+    "story_id": "S044"
+  },
+  {
+    "item_id": "F092",
+    "passage_id": "P001",
+    "story_id": "S045"
+  },
+  {
+    "item_id": "F094",
+    "passage_id": "P001",
+    "story_id": "S046"
+  },
+  {
+    "item_id": "F095",
+    "passage_id": "P002",
+    "story_id": "S046"
+  },
+  {
+    "item_id": "F096",
+    "passage_id": "P001",
+    "story_id": "S047"
+  },
+  {
+    "item_id": "F097",
+    "passage_id": "P001",
+    "story_id": "S048"
+  },
+  {
+    "item_id": "F098",
+    "passage_id": "P003",
+    "story_id": "S048"
+  },
+  {
+    "item_id": "F099",
+    "passage_id": "P002",
+    "story_id": "S048"
+  },
+  {
+    "item_id": "F100",
+    "passage_id": "P001",
+    "story_id": "S049"
+  },
+  {
+    "item_id": "F101",
+    "passage_id": "P002",
+    "story_id": "S049"
+  },
+  {
+    "item_id": "F102",
+    "passage_id": "P003",
+    "story_id": "S049"
+  },
+  {
+    "item_id": "F103",
+    "passage_id": "P001",
+    "story_id": "S050"
+  },
+  {
+    "item_id": "F104",
+    "passage_id": "P001",
+    "story_id": "S051"
+  },
+  {
+    "item_id": "F105",
+    "passage_id": "P002",
+    "story_id": "S052"
+  },
+  {
+    "item_id": "F106",
+    "passage_id": "P001",
+    "story_id": "S052"
+  },
+  {
+    "item_id": "F107",
+    "passage_id": "P001",
+    "story_id": "S053"
+  },
+  {
+    "item_id": "F110",
+    "passage_id": "P001",
+    "story_id": "S054"
+  },
+  {
+    "item_id": "F111",
+    "passage_id": "P001",
+    "story_id": "S055"
+  },
+  {
+    "item_id": "F114",
+    "passage_id": "P001",
+    "story_id": "S056"
+  },
+  {
+    "item_id": "F115",
+    "passage_id": "P001",
+    "story_id": "S057"
+  },
+  {
+    "item_id": "F116",
+    "passage_id": "P002",
+    "story_id": "S057"
+  },
+  {
+    "item_id": "F118",
+    "passage_id": "P002",
+    "story_id": "S058"
+  },
+  {
+    "item_id": "F119",
+    "passage_id": "P001",
+    "story_id": "S058"
+  },
+  {
+    "item_id": "F121",
+    "passage_id": "P001",
+    "story_id": "S059"
+  },
+  {
+    "item_id": "F122",
+    "passage_id": "P002",
+    "story_id": "S059"
+  },
+  {
+    "item_id": "F123",
+    "passage_id": "P002",
+    "story_id": "S060"
+  },
+  {
+    "item_id": "F124",
+    "passage_id": "P002",
+    "story_id": "S060"
+  },
+  {
+    "item_id": "F125",
+    "passage_id": "P001",
+    "story_id": "S060"
+  },
+  {
+    "item_id": "F126",
+    "passage_id": "P001",
+    "story_id": "S061"
+  },
+  {
+    "item_id": "F135",
+    "passage_id": "P001",
+    "story_id": "S062"
+  },
+  {
+    "item_id": "F138",
+    "passage_id": "P001",
+    "story_id": "S063"
+  },
+  {
+    "item_id": "F139",
+    "passage_id": "P006",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F140",
+    "passage_id": "P010",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F141",
+    "passage_id": "P011",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F142",
+    "passage_id": "P001",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F143",
+    "passage_id": "P003",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F144",
+    "passage_id": "P009",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F145",
+    "passage_id": "P007",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F146",
+    "passage_id": "P004",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F147",
+    "passage_id": "P008",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F148",
+    "passage_id": "P005",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F149",
+    "passage_id": "P002",
+    "story_id": "S064"
+  },
+  {
+    "item_id": "F150",
+    "passage_id": "P001",
+    "story_id": "S065"
+  },
+  {
+    "item_id": "F151",
+    "passage_id": "P003",
+    "story_id": "S065"
+  },
+  {
+    "item_id": "F152",
+    "passage_id": "P002",
+    "story_id": "S065"
+  },
+  {
+    "item_id": "F153",
+    "passage_id": "P002",
+    "story_id": "S066"
+  },
+  {
+    "item_id": "F154",
+    "passage_id": "P003",
+    "story_id": "S066"
+  },
+  {
+    "item_id": "F155",
+    "passage_id": "P001",
+    "story_id": "S066"
+  },
+  {
+    "item_id": "F156",
+    "passage_id": "P005",
+    "story_id": "S066"
+  },
+  {
+    "item_id": "F157",
+    "passage_id": "P007",
+    "story_id": "S066"
+  },
+  {
+    "item_id": "F158",
+    "passage_id": "P004",
+    "story_id": "S066"
+  },
+  {
+    "item_id": "F159",
+    "passage_id": "P006",
+    "story_id": "S066"
+  },
+  {
+    "item_id": "F160",
+    "passage_id": "P001",
+    "story_id": "S067"
+  },
+  {
+    "item_id": "F161",
+    "passage_id": "P003",
+    "story_id": "S067"
+  },
+  {
+    "item_id": "F162",
+    "passage_id": "P002",
+    "story_id": "S067"
+  },
+  {
+    "item_id": "F163",
+    "passage_id": "P003",
+    "story_id": "S068"
+  },
+  {
+    "item_id": "F164",
+    "passage_id": "P002",
+    "story_id": "S068"
+  },
+  {
+    "item_id": "F165",
+    "passage_id": "P001",
+    "story_id": "S068"
+  },
+  {
+    "item_id": "F166",
+    "passage_id": "P004",
+    "story_id": "S068"
+  },
+  {
+    "item_id": "F167",
+    "passage_id": "P001",
+    "story_id": "S069"
+  },
+  {
+    "item_id": "F168",
+    "passage_id": "P002",
+    "story_id": "S069"
+  },
+  {
+    "item_id": "F169",
+    "passage_id": "P003",
+    "story_id": "S069"
+  },
+  {
+    "item_id": "F170",
+    "passage_id": "P003",
+    "story_id": "S070"
+  },
+  {
+    "item_id": "F171",
+    "passage_id": "P001",
+    "story_id": "S070"
+  },
+  {
+    "item_id": "F172",
+    "passage_id": "P002",
+    "story_id": "S070"
+  },
+  {
+    "item_id": "F173",
+    "passage_id": "P002",
+    "story_id": "S071"
+  },
+  {
+    "item_id": "F174",
+    "passage_id": "P003",
+    "story_id": "S071"
+  },
+  {
+    "item_id": "F175",
+    "passage_id": "P001",
+    "story_id": "S071"
+  },
+  {
+    "item_id": "F178",
+    "passage_id": "P002",
+    "story_id": "S072"
+  },
+  {
+    "item_id": "F179",
+    "passage_id": "P001",
+    "story_id": "S072"
+  },
+  {
+    "item_id": "F181",
+    "passage_id": "P001",
+    "story_id": "S073"
+  },
+  {
+    "item_id": "F182",
+    "passage_id": "P001",
+    "story_id": "S074"
+  },
+  {
+    "item_id": "F183",
+    "passage_id": "P004",
+    "story_id": "S075"
+  },
+  {
+    "item_id": "F184",
+    "passage_id": "P002",
+    "story_id": "S075"
+  },
+  {
+    "item_id": "F185",
+    "passage_id": "P001",
+    "story_id": "S075"
+  },
+  {
+    "item_id": "F186",
+    "passage_id": "P003",
+    "story_id": "S075"
+  },
+  {
+    "item_id": "F188",
+    "passage_id": "P001",
+    "story_id": "S076"
+  },
+  {
+    "item_id": "F189",
+    "passage_id": "P001",
+    "story_id": "S077"
+  },
+  {
+    "item_id": "F190",
+    "passage_id": "P003",
+    "story_id": "S077"
+  },
+  {
+    "item_id": "F191",
+    "passage_id": "P004",
+    "story_id": "S077"
+  },
+  {
+    "item_id": "F192",
+    "passage_id": "P002",
+    "story_id": "S077"
+  },
+  {
+    "item_id": "F193",
+    "passage_id": "P002",
+    "story_id": "S077"
+  },
+  {
+    "item_id": "F194",
+    "passage_id": "P001",
+    "story_id": "S078"
+  },
+  {
+    "item_id": "F195",
+    "passage_id": "P001",
+    "story_id": "S079"
+  },
+  {
+    "item_id": "F196",
+    "passage_id": "P002",
+    "story_id": "S079"
+  },
+  {
+    "item_id": "F197",
+    "passage_id": "P002",
+    "story_id": "S079"
+  },
+  {
+    "item_id": "F198",
+    "passage_id": "P002",
+    "story_id": "S080"
+  },
+  {
+    "item_id": "F199",
+    "passage_id": "P001",
+    "story_id": "S080"
+  },
+  {
+    "item_id": "F200",
+    "passage_id": "P003",
+    "story_id": "S081"
+  },
+  {
+    "item_id": "F201",
+    "passage_id": "P001",
+    "story_id": "S081"
+  },
+  {
+    "item_id": "F202",
+    "passage_id": "P002",
+    "story_id": "S081"
+  },
+  {
+    "item_id": "F203",
+    "passage_id": "P004",
+    "story_id": "S081"
+  },
+  {
+    "item_id": "F204",
+    "passage_id": "P001",
+    "story_id": "S082"
+  },
+  {
+    "item_id": "F205",
+    "passage_id": "P001",
+    "story_id": "S082"
+  },
+  {
+    "item_id": "F206",
+    "passage_id": "P002",
+    "story_id": "S083"
+  },
+  {
+    "item_id": "F207",
+    "passage_id": "P001",
+    "story_id": "S083"
+  },
+  {
+    "item_id": "F208",
+    "passage_id": "P006",
+    "story_id": "S083"
+  },
+  {
+    "item_id": "F209",
+    "passage_id": "P004",
+    "story_id": "S083"
+  },
+  {
+    "item_id": "F210",
+    "passage_id": "P005",
+    "story_id": "S083"
+  },
+  {
+    "item_id": "F211",
+    "passage_id": "P003",
+    "story_id": "S083"
+  },
+  {
+    "item_id": "F212",
+    "passage_id": "P007",
+    "story_id": "S083"
+  },
+  {
+    "item_id": "F213",
+    "passage_id": "P003",
+    "story_id": "S084"
+  },
+  {
+    "item_id": "F214",
+    "passage_id": "P004",
+    "story_id": "S084"
+  },
+  {
+    "item_id": "F215",
+    "passage_id": "P006",
+    "story_id": "S084"
+  },
+  {
+    "item_id": "F216",
+    "passage_id": "P002",
+    "story_id": "S084"
+  },
+  {
+    "item_id": "F217",
+    "passage_id": "P005",
+    "story_id": "S084"
+  },
+  {
+    "item_id": "F218",
+    "passage_id": "P001",
+    "story_id": "S084"
+  },
+  {
+    "item_id": "F219",
+    "passage_id": "P001",
+    "story_id": "S085"
+  },
+  {
+    "item_id": "F221",
+    "passage_id": "P003",
+    "story_id": "S086"
+  },
+  {
+    "item_id": "F222",
+    "passage_id": "P004",
+    "story_id": "S086"
+  },
+  {
+    "item_id": "F223",
+    "passage_id": "P002",
+    "story_id": "S086"
+  },
+  {
+    "item_id": "F224",
+    "passage_id": "P001",
+    "story_id": "S086"
+  },
+  {
+    "item_id": "F225",
+    "passage_id": "P001",
+    "story_id": "S087"
+  },
+  {
+    "item_id": "F226",
+    "passage_id": "P002",
+    "story_id": "S087"
+  },
+  {
+    "item_id": "F227",
+    "passage_id": "P004",
+    "story_id": "S087"
+  },
+  {
+    "item_id": "F228",
+    "passage_id": "P003",
+    "story_id": "S087"
+  },
+  {
+    "item_id": "F229",
+    "passage_id": "P001",
+    "story_id": "S088"
+  },
+  {
+    "item_id": "F230",
+    "passage_id": "P010",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F231",
+    "passage_id": "P002",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F232",
+    "passage_id": "P005",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F233",
+    "passage_id": "P009",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F234",
+    "passage_id": "P006",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F235",
+    "passage_id": "P003",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F236",
+    "passage_id": "P004",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F237",
+    "passage_id": "P001",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F238",
+    "passage_id": "P008",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F239",
+    "passage_id": "P007",
+    "story_id": "S089"
+  },
+  {
+    "item_id": "F243",
+    "passage_id": "P001",
+    "story_id": "S090"
+  },
+  {
+    "item_id": "F245",
+    "passage_id": "P001",
+    "story_id": "S091"
+  },
+  {
+    "item_id": "F246",
+    "passage_id": "P001",
+    "story_id": "S092"
+  },
+  {
+    "item_id": "F247",
+    "passage_id": "P003",
+    "story_id": "S093"
+  },
+  {
+    "item_id": "F248",
+    "passage_id": "P001",
+    "story_id": "S093"
+  },
+  {
+    "item_id": "F249",
+    "passage_id": "P004",
+    "story_id": "S093"
+  },
+  {
+    "item_id": "F250",
+    "passage_id": "P002",
+    "story_id": "S093"
+  },
+  {
+    "item_id": "F252",
+    "passage_id": "P001",
+    "story_id": "S094"
+  },
+  {
+    "item_id": "F253",
+    "passage_id": "P001",
+    "story_id": "S095"
+  },
+  {
+    "item_id": "F254",
+    "passage_id": "P002",
+    "story_id": "S095"
+  },
+  {
+    "item_id": "F257",
+    "passage_id": "P001",
+    "story_id": "S096"
+  },
+  {
+    "item_id": "F258",
+    "passage_id": "P001",
+    "story_id": "S097"
+  },
+  {
+    "item_id": "F259",
+    "passage_id": "P001",
+    "story_id": "S098"
+  },
+  {
+    "item_id": "F260",
+    "passage_id": "P001",
+    "story_id": "S099"
+  },
+  {
+    "item_id": "F261",
+    "passage_id": "P001",
+    "story_id": "S100"
+  },
+  {
+    "item_id": "F262",
+    "passage_id": "P001",
+    "story_id": "S101"
+  },
+  {
+    "item_id": "F263",
+    "passage_id": "P001",
+    "story_id": "S102"
+  },
+  {
+    "item_id": "F264",
+    "passage_id": "P001",
+    "story_id": "S103"
+  },
+  {
+    "item_id": "F265",
+    "passage_id": "P001",
+    "story_id": "S104"
+  },
+  {
+    "item_id": "F267",
+    "passage_id": "P001",
+    "story_id": "S105"
+  },
+  {
+    "item_id": "F269",
+    "passage_id": "P001",
+    "story_id": "S106"
+  },
+  {
+    "item_id": "F270",
+    "passage_id": "P001",
+    "story_id": "S107"
+  },
+  {
+    "item_id": "F271",
+    "passage_id": "P001",
+    "story_id": "S108"
+  },
+  {
+    "item_id": "F272",
+    "passage_id": "P002",
+    "story_id": "S108"
+  },
+  {
+    "item_id": "F273",
+    "passage_id": "P001",
+    "story_id": "S109"
+  },
+  {
+    "item_id": "F275",
+    "passage_id": "P001",
+    "story_id": "S110"
+  },
+  {
+    "item_id": "F276",
+    "passage_id": "P001",
+    "story_id": "S111"
+  },
+  {
+    "item_id": "F277",
+    "passage_id": "P001",
+    "story_id": "S112"
+  },
+  {
+    "item_id": "F278",
+    "passage_id": "P001",
+    "story_id": "S113"
+  },
+  {
+    "item_id": "F279",
+    "passage_id": "P001",
+    "story_id": "S114"
+  },
+  {
+    "item_id": "F281",
+    "passage_id": "P001",
+    "story_id": "S115"
+  },
+  {
+    "item_id": "F282",
+    "passage_id": "P001",
+    "story_id": "S116"
+  },
+  {
+    "item_id": "F284",
+    "passage_id": "P001",
+    "story_id": "S117"
+  },
+  {
+    "item_id": "F285",
+    "passage_id": "P001",
+    "story_id": "S118"
+  },
+  {
+    "item_id": "F286",
+    "passage_id": "P001",
+    "story_id": "S119"
+  },
+  {
+    "item_id": "F287",
+    "passage_id": "P001",
+    "story_id": "S120"
+  },
+  {
+    "item_id": "F288",
+    "passage_id": "P001",
+    "story_id": "S121"
+  },
+  {
+    "item_id": "F290",
+    "passage_id": "P001",
+    "story_id": "S122"
+  },
+  {
+    "item_id": "F291",
+    "passage_id": "P001",
+    "story_id": "S123"
+  },
+  {
+    "item_id": "F292",
+    "passage_id": "P001",
+    "story_id": "S124"
+  },
+  {
+    "item_id": "F293",
+    "passage_id": "P001",
+    "story_id": "S125"
+  },
+  {
+    "item_id": "F294",
+    "passage_id": "P001",
+    "story_id": "S126"
+  },
+  {
+    "item_id": "F295",
+    "passage_id": "P001",
+    "story_id": "S127"
+  },
+  {
+    "item_id": "F296",
+    "passage_id": "P001",
+    "story_id": "S128"
+  },
+  {
+    "item_id": "F297",
+    "passage_id": "P001",
+    "story_id": "S129"
+  },
+  {
+    "item_id": "F298",
+    "passage_id": "P001",
+    "story_id": "S130"
+  },
+  {
+    "item_id": "F299",
+    "passage_id": "P001",
+    "story_id": "S131"
+  },
+  {
+    "item_id": "F300",
+    "passage_id": "P001",
+    "story_id": "S132"
+  },
+  {
+    "item_id": "F301",
+    "passage_id": "P001",
+    "story_id": "S133"
+  },
+  {
+    "item_id": "F302",
+    "passage_id": "P001",
+    "story_id": "S134"
+  },
+  {
+    "item_id": "F303",
+    "passage_id": "P001",
+    "story_id": "S135"
+  },
+  {
+    "item_id": "F304",
+    "passage_id": "P001",
+    "story_id": "S136"
+  },
+  {
+    "item_id": "F306",
+    "passage_id": "P001",
+    "story_id": "S137"
+  },
+  {
+    "item_id": "F307",
+    "passage_id": "P001",
+    "story_id": "S138"
+  },
+  {
+    "item_id": "F308",
+    "passage_id": "P002",
+    "story_id": "S138"
+  },
+  {
+    "item_id": "F309",
+    "passage_id": "P003",
+    "story_id": "S138"
+  },
+  {
+    "item_id": "F310",
+    "passage_id": "P004",
+    "story_id": "S139"
+  },
+  {
+    "item_id": "F311",
+    "passage_id": "P001",
+    "story_id": "S139"
+  },
+  {
+    "item_id": "F312",
+    "passage_id": "P006",
+    "story_id": "S139"
+  },
+  {
+    "item_id": "F313",
+    "passage_id": "P002",
+    "story_id": "S139"
+  },
+  {
+    "item_id": "F314",
+    "passage_id": "P003",
+    "story_id": "S139"
+  },
+  {
+    "item_id": "F315",
+    "passage_id": "P005",
+    "story_id": "S139"
+  },
+  {
+    "item_id": "F318",
+    "passage_id": "P001",
+    "story_id": "S140"
+  },
+  {
+    "item_id": "F319",
+    "passage_id": "P002",
+    "story_id": "S140"
+  },
+  {
+    "item_id": "F320",
+    "passage_id": "P002",
+    "story_id": "S140"
+  },
+  {
+    "item_id": "F321",
+    "passage_id": "P002",
+    "story_id": "S141"
+  },
+  {
+    "item_id": "F322",
+    "passage_id": "P001",
+    "story_id": "S141"
+  },
+  {
+    "item_id": "F326",
+    "passage_id": "P001",
+    "story_id": "S142"
+  },
+  {
+    "item_id": "F327",
+    "passage_id": "P001",
+    "story_id": "S143"
+  },
+  {
+    "item_id": "F328",
+    "passage_id": "P002",
+    "story_id": "S144"
+  },
+  {
+    "item_id": "F329",
+    "passage_id": "P001",
+    "story_id": "S144"
+  },
+  {
+    "item_id": "F332",
+    "passage_id": "P004",
+    "story_id": "S145"
+  },
+  {
+    "item_id": "F333",
+    "passage_id": "P003",
+    "story_id": "S145"
+  },
+  {
+    "item_id": "F334",
+    "passage_id": "P002",
+    "story_id": "S145"
+  },
+  {
+    "item_id": "F335",
+    "passage_id": "P001",
+    "story_id": "S145"
+  },
+  {
+    "item_id": "F336",
+    "passage_id": "P001",
+    "story_id": "S146"
+  },
+  {
+    "item_id": "F337",
+    "passage_id": "P001",
+    "story_id": "S147"
+  },
+  {
+    "item_id": "F338",
+    "passage_id": "P002",
+    "story_id": "S147"
+  },
+  {
+    "item_id": "F340",
+    "passage_id": "P002",
+    "story_id": "S148"
+  },
+  {
+    "item_id": "F341",
+    "passage_id": "P001",
+    "story_id": "S148"
+  },
+  {
+    "item_id": "F342",
+    "passage_id": "P001",
+    "story_id": "S148"
+  },
+  {
+    "item_id": "F343",
+    "passage_id": "P002",
+    "story_id": "S149"
+  },
+  {
+    "item_id": "F344",
+    "passage_id": "P002",
+    "story_id": "S149"
+  },
+  {
+    "item_id": "F345",
+    "passage_id": "P002",
+    "story_id": "S149"
+  },
+  {
+    "item_id": "F346",
+    "passage_id": "P001",
+    "story_id": "S149"
+  },
+  {
+    "item_id": "F347",
+    "passage_id": "P003",
+    "story_id": "S149"
+  },
+  {
+    "item_id": "F351",
+    "passage_id": "P001",
+    "story_id": "S150"
+  },
+  {
+    "item_id": "F353",
+    "passage_id": "P001",
+    "story_id": "S151"
+  },
+  {
+    "item_id": "F354",
+    "passage_id": "P001",
+    "story_id": "S152"
+  },
+  {
+    "item_id": "F355",
+    "passage_id": "P002",
+    "story_id": "S153"
+  },
+  {
+    "item_id": "F356",
+    "passage_id": "P004",
+    "story_id": "S153"
+  },
+  {
+    "item_id": "F357",
+    "passage_id": "P001",
+    "story_id": "S153"
+  },
+  {
+    "item_id": "F358",
+    "passage_id": "P003",
+    "story_id": "S153"
+  },
+  {
+    "item_id": "F359",
+    "passage_id": "P005",
+    "story_id": "S153"
+  },
+  {
+    "item_id": "F360",
+    "passage_id": "P001",
+    "story_id": "S154"
+  },
+  {
+    "item_id": "F364",
+    "passage_id": "P001",
+    "story_id": "S155"
+  },
+  {
+    "item_id": "F365",
+    "passage_id": "P003",
+    "story_id": "S155"
+  },
+  {
+    "item_id": "F366",
+    "passage_id": "P003",
+    "story_id": "S155"
+  },
+  {
+    "item_id": "F367",
+    "passage_id": "P003",
+    "story_id": "S155"
+  },
+  {
+    "item_id": "F368",
+    "passage_id": "P004",
+    "story_id": "S155"
+  },
+  {
+    "item_id": "F369",
+    "passage_id": "P005",
+    "story_id": "S155"
+  },
+  {
+    "item_id": "F370",
+    "passage_id": "P002",
+    "story_id": "S155"
+  },
+  {
+    "item_id": "F375",
+    "passage_id": "P002",
+    "story_id": "S156"
+  },
+  {
+    "item_id": "F376",
+    "passage_id": "P001",
+    "story_id": "S156"
+  },
+  {
+    "item_id": "F377",
+    "passage_id": "P001",
+    "story_id": "S157"
+  },
+  {
+    "item_id": "F378",
+    "passage_id": "P002",
+    "story_id": "S158"
+  },
+  {
+    "item_id": "F379",
+    "passage_id": "P001",
+    "story_id": "S158"
+  },
+  {
+    "item_id": "F385",
+    "passage_id": "P002",
+    "story_id": "S159"
+  },
+  {
+    "item_id": "F386",
+    "passage_id": "P001",
+    "story_id": "S159"
+  },
+  {
+    "item_id": "F387",
+    "passage_id": "P003",
+    "story_id": "S159"
+  },
+  {
+    "item_id": "F393",
+    "passage_id": "P001",
+    "story_id": "S160"
+  },
+  {
+    "item_id": "F394",
+    "passage_id": "P001",
+    "story_id": "S161"
+  },
+  {
+    "item_id": "F395",
+    "passage_id": "P001",
+    "story_id": "S162"
+  },
+  {
+    "item_id": "F404",
+    "passage_id": "P001",
+    "story_id": "S163"
+  },
+  {
+    "item_id": "F405",
+    "passage_id": "P003",
+    "story_id": "S163"
+  },
+  {
+    "item_id": "F406",
+    "passage_id": "P002",
+    "story_id": "S163"
+  },
+  {
+    "item_id": "F407",
+    "passage_id": "P002",
+    "story_id": "S164"
+  },
+  {
+    "item_id": "F408",
+    "passage_id": "P001",
+    "story_id": "S164"
+  },
+  {
+    "item_id": "F409",
+    "passage_id": "P001",
+    "story_id": "S165"
+  },
+  {
+    "item_id": "F410",
+    "passage_id": "P001",
+    "story_id": "S166"
+  },
+  {
+    "item_id": "F411",
+    "passage_id": "P001",
+    "story_id": "S167"
+  },
+  {
+    "item_id": "F412",
+    "passage_id": "P003",
+    "story_id": "S167"
+  },
+  {
+    "item_id": "F413",
+    "passage_id": "P002",
+    "story_id": "S167"
+  },
+  {
+    "item_id": "F414",
+    "passage_id": "P001",
+    "story_id": "S168"
+  },
+  {
+    "item_id": "F416",
+    "passage_id": "P001",
+    "story_id": "S169"
+  },
+  {
+    "item_id": "F419",
+    "passage_id": "P001",
+    "story_id": "S170"
+  },
+  {
+    "item_id": "F420",
+    "passage_id": "P002",
+    "story_id": "S170"
+  },
+  {
+    "item_id": "F421",
+    "passage_id": "P002",
+    "story_id": "S170"
+  },
+  {
+    "item_id": "F422",
+    "passage_id": "P002",
+    "story_id": "S170"
+  },
+  {
+    "item_id": "F429",
+    "passage_id": "P002",
+    "story_id": "S171"
+  },
+  {
+    "item_id": "F430",
+    "passage_id": "P003",
+    "story_id": "S171"
+  },
+  {
+    "item_id": "F431",
+    "passage_id": "P001",
+    "story_id": "S171"
+  },
+  {
+    "item_id": "F433",
+    "passage_id": "P002",
+    "story_id": "S172"
+  },
+  {
+    "item_id": "F434",
+    "passage_id": "P001",
+    "story_id": "S172"
+  },
+  {
+    "item_id": "F435",
+    "passage_id": "P002",
+    "story_id": "S173"
+  },
+  {
+    "item_id": "F436",
+    "passage_id": "P001",
+    "story_id": "S173"
+  },
+  {
+    "item_id": "F437",
+    "passage_id": "P003",
+    "story_id": "S173"
+  },
+  {
+    "item_id": "F440",
+    "passage_id": "P001",
+    "story_id": "S174"
+  },
+  {
+    "item_id": "F441",
+    "passage_id": "P001",
+    "story_id": "S174"
+  },
+  {
+    "item_id": "F442",
+    "passage_id": "P002",
+    "story_id": "S175"
+  },
+  {
+    "item_id": "F443",
+    "passage_id": "P001",
+    "story_id": "S175"
+  },
+  {
+    "item_id": "F444",
+    "passage_id": "P004",
+    "story_id": "S176"
+  },
+  {
+    "item_id": "F445",
+    "passage_id": "P002",
+    "story_id": "S176"
+  },
+  {
+    "item_id": "F446",
+    "passage_id": "P001",
+    "story_id": "S176"
+  },
+  {
+    "item_id": "F447",
+    "passage_id": "P003",
+    "story_id": "S176"
+  },
+  {
+    "item_id": "F448",
+    "passage_id": "P001",
+    "story_id": "S176"
+  },
+  {
+    "item_id": "F449",
+    "passage_id": "P001",
+    "story_id": "S177"
+  },
+  {
+    "item_id": "F467",
+    "passage_id": "P001",
+    "story_id": "S178"
+  },
+  {
+    "item_id": "F468",
+    "passage_id": "P003",
+    "story_id": "S179"
+  },
+  {
+    "item_id": "F469",
+    "passage_id": "P001",
+    "story_id": "S179"
+  },
+  {
+    "item_id": "F470",
+    "passage_id": "P002",
+    "story_id": "S179"
+  },
+  {
+    "item_id": "F471",
+    "passage_id": "P001",
+    "story_id": "S180"
+  },
+  {
+    "item_id": "F472",
+    "passage_id": "P001",
+    "story_id": "S181"
+  },
+  {
+    "item_id": "F473",
+    "passage_id": "P002",
+    "story_id": "S182"
+  },
+  {
+    "item_id": "F474",
+    "passage_id": "P001",
+    "story_id": "S182"
+  },
+  {
+    "item_id": "F475",
+    "passage_id": "P001",
+    "story_id": "S183"
+  },
+  {
+    "item_id": "F479",
+    "passage_id": "P001",
+    "story_id": "S184"
+  },
+  {
+    "item_id": "F485",
+    "passage_id": "P001",
+    "story_id": "S185"
+  },
+  {
+    "item_id": "F486",
+    "passage_id": "P002",
+    "story_id": "S185"
+  },
+  {
+    "item_id": "F487",
+    "passage_id": "P001",
+    "story_id": "S186"
+  },
+  {
+    "item_id": "F489",
+    "passage_id": "P002",
+    "story_id": "S187"
+  },
+  {
+    "item_id": "F490",
+    "passage_id": "P001",
+    "story_id": "S187"
+  },
+  {
+    "item_id": "F493",
+    "passage_id": "P002",
+    "story_id": "S188"
+  },
+  {
+    "item_id": "F494",
+    "passage_id": "P001",
+    "story_id": "S188"
+  },
+  {
+    "item_id": "F495",
+    "passage_id": "P002",
+    "story_id": "S189"
+  },
+  {
+    "item_id": "F496",
+    "passage_id": "P001",
+    "story_id": "S189"
+  },
+  {
+    "item_id": "F498",
+    "passage_id": "P001",
+    "story_id": "S190"
+  },
+  {
+    "item_id": "F503",
+    "passage_id": "P001",
+    "story_id": "S191"
+  },
+  {
+    "item_id": "F504",
+    "passage_id": "P002",
+    "story_id": "S191"
+  },
+  {
+    "item_id": "F505",
+    "passage_id": "P002",
+    "story_id": "S191"
+  },
+  {
+    "item_id": "F508",
+    "passage_id": "P002",
+    "story_id": "S192"
+  },
+  {
+    "item_id": "F509",
+    "passage_id": "P003",
+    "story_id": "S192"
+  },
+  {
+    "item_id": "F510",
+    "passage_id": "P001",
+    "story_id": "S192"
+  },
+  {
+    "item_id": "F516",
+    "passage_id": "P001",
+    "story_id": "S193"
+  },
+  {
+    "item_id": "F517",
+    "passage_id": "P002",
+    "story_id": "S193"
+  },
+  {
+    "item_id": "F518",
+    "passage_id": "P003",
+    "story_id": "S193"
+  },
+  {
+    "item_id": "F523",
+    "passage_id": "P001",
+    "story_id": "S194"
+  },
+  {
+    "item_id": "F524",
+    "passage_id": "P001",
+    "story_id": "S195"
+  },
+  {
+    "item_id": "F527",
+    "passage_id": "P001",
+    "story_id": "S196"
+  },
+  {
+    "item_id": "F528",
+    "passage_id": "P003",
+    "story_id": "S196"
+  },
+  {
+    "item_id": "F529",
+    "passage_id": "P002",
+    "story_id": "S196"
+  },
+  {
+    "item_id": "F530",
+    "passage_id": "P005",
+    "story_id": "S196"
+  },
+  {
+    "item_id": "F531",
+    "passage_id": "P004",
+    "story_id": "S196"
+  },
+  {
+    "item_id": "F532",
+    "passage_id": "P001",
+    "story_id": "S197"
+  },
+  {
+    "item_id": "F533",
+    "passage_id": "P004",
+    "story_id": "S197"
+  },
+  {
+    "item_id": "F534",
+    "passage_id": "P003",
+    "story_id": "S197"
+  },
+  {
+    "item_id": "F535",
+    "passage_id": "P002",
+    "story_id": "S197"
+  },
+  {
+    "item_id": "F536",
+    "passage_id": "P009",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F537",
+    "passage_id": "P005",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F538",
+    "passage_id": "P008",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F539",
+    "passage_id": "P003",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F540",
+    "passage_id": "P017",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F541",
+    "passage_id": "P002",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F542",
+    "passage_id": "P007",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F543",
+    "passage_id": "P012",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F544",
+    "passage_id": "P006",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F545",
+    "passage_id": "P010",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F546",
+    "passage_id": "P017",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F547",
+    "passage_id": "P014",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F548",
+    "passage_id": "P015",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F549",
+    "passage_id": "P004",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F550",
+    "passage_id": "P019",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F551",
+    "passage_id": "P016",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F552",
+    "passage_id": "P013",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F553",
+    "passage_id": "P001",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F554",
+    "passage_id": "P018",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F555",
+    "passage_id": "P011",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F556",
+    "passage_id": "P009",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F557",
+    "passage_id": "P018",
+    "story_id": "S198"
+  },
+  {
+    "item_id": "F558",
+    "passage_id": "P001",
+    "story_id": "S199"
+  },
+  {
+    "item_id": "F560",
+    "passage_id": "P006",
+    "story_id": "S200"
+  },
+  {
+    "item_id": "F561",
+    "passage_id": "P002",
+    "story_id": "S200"
+  },
+  {
+    "item_id": "F562",
+    "passage_id": "P008",
+    "story_id": "S200"
+  },
+  {
+    "item_id": "F563",
+    "passage_id": "P004",
+    "story_id": "S200"
+  },
+  {
+    "item_id": "F564",
+    "passage_id": "P001",
+    "story_id": "S200"
+  },
+  {
+    "item_id": "F565",
+    "passage_id": "P005",
+    "story_id": "S200"
+  },
+  {
+    "item_id": "F566",
+    "passage_id": "P003",
+    "story_id": "S200"
+  },
+  {
+    "item_id": "F567",
+    "passage_id": "P007",
+    "story_id": "S200"
+  },
+  {
+    "item_id": "F569",
+    "passage_id": "P002",
+    "story_id": "S201"
+  },
+  {
+    "item_id": "F570",
+    "passage_id": "P001",
+    "story_id": "S201"
+  },
+  {
+    "item_id": "F573",
+    "passage_id": "P001",
+    "story_id": "S202"
+  },
+  {
+    "item_id": "F574",
+    "passage_id": "P002",
+    "story_id": "S202"
+  },
+  {
+    "item_id": "F575",
+    "passage_id": "P003",
+    "story_id": "S202"
+  },
+  {
+    "item_id": "F576",
+    "passage_id": "P004",
+    "story_id": "S202"
+  },
+  {
+    "item_id": "F577",
+    "passage_id": "P005",
+    "story_id": "S202"
+  },
+  {
+    "item_id": "F579",
+    "passage_id": "P001",
+    "story_id": "S203"
+  },
+  {
+    "item_id": "F580",
+    "passage_id": "P007",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F581",
+    "passage_id": "P005",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F582",
+    "passage_id": "P010",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F583",
+    "passage_id": "P001",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F584",
+    "passage_id": "P003",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F585",
+    "passage_id": "P006",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F586",
+    "passage_id": "P004",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F587",
+    "passage_id": "P009",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F588",
+    "passage_id": "P008",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F589",
+    "passage_id": "P004",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F590",
+    "passage_id": "P002",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F591",
+    "passage_id": "P009",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F592",
+    "passage_id": "P008",
+    "story_id": "S204"
+  },
+  {
+    "item_id": "F593",
+    "passage_id": "P002",
+    "story_id": "S205"
+  },
+  {
+    "item_id": "F594",
+    "passage_id": "P001",
+    "story_id": "S205"
+  },
+  {
+    "item_id": "F596",
+    "passage_id": "P001",
+    "story_id": "S206"
+  },
+  {
+    "item_id": "F597",
+    "passage_id": "P002",
+    "story_id": "S206"
+  },
+  {
+    "item_id": "F598",
+    "passage_id": "P001",
+    "story_id": "S207"
+  },
+  {
+    "item_id": "F599",
+    "passage_id": "P002",
+    "story_id": "S207"
+  },
+  {
+    "item_id": "F601",
+    "passage_id": "P001",
+    "story_id": "S208"
+  },
+  {
+    "item_id": "F602",
+    "passage_id": "P001",
+    "story_id": "S209"
+  },
+  {
+    "item_id": "F603",
+    "passage_id": "P002",
+    "story_id": "S209"
+  },
+  {
+    "item_id": "F606",
+    "passage_id": "P001",
+    "story_id": "S210"
+  },
+  {
+    "item_id": "F607",
+    "passage_id": "P002",
+    "story_id": "S210"
+  },
+  {
+    "item_id": "F609",
+    "passage_id": "P001",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F610",
+    "passage_id": "P001",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F611",
+    "passage_id": "P001",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F612",
+    "passage_id": "P001",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F613",
+    "passage_id": "P001",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F614",
+    "passage_id": "P001",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F615",
+    "passage_id": "P002",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F616",
+    "passage_id": "P002",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F617",
+    "passage_id": "P002",
+    "story_id": "S211"
+  },
+  {
+    "item_id": "F618",
+    "passage_id": "P001",
+    "story_id": "S212"
+  },
+  {
+    "item_id": "F619",
+    "passage_id": "P008",
+    "story_id": "S213"
+  },
+  {
+    "item_id": "F620",
+    "passage_id": "P001",
+    "story_id": "S213"
+  },
+  {
+    "item_id": "F621",
+    "passage_id": "P004",
+    "story_id": "S213"
+  },
+  {
+    "item_id": "F622",
+    "passage_id": "P007",
+    "story_id": "S213"
+  },
+  {
+    "item_id": "F623",
+    "passage_id": "P002",
+    "story_id": "S213"
+  },
+  {
+    "item_id": "F624",
+    "passage_id": "P006",
+    "story_id": "S213"
+  },
+  {
+    "item_id": "F625",
+    "passage_id": "P003",
+    "story_id": "S213"
+  },
+  {
+    "item_id": "F626",
+    "passage_id": "P005",
+    "story_id": "S213"
+  },
+  {
+    "item_id": "F627",
+    "passage_id": "P001",
+    "story_id": "S214"
+  },
+  {
+    "item_id": "F628",
+    "passage_id": "P002",
+    "story_id": "S215"
+  },
+  {
+    "item_id": "F629",
+    "passage_id": "P001",
+    "story_id": "S215"
+  },
+  {
+    "item_id": "F630",
+    "passage_id": "P001",
+    "story_id": "S216"
+  },
+  {
+    "item_id": "F631",
+    "passage_id": "P001",
+    "story_id": "S217"
+  },
+  {
+    "item_id": "F632",
+    "passage_id": "P003",
+    "story_id": "S218"
+  },
+  {
+    "item_id": "F633",
+    "passage_id": "P001",
+    "story_id": "S218"
+  },
+  {
+    "item_id": "F634",
+    "passage_id": "P004",
+    "story_id": "S218"
+  },
+  {
+    "item_id": "F635",
+    "passage_id": "P006",
+    "story_id": "S218"
+  },
+  {
+    "item_id": "F636",
+    "passage_id": "P005",
+    "story_id": "S218"
+  },
+  {
+    "item_id": "F637",
+    "passage_id": "P002",
+    "story_id": "S218"
+  },
+  {
+    "item_id": "F638",
+    "passage_id": "P001",
+    "story_id": "S219"
+  },
+  {
+    "item_id": "F640",
+    "passage_id": "P004",
+    "story_id": "S220"
+  },
+  {
+    "item_id": "F641",
+    "passage_id": "P001",
+    "story_id": "S220"
+  },
+  {
+    "item_id": "F642",
+    "passage_id": "P003",
+    "story_id": "S220"
+  },
+  {
+    "item_id": "F643",
+    "passage_id": "P003",
+    "story_id": "S220"
+  },
+  {
+    "item_id": "F644",
+    "passage_id": "P006",
+    "story_id": "S220"
+  },
+  {
+    "item_id": "F645",
+    "passage_id": "P005",
+    "story_id": "S220"
+  },
+  {
+    "item_id": "F646",
+    "passage_id": "P003",
+    "story_id": "S220"
+  },
+  {
+    "item_id": "F647",
+    "passage_id": "P002",
+    "story_id": "S220"
+  },
+  {
+    "item_id": "F648",
+    "passage_id": "P001",
+    "story_id": "S221"
+  },
+  {
+    "item_id": "F650",
+    "passage_id": "P001",
+    "story_id": "S222"
+  },
+  {
+    "item_id": "F651",
+    "passage_id": "P002",
+    "story_id": "S222"
+  },
+  {
+    "item_id": "F654",
+    "passage_id": "P001",
+    "story_id": "S223"
+  },
+  {
+    "item_id": "F655",
+    "passage_id": "P002",
+    "story_id": "S223"
+  },
+  {
+    "item_id": "F657",
+    "passage_id": "P001",
+    "story_id": "S224"
+  },
+  {
+    "item_id": "F658",
+    "passage_id": "P004",
+    "story_id": "S225"
+  },
+  {
+    "item_id": "F659",
+    "passage_id": "P003",
+    "story_id": "S225"
+  },
+  {
+    "item_id": "F660",
+    "passage_id": "P001",
+    "story_id": "S225"
+  },
+  {
+    "item_id": "F661",
+    "passage_id": "P006",
+    "story_id": "S225"
+  },
+  {
+    "item_id": "F662",
+    "passage_id": "P002",
+    "story_id": "S225"
+  },
+  {
+    "item_id": "F663",
+    "passage_id": "P005",
+    "story_id": "S225"
+  },
+  {
+    "item_id": "F664",
+    "passage_id": "P007",
+    "story_id": "S225"
+  },
+  {
+    "item_id": "F665",
+    "passage_id": "P001",
+    "story_id": "S226"
+  },
+  {
+    "item_id": "F666",
+    "passage_id": "P002",
+    "story_id": "S226"
+  },
+  {
+    "item_id": "F667",
+    "passage_id": "P001",
+    "story_id": "S227"
+  },
+  {
+    "item_id": "F668",
+    "passage_id": "P002",
+    "story_id": "S227"
+  },
+  {
+    "item_id": "F669",
+    "passage_id": "P003",
+    "story_id": "S228"
+  },
+  {
+    "item_id": "F670",
+    "passage_id": "P001",
+    "story_id": "S228"
+  },
+  {
+    "item_id": "F671",
+    "passage_id": "P005",
+    "story_id": "S228"
+  },
+  {
+    "item_id": "F672",
+    "passage_id": "P002",
+    "story_id": "S228"
+  },
+  {
+    "item_id": "F673",
+    "passage_id": "P004",
+    "story_id": "S228"
+  }
+]

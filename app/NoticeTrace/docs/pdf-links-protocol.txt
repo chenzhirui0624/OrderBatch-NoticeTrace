@@ -1,0 +1,6 @@
+Tue Dec 22 10:05:33 UTC 2026
+f4553872dd48b1a62833fd3d11003e6525342cdde38c698043c9626d731c44b8  docs/pdf-links-plan.md
+cc3adabda02e59656aea9fbee5cc88b2e426ce57e991f91f11a5dd9975d22710  src/noticetrace/pdf_links.py
+09a20b8756bf65bf09ae556c727a6d393e2b17c379878fead7e66945091587fb  tools/project_pdf.py
+fba738d8d580089d227f6da318b7de062b1485bfff5ce8795e333db00140f139  validation/pdf_geometry.py
+bde0f0a8da3b6ecd466f116ce5dae6bffe399e8e19b69ea8a3c315925e75952a  examples/pathways/pdf.json

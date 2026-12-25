@@ -1,0 +1,3 @@
+item_id,article_doi,outlet,published,item_url,locator,locator_zh,edition,quantity,value,unit
+C01,10.1371/journal.pclm.0000541,Muser Press,2025-05-09,https://www.muser.press/2025/05/09/climate-science-digest-may-9-2025/,Scientific links in Reddit posts,Reddit 帖文中科学来源链接占比,2025-05-09,posts,4.0,%
+C02,10.1371/journal.pclm.0000541,Muser Press,2025-05-09,https://www.muser.press/2025/05/09/climate-science-digest-may-9-2025/,Scientific links in comments,评论中科学来源链接占比,2025-05-09,comments,6.5,%

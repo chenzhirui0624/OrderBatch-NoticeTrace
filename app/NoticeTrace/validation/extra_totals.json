@@ -1,0 +1,121 @@
+{
+  "digests": {
+    "archive/captures.json": "c8c075840d28e3c26b535dcf889650c433b29688fea515adf5fb34f433d5da69",
+    "archive/counts.csv": "de79286d17cfd176b1b24de55a04dee5a136f86267045f1365b98e48160c86b2",
+    "archive/manifest.csv": "335a1e918dbb193ba5569a989ef85097afae70afd1971d1e08e94d10f4cc3642",
+    "archive/probes.csv": "775820b6c5fad1769c9587733099971282d576829353bb342a59d2d063df96b1",
+    "archive/query.json": "333fb92ef6e9edb36d2088200d23a4f0dfbbd63f350e83bcf9103a17272e7951",
+    "archive/receipts.csv": "c14b2dacbd5f459dc59c6f2794b07a99521f5924f96d3abd086b8c2727015115",
+    "identifiers/follow.json": "50898f4a222b756c2f9d1865d4bdac0b8c9376756d08194d3e752ff4452bc39e",
+    "identifiers/original_projections.json": "ed98a53515e344d73de12fe60fef9cae8a845370d363287b74f0fcc2924421c5",
+    "identifiers/origins.txt": "e395bb352408fadce4ef6d34fd14408956edd68ed8821c543d84428ead90a090",
+    "identifiers/portability.csv": "b68aa6313092d232bd0743d1d5b65354e73025b64767a5756872dd1a25a08008"
+  },
+  "history": {
+    "changed": [
+      {
+        "earlier": "H05",
+        "from_count": "0",
+        "later": "H06",
+        "probe_id": "note",
+        "to_count": "1",
+        "transition": "appeared"
+      },
+      {
+        "earlier": "H05",
+        "from_count": "0",
+        "later": "H06",
+        "probe_id": "link1",
+        "to_count": "2",
+        "transition": "appeared"
+      },
+      {
+        "earlier": "H05",
+        "from_count": "0",
+        "later": "H06",
+        "probe_id": "reference_before",
+        "to_count": "1",
+        "transition": "appeared"
+      },
+      {
+        "earlier": "H05",
+        "from_count": "0",
+        "later": "H06",
+        "probe_id": "reference_after",
+        "to_count": "1",
+        "transition": "appeared"
+      },
+      {
+        "earlier": "H05",
+        "from_count": "0",
+        "later": "H06",
+        "probe_id": "estimate_before",
+        "to_count": "1",
+        "transition": "appeared"
+      }
+    ],
+    "comparisons": 136,
+    "digests": 17,
+    "indexed": 20,
+    "intervals": 16
+  },
+  "identifiers": {
+    "by_sample": {
+      "challenge": {
+        "different_doi": 1,
+        "same_doi": 143,
+        "same_pmid": 1
+      },
+      "frontiers": {
+        "same_doi": 49
+      },
+      "replication": {
+        "same_doi": 106
+      }
+    },
+    "class_sizes": {
+      "different_doi": 1,
+      "same_doi": 298,
+      "same_pmid": 1
+    },
+    "conflict": {
+      "document_doi": "10.3389/fpsyg.2021.717059",
+      "file": "D057.xml",
+      "frame": "challenge",
+      "href_doi": "10.3389/fphys.2021.625044",
+      "identifier_state": "different_doi",
+      "link_routes": "Crossref+MED",
+      "mapped_doi": "",
+      "object_dois": "10.3389/fpsyg.2019.00598",
+      "object_routes": "no_candidate",
+      "pmid": "",
+      "position": "1",
+      "scheme": "doi"
+    },
+    "mapped": {
+      "document_doi": "10.3389/fpsyg.2021.732333",
+      "file": "D069.xml",
+      "frame": "challenge",
+      "href_doi": "",
+      "identifier_state": "same_pmid",
+      "link_routes": "Crossref+MED",
+      "mapped_doi": "10.3389/fpsyg.2013.00157",
+      "object_dois": "10.3389/fpsyg.2013.00157",
+      "object_routes": "Crossref+MED",
+      "pmid": "23565104",
+      "position": "1",
+      "scheme": "pmid"
+    },
+    "notices": 303,
+    "records": 300,
+    "sources": {
+      "PLOS": {
+        "no_doi": 63
+      },
+      "eLife": {
+        "no_doi": 30
+      }
+    },
+    "target_dois": 330
+  }
+}

@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="@@LANG@@"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>@@TITLE@@ | NoticeTrace</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--base:#162f46;--ink:#1e394c;--link:#185e91;--muted:#52697c;--dark:#102f49;--line:#c7d6dd;--lite:#e2ebef;--white:#fff;--tint:#e5f4f1;--slate:#f3f7f8;--teal:#006a61;--plus:#176797;--minus:#a34611;--ink2:#0a4466;--mono:ui-monospace,Menlo,Consolas,monospace;font:15px/1.51 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
+body{background:#f3f6f7;margin:0}header{color:white;background:var(--dark);border-bottom:3px solid #078376}
+main,nav{max-width:1334px;margin:auto;padding:0 clamp(15px,3.5vw,46px)}
+nav{display:flex;gap:16px;align-items:center;height:53px;font-size:13px}nav a{color:white;text-decoration:none}nav a:hover{text-decoration:underline;color:#affbef}
+nav b{font:600 19px/1.1 Georgia,serif;margin-right:auto}nav b small{font:12px/1 Arial;margin-left:12px;color:#c9dbe7}
+main{padding-bottom:42px}a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}a:hover{color:#00433b}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:640;color:var(--base);line-height:1.25}h1{font:600 clamp(26px,2.6vw,39px)/1.19 Georgia,"Songti SC",STSong,serif;letter-spacing:-.018em}h2{font-size:18px}h3{font-size:16px}
+button,select,input{font:inherit;color:inherit;background:transparent;border:none;min-width:0;border-radius:0}
+button{cursor:pointer}button[disabled]{cursor:default;opacity:.45}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #cc7025;outline-offset:1px}
+small,.hint{font-size:13px;color:var(--muted)}.intro{display:flex;justify-content:space-between;gap:24px;padding:27px 0 22px;align-items:center}
+.intro p{color:#375369;max-width:52em;font-size:15px;margin-top:10px}
+.label{font:bold 11.5px/1.3 Arial,sans-serif;color:var(--teal);letter-spacing:.11em;text-transform:uppercase;margin-bottom:8px}
+.metric{display:grid;min-width:246px;grid-template-columns:minmax(75px,auto) auto;gap:0 18px;min-width:263px;padding-left:24px;border-left:1px solid #b7cbd4;align-items:baseline}
+.metric strong{font:600 39px/1.15 Georgia,serif;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em}.metric b{font-size:22px;font-weight:500;color:#738a97}.metric span{grid-column:1/-1;color:var(--muted);font-size:14px}.metric i{font:600 22px/1.25 Arial;color:#37617d}
+.layout{display:grid;grid-template-columns:1.28fr 1fr;background:#fff;border:1px solid var(--line)}
+.layout>section,.evidence>section{min-width:0;padding:18px clamp(14px,1.7vw,25px)}
+.layout>section+section,.evidence>section+section{border-left:1px solid var(--line)}
+.head{display:flex;gap:10px;align-items:baseline;margin-bottom:9px}.head span{font:700 12px/1.1 Arial;color:white;background:var(--dark);padding:4px 6px;margin-right:0;align-self:flex-start}
+.mDescr{font-size:13px;color:var(--muted);margin:0 0 10px}
+.method,.membership,.subpair{display:grid;align-items:center;gap:2px;text-align:right;width:100%;font-size:14px;line-height:1.12;padding:0}
+.method{grid-template-columns:1.35fr .43fr .57fr 2.15fr .51fr .53fr;padding:0 6px;min-height:45px;border-left:3px solid transparent;border-bottom:1px solid var(--lite)}
+button.method,button.membership,button.subpair{background:#fff}button.method:hover,button.membership:hover,button.subpair:hover,.listrow:hover{background:#eef5f7}
+button[aria-pressed=true].method,button[aria-pressed=true].membership,button[aria-pressed=true].subpair,button[aria-current=true].listrow{background:var(--tint);border-left-color:var(--teal)}
+.method>span:first-child{text-align:left;display:flex;gap:8px;align-items:center;min-width:0;font-size:13px;line-height:1.2}
+.method b,.cnum{font:600 11.5px/1 var(--mono);background:#e8eef3;padding:4px;color:#2d516c}.method[aria-pressed=true] b,.cnum.hot{color:white;background:var(--teal)}
+.method strong{color:#083e60;font-size:16px}.method[aria-pressed=true] strong{color:var(--teal)}
+.method.heading,.membership.heading,.subpair.heading{color:var(--muted);font-size:11.5px;min-height:26px;background:white;border-bottom:1px solid #aebfcb}
+.method.heading>span:first-child{font-size:11.5px}
+.delta{display:grid;grid-template-columns:1fr 1fr;position:relative;min-width:0;gap:0;margin:0 3px;padding:0 0 0 1px;align-items:center}
+.delta:after{position:absolute;left:50%;top:-9px;bottom:-9px;width:1px;background:#a9bfcd;content:""}.delta>span{display:flex;align-items:center;gap:3px;font-size:12px;position:relative;line-height:1;font-weight:600;min-height:18px}
+.delta .l{justify-content:flex-end;color:var(--minus)}.delta .r{color:var(--plus)}.delta i{display:inline-block;height:10px;width:var(--v);background:var(--plus)}
+.delta .l i{background:repeating-linear-gradient(-50deg,#a54710 0px,#a54710 3px,#fff 3.6px,#fff 4px);border:1px solid #a04b1b}
+.delta .l i.off,.delta .r i.off{border:none;background:transparent}
+.deltaHdr{display:grid;grid-template-columns:1fr 1px 1fr;gap:7px}.deltaHdr>span:first-child{color:var(--minus)}.deltaHdr>span:last-child{color:var(--plus);text-align:left}.deltaHdr i{background:#b8cad5}
+.axis0{font-size:12px;text-align:center;position:relative;color:#496478}.minor{border-left:2px solid var(--teal);background:#f1f7f7;font-size:13px;padding:8px 11px;color:#21495c;margin-top:13px}
+.membership{grid-template-columns:repeat(6,minmax(19px,1fr)) 3.4fr 36px;gap:0;border-left:3px solid transparent;border-bottom:1px solid #eef2f5;padding:0 4px;min-height:26px}
+.membership strong{font-weight:600;color:var(--ink2)}.membership.heading .range{font-size:11.5px;display:flex;justify-content:space-between;gap:4px;padding-left:7px}
+.bit,.point{display:flex;align-items:center;justify-content:center;position:relative;font-size:12px;height:100%;min-height:25px}.bit i,.point i{width:9px;height:9px;border-radius:50%;background:#fff;border:1px solid #99aebb;z-index:1}
+.bit.hot,.point.hot{background:rgba(0,112,102,.07)}.bit.left:before,.bit.right:after{content:"";position:absolute;left:0;right:50%;height:1.6px;background:#315876}.bit.right:after{left:50%;right:0}
+.bit.yes i,.point.yes i{background:#204f73;border-color:#204f73;width:11px;height:11px}.bit.yes.hot i,.point.yes.hot i{background:var(--teal);border-color:var(--teal)}.bit.hot:not(.yes) i{border:1.45px solid #568080}
+.bars{margin-left:8px;height:12px;background:linear-gradient(90deg,#edeff3 0 1px,transparent 1px 100%);border-left:1px solid #8eacbb;position:relative}
+.bars:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to right,transparent 0 calc(33.333% - 1px),rgba(87,114,136,.22) calc(33.333% - 1px) 33.333%)}
+.bars i{display:block;width:var(--v);height:100%;background:#436987;min-width:2px}.bars i.found{background:var(--teal)}.bars i.blank{background:repeating-linear-gradient(-45deg,#a84b17 0 2px,#f8eddf 2px 4px);border:1px solid #a84b17}
+.legend{display:flex;gap:8px 14px;flex-wrap:wrap;font-size:12px;color:#465f72;margin-top:10px}.legend span{display:flex;align-items:center;gap:5px}.sym{font-size:17px;line-height:1;color:#174a70}
+.evidence{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.31fr);margin-top:17px;background:white;border:1px solid var(--line);align-items:stretch}
+.toolbar{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:11px 0 9px}
+.toolbar input,.toolbar select,.reset,.pagebtn{border:1px solid #9fb7c6;border-radius:3px;background:#fff;font-size:13px;padding:6px 9px;line-height:1.35;min-height:35px}
+.toolbar input{flex:1 1 150px}.toolbar select{flex:1 1 145px;max-width:100%;color:var(--base)}.reset,.pagebtn{color:var(--link);font-weight:550}.reset:hover,.pagebtn:hover{background:#eaf5f6}
+.listrow{width:100%;border-bottom:1px solid var(--lite);border-left:3px solid transparent;display:grid;padding:8px;gap:4px 8px;align-items:center;grid-template-columns:43px 1fr auto;text-align:left;font-size:13px;min-height:43px}
+.code{font:600 12px var(--mono);color:#45647a}.rowdoi{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:12px/1.35 var(--mono);color:#21445e}.status{font-size:12px;color:#45647a;font-weight:500}.status.win{color:var(--plus)}.status.loss,.status.added{color:#954314}.status.kept{color:#00635c}
+.resultsum{font-size:13px;color:#3b556b;line-height:1.4;padding:0 0 8px;border-bottom:1px solid var(--line)}
+#grouping{display:flex;align-items:center;gap:8px;margin:5px 0}#grouping:empty{display:none}
+#grouping button{padding:4px 8px;color:var(--teal);background:var(--tint);font-size:13px}
+.pager{display:flex;justify-content:space-between;gap:9px;align-items:center;padding-top:11px}
+.pager small{flex:1;text-align:center}.empty{padding:15px 0;color:var(--muted)}
+.field{margin:10px 0 11px}.field b{font-size:12px;color:var(--muted);display:block;margin-bottom:3px;font-weight:550}.field a,.sdoi{font:13px/1.35 var(--mono);word-break:break-word;overflow-wrap:anywhere}
+.subpair{grid-template-columns:minmax(95px,1fr) repeat(6,minmax(26px,33px)) 46px;gap:0;font-size:12px;border-left:3px solid transparent;border-bottom:1px solid var(--lite);min-height:36px}
+.subpair>span:first-child{text-align:left;padding:5px 10px 5px 5px}.subpair .sdoi{font-size:12px}.subpair>.n{padding-right:6px}
+.subpair .point{min-height:36px}.subpair .code{display:block;font-size:11px;margin-bottom:4px}
+.line-note{margin-top:10px;color:#405c6e;font-size:13px}
+.diagnosis{margin-top:10px;padding:10px 12px;border-left:2px solid #b25722;background:#fdf7ef;font-size:13px}
+.diagtable{display:grid;grid-template-columns:1fr 1.2fr 1.2fr;gap:2px 10px;margin-top:7px}.diagtable>span{padding:2px 0;border-bottom:1px solid #e8d8c8}
+#notes{margin-top:17px;background:white;padding:20px 22px;border:1px solid var(--line)}#notes p{font-size:14px;max-width:90em;color:#324f61;margin-top:10px}
+footer{font-size:12px;color:#536a7a;display:flex;justify-content:space-between;gap:15px;margin-top:19px}
+@media(max-width:1080px){.layout{grid-template-columns:1.28fr 1fr}.method{min-height:48px;grid-template-columns:1.28fr .5fr .52fr 1.7fr .51fr .54fr}.method>span:first-child{gap:5px;font-size:12px}.method strong{font-size:15px}.method>span{font-size:13px}.method.heading>span{font-size:11px}.delta>span{font-size:11px}.intro{gap:14px}.metric{padding-left:14px;min-width:195px;gap:0 10px}.metric strong{font-size:34px}.metric i{font-size:18px}.intro p{font-size:14px}.subpair{grid-template-columns:minmax(65px,1fr) repeat(6,24px) 42px}}
+@media(max-width:924px){.layout,.evidence{grid-template-columns:1fr}.layout>section+section,.evidence>section+section{border-left:none;border-top:1px solid var(--line)}.layout>section,.evidence>section{padding:18px}.method{min-height:42px}.intro{align-items:flex-start;flex-direction:column}.metric{border-left:0;padding:0;display:flex;flex-wrap:wrap;gap:7px 12px}.metric strong{font-size:28px}.metric i{font-size:19px}.subpair{grid-template-columns:minmax(110px,1fr) repeat(6,minmax(28px,44px)) 51px}.membership{min-height:33px}.membership .bit{min-height:31px}}
+@media(max-width:570px){:root{font-size:14px}nav{height:45px;font-size:12px;gap:12px}nav b{font-size:17px}nav small{display:none}main,nav{padding-left:11px;padding-right:11px}.intro{padding:18px 3px 13px;gap:9px}.intro p{margin-top:6px;line-height:1.4}.layout>section,.evidence>section,#notes{padding:15px 10px}.head{gap:8px}.head h2{font-size:16px}#notes h2{font-size:16px}.minor{font-size:12px}.method{padding:0 2px;grid-template-columns:minmax(68px,1.16fr) .5fr .45fr minmax(95px,1.58fr) .49fr .55fr;gap:1px}.method>span,.method>span:first-child{font-size:11.5px}.method>span:first-child{gap:3px}.method.heading>span,.method.heading>span:first-child{font-size:10px}.method b,.cnum{font-size:10px;padding:3px 2px}.method strong{font-size:13px}.deltaHdr{gap:3px}.delta>span{font-size:10.5px;gap:2px}.delta{margin:0}.delta i{height:9px;max-width:calc(100% - 22px)}.method strong{padding-right:3px}.membership{grid-template-columns:repeat(6,1fr) 3fr 32px}.membership.heading .range{font-size:10px}.bars{margin-left:6px}.subpair{grid-template-columns:minmax(65px,1fr) repeat(6,minmax(18px,22px)) 40px}.subpair .sdoi{font-size:11px}.subpair .point{min-height:31px}.subpair>span:first-child{padding:5px}.field a{font-size:12px}.listrow{grid-template-columns:37px 1fr auto;font-size:12px;padding:9px 5px;gap:4px}.rowdoi{font-size:11px}.code{font-size:11px}.toolbar input,.toolbar select{font-size:16px}.toolbar select{flex-basis:100%;width:100%}.toolbar input{max-width:100%}.metric span{font-size:13px}.metric strong{font-size:24px}.metric b{font-size:17px}footer{display:grid;gap:5px}}
+@media(max-width:385px){.method{grid-template-columns:1.3fr .54fr .5fr minmax(87px,1.35fr) .51fr}.method>span:last-child{display:none}.method .delta>span{font-size:10px}.method>span:first-child{font-size:11px}.deltaHdr span{font-size:9.5px}.bars{margin-left:3px}.metric span{flex-basis:100%}.head h2{font-size:15.5px}.metric strong{font-size:25px}}
+@media print{body{background:white}main{padding:0}header{color:var(--ink);background:white}nav a,nav small,.toolbar,.pager,#grouping,footer{display:none}.intro{padding:10px 0}.layout,.evidence{display:block}.layout>section,.evidence>section,#notes{break-inside:avoid;border:0;padding:10px}.method{min-height:34px}.membership{min-height:23px}.method.heading>span:last-child,.method>span:last-child{display:block}*{print-color-adjust:exact}}
+</style></head>
+<body><header><nav><b>NoticeTrace<small>0.5.0　/　S19</small></b>@@HOME@@<a id="goto" href="#cases"></a><a id="help" href="#notes"></a></nav></header>
+<main><div class="intro"><div><div class="label">Editorial prompts　 /　 Table S19</div>
+<h1>@@TITLE@@</h1><p id="intro"></p></div><div class="metric" id="metric" aria-live="polite"></div></div>
+<div class="layout">
+<section><div class="head"><span>A</span><h2 id="tA"></h2></div><p class="mDescr" id="hA"></p>
+<div id="methods"></div><p class="minor" id="result"></p></section>
+<section><div class="head"><span>B</span><h2 id="tB"></h2></div><p class="mDescr" id="hB"></p>
+<div id="patterns"></div><div class="legend" id="legend"></div></section></div>
+<div class="evidence" id="cases">
+<section><div class="head"><span>C</span><h2 id="tC"></h2></div>
+<div class="toolbar"><select id="filter"></select><input id="search" type="search" autocomplete="off" spellcheck="false"><button class="reset" id="reset"></button></div>
+<div id="grouping"></div><div id="summary" class="resultsum" aria-live="polite"></div>
+<div id="list"></div><div class="pager"><button id="prev" class="pagebtn"></button><small id="page"></small><button id="next" class="pagebtn"></button></div></section>
+<section id="detail"><div class="head"><span>D</span><h2 id="tD"></h2></div><div id="case"></div></section>
+</div>
+<section id="notes"></section>
+<footer><span>NoticeTrace　 /　 22 Dec 2026 UTC</span><a href="#goto" id="top"></a></footer>
+<noscript>This interactive view requires JavaScript. See supplementary Table S19. 本页需要 JavaScript，请查阅补表 S19。</noscript></main>
+<script id="measures" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), en=document.documentElement.lang==='en', t=(zh,eng)=>en?eng:zh;
+const {keys,rows,scores}=JSON.parse($('measures').textContent);
+function clean(x){return String(x).replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]))}
+function txt(id,str){$(id).textContent=str}
+const doiLink=doi=>'<a target="_blank" rel="noreferrer noopener" href="https://doi.org/'+encodeURIComponent(doi).replaceAll('%2F','/')+'">'+clean(doi)+' ↗</a>';
+const all=rows.map((a,i)=>({...Object.fromEntries(keys.map((k,j)=>[k,a[j]])), nr:i,id:i<196?'P'+String(i+1).padStart(3,'0'):'X'+String(i-195).padStart(2,'0')}));
+const papers=new Map(), clusters=new Map();
+for(const r of all){
+ if(!papers.has(r.article_doi)) papers.set(r.article_doi,[]);
+ papers.get(r.article_doi).push(r);
+ if(+r.source_rows)clusters.set(r.pattern,1+(clusters.get(r.pattern)||0))
+}
+const patterns=[...clusters].sort((a,b)=>b[1]-a[1]||Number(b[0])-Number(a[0]));
+const swaps=new Set([...papers].filter(([k,g])=>g.some(r=>+r.source_rows&&r.pattern.startsWith('10'))&&g.some(r=>+r.source_rows&&r.pattern.startsWith('01'))).map(([k])=>k));
+const names=t(['原序一条','倒序一条','原序两条','Crossref 全部','MED 全部','两库合并'],['One, original','One, reversed','First two','All Crossref','All MED','Union']);
+const longnames=t(['每篇按原序保留一条','每篇倒序保留一条','每篇取前两条','保留全部 Crossref 目标','保留全部 MED 目标','合并检索结果并去重'],['One target in received order','One target in reversed order','First two distinct targets','All Crossref targets','All MED targets','Union of both indexes']);
+const descriptions=t([
+'基线只取第一条。169 个候选中有 166 对列在原表。另有 3 对需要另查。',
+'11 篇有多个候选的论文都换了目标。找回总数只增加 1 对，6 篇从一条指定公告换成另一条。',
+'最多保留两条，新增 11 个候选，找回其中 8 对。仍有 2 对可以从 Crossref 中再找回。',
+'相比单条，保留全部 Crossref 目标多读 13 对，找回其中 10 对。另有 3 条指定关系仅见于 MED。',
+'换用 MED 后增加 12 对，也少了 21 对。按论文统计有提醒的数量，会掩盖具体公告的变化。',
+'185 个候选中，179 对列在原表，6 对需另查。172 篇有提醒，170 篇找到了原表列出的全部公告。'
+],[
+'The baseline takes one target. Of 169 candidates, 166 were specified. Three require a separate check.',
+'All 11 papers with several targets changed selection. The net gain was one. Six switched between two specified notices.',
+'Keeping up to two added 11 candidates and recovered eight more pairs. Two further matches were available in Crossref.',
+'Keeping all Crossref targets added 13 candidates and recovered ten pairs. Three specified pairs were unique to MED.',
+'MED gained 12 specified links and lost 21. Paper-level alerts conceal which notices were returned.',
+'Of 185 candidates, 179 were specified and six were unlisted. Of 172 papers with alerts, 170 yielded every specified notice.'
+]);
+let method=5,group='',page=0,focus=0,limit=6,visible=[];
+const hit=(r,k=method)=>r.pattern[k]==='1';
+const kind=r=>+r.source_rows===0?(hit(r)?'added':'outside'):hit(r)?(hit(r,0)?'kept':'win'):hit(r,0)?'loss':'miss';
+const kwords=t({win:'新增找回',loss:'未再找回',kept:'共同找回',miss:'两者未找回',added:'表外候选',outside:'表外未取'},{win:'Gain',loss:'Loss',kept:'Both',miss:'Neither',added:'Unlisted',outside:'Excluded'});
+const options=t({all:'指定关系',found:'已找回',missed:'未找回',win:'相较 R1 新增',loss:'相较 R1 减少',added:'选出的表外候选',swap:'倒序互换的指定对',flagged:'有残缺的 MED 关系',repeats:'多次提醒',new:'早先未查询',total:'含全部表外候选'},{all:'Specified pairs',found:'Recovered',missed:'Missed',win:'Gains over R1',loss:'Losses vs R1',added:'Unlisted returns',swap:'Specified swaps',flagged:'Incomplete MED link',repeats:'Repeated prompts',new:'No earlier search',total:'Include all extras'});
+const test=(r,key)=>({all:+r.source_rows>0,found:+r.source_rows>0&&hit(r),missed:+r.source_rows>0&&!hit(r),win:kind(r)==='win',loss:kind(r)==='loss',added:kind(r)==='added',swap:+r.source_rows>0&&swaps.has(r.article_doi)&&r.pattern[0]!==r.pattern[1],flagged:+r.source_rows>0&&+r.med_mentions_without_pmid>0,repeats:+r.source_rows>1,new:+r.source_rows>0&&r.appeared_earlier==='0',total:true})[key];
+for(const [id,val] of Object.entries({
+ goto:t('查逐条记录','Pair list'),help:t('口径与来源','Sources'),top:t('回到顶部 ↑','Back to top ↑'),
+ intro:t('以《全球卫生杂志》既有编辑提醒为参照，从 186 篇被引论文出发。228 次可用提醒对应 196 对不同的论文和公告。原研究中涉及实际修改的两对，六种规则都找到了。','Starting from 186 cited papers, we checked 196 distinct pairs in 228 eligible prompts at the Journal of Global Health. All six rules retrieved the two pairs associated with revisions.'),
+ tA:t('改变规则后的得失','Gains and losses by rule'),
+ tB:t('哪些规则找回了同一对？','Which rules found the same pair?'),
+ tC:t('查看具体公告','Inspect a notice'),tD:t('同一篇论文下的公告','Notices for the selected paper'),
+ hA:t('选择一行。条形比较相对 R1 的变化。R1–R4 仅使用 Crossref。','Select a rule. Bars show changes from R1. Rules R1–R4 use Crossref only.'),
+ hB:t('每对只计一次。点击一行，在 C 中查看该组。','Each pair belongs to one row. Select a pattern to filter C.'),
+ reset:t('重置','Reset'),prev:t('← 上页','← Prev'),next:t('下页 →','Next →')
+}))txt(id,val);
+$('filter').setAttribute('aria-label',t('筛选关系','Filter pairs'));
+$('search').placeholder=t('输入 DOI 或编号','DOI or pair ID');$('search').setAttribute('aria-label',$('search').placeholder);
+$('legend').innerHTML='<span><b class="sym">●</b>'+t('找回','Found')+'</span><span><b class="sym">○</b>'+t('未找回','Missed')+'</span><span>'+t('右侧为对数，横轴从 0 到 150','Counts on a 0–150 scale')+'</span>';
+function rr(i){return '<span title="'+clean(longnames[i])+'" class="bit"><b class="cnum '+(method===i?'hot':'')+'">R'+(i+1)+'</b></span>'}
+const rb=()=>names.map((_,i)=>rr(i)).join('');
+function dots(bits,join=true){
+ const first=bits.indexOf('1'),last=bits.lastIndexOf('1');
+ return [...bits].map((x,j)=>'<span aria-hidden="true" class="'+(join?'bit':'point')+(method===j?' hot':'')+(x==='1'?' yes':'')+
+ (join&&j>first&&j<=last?' left':'')+(join&&j>=first&&j<last?' right':'')+
+ '" title="R'+(j+1)+' · '+clean(names[j])+' · '+(x==='1'?t('找回','Found'):t('未找回','Missed'))+'"><i></i></span>').join('')
+}
+function flagwords(bits){return [...bits].map((b,j)=>b==='1'?'R'+(j+1):'').filter(Boolean).join(', ')||t('均未找回','None')}
+function plot(){
+ const s=scores[method];
+ $('metric').innerHTML='<strong>'+s.matched_pairs+'<b> / 196</b></strong><i>'+(+s.matched_pairs/196*100).toFixed(1)+'%</i><span>R'+(method+1)+'　'+clean(longnames[method])+'</span>';
+ $('methods').innerHTML='<div class="method heading"><span>'+t('检索规则','Rule')+'</span><span>'+t('论文','Papers')+'</span><span>'+t('找回','Hits')+'</span><span class="deltaHdr"><span>'+t('减少','Lost')+'</span><i></i><span>'+t('新增','Gained')+'</span></span><span>'+t('表外','Extra')+'</span><span>'+t('提醒','Rows')+'</span></div>'+
+ scores.map((a,j)=>{
+ const l=+a.lost_vs_single,r=+a.gained_vs_single;
+ const bar=x=>'<i class="'+(x?'':'off')+'" style="--v:'+(x*2.95)+'%"></i>';
+ const aria='R'+(j+1)+' '+longnames[j]+' '+a.matched_pairs+t(' 对，减少 ',' hits, lost ')+l+t('，增加 ',', gained ')+r;
+ return '<button type="button" class="method" data-method="'+j+'" aria-label="'+clean(aria)+'" aria-pressed="'+(method===j)+'"><span><b>R'+(j+1)+'</b>'+clean(names[j])+'</span><span>'+a.alert_articles+'</span><strong>'+a.matched_pairs+'</strong><span class="delta"><span class="l">'+(l?'−'+l:'')+bar(l)+'</span><span class="r">'+bar(r)+(r?'+'+r:'')+'</span></span><span>'+a.unlisted+'</span><span>'+a.represented_rows+'</span></button>'
+ }).join('');
+ txt('result',descriptions[method]+t(' 覆盖 '+s.represented_rows+' 次提醒。',' Covers '+s.represented_rows+' prompts.'));
+ $('patterns').innerHTML='<div class="membership heading">'+rb()+'<span class="range"><span>0</span><span>50</span><span>100</span><span>150</span></span><span>'+t('对数','Pairs')+'</span></div>'+
+ patterns.map(([bits,n])=>'<button type="button" class="membership" data-bits="'+bits+'" aria-label="'+clean(flagwords(bits))+' · '+n+t(' 对',' pairs')+'" aria-pressed="'+(group===bits)+'">'+dots(bits)+'<span class="bars"><i class="'+(bits==='000000'?'blank':bits[method]==='1'?'found':'')+'" style="--v:'+n/1.5+'%"></i></span><strong>'+n+'</strong></button>').join('');
+}
+function filterList(){
+ const f=$('filter'),value=f.value||'all';
+ f.innerHTML=Object.entries(options).map(([key,title])=>'<option value="'+key+'">'+title+' · '+all.filter(r=>test(r,key)).length+'</option>').join('');
+ f.value=value;
+ const search=$('search').value.trim().toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//,'');
+ visible=all.filter(r=>test(r,value)&&(!group||r.pattern===group&&+r.source_rows)&&(!search||[r.id,r.article_doi,r.notice_doi].some(id=>id.toLowerCase().includes(search))));
+ visible.sort((u,v)=>['win','loss','miss','added','kept','outside'].indexOf(kind(u))-['win','loss','miss','added','kept','outside'].indexOf(kind(v))||u.nr-v.nr);
+ $('grouping').innerHTML=group?'<button type="button" id="clearbits">'+t('取消 B 的分组','Clear pattern')+'　'+flagwords(group)+'　×</button>':'';
+ if(!visible.includes(all[focus]))focus=visible.length?visible[0].nr:-1;
+ page=focus>=0?Math.floor(visible.indexOf(all[focus])/limit):0;
+ drawList()
+}
+function drawList(){
+ const n=visible.length,lo=page*limit,sub=visible.slice(lo,lo+limit);
+ const selected=visible.filter(r=>hit(r)&&+r.source_rows).length,nShown=visible.filter(r=>+r.source_rows).length;
+ const nx=visible.filter(r=>hit(r)&&!+r.source_rows).length;
+ const text=['R'+(method+1)+'　'+t('当前显示 '+n+' 对',n+' pairs shown')];
+ if(nShown)text.push(t('指定关系找回 '+selected+'/'+nShown,selected+' of '+nShown+' specified pairs found'));
+ if(n>nShown)text.push(t('表外候选选中 '+nx+'/'+(n-nShown),nx+' of '+(n-nShown)+' unlisted returned'));
+ txt('summary',text.join('  ·  '));
+ $('list').innerHTML=sub.map(r=>'<button type="button" class="listrow" data-id="'+r.id+'" aria-current="'+(focus===r.nr)+'" title="'+clean(r.notice_doi)+'"><span class="code">'+r.id+'</span><span class="rowdoi">'+clean(r.notice_doi)+'</span><span class="status '+kind(r)+'">'+kwords[kind(r)]+'</span></button>').join('')||'<p class="empty">'+t('当前筛选没有结果。试试其他规则或重置。','No pairs in this selection. Try another rule or reset.')+'</p>';
+ $('prev').disabled=!page;$('next').disabled=lo+limit>=n;
+ txt('page',n?(lo+1)+'–'+Math.min(lo+limit,n)+' / '+n:'0');
+ detail()
+}
+const diagWords=t({match:'指向对方',absent:'未记录',other_type:'其他类型',other_target:'其他对象',unresolved:'缺少对应标识',unavailable:'不可评估'},{match:'Match',absent:'Absent',other_type:'Other type',other_target:'Other target',unresolved:'Unresolved',unavailable:'Unavailable'});
+function detail(){
+ const r=all[focus];
+ if(!r){$('case').innerHTML='<p class="empty">'+t('请先在 C 中选择一对。','Choose a pair in C.')+'</p>';return}
+ const siblings=papers.get(r.article_doi);
+ const count=siblings.filter(z=>+z.source_rows>0).length;
+ const f=+r.source_rows;
+ const stats=t('此文有 '+count+' 条指定关系。次数对应原始提醒，0 表示表外候选。','Specified pairs for this paper · '+count+'. Rows count original prompts. A zero denotes an unlisted candidate.');
+ let html='<div class="field"><b>'+t('被引论文','Cited paper')+'</b>'+doiLink(r.article_doi)+'</div>';
+ html+='<div class="subpair heading"><span>'+t('公告 DOI','Notice DOI')+'</span>'+rb()+'<span class="n">'+t('次数','Rows')+'</span></div>';
+ html+=siblings.map(x=>'<button type="button" class="subpair" data-id="'+x.id+'" aria-pressed="'+(x.nr===focus)+'" aria-label="'+x.id+' '+clean(x.notice_doi)+' · '+flagwords(x.pattern)+' · '+x.source_rows+t(' 次提醒',' prompts')+'"><span><span class="code">'+x.id+'</span><span class="sdoi">'+clean(x.notice_doi)+'</span></span>'+dots(x.pattern,false)+'<span class="n">'+x.source_rows+'</span></button>').join('');
+ html+='<p class="line-note">'+stats+'</p>';
+ html+='<div class="field"><b>'+r.id+'　'+(f?t('原表中的公告','Specified notice'):t('原表未列出的候选','Unlisted candidate'))+'</b>'+doiLink(r.notice_doi)+'</div>';
+ const route=r.route==='neither'?t('两库均未提供','neither index'):clean(r.route).replace('+',' + ');
+ html+='<p class="line-note">'+t('从论文出发的来源　','Article-only route · ')+route+'　/　'+(+r.appeared_earlier?t('早先已查过此文','Seen in an earlier search'):t('前 16 批未查此文','New to this search'))+'</p>';
+ if(swaps.has(r.article_doi))html+='<p class="minor">'+t('R1 和 R2 都命中这篇论文，但原序和倒序选择的是两条不同的指定公告。','R1 and R2 both flag the paper. Each selects a different specified notice.')+'</p>';
+ let note='';
+ if(+r.med_mentions_without_pmid)note+=t('这篇论文的 MED 记录有 '+r.med_mentions_without_pmid+' 项勘误关系缺少目标 PMID。无法据此确定它指向哪一条公告。','The paper has '+r.med_mentions_without_pmid+' MED erratum link(s) without a target PMID. These cannot identify a specific notice.')+' ';
+ if(r.diag_crossref_from_article){
+  note+='<div style="margin-top:4px"><strong>'+t('已知两端后的单独检查','Separate check given both endpoints')+'</strong></div>';
+  note+='<div class="diagtable"><span></span><span>'+t('论文 → 公告','Paper → notice')+'</span><span>'+t('公告 → 论文','Notice → paper')+'</span>';
+  for(const [j,k] of [['Crossref','crossref'],['MED','med']]){
+    note+='<span>'+j+'</span><span>'+clean(diagWords[r['diag_'+k+'_from_article']])+'</span><span>'+clean(diagWords[r['diag_'+k+'_from_notice']])+'</span>'
+  }
+  note+='</div>';
+  if(r.diag_returned_doi)note+='<div>'+t('公告请求返回另一 DOI　','The request returned a different DOI · ')+doiLink(r.diag_returned_doi)+'</div>';
+  if(r.diag_concern==='1')note+='<div>'+t('MED 快照涉及关注声明。请核读出版方的后续更新。','The MED snapshot carries an expression-of-concern link. Check subsequent publisher updates.')+'</div>';
+ }
+ if(note)html+='<div class="diagnosis">'+note+'</div>';
+ $('case').innerHTML=html
+}
+function select(r,scroll=false){
+ if(!r)return;
+ focus=r.nr;
+ if(visible.includes(r)){page=Math.floor(visible.indexOf(r)/limit);drawList()}
+ else{group='';$('search').value='';$('filter').value='total';plot();filterList()}
+ if(scroll&&innerWidth<925)$('detail').scrollIntoView({block:'start'});
+}
+$('methods').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ method=+b.dataset.method;
+ if(group||$('filter').value==='all')focus=-1;
+ plot();filterList();$('methods').querySelector('[aria-pressed="true"]').focus({preventScroll:true})
+};
+$('patterns').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ group=group===b.dataset.bits?'':b.dataset.bits;
+ $('filter').value='all';$('search').value='';focus=-1;plot();filterList();
+ $('patterns').querySelector('[data-bits="'+b.dataset.bits+'"]').focus({preventScroll:true});
+ if(innerWidth<925)$('cases').scrollIntoView({block:'start'})
+};
+$('grouping').onclick=e=>{if(e.target.closest('button')){group='';focus=-1;plot();filterList();$('filter').focus({preventScroll:true})}};
+$('list').onclick=e=>{const b=e.target.closest('button');if(b){select(all.find(r=>r.id===b.dataset.id),true);$('list').querySelector('[aria-current="true"]').focus({preventScroll:true})}};
+$('case').onclick=e=>{const b=e.target.closest('button');if(b){select(all.find(r=>r.id===b.dataset.id));$('case').querySelector('[aria-pressed="true"]').focus({preventScroll:true})}};
+$('search').oninput=()=>{focus=-1;filterList()};
+$('filter').onchange=()=>{focus=-1;group='';plot();filterList()};
+$('reset').onclick=()=>{focus=-1;group='';method=5;$('filter').value='all';$('search').value='';plot();filterList()};
+$('prev').onclick=()=>{if(page)select(visible[(page-1)*limit])};
+$('next').onclick=()=>select(visible[(page+1)*limit]);
+const paper='<a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1002/leap.2073">Ursić et al. (2026) ↗</a>';
+const osf='<a rel="noreferrer noopener" target="_blank" href="https://osf.io/mw3uh/">OSF ↗</a>';
+const licence='<a rel="noreferrer noopener" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 ↗</a>';
+$('notes').innerHTML=t(
+'<h2>从历史提醒能验证什么？</h2><p>'+paper+' 研究了 2021–2023 年期刊生产中向作者发出的核查提醒。期刊使用 eXtyles，原始选择已受 Crossref 和 MEDLINE 的覆盖影响。230 行中有一行的公告地址缺少 DOI，另一行两端 DOI 相同。其余 228 行按标识符配对去重。不同公告不会因引用同一篇论文而合并。</p>'+
+'<p>A 的论文列统计至少有一个候选的论文，找回列统计命中的不同指定关系，表外列为原研究未列出的候选，提醒列按原始行数计。B 只含 196 对指定关系。C 的“倒序互换”可查看同一篇论文下互换的 12 个指定目标。D 中点击同一篇论文的其他公告会定位相应条目，必要时清除筛选。P、X 为本页临时编号。</p>'+
+'<p>检索只输入被引论文的 DOI。17 个遗漏和 6 个表外候选另查了两端，此次检查不补记命中。原研究判定修改的两条公告仅以总数呈现。该样本没有编辑使用 NoticeTrace 的表现数据，也无法还原当年索引的状态。点击外部来源或 DOI 会联网。</p>',
+'<h2>What can this comparison establish?</h2><p>'+paper+' studied editorial prompts in 2021–2023. The journal used eXtyles, so the selection already depended on Crossref and MEDLINE. Of 230 rows, one lacked a target DOI and one had the same DOI at both ends. We collapsed repeats among the remaining 228 rows, keeping distinct notices on the same article.</p>'+
+'<p>In A, papers have at least one alert. Hits count specified pairs and extra candidates fall outside the list. Rows count prompts with repeats. B partitions the 196 specified pairs. Select “Specified swaps” in C to inspect 12 targets on six papers. Selecting a sibling in D opens that pair, clearing filters when needed. P and X are local display IDs.</p>'+
+'<p>Retrieval used only the cited DOI. A second pass, given both endpoints for 17 misses and six unlisted pairs, did not alter any score. We show only aggregate counts for the two prompts associated with revisions. These records cannot establish contemporaneous index coverage or the effects of using NoticeTrace. External links open online.</p>')+
+'<p>Ursić L, Vitlov N, Paloš AP, Marušić SL, Marušić A, Čudina K. <i>How authors react to editorial prompts about corrections to cited literature</i>. '+osf+' · 22 Jan 2026. '+t('已整理、去重、汇总并与新快照比较。改编数据按 ','Normalized, re-ordered, deduplicated, counted and compared with a later snapshot. Adapted data under ')+licence+t(' 共享。','.')+'</p>';
+function openLink(){
+ const key=new URLSearchParams(location.search),id=(key.get('pair')||'').toUpperCase();
+ const j=Number(key.get('rule'));
+ method=j>=1&&j<=6&&Number.isInteger(j)?j-1:5;
+ focus=all.findIndex(r=>r.id===id);
+ plot();filterList();
+ const item=all.find(r=>r.id===id);
+ if(item)select(item)
+}
+openLink();
+</script></body></html>

@@ -1,0 +1,4897 @@
+{
+  "catalogue": [
+    {
+      "article_doi": "10.1371/journal.pclm.0000023",
+      "date": "2023-01-11",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000064",
+      "date": "2023-01-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000065",
+      "date": "2023-02-23",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000071",
+      "date": "2023-02-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000075",
+      "date": "2023-05-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000079",
+      "date": "2023-04-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000080",
+      "date": "2023-04-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000087",
+      "date": "2023-02-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000090",
+      "date": "2023-02-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000091",
+      "date": "2023-02-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000092",
+      "date": "2023-01-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000095",
+      "date": "2023-03-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000096",
+      "date": "2023-09-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000099",
+      "date": "2023-01-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000100",
+      "date": "2023-06-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000101",
+      "date": "2023-05-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000102",
+      "date": "2023-03-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000103",
+      "date": "2023-02-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000107",
+      "date": "2023-01-20",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000110",
+      "date": "2023-04-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000112",
+      "date": "2023-02-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000113",
+      "date": "2023-01-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000114",
+      "date": "2023-06-22",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000115",
+      "date": "2023-02-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000116",
+      "date": "2023-03-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000122",
+      "date": "2023-06-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000123",
+      "date": "2023-04-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000124",
+      "date": "2023-02-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000125",
+      "date": "2023-01-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000130",
+      "date": "2023-03-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000133",
+      "date": "2023-02-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000134",
+      "date": "2023-03-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000137",
+      "date": "2023-05-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000138",
+      "date": "2023-03-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000139",
+      "date": "2023-08-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000142",
+      "date": "2023-02-22",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000143",
+      "date": "2023-02-21",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000144",
+      "date": "2023-04-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000145",
+      "date": "2023-08-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000146",
+      "date": "2023-06-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000147",
+      "date": "2023-09-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000152",
+      "date": "2024-03-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000154",
+      "date": "2023-05-16",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000155",
+      "date": "2023-03-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000156",
+      "date": "2023-04-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000157",
+      "date": "2023-05-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000159",
+      "date": "2023-12-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000162",
+      "date": "2023-04-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000163",
+      "date": "2023-06-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000164",
+      "date": "2023-05-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000166",
+      "date": "2023-09-27",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000173",
+      "date": "2023-06-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000175",
+      "date": "2023-09-11",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000176",
+      "date": "2023-11-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000177",
+      "date": "2023-08-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000179",
+      "date": "2023-03-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000180",
+      "date": "2023-07-20",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000181",
+      "date": "2023-09-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000183",
+      "date": "2023-05-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000184",
+      "date": "2023-04-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000190",
+      "date": "2023-08-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000191",
+      "date": "2023-05-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000193",
+      "date": "2023-11-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000194",
+      "date": "2023-09-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000196",
+      "date": "2023-06-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000197",
+      "date": "2023-08-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000199",
+      "date": "2023-11-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000201",
+      "date": "2024-01-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000202",
+      "date": "2023-09-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000205",
+      "date": "2023-05-11",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000206",
+      "date": "2024-04-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000207",
+      "date": "2023-06-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000208",
+      "date": "2023-11-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000214",
+      "date": "2023-05-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000215",
+      "date": "2023-06-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000216",
+      "date": "2024-01-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000218",
+      "date": "2023-06-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000219",
+      "date": "2023-08-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000221",
+      "date": "2023-10-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000222",
+      "date": "2023-06-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000225",
+      "date": "2023-07-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000227",
+      "date": "2023-10-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000228",
+      "date": "2023-08-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000236",
+      "date": "2023-11-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000239",
+      "date": "2024-03-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000240",
+      "date": "2024-03-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000243",
+      "date": "2024-03-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000244",
+      "date": "2023-07-27",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000245",
+      "date": "2023-10-31",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000246",
+      "date": "2024-03-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000254",
+      "date": "2023-11-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000259",
+      "date": "2023-07-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000260",
+      "date": "2023-08-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000263",
+      "date": "2023-12-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000266",
+      "date": "2024-04-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000269",
+      "date": "2023-10-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000271",
+      "date": "2023-09-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000275",
+      "date": "2025-04-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000277",
+      "date": "2023-11-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000278",
+      "date": "2024-10-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000279",
+      "date": "2024-01-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000280",
+      "date": "2024-10-21",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000281",
+      "date": "2024-10-28",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000282",
+      "date": "2024-10-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000283",
+      "date": "2025-05-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000284",
+      "date": "2023-09-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000285",
+      "date": "2024-02-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000286",
+      "date": "2023-10-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000289",
+      "date": "2024-03-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000290",
+      "date": "2024-01-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000293",
+      "date": "2024-04-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000294",
+      "date": "2023-10-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000295",
+      "date": "2024-05-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000296",
+      "date": "2023-10-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000297",
+      "date": "2024-02-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000298",
+      "date": "2023-11-22",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000300",
+      "date": "2023-10-20",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000306",
+      "date": "2024-05-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000309",
+      "date": "2024-07-16",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000312",
+      "date": "2024-05-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000314",
+      "date": "2024-10-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000315",
+      "date": "2024-04-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000317",
+      "date": "2024-07-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000319",
+      "date": "2024-03-28",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000322",
+      "date": "2024-01-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000324",
+      "date": "2023-12-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000325",
+      "date": "2024-01-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000326",
+      "date": "2023-12-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000327",
+      "date": "2025-01-13",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000328",
+      "date": "2024-07-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000329",
+      "date": "2024-10-16",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000338",
+      "date": "2024-01-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000339",
+      "date": "2024-01-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000343",
+      "date": "2024-02-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000345",
+      "date": "2024-02-28",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000346",
+      "date": "2024-10-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000347",
+      "date": "2025-07-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000350",
+      "date": "2024-05-28",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000356",
+      "date": "2025-01-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000357",
+      "date": "2024-04-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000361",
+      "date": "2024-03-21",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000362",
+      "date": "2024-03-28",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000363",
+      "date": "2024-10-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000364",
+      "date": "2024-05-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000365",
+      "date": "2024-11-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000369",
+      "date": "2024-06-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000370",
+      "date": "2025-01-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000372",
+      "date": "2024-05-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000376",
+      "date": "2024-12-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000380",
+      "date": "2024-04-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000381",
+      "date": "2024-03-27",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000382",
+      "date": "2025-02-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000385",
+      "date": "2024-10-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000386",
+      "date": "2024-05-23",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000387",
+      "date": "2024-08-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000388",
+      "date": "2024-10-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000391",
+      "date": "2024-04-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000393",
+      "date": "2024-06-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000395",
+      "date": "2024-09-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000396",
+      "date": "2024-04-16",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000398",
+      "date": "2025-04-30",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000399",
+      "date": "2024-10-31",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000403",
+      "date": "2024-11-27",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000404",
+      "date": "2024-09-20",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000406",
+      "date": "2024-10-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000407",
+      "date": "2024-07-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000408",
+      "date": "2024-09-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000411",
+      "date": "2024-05-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000412",
+      "date": "2024-05-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000414",
+      "date": "2024-06-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000418",
+      "date": "2024-06-27",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000421",
+      "date": "2025-05-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000424",
+      "date": "2024-11-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000426",
+      "date": "2024-11-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000429",
+      "date": "2024-08-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000434",
+      "date": "2024-07-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000440",
+      "date": "2024-09-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000442",
+      "date": "2025-04-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000443",
+      "date": "2024-10-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000444",
+      "date": "2025-01-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000448",
+      "date": "2024-07-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000452",
+      "date": "2025-06-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000453",
+      "date": "2024-07-11",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000454",
+      "date": "2024-11-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000458",
+      "date": "2024-11-13",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000460",
+      "date": "2025-04-30",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000464",
+      "date": "2024-08-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000467",
+      "date": "2025-01-13",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000468",
+      "date": "2024-09-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000469",
+      "date": "2025-04-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000478",
+      "date": "2024-10-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000479",
+      "date": "2024-08-20",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000480",
+      "date": "2025-01-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000483",
+      "date": "2025-01-30",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000484",
+      "date": "2024-11-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000485",
+      "date": "2024-08-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000486",
+      "date": "2025-06-20",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000488",
+      "date": "2025-02-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000489",
+      "date": "2024-10-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000490",
+      "date": "2024-10-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000496",
+      "date": "2025-04-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000497",
+      "date": "2025-05-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000498",
+      "date": "2025-07-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000500",
+      "date": "2024-10-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000501",
+      "date": "2025-03-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000502",
+      "date": "2025-01-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000504",
+      "date": "2025-07-23",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000509",
+      "date": "2024-11-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000510",
+      "date": "2025-10-23",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000511",
+      "date": "2024-11-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000512",
+      "date": "2025-06-16",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000516",
+      "date": "2024-12-30",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000517",
+      "date": "2024-12-27",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000518",
+      "date": "2025-02-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000519",
+      "date": "2025-10-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000520",
+      "date": "2024-11-22",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000522",
+      "date": "2024-11-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000523",
+      "date": "2025-01-22",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000524",
+      "date": "2024-12-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000526",
+      "date": "2025-05-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000527",
+      "date": "2025-06-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000528",
+      "date": "2025-04-23",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000529",
+      "date": "2024-12-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000530",
+      "date": "2025-08-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000531",
+      "date": "2025-08-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000534",
+      "date": "2025-07-16",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000537",
+      "date": "2025-04-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000538",
+      "date": "2025-04-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000539",
+      "date": "2025-05-21",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000540",
+      "date": "2025-07-11",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000541",
+      "date": "2025-05-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000542",
+      "date": "2025-06-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000543",
+      "date": "2025-06-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000544",
+      "date": "2025-03-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000546",
+      "date": "2025-09-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000549",
+      "date": "2025-08-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000551",
+      "date": "2025-01-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000553",
+      "date": "2025-07-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000557",
+      "date": "2025-01-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000558",
+      "date": "2025-01-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000560",
+      "date": "2025-02-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000561",
+      "date": "2025-01-22",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000566",
+      "date": "2025-06-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000568",
+      "date": "2025-04-16",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000569",
+      "date": "2025-07-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000571",
+      "date": "2025-12-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000573",
+      "date": "2025-03-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000574",
+      "date": "2025-02-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000579",
+      "date": "2025-06-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000580",
+      "date": "2025-02-28",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000592",
+      "date": "2025-07-02",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000593",
+      "date": "2025-10-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000595",
+      "date": "2025-03-28",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000597",
+      "date": "2025-04-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000599",
+      "date": "2025-09-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000600",
+      "date": "2025-11-07",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000601",
+      "date": "2025-06-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000602",
+      "date": "2025-05-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000605",
+      "date": "2025-09-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000610",
+      "date": "2025-08-27",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000616",
+      "date": "2025-11-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000618",
+      "date": "2025-07-30",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000621",
+      "date": "2025-09-24",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000622",
+      "date": "2025-11-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000624",
+      "date": "2025-10-06",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000632",
+      "date": "2025-06-04",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000633",
+      "date": "2025-09-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000637",
+      "date": "2025-12-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000639",
+      "date": "2025-11-05",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000643",
+      "date": "2025-06-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000644",
+      "date": "2025-06-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000651",
+      "date": "2025-08-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000656",
+      "date": "2025-08-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000659",
+      "date": "2025-07-09",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000661",
+      "date": "2025-07-23",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000665",
+      "date": "2025-07-03",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000666",
+      "date": "2025-06-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000671",
+      "date": "2025-07-16",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000677",
+      "date": "2025-08-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000679",
+      "date": "2025-08-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000680",
+      "date": "2025-09-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000682",
+      "date": "2025-08-18",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000687",
+      "date": "2025-11-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000688",
+      "date": "2025-08-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000689",
+      "date": "2025-08-20",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000690",
+      "date": "2025-08-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000693",
+      "date": "2025-08-20",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000697",
+      "date": "2025-09-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000700",
+      "date": "2025-11-14",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000703",
+      "date": "2025-09-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000709",
+      "date": "2025-10-15",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000714",
+      "date": "2025-10-29",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000715",
+      "date": "2025-10-22",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000719",
+      "date": "2025-09-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000721",
+      "date": "2025-10-17",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000727",
+      "date": "2025-12-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000736",
+      "date": "2025-11-12",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000739",
+      "date": "2025-10-22",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000741",
+      "date": "2025-11-25",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000742",
+      "date": "2025-12-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000745",
+      "date": "2025-11-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000748",
+      "date": "2025-12-08",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000753",
+      "date": "2025-11-19",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000755",
+      "date": "2025-12-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000767",
+      "date": "2025-11-11",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000768",
+      "date": "2025-12-10",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000770",
+      "date": "2025-12-01",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000788",
+      "date": "2025-12-26",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000789",
+      "date": "2025-12-23",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pclm.0000793",
+      "date": "2025-12-23",
+      "journal": "pclm"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000043",
+      "date": "2023-04-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000054",
+      "date": "2023-06-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000058",
+      "date": "2023-02-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000081",
+      "date": "2023-04-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000082",
+      "date": "2023-01-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000084",
+      "date": "2023-02-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000089",
+      "date": "2023-01-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000090",
+      "date": "2023-03-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000091",
+      "date": "2023-02-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000092",
+      "date": "2023-08-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000095",
+      "date": "2023-05-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000106",
+      "date": "2023-02-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000108",
+      "date": "2023-07-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000116",
+      "date": "2023-06-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000117",
+      "date": "2023-03-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000133",
+      "date": "2023-04-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000138",
+      "date": "2023-06-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000140",
+      "date": "2023-05-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000147",
+      "date": "2023-04-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000156",
+      "date": "2023-10-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000159",
+      "date": "2023-01-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000162",
+      "date": "2023-01-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000163",
+      "date": "2023-04-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000169",
+      "date": "2023-11-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000170",
+      "date": "2023-01-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000171",
+      "date": "2023-01-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000172",
+      "date": "2023-01-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000173",
+      "date": "2023-03-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000174",
+      "date": "2023-01-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000175",
+      "date": "2023-02-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000176",
+      "date": "2023-01-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000177",
+      "date": "2023-01-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000178",
+      "date": "2023-01-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000179",
+      "date": "2023-01-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000181",
+      "date": "2024-01-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000182",
+      "date": "2023-02-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000183",
+      "date": "2023-01-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000184",
+      "date": "2023-01-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000185",
+      "date": "2023-01-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000187",
+      "date": "2023-03-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000188",
+      "date": "2023-01-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000189",
+      "date": "2023-01-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000190",
+      "date": "2023-02-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000191",
+      "date": "2023-12-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000192",
+      "date": "2023-02-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000193",
+      "date": "2023-02-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000194",
+      "date": "2023-02-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000197",
+      "date": "2023-03-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000198",
+      "date": "2023-02-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000199",
+      "date": "2023-03-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000200",
+      "date": "2023-03-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000201",
+      "date": "2023-02-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000202",
+      "date": "2023-02-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000204",
+      "date": "2023-03-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000208",
+      "date": "2023-03-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000209",
+      "date": "2023-03-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000210",
+      "date": "2023-03-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000211",
+      "date": "2023-03-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000213",
+      "date": "2023-10-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000215",
+      "date": "2023-03-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000216",
+      "date": "2023-10-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000217",
+      "date": "2023-06-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000218",
+      "date": "2023-05-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000219",
+      "date": "2023-03-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000220",
+      "date": "2023-04-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000221",
+      "date": "2023-05-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000223",
+      "date": "2023-07-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000225",
+      "date": "2023-04-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000227",
+      "date": "2023-08-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000229",
+      "date": "2023-10-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000231",
+      "date": "2023-09-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000232",
+      "date": "2023-10-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000233",
+      "date": "2023-10-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000235",
+      "date": "2023-06-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000236",
+      "date": "2023-04-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000237",
+      "date": "2023-05-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000238",
+      "date": "2023-04-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000239",
+      "date": "2024-05-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000240",
+      "date": "2023-05-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000241",
+      "date": "2023-05-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000242",
+      "date": "2023-05-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000245",
+      "date": "2023-05-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000249",
+      "date": "2023-05-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000253",
+      "date": "2023-05-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000254",
+      "date": "2023-05-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000255",
+      "date": "2023-11-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000257",
+      "date": "2023-09-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000260",
+      "date": "2023-06-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000261",
+      "date": "2023-06-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000262",
+      "date": "2023-11-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000263",
+      "date": "2023-06-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000264",
+      "date": "2023-05-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000265",
+      "date": "2023-05-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000266",
+      "date": "2023-11-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000267",
+      "date": "2023-06-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000269",
+      "date": "2023-06-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000270",
+      "date": "2023-07-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000271",
+      "date": "2023-06-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000272",
+      "date": "2023-06-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000273",
+      "date": "2024-08-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000274",
+      "date": "2023-06-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000275",
+      "date": "2023-06-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000276",
+      "date": "2023-06-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000277",
+      "date": "2023-07-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000279",
+      "date": "2023-10-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000281",
+      "date": "2023-06-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000282",
+      "date": "2023-07-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000283",
+      "date": "2024-02-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000286",
+      "date": "2024-01-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000287",
+      "date": "2023-09-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000288",
+      "date": "2023-06-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000289",
+      "date": "2023-09-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000290",
+      "date": "2023-11-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000291",
+      "date": "2023-07-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000292",
+      "date": "2023-07-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000293",
+      "date": "2024-06-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000294",
+      "date": "2023-09-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000295",
+      "date": "2024-02-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000296",
+      "date": "2023-07-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000297",
+      "date": "2024-02-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000299",
+      "date": "2024-09-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000301",
+      "date": "2023-07-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000302",
+      "date": "2023-09-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000303",
+      "date": "2023-07-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000304",
+      "date": "2023-08-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000305",
+      "date": "2023-08-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000306",
+      "date": "2023-11-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000307",
+      "date": "2023-08-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000308",
+      "date": "2023-07-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000309",
+      "date": "2023-09-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000310",
+      "date": "2023-07-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000311",
+      "date": "2024-07-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000313",
+      "date": "2023-10-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000317",
+      "date": "2023-08-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000318",
+      "date": "2024-01-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000319",
+      "date": "2023-09-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000321",
+      "date": "2023-08-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000322",
+      "date": "2023-08-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000323",
+      "date": "2023-08-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000325",
+      "date": "2023-08-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000326",
+      "date": "2023-08-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000327",
+      "date": "2024-04-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000328",
+      "date": "2024-01-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000329",
+      "date": "2023-08-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000330",
+      "date": "2023-09-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000331",
+      "date": "2023-09-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000332",
+      "date": "2023-09-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000333",
+      "date": "2023-08-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000334",
+      "date": "2023-09-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000336",
+      "date": "2023-09-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000337",
+      "date": "2023-09-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000339",
+      "date": "2023-09-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000340",
+      "date": "2024-11-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000341",
+      "date": "2024-04-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000342",
+      "date": "2024-07-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000343",
+      "date": "2024-05-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000344",
+      "date": "2023-11-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000345",
+      "date": "2023-10-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000347",
+      "date": "2023-10-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000348",
+      "date": "2023-10-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000349",
+      "date": "2024-02-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000353",
+      "date": "2023-10-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000354",
+      "date": "2023-10-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000355",
+      "date": "2024-02-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000357",
+      "date": "2023-10-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000358",
+      "date": "2023-10-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000359",
+      "date": "2023-10-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000360",
+      "date": "2023-10-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000361",
+      "date": "2023-10-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000362",
+      "date": "2024-12-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000363",
+      "date": "2023-11-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000364",
+      "date": "2024-10-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000365",
+      "date": "2023-11-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000368",
+      "date": "2023-10-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000371",
+      "date": "2023-12-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000372",
+      "date": "2024-09-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000374",
+      "date": "2023-11-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000375",
+      "date": "2023-11-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000376",
+      "date": "2023-11-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000380",
+      "date": "2025-01-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000381",
+      "date": "2024-04-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000382",
+      "date": "2023-11-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000383",
+      "date": "2023-12-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000384",
+      "date": "2023-11-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000385",
+      "date": "2023-11-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000387",
+      "date": "2024-08-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000389",
+      "date": "2023-11-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000390",
+      "date": "2024-05-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000391",
+      "date": "2023-12-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000394",
+      "date": "2024-07-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000395",
+      "date": "2023-11-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000396",
+      "date": "2023-12-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000397",
+      "date": "2023-12-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000398",
+      "date": "2024-12-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000400",
+      "date": "2023-12-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000402",
+      "date": "2023-12-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000404",
+      "date": "2023-12-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000405",
+      "date": "2023-12-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000406",
+      "date": "2023-12-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000408",
+      "date": "2024-08-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000409",
+      "date": "2023-12-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000410",
+      "date": "2024-01-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000411",
+      "date": "2024-08-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000412",
+      "date": "2024-06-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000413",
+      "date": "2024-07-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000414",
+      "date": "2024-08-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000415",
+      "date": "2023-12-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000416",
+      "date": "2023-12-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000418",
+      "date": "2025-03-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000420",
+      "date": "2024-09-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000421",
+      "date": "2024-09-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000422",
+      "date": "2024-06-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000424",
+      "date": "2023-12-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000425",
+      "date": "2024-02-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000427",
+      "date": "2024-02-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000428",
+      "date": "2024-01-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000429",
+      "date": "2024-01-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000430",
+      "date": "2024-02-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000431",
+      "date": "2024-04-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000432",
+      "date": "2024-02-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000433",
+      "date": "2024-01-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000434",
+      "date": "2024-01-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000435",
+      "date": "2024-01-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000436",
+      "date": "2024-11-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000437",
+      "date": "2024-12-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000438",
+      "date": "2024-01-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000439",
+      "date": "2024-01-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000440",
+      "date": "2024-01-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000441",
+      "date": "2024-10-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000443",
+      "date": "2024-05-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000444",
+      "date": "2024-01-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000447",
+      "date": "2024-02-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000448",
+      "date": "2024-11-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000449",
+      "date": "2024-02-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000451",
+      "date": "2024-02-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000452",
+      "date": "2024-02-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000453",
+      "date": "2024-03-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000454",
+      "date": "2024-07-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000456",
+      "date": "2024-10-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000457",
+      "date": "2024-02-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000458",
+      "date": "2024-04-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000459",
+      "date": "2024-03-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000460",
+      "date": "2024-03-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000461",
+      "date": "2024-03-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000462",
+      "date": "2024-03-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000463",
+      "date": "2024-03-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000464",
+      "date": "2025-01-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000465",
+      "date": "2024-10-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000466",
+      "date": "2025-03-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000467",
+      "date": "2024-03-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000468",
+      "date": "2025-03-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000470",
+      "date": "2024-04-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000471",
+      "date": "2024-04-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000472",
+      "date": "2024-03-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000473",
+      "date": "2024-04-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000474",
+      "date": "2024-04-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000475",
+      "date": "2024-03-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000476",
+      "date": "2024-04-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000478",
+      "date": "2024-03-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000479",
+      "date": "2024-04-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000480",
+      "date": "2024-04-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000481",
+      "date": "2024-03-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000483",
+      "date": "2024-04-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000484",
+      "date": "2024-04-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000485",
+      "date": "2024-04-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000486",
+      "date": "2024-07-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000489",
+      "date": "2024-04-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000491",
+      "date": "2025-02-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000492",
+      "date": "2024-05-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000493",
+      "date": "2024-05-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000494",
+      "date": "2024-05-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000495",
+      "date": "2025-03-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000496",
+      "date": "2024-10-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000497",
+      "date": "2024-05-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000499",
+      "date": "2024-05-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000500",
+      "date": "2024-05-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000506",
+      "date": "2024-11-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000508",
+      "date": "2024-05-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000509",
+      "date": "2024-05-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000510",
+      "date": "2024-05-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000512",
+      "date": "2024-05-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000514",
+      "date": "2024-05-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000515",
+      "date": "2024-05-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000516",
+      "date": "2024-05-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000517",
+      "date": "2024-06-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000519",
+      "date": "2024-05-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000521",
+      "date": "2024-05-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000522",
+      "date": "2024-05-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000523",
+      "date": "2024-08-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000524",
+      "date": "2025-02-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000526",
+      "date": "2024-06-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000527",
+      "date": "2024-06-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000528",
+      "date": "2024-06-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000529",
+      "date": "2025-01-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000530",
+      "date": "2025-02-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000533",
+      "date": "2024-07-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000534",
+      "date": "2025-01-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000535",
+      "date": "2025-01-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000536",
+      "date": "2024-06-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000537",
+      "date": "2024-06-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000538",
+      "date": "2024-08-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000539",
+      "date": "2024-06-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000541",
+      "date": "2024-07-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000542",
+      "date": "2024-07-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000543",
+      "date": "2025-02-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000545",
+      "date": "2024-07-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000546",
+      "date": "2024-07-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000549",
+      "date": "2024-08-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000550",
+      "date": "2024-08-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000551",
+      "date": "2024-09-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000552",
+      "date": "2024-08-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000553",
+      "date": "2024-08-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000554",
+      "date": "2024-07-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000555",
+      "date": "2024-07-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000556",
+      "date": "2024-07-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000558",
+      "date": "2024-08-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000559",
+      "date": "2024-09-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000560",
+      "date": "2024-08-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000561",
+      "date": "2024-08-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000562",
+      "date": "2024-08-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000563",
+      "date": "2024-07-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000564",
+      "date": "2025-07-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000565",
+      "date": "2024-08-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000566",
+      "date": "2024-08-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000568",
+      "date": "2024-08-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000569",
+      "date": "2024-08-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000570",
+      "date": "2024-08-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000571",
+      "date": "2024-08-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000572",
+      "date": "2024-08-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000573",
+      "date": "2024-09-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000575",
+      "date": "2024-08-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000578",
+      "date": "2024-08-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000579",
+      "date": "2024-09-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000580",
+      "date": "2024-08-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000581",
+      "date": "2025-01-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000584",
+      "date": "2024-09-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000585",
+      "date": "2025-06-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000586",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000587",
+      "date": "2025-04-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000588",
+      "date": "2024-10-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000589",
+      "date": "2024-09-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000592",
+      "date": "2024-08-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000594",
+      "date": "2024-08-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000595",
+      "date": "2024-08-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000596",
+      "date": "2024-09-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000598",
+      "date": "2024-09-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000600",
+      "date": "2024-11-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000601",
+      "date": "2025-01-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000602",
+      "date": "2024-10-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000603",
+      "date": "2024-09-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000604",
+      "date": "2024-09-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000605",
+      "date": "2024-09-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000606",
+      "date": "2024-09-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000609",
+      "date": "2025-04-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000610",
+      "date": "2024-10-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000611",
+      "date": "2024-09-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000612",
+      "date": "2024-09-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000613",
+      "date": "2024-10-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000614",
+      "date": "2024-10-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000616",
+      "date": "2024-10-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000617",
+      "date": "2025-04-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000620",
+      "date": "2024-11-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000621",
+      "date": "2024-11-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000625",
+      "date": "2025-01-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000626",
+      "date": "2024-10-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000628",
+      "date": "2024-10-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000629",
+      "date": "2024-10-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000630",
+      "date": "2024-10-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000631",
+      "date": "2024-10-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000633",
+      "date": "2024-10-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000634",
+      "date": "2024-10-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000635",
+      "date": "2024-10-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000636",
+      "date": "2024-10-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000637",
+      "date": "2024-10-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000638",
+      "date": "2024-10-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000639",
+      "date": "2024-11-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000640",
+      "date": "2024-10-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000641",
+      "date": "2024-10-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000642",
+      "date": "2024-10-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000643",
+      "date": "2024-10-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000645",
+      "date": "2024-11-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000646",
+      "date": "2024-11-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000647",
+      "date": "2025-05-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000648",
+      "date": "2024-12-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000649",
+      "date": "2024-11-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000650",
+      "date": "2024-11-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000652",
+      "date": "2024-11-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000655",
+      "date": "2024-12-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000658",
+      "date": "2024-11-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000659",
+      "date": "2024-12-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000660",
+      "date": "2024-11-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000661",
+      "date": "2024-11-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000663",
+      "date": "2024-12-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000665",
+      "date": "2024-11-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000666",
+      "date": "2024-11-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000667",
+      "date": "2024-11-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000668",
+      "date": "2024-11-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000669",
+      "date": "2025-07-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000671",
+      "date": "2025-06-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000672",
+      "date": "2025-01-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000675",
+      "date": "2024-12-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000677",
+      "date": "2025-06-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000678",
+      "date": "2024-12-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000679",
+      "date": "2024-12-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000680",
+      "date": "2024-12-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000682",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000684",
+      "date": "2025-04-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000685",
+      "date": "2024-12-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000687",
+      "date": "2025-06-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000688",
+      "date": "2024-12-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000689",
+      "date": "2024-12-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000690",
+      "date": "2024-12-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000691",
+      "date": "2024-12-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000692",
+      "date": "2024-12-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000693",
+      "date": "2024-12-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000694",
+      "date": "2024-12-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000695",
+      "date": "2025-06-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000696",
+      "date": "2024-12-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000697",
+      "date": "2025-01-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000698",
+      "date": "2024-12-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000699",
+      "date": "2024-12-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000700",
+      "date": "2025-01-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000701",
+      "date": "2025-01-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000702",
+      "date": "2025-08-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000704",
+      "date": "2025-01-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000705",
+      "date": "2025-05-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000706",
+      "date": "2025-01-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000707",
+      "date": "2025-01-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000708",
+      "date": "2025-01-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000710",
+      "date": "2025-01-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000711",
+      "date": "2025-01-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000712",
+      "date": "2025-01-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000713",
+      "date": "2025-09-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000718",
+      "date": "2025-03-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000719",
+      "date": "2025-01-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000721",
+      "date": "2025-02-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000722",
+      "date": "2025-02-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000723",
+      "date": "2025-02-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000724",
+      "date": "2025-02-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000725",
+      "date": "2025-02-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000726",
+      "date": "2025-02-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000727",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000728",
+      "date": "2025-03-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000729",
+      "date": "2025-02-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000730",
+      "date": "2025-09-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000734",
+      "date": "2025-02-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000735",
+      "date": "2025-02-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000736",
+      "date": "2025-02-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000738",
+      "date": "2025-06-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000740",
+      "date": "2025-03-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000741",
+      "date": "2025-02-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000744",
+      "date": "2025-03-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000745",
+      "date": "2025-03-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000747",
+      "date": "2025-04-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000748",
+      "date": "2025-07-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000751",
+      "date": "2025-03-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000753",
+      "date": "2025-11-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000755",
+      "date": "2025-05-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000756",
+      "date": "2025-03-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000757",
+      "date": "2025-02-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000758",
+      "date": "2025-05-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000763",
+      "date": "2025-04-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000764",
+      "date": "2025-04-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000765",
+      "date": "2025-03-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000766",
+      "date": "2025-03-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000768",
+      "date": "2025-04-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000770",
+      "date": "2025-10-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000771",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000772",
+      "date": "2025-03-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000774",
+      "date": "2025-04-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000776",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000777",
+      "date": "2025-04-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000778",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000779",
+      "date": "2025-03-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000780",
+      "date": "2025-03-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000782",
+      "date": "2025-12-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000783",
+      "date": "2025-09-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000784",
+      "date": "2025-04-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000785",
+      "date": "2025-04-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000787",
+      "date": "2025-10-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000788",
+      "date": "2025-03-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000789",
+      "date": "2025-03-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000790",
+      "date": "2025-04-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000791",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000792",
+      "date": "2025-04-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000793",
+      "date": "2025-04-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000794",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000795",
+      "date": "2025-04-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000799",
+      "date": "2025-10-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000801",
+      "date": "2025-07-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000802",
+      "date": "2025-04-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000805",
+      "date": "2025-04-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000807",
+      "date": "2025-05-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000808",
+      "date": "2025-04-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000811",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000812",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000813",
+      "date": "2025-04-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000814",
+      "date": "2025-04-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000815",
+      "date": "2025-04-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000816",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000818",
+      "date": "2025-04-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000819",
+      "date": "2025-04-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000820",
+      "date": "2025-05-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000821",
+      "date": "2025-04-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000822",
+      "date": "2025-09-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000824",
+      "date": "2025-05-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000825",
+      "date": "2025-04-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000826",
+      "date": "2025-04-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000830",
+      "date": "2025-05-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000831",
+      "date": "2025-05-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000832",
+      "date": "2025-05-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000835",
+      "date": "2025-05-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000837",
+      "date": "2025-10-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000839",
+      "date": "2025-06-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000840",
+      "date": "2025-05-02",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000842",
+      "date": "2025-04-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000844",
+      "date": "2025-04-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000847",
+      "date": "2025-05-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000848",
+      "date": "2025-06-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000849",
+      "date": "2025-05-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000850",
+      "date": "2025-05-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000851",
+      "date": "2025-05-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000852",
+      "date": "2025-05-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000853",
+      "date": "2025-05-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000855",
+      "date": "2025-05-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000857",
+      "date": "2025-05-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000858",
+      "date": "2025-05-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000860",
+      "date": "2025-05-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000861",
+      "date": "2025-10-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000866",
+      "date": "2025-06-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000867",
+      "date": "2025-06-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000868",
+      "date": "2025-06-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000870",
+      "date": "2025-06-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000871",
+      "date": "2025-05-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000874",
+      "date": "2025-06-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000875",
+      "date": "2025-05-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000877",
+      "date": "2025-06-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000878",
+      "date": "2025-06-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000879",
+      "date": "2025-06-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000883",
+      "date": "2025-07-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000884",
+      "date": "2025-06-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000888",
+      "date": "2025-06-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000889",
+      "date": "2025-06-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000890",
+      "date": "2025-07-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000891",
+      "date": "2025-06-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000892",
+      "date": "2025-06-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000893",
+      "date": "2025-06-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000894",
+      "date": "2025-06-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000896",
+      "date": "2025-07-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000898",
+      "date": "2025-06-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000899",
+      "date": "2025-06-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000900",
+      "date": "2025-06-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000904",
+      "date": "2025-09-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000905",
+      "date": "2025-06-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000906",
+      "date": "2025-06-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000907",
+      "date": "2025-06-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000910",
+      "date": "2025-06-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000911",
+      "date": "2025-07-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000914",
+      "date": "2025-07-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000917",
+      "date": "2025-07-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000918",
+      "date": "2025-06-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000919",
+      "date": "2025-07-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000920",
+      "date": "2025-07-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000921",
+      "date": "2025-07-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000924",
+      "date": "2025-07-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000925",
+      "date": "2025-07-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000926",
+      "date": "2025-07-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000927",
+      "date": "2025-07-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000928",
+      "date": "2025-07-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000930",
+      "date": "2025-07-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000931",
+      "date": "2025-07-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000932",
+      "date": "2025-07-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000933",
+      "date": "2025-08-01",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000934",
+      "date": "2025-07-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000935",
+      "date": "2025-07-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000936",
+      "date": "2025-07-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000937",
+      "date": "2025-08-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000939",
+      "date": "2025-08-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000940",
+      "date": "2025-07-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000941",
+      "date": "2025-07-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000943",
+      "date": "2025-07-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000944",
+      "date": "2025-07-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000945",
+      "date": "2025-07-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000949",
+      "date": "2025-08-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000951",
+      "date": "2025-11-26",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000952",
+      "date": "2025-07-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000953",
+      "date": "2025-07-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000955",
+      "date": "2025-12-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000961",
+      "date": "2025-09-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000962",
+      "date": "2025-07-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000965",
+      "date": "2025-07-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000966",
+      "date": "2025-11-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000967",
+      "date": "2025-07-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000968",
+      "date": "2025-08-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000970",
+      "date": "2025-08-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000971",
+      "date": "2025-08-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000972",
+      "date": "2025-09-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000973",
+      "date": "2025-08-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000974",
+      "date": "2025-08-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000976",
+      "date": "2025-09-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000980",
+      "date": "2025-08-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000981",
+      "date": "2025-08-07",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000982",
+      "date": "2025-08-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000990",
+      "date": "2025-08-21",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000992",
+      "date": "2025-09-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000996",
+      "date": "2025-09-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000998",
+      "date": "2025-09-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0000999",
+      "date": "2025-09-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001001",
+      "date": "2025-09-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001004",
+      "date": "2025-09-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001005",
+      "date": "2025-09-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001008",
+      "date": "2025-09-18",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001009",
+      "date": "2025-10-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001010",
+      "date": "2025-09-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001011",
+      "date": "2025-09-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001014",
+      "date": "2025-10-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001015",
+      "date": "2025-09-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001016",
+      "date": "2025-09-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001017",
+      "date": "2025-10-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001019",
+      "date": "2025-09-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001021",
+      "date": "2025-10-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001022",
+      "date": "2025-09-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001023",
+      "date": "2025-10-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001027",
+      "date": "2025-09-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001028",
+      "date": "2025-09-25",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001033",
+      "date": "2025-10-09",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001037",
+      "date": "2025-10-08",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001041",
+      "date": "2025-10-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001042",
+      "date": "2025-10-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001043",
+      "date": "2025-10-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001044",
+      "date": "2025-10-28",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001049",
+      "date": "2025-10-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001052",
+      "date": "2025-10-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001053",
+      "date": "2025-11-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001054",
+      "date": "2025-10-22",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001058",
+      "date": "2025-10-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001059",
+      "date": "2025-11-05",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001060",
+      "date": "2025-10-27",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001061",
+      "date": "2025-11-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001064",
+      "date": "2025-10-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001067",
+      "date": "2025-11-03",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001074",
+      "date": "2025-11-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001075",
+      "date": "2025-11-24",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001076",
+      "date": "2025-11-12",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001077",
+      "date": "2025-10-30",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001078",
+      "date": "2025-11-06",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001084",
+      "date": "2025-11-13",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001086",
+      "date": "2025-11-10",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001087",
+      "date": "2025-11-14",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001090",
+      "date": "2025-11-17",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001093",
+      "date": "2025-11-20",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001099",
+      "date": "2025-11-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001106",
+      "date": "2025-12-04",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001120",
+      "date": "2025-12-16",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001125",
+      "date": "2025-12-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001126",
+      "date": "2025-12-15",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001132",
+      "date": "2025-12-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001133",
+      "date": "2025-12-11",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001141",
+      "date": "2025-12-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001144",
+      "date": "2025-12-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001146",
+      "date": "2025-12-29",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001155",
+      "date": "2025-12-23",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001156",
+      "date": "2025-12-19",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001157",
+      "date": "2025-12-31",
+      "journal": "pdig"
+    },
+    {
+      "article_doi": "10.1371/journal.pdig.0001167",
+      "date": "2025-12-30",
+      "journal": "pdig"
+    }
+  ],
+  "requests": [
+    {
+      "journal": "pclm",
+      "sha256": "3cf118fd05701446c8b938ac00a8958b512ee5ddc5ecdf0d57b5358c48a8a1f5",
+      "status": 200,
+      "time": "2026-12-22T05:55:08+00:00",
+      "total": 310,
+      "url": "https://api.plos.org/search?q=doc_type%3Afull+AND+journal%3A%22PLOS+Climate%22+AND+article_type%3A%22Research+Article%22+AND+publication_date%3A%5B2023-01-01T00%3A00%3A00Z+TO+2025-12-31T23%3A59%3A59Z%5D&fl=id%2Carticle_type%2Cjournal%2Cpublication_date&rows=1000&wt=json&sort=id+asc"
+    },
+    {
+      "journal": "pdig",
+      "sha256": "e984c0e120b98d082177ec45ccaddacec021a645a450a6c3d94f30cc55de8ea8",
+      "status": 200,
+      "time": "2026-12-22T05:55:13+00:00",
+      "total": 665,
+      "url": "https://api.plos.org/search?q=doc_type%3Afull+AND+journal%3A%22PLOS+Digital+Health%22+AND+article_type%3A%22Research+Article%22+AND+publication_date%3A%5B2023-01-01T00%3A00%3A00Z+TO+2025-12-31T23%3A59%3A59Z%5D&fl=id%2Carticle_type%2Cjournal%2Cpublication_date&rows=1000&wt=json&sort=id+asc"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+Algorithm 1. Sparse sweep for a bounded budget
+for u in {0} union match_ends: paid[u] = infinity
+for t = 0 to s:
+    clear tree
+    best = infinity
+    for x in distinct event positions, in decreasing order:
+        for [x,b) in matches starting at x:
+            e = 1 + d[b] - d[x]
+            if e > t: continue
+            (m,g) = pair(J[b,t-e])
+            z = (m + setup*e - saving[x,b], g + e, -x, -b)
+            tree.lower_at(rank[x], z)
+            best = min(best, z)
+        if x == 0 or x in match_ends:
+            free = tree.prefix_min_through(rank[x])
+            J[x,t] = min((0,0,-n,-n), free, paid[x])
+            paid[x] = best + (setup,1,0,0)
+return trace(J, s)
+
+Algorithm 2. Traceback with one crossing check per gap
+u = 0
+t = s
+while u < n:
+    (m,g,i,j) = J[u,t]
+    (a,b) = (-i,-j)
+    p = u
+    while p < a and r[p] <= a:
+        p = r[p]
+        emit(p)
+    if a == n: break
+    far = a
+    if p < a:
+        for [p,v) in matches starting at p with v > a:
+            e = 1 + d[v] - d[p]
+            if e > t: continue
+            extra = (setup*e - saving[p,v], e)
+            if pair(J[v,t-e]) + extra == (m,g): far = max(far,v)
+    if far > a: (a,b) = (p,far)
+    if p < a: emit(a)
+    emit(b)
+    t = t - indicator(leaf[u] < leaf[a]) - (1+d[b]-d[a])
+    u = b

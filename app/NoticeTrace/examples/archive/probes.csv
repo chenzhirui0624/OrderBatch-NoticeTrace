@@ -1,0 +1,9 @@
+probe_id,kind,label,label_zh,value
+paper,href,Study link,原论文链接,https://www.sciencedirect.com/science/article/pii/S0045653524022173
+note,phrase,Editor’s note,编辑说明,Editor's note
+link1,href,Notice 1 link,公告 1 链接,https://www.sciencedirect.com/science/article/pii/S004565352402811X
+reference_before,number,Reference · prior,参考量 · 旧值,"42,000"
+reference_after,number,Reference · revised,参考量 · 新值,"420,000"
+link2,href,Notice 2 link,公告 2 链接,https://www.sciencedirect.com/science/article/pii/S0045653525004965
+estimate_before,number,Estimate · prior,估计量 · 旧值,"34,700"
+estimate_after,number,Estimate · revised,估计量 · 新值,"7,900"

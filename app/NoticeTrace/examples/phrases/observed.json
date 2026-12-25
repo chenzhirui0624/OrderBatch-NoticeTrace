@@ -1,0 +1,87 @@
+{
+  "identity": "a9dd5c0483dbb13276d728f7b12817f58734533a3e7091a080e1cc65788528ba",
+  "observations": [
+    {
+      "hits": [
+        {
+          "after": [],
+          "before": [
+            [
+              34,
+              43
+            ]
+          ],
+          "length": 419,
+          "linked": true,
+          "paragraph": 40
+        }
+      ],
+      "paragraphs": 58,
+      "probe_id": "credit"
+    },
+    {
+      "hits": [
+        {
+          "after": [
+            [
+              108,
+              252
+            ]
+          ],
+          "before": [
+            [
+              207,
+              252
+            ]
+          ],
+          "length": 463,
+          "linked": true,
+          "paragraph": 69
+        }
+      ],
+      "paragraphs": 89,
+      "probe_id": "title"
+    },
+    {
+      "hits": [],
+      "paragraphs": 59,
+      "probe_id": "series"
+    },
+    {
+      "hits": [],
+      "paragraphs": 70,
+      "probe_id": "reaction"
+    },
+    {
+      "hits": [],
+      "paragraphs": 70,
+      "probe_id": "light"
+    },
+    {
+      "hits": [],
+      "paragraphs": 74,
+      "probe_id": "unit"
+    },
+    {
+      "hits": [],
+      "paragraphs": 62,
+      "probe_id": "axis"
+    },
+    {
+      "hits": [],
+      "paragraphs": 52,
+      "probe_id": "grant"
+    },
+    {
+      "hits": [],
+      "paragraphs": 65,
+      "probe_id": "label"
+    },
+    {
+      "hits": [],
+      "paragraphs": 41,
+      "probe_id": "equation"
+    }
+  ],
+  "schema": "noticetrace.phrases.1"
+}

@@ -1,0 +1,208 @@
+{
+  "all": {
+    "articles": 638,
+    "articles_alerted": 25,
+    "hits": 25,
+    "items": 639,
+    "items_alerted": 25,
+    "med_dates": {
+      "after": 18,
+      "unknown": 7
+    },
+    "med_matches": {
+      "0": 275,
+      "1": 363
+    },
+    "no_alert": 614,
+    "notice_dois": 25,
+    "notices_per_article": {
+      "0": 613,
+      "1": 25
+    },
+    "other_types": {},
+    "pages": 145,
+    "pages_alerted": 24,
+    "pairs": 25,
+    "routes": {
+      "Crossref": 7,
+      "Crossref+MED": 16,
+      "MED": 2
+    },
+    "unavailable_crossref": 1,
+    "without_items": 0
+  },
+  "attempts": 147,
+  "captions": {
+    "evidence": "none",
+    "notes": "MED=0",
+    "other": ""
+  },
+  "cr_records": {
+    "200": 662,
+    "404": 1
+  },
+  "digests": {
+    "captions/follow.json": "74febc90634e2edc1fffaf50e5c14d6ddd45c57de91879cc409bab1c39158d8d",
+    "captions/items.csv": "373c8b459045a9c01d9b5d81a9a54b1aa0738fdd885ababb3f37be328c58e868",
+    "captions/observation.json": "df3ee30b19e109cc10e3c0dfae003a069f3af0e559481b759f5ed26e0b2fbb6c",
+    "captions/origins.txt": "031ed2ed8aa5e99a86a486cbc924357a6f2305ad828b8e6f29ce1fa3c811036e",
+    "digest/browser.json": "51e037f3373ec962c542b78af77d7fce45ad243e3e5a33d285de62e82288f0aa",
+    "digest/follow.json": "a1c1b25225f20d553c044b5bee022603598fd05e67868f08655ee41f7c267513",
+    "digest/frame.json": "337f779a0d5769a5bf053ff89c4e4392f89d93ff10b5eca9e0769618f5e12ce5",
+    "digest/ledger.json": "5ad7e3defb8cb7b201da113969edd4d0d121518f65f268df7c0ed81e462637d2",
+    "digest/manifest.csv": "6a274ee66f7dc13ac9ad6b3e0c7bb6597631ce6b85dd713e4611e14b3101442d",
+    "digest/observations.json": "b0620cf1c0704b245fb1131d5343e13f7cd8c1ec2d59a62c0456bee525552536",
+    "digest/origins.txt": "9608ac375b9ade0985bcb9868bb8ee5a404bb94c948277fe70fb466afdc5cf2f"
+  },
+  "dom_links": 865,
+  "dom_pages": 145,
+  "duplicate_urls": 0,
+  "intake": {
+    "dois": 638,
+    "items": 639,
+    "links": 865,
+    "pages": 145,
+    "statuses": {
+      "included": 145
+    }
+  },
+  "last_status": {
+    "200": 145
+  },
+  "locations": 3192,
+  "matched": 145,
+  "overlap": {
+    "cohort/follow.json": [
+      "10.1371/journal.pclm.0000501",
+      "10.1371/journal.pclm.0000523",
+      "10.1371/journal.pclm.0000534",
+      "10.1371/journal.pclm.0000539",
+      "10.1371/journal.pclm.0000541",
+      "10.1371/journal.pclm.0000569",
+      "10.1371/journal.pclm.0000618",
+      "10.1371/journal.pclm.0000659",
+      "10.1371/journal.pclm.0000714",
+      "10.1371/journal.pclm.0000736"
+    ],
+    "editorial/follow.json": [
+      "10.1371/journal.pclm.0000541"
+    ],
+    "publisher/follow.json": [
+      "10.1371/journal.pclm.0000541"
+    ]
+  },
+  "queue": {
+    "articles": 638,
+    "dates": {
+      "after": 18,
+      "unknown": 621
+    },
+    "evidence": {
+      "index": 25,
+      "none": 614
+    },
+    "identity": "abe1e9f9a6db58d642919aa26b03ea8ec3995047cc779f3cd1a9da1dcbc8201f",
+    "items": 639,
+    "notices": 25,
+    "queue_rows": 639
+  },
+  "repeat_across_pages": 1,
+  "repeated_links": 226,
+  "sitemaps": 7,
+  "without_pilot_and_prior": {
+    "articles": 623,
+    "articles_alerted": 24,
+    "hits": 24,
+    "items": 624,
+    "items_alerted": 24,
+    "med_dates": {
+      "after": 18,
+      "unknown": 6
+    },
+    "med_matches": {
+      "0": 264,
+      "1": 359
+    },
+    "no_alert": 600,
+    "notice_dois": 24,
+    "notices_per_article": {
+      "0": 599,
+      "1": 24
+    },
+    "other_types": {},
+    "pages": 144,
+    "pages_alerted": 23,
+    "pairs": 24,
+    "routes": {
+      "Crossref": 6,
+      "Crossref+MED": 16,
+      "MED": 2
+    },
+    "unavailable_crossref": 1,
+    "without_items": 0
+  },
+  "without_pilot_page": {
+    "articles": 632,
+    "articles_alerted": 24,
+    "hits": 24,
+    "items": 633,
+    "items_alerted": 24,
+    "med_dates": {
+      "after": 18,
+      "unknown": 6
+    },
+    "med_matches": {
+      "0": 273,
+      "1": 359
+    },
+    "no_alert": 609,
+    "notice_dois": 24,
+    "notices_per_article": {
+      "0": 608,
+      "1": 24
+    },
+    "other_types": {},
+    "pages": 144,
+    "pages_alerted": 23,
+    "pairs": 24,
+    "routes": {
+      "Crossref": 6,
+      "Crossref+MED": 16,
+      "MED": 2
+    },
+    "unavailable_crossref": 1,
+    "without_items": 0
+  },
+  "without_prior": {
+    "articles": 628,
+    "articles_alerted": 24,
+    "hits": 24,
+    "items": 629,
+    "items_alerted": 24,
+    "med_dates": {
+      "after": 18,
+      "unknown": 6
+    },
+    "med_matches": {
+      "0": 265,
+      "1": 363
+    },
+    "no_alert": 605,
+    "notice_dois": 24,
+    "notices_per_article": {
+      "0": 604,
+      "1": 24
+    },
+    "other_types": {},
+    "pages": 145,
+    "pages_alerted": 23,
+    "pairs": 24,
+    "routes": {
+      "Crossref": 6,
+      "Crossref+MED": 16,
+      "MED": 2
+    },
+    "unavailable_crossref": 1,
+    "without_items": 0
+  }
+}

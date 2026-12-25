@@ -1,0 +1,10 @@
+project,version,origin,input_sha256,volume,records,distinct,max_line
+ucd,11.0.0,https://www.unicode.org/Public/11.0.0/ucd/UnicodeData.txt,4997a3196eb79b4d0d6b8384560f6aeb46a062693f0abd5ba736abbff7976099,1769137,32292,32292,209
+ucd,12.0.0,https://www.unicode.org/Public/12.0.0/ucd/UnicodeData.txt,57913fdb1c1271fa9fd51dea08d49370f33d5bfda6bbaba348f44d90029ea11d,1797715,32840,32840,209
+ucd,12.1.0,https://www.unicode.org/Public/12.1.0/ucd/UnicodeData.txt,93ab1acd8fd9d450463b50ae77eab151a7cda48f98b25b56baed8070f80fc936,1797778,32841,32841,209
+ucd,13.0.0,https://www.unicode.org/Public/13.0.0/ucd/UnicodeData.txt,bdbffbbfc8ad4d3a6d01b5891510458f3d36f7170422af4ea2bed3211a73e8bb,1851767,33797,33797,209
+ucd,14.0.0,https://www.unicode.org/Public/14.0.0/ucd/UnicodeData.txt,36018e68657fdcb3485f636630ffe8c8532e01c977703d2803f5b89d6c5feafb,1897793,34626,34626,209
+ucd,15.0.0,https://www.unicode.org/Public/15.0.0/ucd/UnicodeData.txt,806e9aed65037197f1ec85e12be6e8cd870fc5608b4de0fffd990f689f376a73,1913704,34924,34924,209
+ucd,15.1.0,https://www.unicode.org/Public/15.1.0/ucd/UnicodeData.txt,2fc713e6a31a87c4850a37fe2caffa4218180fadb5de86b43a143ddb4581fb86,1914200,34931,34931,209
+ucd,16.0.0,https://www.unicode.org/Public/16.0.0/ucd/UnicodeData.txt,ff58e5823bd095166564a006e47d111130813dcf8bf234ef79fa51a870edb48f,2175362,40116,40116,209
+ucd,17.0.0,https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt,2e1efc1dcb59c575eedf5ccae60f95229f706ee6d031835247d843c11d96470c,2198209,40575,40575,209

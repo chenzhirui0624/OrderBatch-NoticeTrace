@@ -1,0 +1,33 @@
+{
+  "observation_day_utc": "2026-12-22",
+  "extraction": "pypdf 6.21.4",
+  "item": "D02",
+  "article_doi": "10.1371/journal.pclm.0000541",
+  "versions": [
+    {
+      "supplement": "10.1371/journal.pclm.0000657.s001",
+      "file_sha256": "c265a968297da08a096c8684109f6b1f0306263bf778d241f0500ac6b8a07031",
+      "pages": 17,
+      "page": 1,
+      "abstract_sha256": "ffae07b39db56969b2803468636f875ac57976e9f5b83dae1a8c5dfc5143101f",
+      "abstract_characters": 1501,
+      "percentages": [
+        "4.0%",
+        "6.5%"
+      ]
+    },
+    {
+      "supplement": "10.1371/journal.pclm.0000657.s002",
+      "file_sha256": "5ccec74a1cc66ac8be83e840f9e99556d08199847c35937b2030911af6f6898d",
+      "pages": 16,
+      "page": 1,
+      "abstract_sha256": "ffae07b39db56969b2803468636f875ac57976e9f5b83dae1a8c5dfc5143101f",
+      "abstract_characters": 1501,
+      "percentages": [
+        "4.0%",
+        "6.5%"
+      ]
+    }
+  ],
+  "same_abstract": true
+}

@@ -1,0 +1,5 @@
+Tue Dec 22 10:15:46 UTC 2026
+6c32df569c69e0f4284ef47e29d750da4cf1202907e96fc31c4a817b94423fab  docs/digest-plan.md
+4703933d0c52014ab0bf6e8b9339b3743c5bf846d65d25f01b8a891ed5e00f9e  src/noticetrace/desk.py
+5ddb35fe13bd912c5bd47c2fc6d4a2b47b78f317843976cecc92875e022364a0  src/noticetrace/follow.py
+b74a1606d7963c8aca0a6ebd8e90217c04a1f2b13c6cf3490eb083d5eaa17ef6  src/noticetrace/collect.py

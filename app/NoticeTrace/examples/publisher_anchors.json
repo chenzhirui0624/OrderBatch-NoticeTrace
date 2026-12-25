@@ -1,0 +1,976 @@
+[
+ {
+  "bytes": 2600,
+  "id": "P01",
+  "route": "pages",
+  "sha256": "729116c21a793358cb061752fbde5f3bfef2e1826c3ca9e37142e6c32389d1aa",
+  "side": "a",
+  "status": "200",
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S1547527124002303",
+  "utc": "2026-12-22T04:35:05+00:00"
+ },
+ {
+  "bytes": 5186,
+  "id": "P01",
+  "route": "alt",
+  "sha256": "0f35f5a53945c8d39d16e3538238aeb2e1a272bcfcbd729c7c8d38c1aa7465dc",
+  "side": "a",
+  "status": "403",
+  "url": "https://www.heartrhythmjournal.com/article/S1547-5271(24)00230-3/fulltext",
+  "utc": "2026-12-22T04:40:01+00:00"
+ },
+ {
+  "bytes": 2589,
+  "id": "P01",
+  "route": "pages",
+  "sha256": "2b7f1ca113a759d6fd81a2889f9ebdc38de5a1a7b84a1ba0b2cc686fd0feaf87",
+  "side": "n",
+  "status": "200",
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S1547527124025402",
+  "utc": "2026-12-22T04:35:07+00:00"
+ },
+ {
+  "bytes": 5185,
+  "id": "P01",
+  "route": "alt",
+  "sha256": "4fd32de7ca360d8368d2130895f9b98d4fac9c54475f5690ae2a512f621ff028",
+  "side": "n",
+  "status": "403",
+  "url": "https://www.heartrhythmjournal.com/article/S1547-5271(24)02540-2/fulltext",
+  "utc": "2026-12-22T04:40:02+00:00"
+ },
+ {
+  "bytes": 5044,
+  "id": "P02",
+  "route": "pages",
+  "sha256": "876a8e50e4fbea0ed5011f79edfc99a7f7ff1224d8b012e4134d718614df4532",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acsami.3c04234",
+  "utc": "2026-12-22T04:35:16+00:00"
+ },
+ {
+  "bytes": 5280,
+  "id": "P02",
+  "route": "alt",
+  "sha256": "4b128ccf5c24dea1f49ff826485a46165c638c0c653ab4dc457e1501df34015c",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.acs.org/aamick/article/15/22/26834/1245621/In-Situ-Polymerized-1-3-Dioxolane-Solid-State",
+  "utc": "2026-12-22T04:40:03+00:00"
+ },
+ {
+  "bytes": 5051,
+  "id": "P02",
+  "route": "pages",
+  "sha256": "9237ec62a42dd59e4959292aec10c63e766cfa7b3376be4a9ac91c2b860982cb",
+  "side": "n",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acsami.4c06733",
+  "utc": "2026-12-22T04:35:17+00:00"
+ },
+ {
+  "bytes": 5069,
+  "id": "P02",
+  "route": "alt",
+  "sha256": "45ca5cba6f655c3f96c4a8c158f22e9a42ca60acee283c0344ef457c4bbd8442",
+  "side": "n",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/full/10.1021/acsami.4c06733",
+  "utc": "2026-12-22T04:40:04+00:00"
+ },
+ {
+  "bytes": 85822,
+  "hits": [],
+  "id": "P03",
+  "n_anchors": 137,
+  "route": "pages",
+  "sha256": "a1675f3168546558d1aed879b7cd1e4bc80f23c4d0da0602514f0b561a28a2b5",
+  "side": "a",
+  "status": "200",
+  "url": "https://www.ejh.it/index.php/ejh/article/view/3535",
+  "utc": "2026-12-22T04:35:32+00:00"
+ },
+ {
+  "bytes": 60327,
+  "hits": [
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.4081/ejh.2023.3535"
+   }
+  ],
+  "id": "P03",
+  "n_anchors": 106,
+  "route": "pages",
+  "sha256": "6267ad54092807e70a6175ca9944e8f778191147efcc60bb51868be89c3a00f0",
+  "side": "n",
+  "status": "200",
+  "url": "https://www.ejh.it/ejh/article/view/4058",
+  "utc": "2026-12-22T04:35:34+00:00"
+ },
+ {
+  "bytes": 5129,
+  "id": "P04",
+  "route": "pages",
+  "sha256": "9fea99ffad46f8dc905845623812acb4b3bd14d17d4388b01bd1331e2a93ba95",
+  "side": "a",
+  "status": "403",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.202315005",
+  "utc": "2026-12-22T04:35:04+00:00"
+ },
+ {
+  "bytes": 5144,
+  "id": "P04",
+  "route": "alt",
+  "sha256": "b73a34f78f9f67d1fc143db0dfe22b3c69082d4f1c6dc3f6f60ff35631792242",
+  "side": "a",
+  "status": "403",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.202315005",
+  "utc": "2026-12-22T04:40:05+00:00"
+ },
+ {
+  "bytes": 5128,
+  "id": "P04",
+  "route": "pages",
+  "sha256": "79103a3f0e50f1b08f6de7694ddf47d1b8166b5ebb7f0ec02e981156d5061903",
+  "side": "n",
+  "status": "403",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.202404023",
+  "utc": "2026-12-22T04:35:06+00:00"
+ },
+ {
+  "bytes": 5112,
+  "id": "P04",
+  "route": "alt",
+  "sha256": "5fe8fe7f4fff1b5d9ec1a39b5079a2fc609cab7de7e910b38e61ee20d7af6dfa",
+  "side": "n",
+  "status": "403",
+  "url": "https://onlinelibrary.wiley.com/toc/15213773/2024/63/25",
+  "utc": "2026-12-22T04:40:06+00:00"
+ },
+ {
+  "bytes": 130486,
+  "hits": [],
+  "id": "P05",
+  "n_anchors": 82,
+  "route": "pages",
+  "sha256": "57d24bd1e0d1bb693493c98be20937b84e96419d16d56f772fe05e11f1c46978",
+  "side": "a",
+  "status": "200",
+  "url": "https://www.aginganddisease.org/EN/10.14336/AD.2021.0511",
+  "utc": "2026-12-22T04:35:18+00:00"
+ },
+ {
+  "bytes": 72669,
+  "hits": [],
+  "id": "P05",
+  "n_anchors": 82,
+  "route": "pages",
+  "sha256": "11a9b066c56449d0e5aa0085e7e69542d1b0c2a28116e70cdded0da8ac3d9909",
+  "side": "n",
+  "status": "200",
+  "url": "https://www.aginganddisease.org/EN/10.14336/AD.2023.10917",
+  "utc": "2026-12-22T04:35:21+00:00"
+ },
+ {
+  "bytes": 5071,
+  "id": "P06",
+  "route": "pages",
+  "sha256": "dfdb0b65aaa1c87408adbfe7c52516d65f7293f3e644fd0812adcee28515fa32",
+  "side": "a",
+  "status": "403",
+  "url": "https://rapm.bmj.com/lookup/doi/10.1097/AAP.0000000000000125",
+  "utc": "2026-12-22T04:35:30+00:00"
+ },
+ {
+  "bytes": 4983,
+  "id": "P06",
+  "route": "alt",
+  "sha256": "4f257786e160dd44ad956f335ff1b0be1855bc9780cb724a7cd48870205a2256",
+  "side": "a",
+  "status": "403",
+  "url": "https://rapm.bmj.com/content/40/5/479",
+  "utc": "2026-12-22T04:40:07+00:00"
+ },
+ {
+  "bytes": 5091,
+  "id": "P06",
+  "route": "pages",
+  "sha256": "9baba1cdb9419f64bdc5bbc0826dac7fe085e921fc978ddd6aa8f6d2b64bf09e",
+  "side": "n",
+  "status": "403",
+  "url": "https://rapm.bmj.com/lookup/doi/10.1136/AAP.0000000000000125corr1",
+  "utc": "2026-12-22T04:35:31+00:00"
+ },
+ {
+  "bytes": 4979,
+  "id": "P06",
+  "route": "alt",
+  "sha256": "18fa411af276fb61f263ff2b93916f2af320c4e398b8c5923d6a86dd9e4d711f",
+  "side": "n",
+  "status": "403",
+  "url": "https://rapm.bmj.com/content/49/5/e2",
+  "utc": "2026-12-22T04:40:08+00:00"
+ },
+ {
+  "bytes": 5051,
+  "id": "P07",
+  "route": "pages",
+  "sha256": "7b141260d518d388b0b1f5dcd13782acbf48385dd45635004b79757f04d522df",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acsanm.4c00094",
+  "utc": "2026-12-22T04:35:04+00:00"
+ },
+ {
+  "bytes": 5050,
+  "id": "P07",
+  "route": "pages",
+  "sha256": "6e9b99b5c83f7624ee51c02e2575602b748f69e24580a0b8f093970fcb615678",
+  "side": "n",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acsanm.4c02304",
+  "utc": "2026-12-22T04:35:06+00:00"
+ },
+ {
+  "bytes": 5049,
+  "id": "P08",
+  "route": "pages",
+  "sha256": "8ada268b95feab0dabb3f6dc9a5c3bcacc8ccca100158db990f90b92372c2c71",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acsnano.3c09576",
+  "utc": "2026-12-22T04:35:19+00:00"
+ },
+ {
+  "bytes": 5277,
+  "id": "P08",
+  "route": "alt",
+  "sha256": "98971bcd42e6ad58cd236d6a3b79ec30584cf120533830b5c3925628fff8cbf0",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.acs.org/ancac3/article/18/4/2552/149891/Aptamer-Renaissance-for-Neurochemical-Biosensing",
+  "utc": "2026-12-22T04:40:09+00:00"
+ },
+ {
+  "bytes": 5049,
+  "id": "P08",
+  "route": "pages",
+  "sha256": "5047ba5ab5fbc528b8d4b9360969cd88791a5a6dba9131143c65363bd7921cf7",
+  "side": "n",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acsnano.4c04993",
+  "utc": "2026-12-22T04:35:20+00:00"
+ },
+ {
+  "bytes": 5021,
+  "id": "P09",
+  "route": "pages",
+  "sha256": "f939f88942b93fccd6e325719b7ad83533626d496577c4c8904df099719cd40e",
+  "side": "a",
+  "status": "403",
+  "url": "https://www.eneuro.org/lookup/doi/10.1523/ENEURO.0207-22.2022",
+  "utc": "2026-12-22T04:35:33+00:00"
+ },
+ {
+  "bytes": 4993,
+  "id": "P09",
+  "route": "alt",
+  "sha256": "92813f26e3cfa0b0734ee1a34dd0be276757ecd49a9ed034fe81ce02812890af",
+  "side": "a",
+  "status": "403",
+  "url": "https://www.eneuro.org/content/9/6/ENEURO.0207-22.2022",
+  "utc": "2026-12-22T04:40:10+00:00"
+ },
+ {
+  "bytes": 5021,
+  "id": "P09",
+  "route": "pages",
+  "sha256": "620fec8b42d399bd30593fcf2d53b626426b00a1ecfee98c772307de7dea2ef9",
+  "side": "n",
+  "status": "403",
+  "url": "https://www.eneuro.org/lookup/doi/10.1523/ENEURO.0159-24.2024",
+  "utc": "2026-12-22T04:35:35+00:00"
+ },
+ {
+  "bytes": 4911,
+  "id": "P09",
+  "route": "alt",
+  "sha256": "d2d252528057169709e937af19dc230e25b6fab8f785f6095cc0e34c2112bbe3",
+  "side": "n",
+  "status": "403",
+  "url": "https://www.eneuro.org/content/11/5",
+  "utc": "2026-12-22T04:40:11+00:00"
+ },
+ {
+  "bytes": 5058,
+  "id": "P10",
+  "route": "pages",
+  "sha256": "ddd7be4a8b78de948fabed678e1dcfdb2f682245330593dba0e91a67dd8e2c4b",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.1c01089",
+  "utc": "2026-12-22T04:35:07+00:00"
+ },
+ {
+  "bytes": 5060,
+  "id": "P10",
+  "route": "pages",
+  "sha256": "ee05e2c3203c261646b492b24029870d539b3448aa43bfb1ec7df794bece147c",
+  "side": "n",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.4c00686",
+  "utc": "2026-12-22T04:35:08+00:00"
+ },
+ {
+  "bytes": 5101,
+  "id": "P11",
+  "route": "pages",
+  "sha256": "c5970888a839ab0df7013415989f9bca3da888cf1f02c7bc322f0332b4a83f08",
+  "side": "a",
+  "status": "403",
+  "url": "https://www.oncotarget.com/lookup/doi/10.18632/oncotarget.8583",
+  "utc": "2026-12-22T04:35:19+00:00"
+ },
+ {
+  "bytes": 5127,
+  "id": "P11",
+  "route": "alt",
+  "sha256": "6735230b63ada563e16b8146163315b6e77a66266d145a550656a355af98a7b3",
+  "side": "a",
+  "status": "403",
+  "url": "https://www.oncotarget.com/article/8583/text/",
+  "utc": "2026-12-22T04:40:12+00:00"
+ },
+ {
+  "bytes": 5105,
+  "id": "P11",
+  "route": "pages",
+  "sha256": "f9dbd77d033bc85cb2cc37be0d35eb9b1742d7102959d3375e256c93474dc1c6",
+  "side": "n",
+  "status": "403",
+  "url": "https://www.oncotarget.com/lookup/doi/10.18632/oncotarget.28528",
+  "utc": "2026-12-22T04:35:21+00:00"
+ },
+ {
+  "bytes": 5100,
+  "id": "P11",
+  "route": "alt",
+  "sha256": "ad359de84bd8f65dc7aaffe6b8acfac6a96522a247167b45f91bd625ab562cc4",
+  "side": "n",
+  "status": "403",
+  "url": "https://www.oncotarget.com/article/28528/",
+  "utc": "2026-12-22T04:40:13+00:00"
+ },
+ {
+  "bytes": 5074,
+  "id": "P12",
+  "route": "pages",
+  "sha256": "bd8de73865dae689bf92b5b7250e5a21d105a3c90723fb279157e4ae45522175",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.rsc.org/fo/article/15/4/2295-2313/809831",
+  "utc": "2026-12-22T04:35:36+00:00"
+ },
+ {
+  "bytes": 5074,
+  "id": "P12",
+  "route": "pages",
+  "sha256": "cf0eefc6b5431a2dc20db322ccf2438a00a23879a34cc2b80850b7f75cf71b35",
+  "side": "n",
+  "status": "403",
+  "url": "https://pubs.rsc.org/fo/article/15/9/5176-5177/927188",
+  "utc": "2026-12-22T04:35:37+00:00"
+ },
+ {
+  "bytes": 393060,
+  "hits": [
+   {
+    "basis": "publisher_url",
+    "href": "https://link.springer.com/article/10.1186/s13584-024-00610-2"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1186/s13584-024-00610-2"
+   }
+  ],
+  "id": "P13",
+  "n_anchors": 264,
+  "route": "pages",
+  "sha256": "fe89138467e098cdf26c793cf6fd8a2f08a97395fa9ae6bc715f082ff9a1b00b",
+  "side": "a",
+  "status": "200",
+  "url": "https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00608-w",
+  "utc": "2026-12-22T04:35:11+00:00"
+ },
+ {
+  "bytes": 232833,
+  "hits": [
+   {
+    "basis": "publisher_url",
+    "href": "https://link.springer.com/article/10.1186/s13584-024-00608-w"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1186/s13584-024-00608-w"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1186/s13584-024-00608-w"
+   }
+  ],
+  "id": "P13",
+  "n_anchors": 80,
+  "route": "pages",
+  "sha256": "6f619ec7abe4ac3448be302f436c12dfa43fa8b23f8a8e55c97404260c9908f5",
+  "side": "n",
+  "status": "200",
+  "url": "https://ijhpr.biomedcentral.com/articles/10.1186/s13584-024-00610-2",
+  "utc": "2026-12-22T04:35:15+00:00"
+ },
+ {
+  "bytes": 0,
+  "id": "P14",
+  "route": "pages",
+  "sha256": "",
+  "side": "a",
+  "status": "202",
+  "url": "https://formative.jmir.org/2024/1/e49133",
+  "utc": "2026-12-22T04:35:22+00:00"
+ },
+ {
+  "bytes": 0,
+  "id": "P14",
+  "route": "alt",
+  "sha256": "",
+  "side": "a",
+  "status": "202",
+  "url": "https://formative.jmir.org/2024/1/e49133/",
+  "utc": "2026-12-22T04:40:14+00:00"
+ },
+ {
+  "bytes": 0,
+  "id": "P14",
+  "route": "pages",
+  "sha256": "",
+  "side": "n",
+  "status": "202",
+  "url": "https://formative.jmir.org/2024/1/e59722",
+  "utc": "2026-12-22T04:35:23+00:00"
+ },
+ {
+  "bytes": 0,
+  "id": "P14",
+  "route": "alt",
+  "sha256": "",
+  "side": "n",
+  "status": "202",
+  "url": "https://formative.jmir.org/2024/1/e59722/",
+  "utc": "2026-12-22T04:40:16+00:00"
+ },
+ {
+  "bytes": 436621,
+  "hits": [
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1038/s41598-024-61046-x"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1038/s41598-024-61046-x"
+   }
+  ],
+  "id": "P15",
+  "n_anchors": 470,
+  "route": "pages",
+  "sha256": "11cb5adaafcbdd08ac2a3a9806fb77ec63218b42dde880b08627a957b78c0832",
+  "side": "a",
+  "status": "200",
+  "url": "https://www.nature.com/articles/s41598-024-57504-1",
+  "utc": "2026-12-22T04:35:39+00:00"
+ },
+ {
+  "bytes": 230817,
+  "hits": [
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1038/s41598-024-57504-1"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1038/s41598-024-57504-1"
+   }
+  ],
+  "id": "P15",
+  "n_anchors": 170,
+  "route": "pages",
+  "sha256": "846c924f8ad8ba88e063fba6ce3ed37235da1da2cff59d3d9de944aba03a6640",
+  "side": "n",
+  "status": "200",
+  "url": "https://www.nature.com/articles/s41598-024-61046-x",
+  "utc": "2026-12-22T04:35:42+00:00"
+ },
+ {
+  "bytes": 47687,
+  "hits": [],
+  "id": "P16",
+  "n_anchors": 100,
+  "route": "pages",
+  "sha256": "dd543da0fc7d88d27b3e3874a4e2066ccb9a79baf408684fc2515f22581c7efb",
+  "side": "a",
+  "status": "200",
+  "url": "https://hsag.co.za/index.php/hsag/article/view/2159",
+  "utc": "2026-12-22T04:35:11+00:00"
+ },
+ {
+  "bytes": 103301,
+  "hits": [],
+  "id": "P16",
+  "n_anchors": 167,
+  "route": "alt",
+  "sha256": "d2e91dbeb5394b3894da71403c233599d073419715c60be4f61253e9614021ba",
+  "side": "a",
+  "status": "200",
+  "url": "https://hsag.co.za/index.php/hsag/article/view/2159/3595",
+  "utc": "2026-12-22T04:40:18+00:00"
+ },
+ {
+  "bytes": 39296,
+  "hits": [],
+  "id": "P16",
+  "n_anchors": 91,
+  "route": "pages",
+  "sha256": "2c895b160b6164b9047592752de85ef20e6697632bb926c536c5fc11b277904d",
+  "side": "n",
+  "status": "200",
+  "url": "https://hsag.co.za/index.php/hsag/article/view/2621",
+  "utc": "2026-12-22T04:35:14+00:00"
+ },
+ {
+  "bytes": 45244,
+  "hits": [
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.4102/hsag.v28i0.2159"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.4102/hsag.v28i0.2159"
+   }
+  ],
+  "id": "P16",
+  "n_anchors": 94,
+  "route": "alt",
+  "sha256": "c2a54ad7325714090e736b72812710abe6551fef76b5dd796d5906407d7bf0d1",
+  "side": "n",
+  "status": "200",
+  "url": "https://hsag.co.za/index.php/hsag/article/view/2621/4632",
+  "utc": "2026-12-22T04:40:21+00:00"
+ },
+ {
+  "bytes": 413857,
+  "hits": [
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1038/s41598-024-61288-9"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1038/s41598-024-61288-9"
+   }
+  ],
+  "id": "P17",
+  "n_anchors": 357,
+  "route": "pages",
+  "sha256": "8e39fdd512954feaf6d13d1b4176d90a619d85dcbf76469563b0a4f15978353e",
+  "side": "a",
+  "status": "200",
+  "url": "https://www.nature.com/articles/s41598-024-60125-3",
+  "utc": "2026-12-22T04:35:24+00:00"
+ },
+ {
+  "bytes": 213138,
+  "hits": [
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1038/s41598-024-60125-3"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1038/s41598-024-60125-3"
+   }
+  ],
+  "id": "P17",
+  "n_anchors": 130,
+  "route": "pages",
+  "sha256": "b3f524efade5d34d1e8ada759fd14f44ec5b20f7a5984cbc9d607cc5e796e591",
+  "side": "n",
+  "status": "200",
+  "url": "https://www.nature.com/articles/s41598-024-61288-9",
+  "utc": "2026-12-22T04:35:28+00:00"
+ },
+ {
+  "bytes": 2670,
+  "id": "P18",
+  "route": "pages",
+  "sha256": "84e8a0bb90ef24218d99fb74ee66cf86b5ab6358531e442dc16a75b2fb2ddb68",
+  "side": "a",
+  "status": "200",
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S2468024923013682",
+  "utc": "2026-12-22T04:35:37+00:00"
+ },
+ {
+  "bytes": 5145,
+  "id": "P18",
+  "route": "alt",
+  "sha256": "0060d3509954e377a9a9e071d5e5dcf9f89f55bac0299bd2fe1a2de9d35bc690",
+  "side": "a",
+  "status": "403",
+  "url": "https://www.kireports.org/article/S2468-0249(23)01368-2/fulltext",
+  "utc": "2026-12-22T04:40:22+00:00"
+ },
+ {
+  "bytes": 2781,
+  "id": "P18",
+  "route": "pages",
+  "sha256": "f18c3cc53e68fc28e9deaecd927d4c56ac5d3fb7a790534c3c05a8d7c7a07f56",
+  "side": "n",
+  "status": "200",
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S246802492401698X",
+  "utc": "2026-12-22T04:35:39+00:00"
+ },
+ {
+  "bytes": 5146,
+  "id": "P18",
+  "route": "alt",
+  "sha256": "5b4858927ab18aee07435ad8dfa2dd5364361a993cc807831a1ee295e2ec9841",
+  "side": "n",
+  "status": "403",
+  "url": "https://www.kireports.org/article/S2468-0249(24)01698-X/fulltext",
+  "utc": "2026-12-22T04:40:23+00:00"
+ },
+ {
+  "bytes": 5120,
+  "id": "P19",
+  "route": "pages",
+  "sha256": "dace8b4fb0f0f29f6895755021c9cdb9c7a13d61cf8236b351426e896c60cc6e",
+  "side": "a",
+  "status": "403",
+  "url": "https://journals.asm.org/doi/10.1128/spectrum.02866-23",
+  "utc": "2026-12-22T04:35:10+00:00"
+ },
+ {
+  "bytes": 5120,
+  "id": "P19",
+  "route": "pages",
+  "sha256": "47e423aa9843b690b33f0718dc52d85fe11b00785a59c9acb253680391428b7d",
+  "side": "n",
+  "status": "403",
+  "url": "https://journals.asm.org/doi/10.1128/spectrum.00596-24",
+  "utc": "2026-12-22T04:35:11+00:00"
+ },
+ {
+  "bytes": 5138,
+  "id": "P19",
+  "route": "alt",
+  "sha256": "f2918980e9f8e7990dda239d80f4c403d52955964b8990ab32e726f478b46fa4",
+  "side": "n",
+  "status": "403",
+  "url": "https://journals.asm.org/doi/full/10.1128/spectrum.00596-24",
+  "utc": "2026-12-22T04:40:24+00:00"
+ },
+ {
+  "bytes": 392907,
+  "hits": [
+   {
+    "basis": "publisher_url",
+    "href": "https://link.springer.com/article/10.1007/s11701-024-01943-5"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1007/s11701-024-01943-5"
+   }
+  ],
+  "id": "P20",
+  "n_anchors": 303,
+  "route": "pages",
+  "sha256": "c7eaa78852e6264c287881a6a8de886af2056eaac7bc95e38571c4329d133dc7",
+  "side": "a",
+  "status": "200",
+  "url": "https://link.springer.com/10.1007/s11701-024-01840-x",
+  "utc": "2026-12-22T04:35:25+00:00"
+ },
+ {
+  "bytes": 234866,
+  "hits": [
+   {
+    "basis": "publisher_url",
+    "href": "https://link.springer.com/article/10.1007/s11701-024-01840-x"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1007/s11701-024-01840-x"
+   }
+  ],
+  "id": "P20",
+  "n_anchors": 91,
+  "route": "pages",
+  "sha256": "6921abf0acd9fc86b0c7fa3904bc1020c681f4d73c8ea5429c693f8f168bf548",
+  "side": "n",
+  "status": "200",
+  "url": "https://link.springer.com/10.1007/s11701-024-01943-5",
+  "utc": "2026-12-22T04:35:29+00:00"
+ },
+ {
+  "bytes": 5063,
+  "id": "P21",
+  "route": "pages",
+  "sha256": "b5991eaf0eb82226fab14dcb967aa178fa655e0328e8014b3840aae7f43eaff9",
+  "side": "a",
+  "status": "403",
+  "url": "https://rapm.bmj.com/lookup/doi/10.1136/rapm-2021-103452",
+  "utc": "2026-12-22T04:35:38+00:00"
+ },
+ {
+  "bytes": 4985,
+  "id": "P21",
+  "route": "alt",
+  "sha256": "36c26c9ba80c0f647a98079dc6137fa5240da445708e8c46dc83c1b34dcbb4ce",
+  "side": "a",
+  "status": "403",
+  "url": "https://rapm.bmj.com/content/47/11/664",
+  "utc": "2026-12-22T04:40:25+00:00"
+ },
+ {
+  "bytes": 5083,
+  "id": "P21",
+  "route": "pages",
+  "sha256": "d8e6eb158fbaee4ee4969ddaba81e9fde3713eedff0a60527d1c671f55b24718",
+  "side": "n",
+  "status": "403",
+  "url": "https://rapm.bmj.com/lookup/doi/10.1136/rapm-2021-103452corr1",
+  "utc": "2026-12-22T04:35:40+00:00"
+ },
+ {
+  "bytes": 4976,
+  "id": "P21",
+  "route": "alt",
+  "sha256": "f942cb2917ac42bb2e7b91eb718448e2633c5c71ff35f1b9086e7852bb7f9b7b",
+  "side": "n",
+  "status": "403",
+  "url": "https://rapm.bmj.com/content/49/5/e1",
+  "utc": "2026-12-22T04:40:26+00:00"
+ },
+ {
+  "bytes": 2708,
+  "id": "P22",
+  "route": "pages",
+  "sha256": "ecf374ceb72a041b477f0e6a7d620e2bf9eade173d2893f9abe47ff5a8827df5",
+  "side": "a",
+  "status": "200",
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S2213858723003856",
+  "utc": "2026-12-22T04:35:13+00:00"
+ },
+ {
+  "bytes": 832979,
+  "id": "P22",
+  "route": "alt",
+  "sha256": "a3df7950813739a6d5b5d00fef65d86798163c6ff92be81646543d8d6bfc9d30",
+  "side": "a",
+  "status": "403",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2213858723003856",
+  "utc": "2026-12-22T04:40:28+00:00"
+ },
+ {
+  "bytes": 2615,
+  "id": "P22",
+  "route": "pages",
+  "sha256": "743853a1fd564a3dd0ec7e4d871d6fea1e2a575618773c2030ec9133b87e9236",
+  "side": "n",
+  "status": "200",
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S2213858724001281",
+  "utc": "2026-12-22T04:35:16+00:00"
+ },
+ {
+  "bytes": 832979,
+  "id": "P22",
+  "route": "alt",
+  "sha256": "69b6a615c43543c12f7fc27195c6a5cf38efd5467c851a806a5832dcb268405e",
+  "side": "n",
+  "status": "403",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S2213858724001281",
+  "utc": "2026-12-22T04:40:30+00:00"
+ },
+ {
+  "bytes": 5130,
+  "id": "P23",
+  "route": "pages",
+  "sha256": "e6925e95023ead824d18536e4a9b75d330ec0f67d54ac78b6f5c41cb39ad8cf9",
+  "side": "a",
+  "status": "403",
+  "url": "https://academic.oup.com/hr/article/doi/10.1093/hr/uhad044/7076870",
+  "utc": "2026-12-22T04:35:25+00:00"
+ },
+ {
+  "bytes": 5084,
+  "id": "P23",
+  "route": "alt",
+  "sha256": "a9322ba9d3323248feaac77c95a7460831a76cbe58f6d0bd5417b827e441fcc0",
+  "side": "a",
+  "status": "403",
+  "url": "https://academic.oup.com/hr/article/10/5/uhad044/7076870",
+  "utc": "2026-12-22T04:40:31+00:00"
+ },
+ {
+  "bytes": 5130,
+  "id": "P23",
+  "route": "pages",
+  "sha256": "2aab150a6cbda822c1218ef66782146f228f10791cd64c53a638a19bb565f5a7",
+  "side": "n",
+  "status": "403",
+  "url": "https://academic.oup.com/hr/article/doi/10.1093/hr/uhae132/7666839",
+  "utc": "2026-12-22T04:35:26+00:00"
+ },
+ {
+  "bytes": 5084,
+  "id": "P23",
+  "route": "alt",
+  "sha256": "877ce111dba4341576445ffc5d38eb226f6a988997ce07ef96d78bb9a1596c3f",
+  "side": "n",
+  "status": "403",
+  "url": "https://academic.oup.com/hr/article/11/5/uhae132/7666839",
+  "utc": "2026-12-22T04:40:32+00:00"
+ },
+ {
+  "bytes": 5058,
+  "id": "P24",
+  "route": "pages",
+  "sha256": "342bbdba24c2123518bad88c26e282866c87194fc9c5aaf3189b23ac357282c7",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acs.jpcb.3c02970",
+  "utc": "2026-12-22T04:35:41+00:00"
+ },
+ {
+  "bytes": 5070,
+  "id": "P24",
+  "route": "alt",
+  "sha256": "bc8c7fabfc2428b457982b5d59a8ae8ccdd2e248419cdb849ebe0d85e4e0872f",
+  "side": "a",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/abs/10.1021/acs.jpcb.3c02970",
+  "utc": "2026-12-22T04:40:32+00:00"
+ },
+ {
+  "bytes": 5058,
+  "id": "P24",
+  "route": "pages",
+  "sha256": "cf985e7730880342f4436318acf8bbf2f1e21d34645e76afaf765f6956063115",
+  "side": "n",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/10.1021/acs.jpcb.4c02624",
+  "utc": "2026-12-22T04:35:42+00:00"
+ },
+ {
+  "bytes": 5075,
+  "id": "P24",
+  "route": "alt",
+  "sha256": "94d1048027ac1a91065d4562b20d2fb0770cee8d7355f43d261323b42e7a346f",
+  "side": "n",
+  "status": "403",
+  "url": "https://pubs.acs.org/doi/full/10.1021/acs.jpcb.4c02624",
+  "utc": "2026-12-22T04:40:33+00:00"
+ },
+ {
+  "bytes": 165959,
+  "hits": [
+   {
+    "basis": "publisher_url",
+    "href": "https://www.dovepress.com/corrigendum-potential-efficacy-of-herbal-medicine-derived-carbon-dots--peer-reviewed-fulltext-article-IJN"
+   },
+   {
+    "basis": "publisher_url",
+    "href": "https://www.dovepress.com/corrigendum-potential-efficacy-of-herbal-medicine-derived-carbon-dots--peer-reviewed-fulltext-article-IJN"
+   }
+  ],
+  "id": "P25",
+  "n_anchors": 343,
+  "route": "pages",
+  "sha256": "2ff8a5552df75892a2c57317960c9cbd875f1841ffcb2490fa02693b59508f45",
+  "side": "a",
+  "status": "200",
+  "url": "https://www.dovepress.com/potential-efficacy-of-herbal-medicine-derived-carbon-dots-in-the-treat-peer-reviewed-fulltext-article-IJN",
+  "utc": "2026-12-22T04:35:16+00:00"
+ },
+ {
+  "bytes": 46912,
+  "hits": [
+   {
+    "basis": "publisher_url",
+    "href": "https://www.dovepress.com/potential-efficacy-of-herbal-medicine-derived-carbon-dots-in-the-treat-peer-reviewed-fulltext-article-IJN"
+   }
+  ],
+  "id": "P25",
+  "n_anchors": 80,
+  "route": "pages",
+  "sha256": "ed21b39c57f2ffe4655e61dc46848117b9022e83b01f47ea331f09c1c3e5a8a9",
+  "side": "n",
+  "status": "200",
+  "url": "https://www.dovepress.com/corrigendum-potential-efficacy-of-herbal-medicine-derived-carbon-dots--peer-reviewed-fulltext-article-IJN",
+  "utc": "2026-12-22T04:35:18+00:00"
+ },
+ {
+  "bytes": 529860,
+  "hits": [
+   {
+    "basis": "publisher_url",
+    "href": "https://link.springer.com/article/10.1186/s12887-024-04802-2"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1186/s12887-024-04802-2"
+   }
+  ],
+  "id": "P26",
+  "n_anchors": 403,
+  "route": "pages",
+  "sha256": "361929ab21d11dba5c5669bc9bff56b34020f624018d2aece2903ee457dc308e",
+  "side": "a",
+  "status": "200",
+  "url": "https://bmcpediatr.biomedcentral.com/articles/10.1186/s12887-023-03918-1",
+  "utc": "2026-12-22T04:35:30+00:00"
+ },
+ {
+  "bytes": 245277,
+  "hits": [
+   {
+    "basis": "publisher_url",
+    "href": "https://link.springer.com/article/10.1186/s12887-023-03918-1"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1186/s12887-023-03918-1"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1186/s12887-023-03918-1"
+   },
+   {
+    "basis": "publisher_url",
+    "href": "https://link.springer.com/article/10.1186/s12887-023-03918-1"
+   },
+   {
+    "basis": "doi_resolver",
+    "href": "https://doi.org/10.1186/s12887-023-03918-1"
+   }
+  ],
+  "id": "P26",
+  "n_anchors": 103,
+  "route": "pages",
+  "sha256": "9587ba99a13db053ad37068af58f3b17753718f6ba4600ecf93aaaf3ad37f9c2",
+  "side": "n",
+  "status": "200",
+  "url": "https://bmcpediatr.biomedcentral.com/articles/10.1186/s12887-024-04802-2",
+  "utc": "2026-12-22T04:35:35+00:00"
+ }
+]

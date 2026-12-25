@@ -1,0 +1,237 @@
+Sources for the PLOS Biology Primer comparison, Table S26 and Figure 6D
+Data Provided by PLOS. PLOS Biology, Primers published in 2025. XML retrieved 22 December 2026 UTC.
+Each article below credits its authors, published by the Public
+Library of Science under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+The source DOI of each Primer is distinct from the DOIs of its references.
+Document IDs follow the saved search order. For this analysis we selected
+narrative paragraphs, removed cross-reference markers and non-narrative
+elements, normalized text, counted title terms, assigned local coordinates
+and mapped explicit bibliographic cross-references to source DOIs. We
+retain these derived data and bibliographic fields without the body text,
+figures or articles. The separate Crossref and Europe PMC records are
+subject to their own terms. No endorsement by the authors, PLOS or the
+data providers is implied. Preserve this notice with any adaptation.
+Source receipts, terms and production details are in roster.json,
+targets.json, documents.json and ../../docs/passage-retrieval.md.
+
+J001   Linda Odenthal-Hesse (2025)
+Conserved features of recombination control in vertebrates
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3002959
+Copyright 2025 Linda Odenthal-Hesse. CC BY 4.0
+
+J002   Katrin Vogt (2025)
+The texture-taste connection: Multimodal sensory neurons in fly larvae
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003000
+Copyright 2025 Katrin Vogt. CC BY 4.0
+
+J003   Julie Y. Chen, Kyle M. Loh (2025)
+The placenta as a cradle, but not source, of blood?
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003021
+Copyright 2025 Chen, Loh. CC BY 4.0
+
+J004   Yung-Heng Chang, Josh Dubnau (2025)
+Neural development goes retro: Gags as essential modulators of synapse formation
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003032
+Copyright 2025 Chang, Dubnau. CC BY 4.0
+
+J005   J. Gage Crump (2025)
+Evolutionary origin of lubricated joints at the dawn of jawed vertebrates
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003044
+Copyright 2025 J. Gage Crump. CC BY 4.0
+
+J006   Richard M. Merrill (2025)
+Is beauty beyond the eye of the butterfly?
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003054
+Copyright 2025 Richard M. Merrill. CC BY 4.0
+
+J007   Andrey N. Shkoporov, Colin Hill (2025)
+A hypermobile prophage in the genome of a key human gut bacterium
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003071
+Copyright 2025 Shkoporov, Hill. CC BY 4.0
+
+J008   Andreas Sichert (2025)
+A single enzyme becomes a Swiss Army knife
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003072
+Copyright 2025 Andreas Sichert. CC BY 4.0
+
+J009   Kaustuv Sanyal, Aswathy Narayanan (2025)
+Ploidy plasticity drives fungal resistance to azoles used in agriculture and clinics
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003083
+Copyright 2025 Sanyal, Narayanan. CC BY 4.0
+
+J010   Ditte S. Andersen, Julien Colombani (2025)
+The innate immune system: A double-edged sword
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003088
+Copyright 2025 Andersen, Colombani. CC BY 4.0
+
+J011   Giorgio F. Gilestro (2025)
+Refining the sleep circuits one neuron at a time
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003101
+Copyright 2025 Giorgio F. Gilestro. CC BY 4.0
+
+J012   Ruchi Saxena, You-Wen He (2025)
+Vps34 puts the ‘e’ in eTreg cells
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003109
+Copyright 2025 Saxena, He. CC BY 4.0
+
+J013   Yaoyu Jiao, Trevor R. Sorrells (2025)
+Glial cells diverge in fly brain evolution
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003136
+Copyright 2025 Jiao, Sorrells. CC BY 4.0
+
+J014   Sergio M. Latorre (2025)
+Population genetics of plant fungal threats: Insights from wheat powdery mildew
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003151
+Copyright 2025 Sergio M. Latorre. CC BY 4.0
+
+J015   Blaine Bartholomew (2025)
+Gene promoters are genomically encoded to facilitate histone exchange/incorporation
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003160
+Copyright 2025 Blaine Bartholomew. CC BY 4.0
+
+J016   Jennifer A. Byrne, Stefan Stender (2025)
+More science friction for less science fiction
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003167
+Copyright 2025 Byrne, Stender. CC BY 4.0
+
+J017   Janine Lützkendorf, Stephan J. Sigrist (2025)
+Condensate dynamics at the synapse: Phase separation tunes presynaptic function
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003201
+Copyright 2025 Lützkendorf, Sigrist. CC BY 4.0
+
+J018   Justin R. Nodwell (2025)
+Regulation to function: A computational approach to specialized metabolism
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003205
+Copyright 2025 Justin R. Nodwell. CC BY 4.0
+
+J019   Martin Anger (2025)
+Nuances in the control of separase activity between mitosis and meiosis
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003206
+Copyright 2025 Martin Anger. CC BY 4.0
+
+J020   Daniel Holoch, Raphaël Margueron (2025)
+EZH2 mutations increase the heterogeneity of chromatin states in lymphoma
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003211
+Copyright 2025 Holoch, Margueron. CC BY 4.0
+
+J021   Rafael A. Fissore, Emily M. Lopes, Francesca Carpentiero (2025)
+Zebrafish sperm outsource activation to eggs’ protease-activated receptors
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003214
+Copyright 2025 Fissore et al. CC BY 4.0
+
+J022   Avery A. Ahmed, Stephanie A. Pangas (2025)
+The aging ovary stands on the shoulders of giant multinucleated cells
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003216
+Copyright 2025 Ahmed, Pangas. CC BY 4.0
+
+J023   Sterling B. Tebbett, Scott D. Ling (2025)
+A functional approach reveals cross-system bottom-up control on coral reefs
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003251
+Copyright 2025 Tebbett, Ling. CC BY 4.0
+
+J024   Simon van Gaal (2025)
+Neural activity patterns stabilize during wakefulness and conscious experience
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003252
+Copyright 2025 Simon van Gaal. CC BY 4.0
+
+J025   Noura Maziak, Juan M. Vaquerizas (2025)
+H3K4me2 marks the enhancer: Enhancer logic in the zebrafish embryo
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003257
+Copyright 2025 Maziak, Vaquerizas. CC BY 4.0
+
+J026   Benjamin Y. Hayden (2025)
+Compare first, evaluate later: Upending the neuroscience of choice
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003295
+Copyright 2025 Benjamin Y. Hayden. CC BY 4.0
+
+J027   Hiroshi Imamizu, Toshiyuki Kondo (2025)
+Key role of the default mode network in transfer of motor learning from previous experience
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003310
+Copyright 2025 Imamizu, Kondo. CC BY 4.0
+
+J028   Parsa Ghadermazi, Matthew R. Olm (2025)
+Teaching right from wrong: Developing a model of early immune education
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003314
+Copyright 2025 Ghadermazi, Olm. CC BY 4.0
+
+J029   Ethan Bass (2025)
+Cutting the defense budget: How allocation costs shape induced resistance in plants
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003317
+Copyright 2025 Ethan Bass. CC BY 4.0
+
+J030   Anna C. Papageorgiou, Panagiotis S. Adam (2025)
+Archaea appropriate weaponry to breach the bacterial cell wall
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003323
+Copyright 2025 Papageorgiou, Adam. CC BY 4.0
+
+J031   Xiaoqing Hu, Shengzi Zeng (2025)
+How does the brain remember? Distinct pathways for voluntary and involuntary recall
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003328
+Copyright 2025 Hu, Zeng. CC BY 4.0
+
+J032   Francesca Soncin (2025)
+Advancing comparative placentation through spatial transcriptomics and organoid models
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003346
+Copyright 2025 Francesca Soncin. CC BY 4.0
+
+J033   Andrew Frando, Ajai A. Dandekar, Josephine R. Chandler (2025)
+Better together: Reciprocal activation of quorum sensing circuits enhances bacterial communication
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003347
+Copyright 2025 Frando et al. CC BY 4.0
+
+J034   Ippei Kishimoto, Alan G. Cheng (2025)
+How compartments talk: Compartment coupling guides cochlear development
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003360
+Copyright 2025 Kishimoto, Cheng. CC BY 4.0
+
+J035   Ashley M. Ingiosi (2025)
+Astrocytes serve as integrative hubs regulating sleep and arousal
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003389
+Copyright 2025 Ashley M. Ingiosi. CC BY 4.0
+
+J036   Elizabeth H. Moss, Benjamin R. Arenkiel (2025)
+Adaptive filters at the first olfactory synapse
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003405
+Copyright 2025 Moss, Arenkiel. CC BY 4.0
+
+J037   Jonathan Belmaker (2025)
+New extensive sampling transforms our understanding of global marine diversity
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003440
+Copyright 2025 Jonathan Belmaker. CC BY 4.0
+
+J038   Diana Madeira (2025)
+Does oxygen limitation set thermal limits in aquatic ectotherms?
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003441
+Copyright 2025 Diana Madeira. CC BY 4.0
+
+J039   Dominic Gonschorek, Thomas Euler (2025)
+When the brain talks back to the eye
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003454
+Copyright 2025 Gonschorek, Euler. CC BY 4.0
+
+J040   Lan Geng, Yulong Li (2025)
+Illuminating calcium and potassium dynamics with red fluorescent sensors
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003460
+Copyright 2025 Geng, Li. CC BY 4.0
+
+J041   Xianglin Huang, Bryan L. Roth (2025)
+Nanobody-drug conjugates for targeting specific GPCR pairs
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003483
+Copyright 2025 Huang, Roth. CC BY 4.0
+
+J042   Ben F. Luisi (2025)
+The details and entropy demons in a transmembrane allosteric machine
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003485
+Copyright 2025 Ben F. Luisi. CC BY 4.0
+
+J043   Nicola K. Wilson (2025)
+When two signals are better than one: Synergistic control of erythropoiesis
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003512
+Copyright 2025 Nicola K. Wilson. CC BY 4.0
+
+J044   Artyom Kopp (2025)
+Maintaining sexual identity in adult flies is an ongoing commitment
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003530
+Copyright 2025 Artyom Kopp. CC BY 4.0

@@ -1,0 +1,87 @@
+{
+  "browser": "159.0.4402.72",
+  "playwright": "1.59.1",
+  "observations": [
+    {
+      "probe_id": "credit",
+      "paragraphs": 58,
+      "hits": [
+        {
+          "paragraph": 40,
+          "linked": true,
+          "length": 419,
+          "before": [
+            [
+              34,
+              43
+            ]
+          ],
+          "after": []
+        }
+      ]
+    },
+    {
+      "probe_id": "title",
+      "paragraphs": 89,
+      "hits": [
+        {
+          "paragraph": 69,
+          "linked": true,
+          "length": 463,
+          "before": [
+            [
+              207,
+              252
+            ]
+          ],
+          "after": [
+            [
+              108,
+              252
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "probe_id": "series",
+      "paragraphs": 59,
+      "hits": []
+    },
+    {
+      "probe_id": "reaction",
+      "paragraphs": 70,
+      "hits": []
+    },
+    {
+      "probe_id": "light",
+      "paragraphs": 70,
+      "hits": []
+    },
+    {
+      "probe_id": "unit",
+      "paragraphs": 74,
+      "hits": []
+    },
+    {
+      "probe_id": "axis",
+      "paragraphs": 62,
+      "hits": []
+    },
+    {
+      "probe_id": "grant",
+      "paragraphs": 52,
+      "hits": []
+    },
+    {
+      "probe_id": "label",
+      "paragraphs": 65,
+      "hits": []
+    },
+    {
+      "probe_id": "equation",
+      "paragraphs": 41,
+      "hits": []
+    }
+  ]
+}

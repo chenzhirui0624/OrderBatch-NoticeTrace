@@ -1,0 +1,47 @@
+{
+  "crossref": {
+    "10.3389/fmars.2021.795358": {
+      "DOI": "10.3389/fmars.2021.795358",
+      "sha256": "8b552520e668c2b59765b488de22071b287ebb78aa53ff742c77c6a0a9fdf0d0",
+      "status": 200,
+      "time": "2026-12-22T10:14:39+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.3389%2Ffmars.2021.795358&rows=1&select=DOI%2Cupdated-by%2Cupdate-to"
+    }
+  },
+  "discovery": [],
+  "med": {},
+  "meta": {
+    "first_utc": "2026-12-22T10:14:27+00:00",
+    "mode": "pairs",
+    "n_notices": 0,
+    "origin": "article_doi",
+    "query": "Purposefully selected published caption amendment",
+    "retrieved_utc": "2026-12-22T10:14:39+00:00",
+    "seed_count": 1
+  },
+  "pairs": [],
+  "requests": [
+    {
+      "hit_count": 0,
+      "page_records": 0,
+      "sha256": "386b2a6070dbeaca72da70583b53b48b662f89ad04d970a43c707c18077749d3",
+      "status": 200,
+      "time": "2026-12-22T10:14:27+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.3389%2Ffmars.2021.795358%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    }
+  ],
+  "schema": 1,
+  "seeds": [
+    {
+      "article_doi": "10.3389/fmars.2021.795358",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    }
+  ]
+}

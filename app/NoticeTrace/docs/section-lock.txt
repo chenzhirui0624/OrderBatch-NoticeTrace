@@ -1,0 +1,4 @@
+Tue Dec 22 14:14:25 UTC 2026
+1f74b16902178cc8e125872fc632dead17aecfcdef1cb425137cd008b12428f8  docs/section-plan.txt
+ac98f04da6dbfe51986c84b455c1e00a5c70b235a036c2ee63e8367ea27cc197  src/noticetrace/locate.py
+18bdd5ba5f98608c80da80bc5c02813a6b3814ba827b4ac975da3b3b8f0bf0cd  validation/passage_titles.py

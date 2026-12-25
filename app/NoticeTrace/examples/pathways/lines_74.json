@@ -1,0 +1,58 @@
+{
+  "files": 74,
+  "records": [
+    {
+      "box": [
+        175.748,
+        414.490703,
+        222.209721,
+        423.6619
+      ],
+      "continuation": "2021.660917",
+      "file": "F006.pdf",
+      "prefix": "10.3389/fcomm.",
+      "sha256": "678425e5f5633e054a3c6e8e887cf6aa5c0c58b84817e0fca30d5a31c89e9990",
+      "word": 3
+    },
+    {
+      "box": [
+        175.748,
+        487.227703,
+        217.780289,
+        496.3989
+      ],
+      "continuation": "2019.00079",
+      "file": "M036.pdf",
+      "prefix": "10.3389/fphar.",
+      "sha256": "8fe5e5a5cf58ef4ce0c48bf1b8d3aebedccf28d5000d4565b9d50379a4fb126e",
+      "word": 3
+    },
+    {
+      "box": [
+        234.822,
+        573.308482,
+        276.592272,
+        579.675561
+      ],
+      "continuation": "2020.567238",
+      "file": "M052.pdf",
+      "prefix": "10.3389/fphar.",
+      "sha256": "72af09f2dbee1ca1a25f3e1fab47287a149794c903dd573977895edeeb6579df",
+      "word": 3
+    },
+    {
+      "box": [
+        234.822,
+        573.308482,
+        276.592272,
+        579.675561
+      ],
+      "continuation": "2020.567238",
+      "file": "M054.pdf",
+      "prefix": "10.3389/fphar.",
+      "sha256": "cd7bddc222403fb6dabaa70342b9d32f511e2346755236866e2d2e0fe9e68740",
+      "word": 3
+    }
+  ],
+  "schema": "noticetrace.lines.1"
+}

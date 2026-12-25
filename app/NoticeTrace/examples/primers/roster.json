@@ -1,0 +1,494 @@
+{
+  "pages": [
+    {
+      "date": "2025-01-07",
+      "document_doi": "10.1371/journal.pbio.3002959",
+      "receipt": {
+        "sha256": "003672015845d652f70da357cc8d6eb8af40cc4d66fe4a329fdfbf87c1f2e301",
+        "status": 200,
+        "time": "2026-12-22T14:56:02+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3002959&type=manuscript"
+      },
+      "story_id": "J001"
+    },
+    {
+      "date": "2025-01-31",
+      "document_doi": "10.1371/journal.pbio.3003000",
+      "receipt": {
+        "sha256": "7a5e9e17e86b8cdfb60bd828247f32b3a4528bb644d462a89ae923fb73c7bdc4",
+        "status": 200,
+        "time": "2026-12-22T14:56:36+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003000&type=manuscript"
+      },
+      "story_id": "J002"
+    },
+    {
+      "date": "2025-02-06",
+      "document_doi": "10.1371/journal.pbio.3003021",
+      "receipt": {
+        "sha256": "239e16849f682053107788ab7c68baf028570bdbe84f00e3c179e5c06d3b015a",
+        "status": 200,
+        "time": "2026-12-22T14:56:40+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003021&type=manuscript"
+      },
+      "story_id": "J003"
+    },
+    {
+      "date": "2025-02-19",
+      "document_doi": "10.1371/journal.pbio.3003032",
+      "receipt": {
+        "sha256": "e831e780b5a31fd3e3f919d4bebbf878f4699cd2b148af84c9e00a21770537ad",
+        "status": 200,
+        "time": "2026-12-22T14:56:44+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003032&type=manuscript"
+      },
+      "story_id": "J004"
+    },
+    {
+      "date": "2025-02-26",
+      "document_doi": "10.1371/journal.pbio.3003044",
+      "receipt": {
+        "sha256": "f691649d49402a66cba41166b7ca57d70ad6cc7077d37a6e92a0dfacb8f270fd",
+        "status": 200,
+        "time": "2026-12-22T14:56:51+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003044&type=manuscript"
+      },
+      "story_id": "J005"
+    },
+    {
+      "date": "2025-03-12",
+      "document_doi": "10.1371/journal.pbio.3003054",
+      "receipt": {
+        "sha256": "196900f37abba544036c6b338b1c64df8cf79c640a6b5fa6349b51cea5a936d3",
+        "status": 200,
+        "time": "2026-12-22T14:56:55+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003054&type=manuscript"
+      },
+      "story_id": "J006"
+    },
+    {
+      "date": "2025-04-01",
+      "document_doi": "10.1371/journal.pbio.3003071",
+      "receipt": {
+        "sha256": "b2c7b4e6cac4927f7f5b4517225445b7b36051bbbe2f2ddf0d03ffd99bd64a6e",
+        "status": 200,
+        "time": "2026-12-22T14:57:01+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003071&type=manuscript"
+      },
+      "story_id": "J007"
+    },
+    {
+      "date": "2025-04-02",
+      "document_doi": "10.1371/journal.pbio.3003072",
+      "receipt": {
+        "sha256": "354ba26037213dac5d138b95d72e7989d480e59fab2b4af05bc4c0aebaaa80b7",
+        "status": 200,
+        "time": "2026-12-22T14:57:05+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003072&type=manuscript"
+      },
+      "story_id": "J008"
+    },
+    {
+      "date": "2025-04-02",
+      "document_doi": "10.1371/journal.pbio.3003083",
+      "receipt": {
+        "sha256": "a3ea06e3d95a8cdc2b9c3dae49f9def09964454280a4a6d3164475262bdb286f",
+        "status": 200,
+        "time": "2026-12-22T14:57:08+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003083&type=manuscript"
+      },
+      "story_id": "J009"
+    },
+    {
+      "date": "2025-04-29",
+      "document_doi": "10.1371/journal.pbio.3003088",
+      "receipt": {
+        "sha256": "6807e1fc8e143cb161148bbb32759d65566bba110ff9ed589d6ec4a8b33378d4",
+        "status": 200,
+        "time": "2026-12-22T14:57:13+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003088&type=manuscript"
+      },
+      "story_id": "J010"
+    },
+    {
+      "date": "2025-04-04",
+      "document_doi": "10.1371/journal.pbio.3003101",
+      "receipt": {
+        "sha256": "2fccd77ba6aa3c24e22592cdf8f3e37c683fb0f1606f4ed00d36abd9d61916ca",
+        "status": 200,
+        "time": "2026-12-22T14:57:16+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003101&type=manuscript"
+      },
+      "story_id": "J011"
+    },
+    {
+      "date": "2025-04-14",
+      "document_doi": "10.1371/journal.pbio.3003109",
+      "receipt": {
+        "sha256": "16d13376e103e5daef470aa97cab69a420a5c9176c7cabae38d2c62e7f40e52d",
+        "status": 200,
+        "time": "2026-12-22T14:57:20+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003109&type=manuscript"
+      },
+      "story_id": "J012"
+    },
+    {
+      "date": "2025-04-30",
+      "document_doi": "10.1371/journal.pbio.3003136",
+      "receipt": {
+        "sha256": "dde54e04769742002a93615073d955071be39bd9a342648958fd6e7badd435fa",
+        "status": 200,
+        "time": "2026-12-22T14:57:26+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003136&type=manuscript"
+      },
+      "story_id": "J013"
+    },
+    {
+      "date": "2025-05-05",
+      "document_doi": "10.1371/journal.pbio.3003151",
+      "receipt": {
+        "sha256": "378d019dcfced96fc5e0ad9b3de6b7883b39704b189baa2fe1002dad2621649e",
+        "status": 200,
+        "time": "2026-12-22T14:57:30+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003151&type=manuscript"
+      },
+      "story_id": "J014"
+    },
+    {
+      "date": "2025-05-13",
+      "document_doi": "10.1371/journal.pbio.3003160",
+      "receipt": {
+        "sha256": "0f89c284bc9e6755de684f0e7f692cfe26dbb33c72545ee765b5a8ad5de69a11",
+        "status": 200,
+        "time": "2026-12-22T14:57:33+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003160&type=manuscript"
+      },
+      "story_id": "J015"
+    },
+    {
+      "date": "2025-05-09",
+      "document_doi": "10.1371/journal.pbio.3003167",
+      "receipt": {
+        "sha256": "260e65a3314d4f6e9c60be105cdf84a18966894405848d82e44f4e806916ecce",
+        "status": 200,
+        "time": "2026-12-22T14:57:37+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003167&type=manuscript"
+      },
+      "story_id": "J016"
+    },
+    {
+      "date": "2025-06-11",
+      "document_doi": "10.1371/journal.pbio.3003201",
+      "receipt": {
+        "sha256": "03c9d8ef9e58d6ba8af81da8d84e6512959f6c74ffdde5a5e4863f6bfd77bb88",
+        "status": 200,
+        "time": "2026-12-22T14:57:40+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003201&type=manuscript"
+      },
+      "story_id": "J017"
+    },
+    {
+      "date": "2025-06-13",
+      "document_doi": "10.1371/journal.pbio.3003205",
+      "receipt": {
+        "sha256": "749d981ebddc39eac6c758ec03cb927c7cf51f5eb319394bc42bbd3511ff9c07",
+        "status": 200,
+        "time": "2026-12-22T14:57:44+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003205&type=manuscript"
+      },
+      "story_id": "J018"
+    },
+    {
+      "date": "2025-06-16",
+      "document_doi": "10.1371/journal.pbio.3003206",
+      "receipt": {
+        "sha256": "8eea039681700514c48cc4c815ee70e8ea2832326c4e8924772514dfb730b730",
+        "status": 200,
+        "time": "2026-12-22T14:57:47+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003206&type=manuscript"
+      },
+      "story_id": "J019"
+    },
+    {
+      "date": "2025-06-13",
+      "document_doi": "10.1371/journal.pbio.3003211",
+      "receipt": {
+        "sha256": "2fbb7123c2fb95d2667dc304d1414cfd603f76f41a390ffe5fd262f903fcf9d2",
+        "status": 200,
+        "time": "2026-12-22T14:57:51+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003211&type=manuscript"
+      },
+      "story_id": "J020"
+    },
+    {
+      "date": "2025-06-18",
+      "document_doi": "10.1371/journal.pbio.3003214",
+      "receipt": {
+        "sha256": "fdca72bb0370dd3dc8a8cbce1d9fee7d9a9e37550ee77fcec4c843e352ca6b53",
+        "status": 200,
+        "time": "2026-12-22T14:57:56+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003214&type=manuscript"
+      },
+      "story_id": "J021"
+    },
+    {
+      "date": "2025-06-24",
+      "document_doi": "10.1371/journal.pbio.3003216",
+      "receipt": {
+        "sha256": "b789634fc51743cecf38e5b47c383dd25aa554f2cef98660a610dd0ea7b4afaf",
+        "status": 200,
+        "time": "2026-12-22T14:58:00+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003216&type=manuscript"
+      },
+      "story_id": "J022"
+    },
+    {
+      "date": "2025-07-09",
+      "document_doi": "10.1371/journal.pbio.3003251",
+      "receipt": {
+        "sha256": "2ad23b32b4299524703d88db8c91a3c101b936f26d884c7a0ede5da4d0978247",
+        "status": 200,
+        "time": "2026-12-22T14:58:03+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003251&type=manuscript"
+      },
+      "story_id": "J023"
+    },
+    {
+      "date": "2025-07-11",
+      "document_doi": "10.1371/journal.pbio.3003252",
+      "receipt": {
+        "sha256": "61bc4b4c3e81e32dac54ba811b4870a752d007ccaaa183de70ac9c945128bf3d",
+        "status": 200,
+        "time": "2026-12-22T14:58:07+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003252&type=manuscript"
+      },
+      "story_id": "J024"
+    },
+    {
+      "date": "2025-07-11",
+      "document_doi": "10.1371/journal.pbio.3003257",
+      "receipt": {
+        "sha256": "54f61a08f2facea91e2f52019e06c66737ddefad0fbbca0f5dfa6e8cdf0a6e72",
+        "status": 200,
+        "time": "2026-12-22T14:58:14+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003257&type=manuscript"
+      },
+      "story_id": "J025"
+    },
+    {
+      "date": "2025-08-08",
+      "document_doi": "10.1371/journal.pbio.3003295",
+      "receipt": {
+        "sha256": "9a59165c3024d1ea28705d07779ac9fc8b13df9e294ec7e9b67f141afa2c776e",
+        "status": 200,
+        "time": "2026-12-22T14:58:19+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003295&type=manuscript"
+      },
+      "story_id": "J026"
+    },
+    {
+      "date": "2025-08-15",
+      "document_doi": "10.1371/journal.pbio.3003310",
+      "receipt": {
+        "sha256": "e92b36c02616969671367f49f0a81f3ad083f3d62548e3d0a6189bc13c411adc",
+        "status": 200,
+        "time": "2026-12-22T14:58:23+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003310&type=manuscript"
+      },
+      "story_id": "J027"
+    },
+    {
+      "date": "2025-08-15",
+      "document_doi": "10.1371/journal.pbio.3003314",
+      "receipt": {
+        "sha256": "14bc95db5ab0460fed239c3d7e0245cace450d8e0eb106487bd5c6e2242a2524",
+        "status": 200,
+        "time": "2026-12-22T14:58:26+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003314&type=manuscript"
+      },
+      "story_id": "J028"
+    },
+    {
+      "date": "2025-08-15",
+      "document_doi": "10.1371/journal.pbio.3003317",
+      "receipt": {
+        "sha256": "7c072021e49e861ee2e07a95626578c7404ae9b4a5e4f7e1ce9b53892c4e1277",
+        "status": 200,
+        "time": "2026-12-22T14:58:30+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003317&type=manuscript"
+      },
+      "story_id": "J029"
+    },
+    {
+      "date": "2025-08-15",
+      "document_doi": "10.1371/journal.pbio.3003323",
+      "receipt": {
+        "sha256": "3d4129f205f2884f3eeac8e9a30ba276b577a7ec5e3b714c5c9aff5c1e5ade45",
+        "status": 200,
+        "time": "2026-12-22T14:58:35+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003323&type=manuscript"
+      },
+      "story_id": "J030"
+    },
+    {
+      "date": "2025-08-20",
+      "document_doi": "10.1371/journal.pbio.3003328",
+      "receipt": {
+        "sha256": "5a8402a65f3c5c9b7e0023e7602db24ca3a29fdcd2c7fcd5276fa6b448ae05f6",
+        "status": 200,
+        "time": "2026-12-22T14:58:40+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003328&type=manuscript"
+      },
+      "story_id": "J031"
+    },
+    {
+      "date": "2025-08-29",
+      "document_doi": "10.1371/journal.pbio.3003346",
+      "receipt": {
+        "sha256": "ecc0af3c746f6290d8fb11f6a99f87d9e85848ffd2060fa02865b3834152c531",
+        "status": 200,
+        "time": "2026-12-22T14:58:45+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003346&type=manuscript"
+      },
+      "story_id": "J032"
+    },
+    {
+      "date": "2025-09-05",
+      "document_doi": "10.1371/journal.pbio.3003347",
+      "receipt": {
+        "sha256": "3881e8ba35975c30adea97a8d764603dda9edc08c8e4d1d899baa453b84e5789",
+        "status": 200,
+        "time": "2026-12-22T14:58:49+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003347&type=manuscript"
+      },
+      "story_id": "J033"
+    },
+    {
+      "date": "2025-09-10",
+      "document_doi": "10.1371/journal.pbio.3003360",
+      "receipt": {
+        "sha256": "8d9e638aa900316ad1e3bb8fa989682a51f37491655433c3f6dee98fab465ffa",
+        "status": 200,
+        "time": "2026-12-22T14:58:54+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003360&type=manuscript"
+      },
+      "story_id": "J034"
+    },
+    {
+      "date": "2025-10-03",
+      "document_doi": "10.1371/journal.pbio.3003389",
+      "receipt": {
+        "sha256": "1a08c63656f6b781234cdb815dab18262a27108e99bfa92d37687a45879de981",
+        "status": 200,
+        "time": "2026-12-22T14:58:58+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003389&type=manuscript"
+      },
+      "story_id": "J035"
+    },
+    {
+      "date": "2025-09-17",
+      "document_doi": "10.1371/journal.pbio.3003405",
+      "receipt": {
+        "sha256": "606c61abed8c36683c4f64923d94df306dc7f93d97590146323c804262cc7ea9",
+        "status": 200,
+        "time": "2026-12-22T14:59:02+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003405&type=manuscript"
+      },
+      "story_id": "J036"
+    },
+    {
+      "date": "2025-10-31",
+      "document_doi": "10.1371/journal.pbio.3003440",
+      "receipt": {
+        "sha256": "3897332a494448e7def1791f743c23959070e2d43fd68774d792c9a5eb5a774b",
+        "status": 200,
+        "time": "2026-12-22T14:59:05+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003440&type=manuscript"
+      },
+      "story_id": "J037"
+    },
+    {
+      "date": "2025-11-05",
+      "document_doi": "10.1371/journal.pbio.3003441",
+      "receipt": {
+        "sha256": "6491647b0e39874685658fef4850a2918d0b09ac67aff6043e0f788185df7ad7",
+        "status": 200,
+        "time": "2026-12-22T14:59:09+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003441&type=manuscript"
+      },
+      "story_id": "J038"
+    },
+    {
+      "date": "2025-11-05",
+      "document_doi": "10.1371/journal.pbio.3003454",
+      "receipt": {
+        "sha256": "c67a43880dcb10e910982fa177a5b6a2eb61cef9f444d2d9a2ac16e55af34b1f",
+        "status": 200,
+        "time": "2026-12-22T14:59:15+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003454&type=manuscript"
+      },
+      "story_id": "J039"
+    },
+    {
+      "date": "2025-10-21",
+      "document_doi": "10.1371/journal.pbio.3003460",
+      "receipt": {
+        "sha256": "c06e0e111d36a568949ebcade408441a62bc88625b977e7fb2bcc51a63b84d20",
+        "status": 200,
+        "time": "2026-12-22T14:59:18+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003460&type=manuscript"
+      },
+      "story_id": "J040"
+    },
+    {
+      "date": "2025-11-21",
+      "document_doi": "10.1371/journal.pbio.3003483",
+      "receipt": {
+        "sha256": "ef5db0461a3df570f633c0cc2a986d0c798cc21a34856f020786271aad7634b1",
+        "status": 200,
+        "time": "2026-12-22T14:59:22+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003483&type=manuscript"
+      },
+      "story_id": "J041"
+    },
+    {
+      "date": "2025-11-26",
+      "document_doi": "10.1371/journal.pbio.3003485",
+      "receipt": {
+        "sha256": "f69909446005b1c772a573151312925adf3b3becc8f1163457eac47c51420617",
+        "status": 200,
+        "time": "2026-12-22T14:59:26+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003485&type=manuscript"
+      },
+      "story_id": "J042"
+    },
+    {
+      "date": "2025-12-12",
+      "document_doi": "10.1371/journal.pbio.3003512",
+      "receipt": {
+        "sha256": "22bb5b7d78366e90db73b4b27dd5a9d4f735700267a0a354147db991e15c9839",
+        "status": 200,
+        "time": "2026-12-22T14:59:30+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003512&type=manuscript"
+      },
+      "story_id": "J043"
+    },
+    {
+      "date": "2025-12-19",
+      "document_doi": "10.1371/journal.pbio.3003530",
+      "receipt": {
+        "sha256": "1d7d9ba43cb6064258b51f42c4efddf9342a8d3d9643c64e419525bc0bc51cb9",
+        "status": 200,
+        "time": "2026-12-22T14:59:34+00:00",
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3003530&type=manuscript"
+      },
+      "story_id": "J044"
+    }
+  ],
+  "query": {
+    "sha256": "47b55a20bcbe01070085096f3957079b58ff13b538ded5827bafd4fd1f93dc81",
+    "status": 200,
+    "time": "2026-12-22T14:55:12+00:00",
+    "url": "https://api.plos.org/search?q=doc_type%3Afull+AND+journal%3A%22PLOS+Biology%22+AND+article_type%3A%22Primer%22+AND+publication_date%3A%5B2025-01-01T00%3A00%3A00Z+TO+2025-12-31T23%3A59%3A59Z%5D&fl=id%2Cjournal%2Carticle_type%2Cpublication_date&rows=1000&wt=json&sort=id+asc"
+  }
+}

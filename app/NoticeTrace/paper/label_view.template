@@ -1,0 +1,123 @@
+<!doctype html><html lang="@@LANG@@"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>NoticeTrace   /   Table S18</title>
+<style>
+*{box-sizing:border-box}html{font:15px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC",Arial,sans-serif;color:#18394d;--rule:#cbd9e0;--teal:#006e66;--rust:#a04712;--navy:#142f49;--muted:#506d7e;background:#f4f7f9;font-variant-numeric:tabular-nums}
+body{margin:0}nav,main,footer{max-width:1250px;width:94%;margin:auto}header{background:var(--navy);color:white;border-bottom:3px solid #158e80}nav,.space{display:flex;gap:8px 15px;align-items:center;justify-content:space-between;flex-wrap:wrap}nav{padding:11px 0}nav a{color:white;text-decoration:none;font-size:14px}nav b{font:700 21px Arial;letter-spacing:-.6px}nav #lang{background:none;color:white;padding:5px 15px;border-color:#9fb7c6}nav #lang:hover{background:#27526e}
+main{margin:22px auto 14px;background:white;border:1px solid var(--rule)}h1,h2,h3,p{margin:0}h1{font:600 clamp(24px,2.65vw,34px)/1.25 Georgia,"Songti SC",serif;color:#112e46}h2{font-size:17px;font-weight:640;color:#143858;line-height:1.44}.k{font:600 11.8px/1.5 Arial;letter-spacing:.1em;color:var(--teal)}.sub,small{font-size:13.3px;line-height:1.55;color:var(--muted)}.heading{padding:24px 28px 20px;border-bottom:1px solid var(--rule)}.heading .k{margin:0 0 6px}.heading p{margin-top:10px;max-width:77em}.n{background:#183b55;border-radius:2px;display:inline-block;color:white;width:22px;text-align:center;margin-right:8px;font:700 14px/22px Arial}
+.grid{display:grid;grid-template-columns:1.29fr 1fr}.grid>div,.panel{padding:20px 27px;min-width:0}.grid>div:first-child{border-right:1px solid var(--rule)}.panel,.grid+.grid{border-top:1px solid var(--rule)}.panel{background:#f8fbfc}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+button,input,select{font:inherit;color:inherit;min-width:0;max-width:100%;border-radius:3px;border:1px solid #9eb3c1;padding:6px 10px;background:white}button,select{cursor:pointer}button:hover{background:#eaf3f8}a{color:#165888;text-underline-offset:3px;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cc6410;outline-offset:3px}
+table{border-collapse:collapse;text-align:left;width:100%;margin:13px 0;font-size:13px;table-layout:fixed}th,td{border-bottom:1px solid var(--rule);padding:6px 5px;word-break:normal;overflow-wrap:anywhere;line-height:1.32}th:first-child{padding-left:0}th{font-weight:550;color:var(--muted)}thead th{border-block:1px solid #315267}#matrix th,#matrix td{text-align:center}#matrix th:first-child{text-align:left;width:24%}#matrix th:last-child{width:12%}#matrix td{padding:3px}#matrix button{border:1px solid transparent;display:block;width:100%;font-weight:600;padding:6px 2px;background:transparent}#matrix td button{background:var(--bg);color:var(--fg);font-size:16px}#matrix button:hover{outline:1px solid #163e5b}#matrix button[aria-pressed=true]{outline:2.4px solid var(--rust);outline-offset:1px}#matrix .hit{position:relative}#matrix .hit:before{content:"";position:absolute;bottom:4px;left:4px;border:4px solid #b65318;border-radius:50%;box-shadow:0 0 0 1.5px #fff}#matrix tr:last-child *{border-bottom:none}#matrix tr:last-child td,#matrix tr:last-child th{border-top:1.5px solid #18394d;border-bottom:1.5px solid #18394d}
+#prefixes{display:grid;gap:6px;margin:15px 0 10px}#prefixes button{width:100%;display:grid;grid-template-columns:104px 1fr 69px;align-items:center;gap:10px;line-height:1.3;border:0;text-align:left;padding:4px 0;font:13px Arial}#prefixes button b{font-variant-numeric:tabular-nums;text-align:right}#prefixes button[aria-pressed=true]{background:#f9ebdf;color:#87360c}#prefixes i{display:flex;height:17px;background:#edf3f7;border-inline:1px solid #c0d2de}#prefixes em{display:block;height:100%;background:#567f98}#prefixes strong{height:100%;background:#aa4d13}.key{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:11px}.key i{display:inline-block;width:12px;height:10px;margin-right:5px;background:#567f98}.key i.f{background:#aa4d13}.key i.d{width:8px;height:8px;border-radius:50%;background:#b65318}
+#query{flex:1;min-width:180px}#signal{accent-color:var(--teal)}label:has(#signal){cursor:pointer}#context{margin:7px 0 0}
+#selection{color:var(--teal);font-weight:650}#list{margin:10px 0 12px}#list button{border:0;border-bottom:1px solid #dbe3e8;border-radius:0;display:grid;gap:8px;grid-template-columns:37px minmax(0,1fr) 93px;text-align:left;padding:9px 6px;align-items:center;width:100%;font-size:13.5px}#list button[aria-pressed=true]{box-shadow:inset 3px 0 var(--teal);background:#e7f3f1}#list button[aria-pressed=true] .muted{color:#0d605b}.id{font-family:Menlo,Consolas,monospace;font-size:11.6px}#list b{overflow-wrap:anywhere;font-size:13.5px;font-weight:580}#list .why{text-align:right}#list small{font-size:12.5px}#list span{min-width:0}.why{color:var(--rust);font-weight:650}.muted{color:#587584}
+.pair{margin-top:13px}.pair h3{color:#144c6a;font-size:16px;padding-block:3px 7px}.pair .doi{font:13px/1.55 Menlo,monospace}.pair p{margin:6px 0;font-size:14px}.pair th{width:26%}.pair td,.pair th{padding:9px 5px;vertical-align:top}.pair thead th:first-child{text-align:left}.pair .code{display:block;font-size:12px;color:var(--muted);margin:5px 0}.pair .review{display:inline-block;border-radius:3px;background:#006b62;color:white;padding:6px 12px;text-decoration:none;margin:8px 0}.flag{background:#faeddf;color:#83340f;font-size:13px;padding:5px 9px}.neutral{background:#eaf3f7;color:#24556a}small a{color:#125074}footer{padding-bottom:26px}
+@media(max-width:920px){.grid{grid-template-columns:1fr}.grid>div:first-child{border-right:none}.grid>div+div{border-top:1px solid var(--rule)}#list button{padding-block:6px}.grid>div,.panel,.heading{padding:20px}.heading p{font-size:14px}}
+@media(max-width:520px){#query{flex-basis:100%}main{margin-top:10px}.grid>div,.panel,.heading{padding:16px 12px}.grid>div,.panel{font-size:14px}#matrix{font-size:11.5px}#matrix td{padding:3px 1.5px}#matrix button{font-size:11px;padding:7px 0}#matrix td button{font-size:13px}#matrix .hit:before{bottom:2px;left:2px;border-width:3px}#prefixes button{grid-template-columns:77px 1fr 54px;gap:6px;font-size:12px}#list button{grid-template-columns:29px minmax(0,1fr) 64px;gap:4px}nav b{font-size:17px}nav #lang{font-size:12px}th,td{padding-inline:1px}.pair th,.pair td{font-size:12px;padding:6px 3px}.pair thead th:first-child{width:23%}.pair th{width:auto}}
+@media print{body,html{background:white}header,.panel,.review,#list+div{display:none}main{width:100%;border:0}.grid{break-inside:avoid}*{print-color-adjust:exact}button{color:black}}
+</style></head><body><header><nav><a href="@@HOME@@"><b>NoticeTrace</b>　/　<span id="home"></span></a><button id="lang"></button></nav></header>
+<main><div class="heading"><div class="k">SUPPLEMENTARY MATERIAL S1　 /　 TABLE S18　 /　 JUL–SEP 2026</div><h1 id="title"></h1><p id="lead"></p></div>
+<div class="grid"><div><h2><span class="n">A</span><span id="m1"></span></h2><div id="matrix"></div><p class="sub" id="expl"></p></div>
+<div><div class="space"><h2><span class="n">B</span><span id="m2"></span></h2><span id="sets" class="sub"></span></div><div id="prefixes"></div><div class="key sub" id="legend"></div><p class="sub" id="caution" style="margin-top:10px"></p></div></div>
+<div class="panel"><div class="row"><input type="search" id="query"><label><input type="checkbox" id="signal"> <span id="only"></span></label><select id="cue" aria-label="Title prefix"></select><button id="clear"></button></div>
+<div class="space" id="context"><div class="sub" id="selection" aria-live="polite"></div><small id="contextLabel"></small></div></div>
+<div class="grid"><div><h2><span class="n">C</span><span id="m3"></span></h2><div id="list"></div><div class="space"><button id="prev"></button><small id="pos"></small><button id="next"></button></div></div>
+<div><h2><span class="n">D</span><span id="m4"></span></h2><div class="pair" id="detail" aria-live="polite"></div></div></div>
+<div class="panel"><p class="sub" id="method"></p></div>
+</main><footer><small id="credit"></small></footer>
+<script id="measure" type="application/json">@@EVIDENCE@@</script><script>
+'use strict';
+const $=id=>document.getElementById(id),raw=JSON.parse($('measure').textContent);
+const all=raw.rows.map(row=>Object.fromEntries(row.map((v,i)=>[raw.keys[i],v])));
+const enc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const put=(id,v)=>$(id).textContent=v,html=(id,v)=>$(id).innerHTML=v;
+const report='@@REPORT@@';
+let zh=document.documentElement.lang==='zh',group='',kind=-1,prefix='',start=0,focus='136',screen=[];
+const T=(z,e)=>zh?z:e,groups=['retraction','concern','erratum',''];
+const name=g=>({retraction:T('撤稿','Retraction'),concern:T('关注声明','Concern'),erratum:T('勘误','Erratum'),'':T('合计','All')})[g];
+const kinds=k=>[T('仅更正','Corr. only'),T('仅状态','Status only'),T('二者并存','Both'),T('均未见','Neither'),T('合计','All')][k===-1?4:k];
+const cat=r=>[3,0,1,2][Number(r.cr_correction)+2*Number(r.cr_status)];
+const valid=(r,g,k)=>(!g||r.group===g)&&(k<0||cat(r)===k);
+const on=r=>r.signal==='1',size=6;
+function words(){
+ document.documentElement.lang=zh?'zh':'en';put('lang',T('English','中文'));
+ put('home',T('返回首页','Return to index'));put('title',T('跨库更正标签对照','Notice labels across two indexes'));
+ put('lead',T('从 Europe PMC 的 MED 记录中选取 595 对原文与公告，再查看 Crossref 给同一对文献登记的关系。选择矩阵中的数字，右侧会按公告 DOI 前缀重新分组。点选下方记录可核对两端的原始标识符。','For 595 pairs selected from Europe PMC MED, compare the Crossref labels on the same two records. Select a matrix cell to see the notice DOI prefixes. Select a row below to inspect the identifiers and both directions.'));
+ for(const [id,z,e] of [['m1','MED 公告类型 × Crossref 标签','MED type × Crossref labels'],['m2','公告 DOI 前缀','Notice DOI prefixes'],['m3','逐对核查','Inspect the pairs'],['m4','对应的原始字段','Reported fields'],['only','只看跨库标签并存','Only flagged pairs'],['clear','重置','Reset'],['prev','上一页','Previous'],['next','下一页','Next']])put(id,T(z,e));
+ const tip=T('检索期刊、DOI 或 PMID','Search journal, DOI or PMID');$('query').placeholder=tip;$('query').setAttribute('aria-label',tip);
+ const p=$('cue').value||'all';
+ html('cue',[['all','全部题名','Any title'],['1','题名有提示词','Leading status word'],['0','未检测到提示词','No cue detected']].map(([k,a,b])=>'<option value="'+k+'">'+T(a,b)+'</option>').join(''));$('cue').value=p;
+ html('expl','<span class="key" style="display:block"><i class="d"></i>'+T('褐点表示该格中有跨库提示。颜色深浅表示该行占比。','A dot marks cells with flagged pairs. Shade encodes the share within a row.')+'</span>'+T('勘误类包括 correction、erratum 和 corrigendum。“均未见”包含 1 个不可用端点。','Correction includes correction, erratum and corrigendum. Neither includes one unavailable endpoint.'));
+ html('legend','<span><i class="f"></i>'+T('跨库提示','Flagged')+'</span><span><i></i>'+T('其余记录','Other pairs')+'</span><span>'+T('右侧数字为提示数 / 该组总数','Flagged / group total')+'</span>');
+ put('caution',T('197 对撤稿记录中有 70 对触发提示，均集中在前缀 10.1016。去掉该前缀后为 0 / 126。DOI 前缀无法确定当前出版商或责任归属。','The 70 flagged retractions share prefix 10.1016. Removing it leaves 0 of 126 in that stratum. A prefix cannot identify the current publisher or assign responsibility.'));
+ put('method',T('同一对文献在一库出现更正标签、另一库出现撤稿、部分撤稿、撤回或关注声明时触发提示。任一方向可提供证据。一条关系可以有多个标签，计数按 DOI 对去重。题名只检查固定的起始词。此处预先给定两端标识符，结果受分层抽样和共同数据源影响，不能估计检索率或行业频率。','A flag requires a correction in one service and a retraction, partial retraction, withdrawal or expression of concern in the other for the same identifiers. Either direction can supply evidence. Multiple entries count once per pair. The title check uses fixed leading words. Supplied identifiers, stratified sampling and shared sources limit interpretation. These counts cannot measure discovery or population rates.'));
+ put('credit',T('来源　Europe PMC MED、Crossref、NCBI PubMed XML。2026 年 12 月 22 日 UTC 采集。标识符链接会打开外部记录。其余操作均在本地进行。','Sources  ·  Europe PMC MED, Crossref, NCBI PubMed XML. Collected 22 December 2026 UTC. Only the external identifier links require network access.'));
+}
+function overview(){
+ let m='<table><thead><tr><th>MED</th>'+[0,1,2,3,-1].map(k=>'<th scope="col">'+kinds(k)+'</th>').join('')+'</tr></thead><tbody>';
+ for(const g of groups){
+  const base=all.filter(r=>valid(r,g,-1));m+='<tr><th scope="row">'+name(g)+'</th>';
+  for(const k of [0,1,2,3,-1]){
+    const q=base.filter(r=>valid(r,g,k)),n=q.length,f=q.filter(on).length,bg=k===-1?'#eff4f7':['#fff','#eef3ff','#c9dbff','#9dbbf5','#3c64c2','#1f4185'][n?Math.min(5,1+Math.floor(5*n/base.length)):0];
+    const tip=name(g)+' · '+kinds(k)+' · '+n+' · '+T('提示 ','flags ')+f;
+    m+='<td><button data-group="'+g+'" data-kind="'+k+'" title="'+tip+'" aria-label="'+tip+'" aria-pressed="'+(group===g&&kind===k)+'" class="'+(f&&g&&k>=0?'hit':'')+'" style="--bg:'+bg+';--fg:'+(k>=0&&n/base.length>=.6?'white':'#112f49')+'">'+n+'</button></td>';
+  }m+='</tr>';
+ }
+ html('matrix',m+'</tbody></table>');
+ const pool=all.filter(r=>valid(r,group,kind)),sets=new Map();
+ for(const r of pool){const p=r.notice_prefix;if(!sets.has(p))sets.set(p,[0,0]);sets.get(p)[0]++;if(on(r))sets.get(p)[1]++}
+ if(group==='concern')put('caution',T('199 对关注声明中有 2 对触发提示。两条公告都使用前缀 10.1158，其余 197 对均未触发。','Two of the 199 expressions of concern triggered the flag. Both had prefix 10.1158. The remaining 197 had other prefixes.'));
+ else if(group==='erratum')put('caution',T('199 对勘误记录中，2 对在原文层面有状态提示，均涉及该原文的其他公告。这 199 对均未触发跨库提示。','Two of the 199 errata carry an article warning concerning another notice. None carries a cross-index flag on the pair itself.'));
+ else if(!group)put('caution',T('72 对触发跨库提示，涉及两个公告 DOI 前缀。按提示数降序展示，条长表示配对数。每次选择后按当前最大组缩放。','The 72 flagged pairs have two notice DOI prefixes. Bars show pair counts, ordered by flagged count and scaled to the largest displayed group.'));
+ else put('caution',T('197 对撤稿记录中有 70 对触发提示，均集中在前缀 10.1016。去掉该前缀后为 0 / 126。DOI 前缀无法确定当前出版商或责任归属。','The 70 flagged retractions share prefix 10.1016. Removing it leaves 0 of 126 in that stratum. A prefix cannot identify the current publisher or assign responsibility.'));
+ const ranking=Array.from(sets.entries()).sort((a,b)=>b[1][1]-a[1][1]||b[1][0]-a[1][0]||a[0].localeCompare(b[0],'en'));
+ let bars=ranking.slice(0,5);
+ if(ranking.length>5){const rest=ranking.slice(5);bars.push(['*',[rest.reduce((s,x)=>s+x[1][0],0),rest.reduce((s,x)=>s+x[1][1],0)]])}
+ const max=Math.max(...bars.map(r=>r[1][0]),1);
+ put('sets',pool.length+T(' 对  /  ',pool.length===1?' pair  /  ':' pairs  /  ')+sets.size+T(' 个前缀',sets.size===1?' prefix':' prefixes'));
+ html('prefixes',bars.map(([p,[n,f]])=>'<button data-id="'+enc(p)+'" aria-pressed="'+(prefix===p)+'"><span>'+enc(p==='*'?T('其余前缀','Remaining'):p)+'</span><i><strong style="width:'+f/max*100+'%"></strong><em style="width:'+(n-f)/max*100+'%"></em></i><b>'+f+' / '+n+'</b></button>').join('')||'<small>'+T('此格没有记录。','This cell is empty.')+'</small>');
+ return pool.filter(r=>!prefix||(prefix==='*'?!bars.some(a=>r.notice_prefix===a[0]):prefix===r.notice_prefix));
+}
+function detail(r){
+ if(!r){html('detail','<p>'+T('当前条件未返回配对。试试重置。','No pairs match. Reset the filters to start again.')+'</p>');return}
+ let text='<div class="space"><span class="k">N° '+r.report_row+'</span><span class="flag '+(on(r)?'':'neutral')+'">'+(on(r)?T('跨库标签并存','Cross-index flag'):r.article_warning==='1'?T('仅论文状态提示','Paper flag only'):T('无跨库提示','No cross-index flag'))+'</span></div><h3>'+enc(r.journal)+'</h3>';
+ for(const [side,label] of [['article',T('原文','Article')],['notice',T('公告','Notice')]]){
+  const code=r[side+'_doi'],pmid=r[side+'_pmid'];text+='<p>'+label+'　<a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/'+encodeURIComponent(pmid)+'/">PMID '+enc(pmid)+' ↗</a><br><a class="doi" target="_blank" rel="noopener noreferrer" href="https://doi.org/'+code.split('/').map(encodeURIComponent).join('/')+'">'+enc(code)+'</a></p>';
+ }
+ text+='<table><thead><tr><th>'+T('方向','Direction')+'</th><th>MED</th><th>Crossref</th></tr></thead><tbody>';
+ for(const [side,part,direction]of [['article','forward',T('原文→公告','Paper → notice')],['notice','reverse',T('公告→原文','Notice → paper')]]){
+  const status=r[side+'_http'],src=r[side+'_sources'];text+='<tr><th scope="row">'+direction+'</th><td>'+enc(r['med_'+part]||'—')+'</td><td>'+enc(status==='200'?r['cr_'+part]||T('未见对应关系','No matching link'):'HTTP '+status)+(src?'<span class="code">'+enc(src).split(' | ').join('<br>')+'</span>':'')+'</td></tr>';
+ }
+ text+='</tbody></table><p><b>PubMed XML</b>　'+enc(r.pubmed_types)+'</p><p><b>'+T('Crossref 题名开头','Crossref title cue')+'</b>　'+enc(({'other':T('未检出','No cue'),'several_titles':T('多个题名','Multiple titles'),'missing':T('记录不可用','Unavailable')})[r.cr_title]||r.cr_title)+'</p>';
+ text+='<a class="review" href="'+report+'#pair-'+r.report_row+'" target="_blank" rel="noopener">'+T('在软件中打开这一对','Open the pair in NoticeTrace')+'　↗</a>';html('detail',text);
+}
+function records(){
+ const slice=screen.slice(start,start+size);
+ if(!slice.some(r=>r.report_row===focus))focus=slice[0]?.report_row;
+ put('selection',screen.length+T(' 对记录　/ 其中 ',screen.length===1?' pair  /  ':' pairs  /  ')+screen.filter(on).length+T(' 对触发跨库提示',' flagged'));
+ put('contextLabel',[name(group),kinds(kind),prefix==='*'?T('其他','Others'):prefix].filter(Boolean).join(' · ')+'    '+T('  ·  C、D 随筛选更新，提示项靠前','  ·  Filters affect C and D. Flagged pairs first.'));
+ html('list',slice.map(r=>'<button data-row="'+r.report_row+'" aria-pressed="'+(r.report_row===focus)+'"><span class="id">'+r.report_row+'</span><span><b>'+enc(r.notice_doi)+'</b><br><small>'+enc(r.journal)+' · '+name(r.group)+'</small></span><span class="'+(on(r)?'why':'muted')+'">'+kinds(cat(r))+'</span></button>').join('')||'<small>'+T('没有符合当前条件的记录。','No rows for this selection.')+'</small>');
+ $('prev').disabled=!start;$('next').disabled=start+size>=screen.length;
+ put('pos',(slice.length?start+1:0)+'–'+(start+slice.length)+'  /  '+screen.length);
+ detail(slice.find(r=>r.report_row===focus));
+}
+function show(fromStart=true){
+ const q=$('query').value.trim().toLowerCase(),p=$('cue').value;
+ screen=overview().filter(r=>(!$('signal').checked||on(r))&&(p==='all'||r.title_cue===p)&&(!q||[r.article_pmid,r.notice_pmid,r.journal,r.article_doi,r.notice_doi].some(t=>t.toLowerCase().includes(q))));
+ const order=r=>on(r)?(cat(r)===2?0:1):2;
+ screen.sort((a,b)=>order(a)-order(b)||Number(a.report_row)-Number(b.report_row));
+ if(fromStart)start=0;
+ records();
+}
+$('matrix').onclick=e=>{const b=e.target.closest('button');if(!b)return;group=b.dataset.group;kind=Number(b.dataset.kind);prefix='';show();document.querySelector('#matrix [aria-pressed=true]').focus({preventScroll:true})};
+$('prefixes').onclick=e=>{const b=e.target.closest('button');if(!b)return;prefix=prefix===b.dataset.id?'':b.dataset.id;show();Array.from($('prefixes').children).find(p=>p.dataset.id===b.dataset.id)?.focus({preventScroll:true})};
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;focus=b.dataset.row;records();document.querySelector('#list [aria-pressed=true]').focus({preventScroll:true});if(window.innerWidth<920)$('detail').parentElement.scrollIntoView({block:'start'})};
+$('query').oninput=()=>show();
+$('signal').onchange=$('cue').onchange=()=>show();
+$('prev').onclick=()=>{start=Math.max(0,start-size);records()};
+$('next').onclick=()=>{if(start+size<screen.length)start+=size;records()};
+$('lang').onclick=()=>{zh=!zh;words();show(false)};
+$('clear').onclick=()=>{group='';kind=-1;prefix='';$('query').value='';$('cue').value='all';$('signal').checked=false;show()};
+words();group='retraction';kind=-1;show();
+</script></body></html>

@@ -1,0 +1,94 @@
+{
+  "by_journal": {
+    "PLOS Climate": {
+      "in_frame": {
+        "n": 7,
+        "outcome": {
+          "correct": 7
+        },
+        "rule": {
+          "lead": 7
+        }
+      },
+      "non_notice": {
+        "n": 0,
+        "outcome": {},
+        "rule": {}
+      },
+      "outside": {
+        "n": 17,
+        "outcome": {
+          "no_proposal": 17
+        },
+        "rule": {
+          "absent": 17
+        }
+      }
+    },
+    "PLOS Digital Health": {
+      "in_frame": {
+        "n": 18,
+        "outcome": {
+          "correct": 18
+        },
+        "rule": {
+          "lead": 18
+        }
+      },
+      "non_notice": {
+        "n": 0,
+        "outcome": {},
+        "rule": {}
+      },
+      "outside": {
+        "n": 8,
+        "outcome": {
+          "no_proposal": 8
+        },
+        "rule": {
+          "absent": 8
+        }
+      }
+    }
+  },
+  "catalogue_sha256": "b9f74f117fc145c53d2b20358c9a8962fd732e5578b9bf20c57a2ff90f1a5433",
+  "screen": {
+    "abstentions": 25,
+    "distinct_original_titles": 975,
+    "leads": 25,
+    "meaning": "Unverified title leads only. Check the publisher before using any pair.",
+    "missing_titles": 0,
+    "prefixed_records": 50,
+    "records": 1025,
+    "repeated_original_titles": 0,
+    "status": {
+      "absent": 25,
+      "lead": 25
+    }
+  },
+  "total": {
+    "in_frame": {
+      "n": 25,
+      "outcome": {
+        "correct": 25
+      },
+      "rule": {
+        "lead": 25
+      }
+    },
+    "non_notice": {
+      "n": 0,
+      "outcome": {},
+      "rule": {}
+    },
+    "outside": {
+      "n": 25,
+      "outcome": {
+        "no_proposal": 25
+      },
+      "rule": {
+        "absent": 25
+      }
+    }
+  }
+}

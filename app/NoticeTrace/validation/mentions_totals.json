@@ -1,0 +1,207 @@
+{
+  "coded_sha256": "74e5cdff0dbcb879e748fa63fb801ba2a474d431904a3fa94354ad45b4a86a50",
+  "date_fields": {
+    "all": {
+      "after": 15,
+      "before": 8
+    },
+    "unlinked": {
+      "after": 2,
+      "before": 2
+    }
+  },
+  "editorial_xml": {
+    "reciprocal_pairs": 161,
+    "records": 348,
+    "without_pmid": 27
+  },
+  "news_xml": {
+    "reciprocal_pairs": 23,
+    "records": 350,
+    "without_pmid": 2
+  },
+  "outlets": [
+    {
+      "candidate_stories": 1,
+      "candidates": 1,
+      "doi_mentions": 31,
+      "doi_stories": 29,
+      "linked": 0,
+      "mention_stories": 30,
+      "mentions": 32,
+      "outlet": "Health Day",
+      "stories": 50,
+      "unlinked": 31,
+      "unlinked_candidates": 1
+    },
+    {
+      "candidate_stories": 4,
+      "candidates": 4,
+      "doi_mentions": 55,
+      "doi_stories": 29,
+      "linked": 44,
+      "mention_stories": 31,
+      "mentions": 62,
+      "outlet": "Iflscience",
+      "stories": 50,
+      "unlinked": 11,
+      "unlinked_candidates": 2
+    },
+    {
+      "candidate_stories": 6,
+      "candidates": 8,
+      "doi_mentions": 98,
+      "doi_stories": 31,
+      "linked": 85,
+      "mention_stories": 34,
+      "mentions": 108,
+      "outlet": "MedPage Today",
+      "stories": 50,
+      "unlinked": 13,
+      "unlinked_candidates": 1
+    },
+    {
+      "candidate_stories": 1,
+      "candidates": 1,
+      "doi_mentions": 48,
+      "doi_stories": 19,
+      "linked": 36,
+      "mention_stories": 21,
+      "mentions": 54,
+      "outlet": "New York Times",
+      "stories": 50,
+      "unlinked": 12,
+      "unlinked_candidates": 0
+    },
+    {
+      "candidate_stories": 1,
+      "candidates": 1,
+      "doi_mentions": 34,
+      "doi_stories": 18,
+      "linked": 24,
+      "mention_stories": 18,
+      "mentions": 37,
+      "outlet": "Popular Science",
+      "stories": 50,
+      "unlinked": 10,
+      "unlinked_candidates": 0
+    },
+    {
+      "candidate_stories": 0,
+      "candidates": 0,
+      "doi_mentions": 27,
+      "doi_stories": 16,
+      "linked": 18,
+      "mention_stories": 18,
+      "mentions": 31,
+      "outlet": "The Guardian",
+      "stories": 50,
+      "unlinked": 9,
+      "unlinked_candidates": 0
+    },
+    {
+      "candidate_stories": 3,
+      "candidates": 3,
+      "doi_mentions": 45,
+      "doi_stories": 42,
+      "linked": 39,
+      "mention_stories": 43,
+      "mentions": 46,
+      "outlet": "The Medical News",
+      "stories": 50,
+      "unlinked": 6,
+      "unlinked_candidates": 0
+    },
+    {
+      "candidate_stories": 4,
+      "candidates": 5,
+      "doi_mentions": 129,
+      "doi_stories": 32,
+      "linked": 115,
+      "mention_stories": 33,
+      "mentions": 132,
+      "outlet": "Wired.com",
+      "stories": 50,
+      "unlinked": 14,
+      "unlinked_candidates": 0
+    },
+    {
+      "candidate_stories": 20,
+      "candidates": 23,
+      "doi_mentions": 467,
+      "doi_stories": 216,
+      "linked": 361,
+      "mention_stories": 228,
+      "mentions": 502,
+      "outlet": "All outlets",
+      "stories": 400,
+      "unlinked": 106,
+      "unlinked_candidates": 4
+    }
+  ],
+  "queries": {
+    "after_exclusion": 448,
+    "alerts_retained": 20,
+    "crossref_404": 6,
+    "distinct_linked": 352,
+    "distinct_unlinked": 105,
+    "one_med": 327,
+    "overlap": 3,
+    "prior_runs": 17,
+    "shared": 6,
+    "unlinked_only": 99,
+    "without_link_and_without_linked_source": 4
+  },
+  "sample": {
+    "all": {
+      "articles": 451,
+      "page_article_pairs": 467,
+      "pages": 400,
+      "resolver": {
+        "no_doi": 207,
+        "unobserved": 467
+      },
+      "rows": 674,
+      "with_candidates": 23
+    },
+    "by_link": {
+      "absent": {
+        "articles": 105,
+        "page_article_pairs": 106,
+        "pages": 92,
+        "resolver": {
+          "no_doi": 11,
+          "unobserved": 106
+        },
+        "rows": 117,
+        "with_candidates": 4
+      },
+      "present": {
+        "articles": 352,
+        "page_article_pairs": 361,
+        "pages": 164,
+        "resolver": {
+          "no_doi": 24,
+          "unobserved": 361
+        },
+        "rows": 385,
+        "with_candidates": 19
+      }
+    },
+    "eligibility": {
+      "doi": 467,
+      "no_mention": 172,
+      "unsupported": 35
+    },
+    "html_pages": 0,
+    "observed_only_pairs": 0,
+    "rows_with_path_hints": 0,
+    "snapshot_supplied": true
+  },
+  "sql": {
+    "crossref": 12,
+    "med": 23,
+    "queries": 451,
+    "union": 23
+  }
+}

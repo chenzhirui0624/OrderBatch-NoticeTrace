@@ -1,0 +1,2336 @@
+{
+  "engine": "159.0.4402.72",
+  "playwright": "1.59.1",
+  "rows": [
+    {
+      "key": "R001",
+      "sha256": "f54dfac189dd4b74c1dd964d719d19cea5dc36ada716d75a70621f30072ffd25",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2020.00046"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2019.00086"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2019.00086"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R002",
+      "sha256": "d4e185381edb0f29e0c83f908e6e6da08175dbf6d11a64a481e60f94a1f214a0",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2020.00070"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2020.00018"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2020.00018"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R003",
+      "sha256": "8e3f6e5d6c4aa077da40a6b79d42e33218c773b57fb87213dcfbddf50431fda6",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2020.576388"
+      ],
+      "headers": [
+        "general commentary"
+      ],
+      "badges": [
+        "this article is a commentary on:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2019.00111"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2019.00111"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R004",
+      "sha256": "f00268dd5a3cec2c46204483dcadbc870d381afa50c5d6071dd6b43482c011f7",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2020.595165"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2020.00115"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2020.00115"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R005",
+      "sha256": "0b020ef79a8e60b0567280aad359ec4c62a6a377afaaa0bcd1398bc57b14c6c3",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2020.600722"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2020.00151"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2020.00151"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R006",
+      "sha256": "c2f1c1b67c207e47368d9c39ff1c724756beabf2833f894ce8a75d422c0e7f26",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2020.634597"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2020.559122"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2020.559122"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R007",
+      "sha256": "5f286e5dfdd23411d9785ac9207e3ebd7e35cc6fbc8f49e047fc0f64f6417811",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2021.677881"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2020.582873"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2020.582873"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R008",
+      "sha256": "c63ee9e04a76863abb57b0109cde8de80276de13477ef06d4373fddec9a3a62a",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2021.742893"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.585075"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.585075"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R009",
+      "sha256": "d9f752d7e2bd9ff1e70ad58d9274be8ac6342bd1be50b656b1653c244d189bd7",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2021.765369"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.620827"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.620827"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R010",
+      "sha256": "850f7eee746d0fbe1ed710c4628b3c7ebd6bb5571a9061d29c9488c7043685ca",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2021.772114"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.699785"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.699785"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R011",
+      "sha256": "276e7c2c25fb25d3ba4058823b5625a7124e5a86268f02ee0f8bf99fb1e5eac2",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2021.814567"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2020.569018"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2020.569018"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R012",
+      "sha256": "d58538248cb23e404ad0056dbcfa50fc7ae677e37f095eed1e8dfc9663147b3b",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2021.820265"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.681027"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.681027"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R013",
+      "sha256": "9fe10fbd3bca8fe59c9bf37dfe920b71a9e9cfdf7ca82d0e7b776e910f998edc",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2021.845339"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.774900"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.774900"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R014",
+      "sha256": "3f5e0adebbcdfd2af5310493bd62ae42d07057c01f7c8b584874070441608b5f",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2022.1098967"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.956416"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.956416"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R015",
+      "sha256": "697f3c1762e222830c641ccb959afecd1be3e59981fb181c107d0cae04750a25",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2022.1116174"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.872888"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.872888"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R016",
+      "sha256": "744a7d50f2ce1391f74b0639261bc13bb64efc6c65b3e33696f1d81fe7275439",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2022.1125527"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.854342"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.854342"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R017",
+      "sha256": "748168d231fd3fa78c92200d07e2db064c4be2fe5875e8dfaafa930ddcdb57d8",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2022.1128585"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.1041316"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.1041316"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R018",
+      "sha256": "a8c1c932f0a8921ec637a88bc23d29115968bac039d8e35256532e988b5fe49c",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2022.840258"
+      ],
+      "headers": [
+        "general commentary"
+      ],
+      "badges": [
+        "this article is a commentary on:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.653269"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.653269"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R019",
+      "sha256": "58b100e1fed8d202fb5eff55b8baf90a44a3e97d541f5e2ac66eb98d3eed4818",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2022.860954"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.686633"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.686633"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R020",
+      "sha256": "236612fee0ddc8ea1ef56c61b5e81c3e8a2f50a40c1da66e7bfe94007e2f9787",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1171995"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1106679"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1106679"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R021",
+      "sha256": "113c0171a75c9e5bbf811a6480c2f8e1d27baad4be4d3aa010ec8c433bc06aeb",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1187668"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1082249"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1082249"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R022",
+      "sha256": "6f76a07fb102c9eaaa0b0b6fb3c42d85363855db5cf3d6cc146fdab2edd7885a",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1191341"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1115984"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1115984"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R023",
+      "sha256": "7a72acd7a8afb00d23cdef5453608932700d315efe3d1a043923801c8ebbeb23",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1191708"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1159864"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1159864"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R024",
+      "sha256": "4a660a6d7098dc38db6eab62d3813a2426c564aef30f469718a0ced3a47c3e81",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1201620"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.887726"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.887726"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R025",
+      "sha256": "4b00ff07db12635b480025f479047cd3028c344a263a8fcaef808e2f8128b951",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1207255"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1125259"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1125259"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R026",
+      "sha256": "4db949522c58e108ca7f4250385446cbf72042220098735b5bae935905a06034",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1208281"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.982788"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.982788"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R027",
+      "sha256": "3f2b7b61ab749478a3e594b6b98465446f3acea6d5f52e656e3d49b198e49de1",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1209818"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1112835"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1112835"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R028",
+      "sha256": "e513aa0055aef5a74bb96dd8cc03b7fcd59be6c73246e1c530a2f3d7c6765581",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1209966"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1154893"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1154893"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R029",
+      "sha256": "2e333e45dca8a3619047e37f3c4d594ad8998a0c7141b76677153803fa85c5c0",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1228896"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1215719"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1215719"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R030",
+      "sha256": "081debc44a517d6eee68f4d445300f4dcd8f45dae7493ddca879983b2e126b6f",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1238079"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.732295"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.732295"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R031",
+      "sha256": "584a27252aa54bb51bb2975a749fc8ca6128d61a5a3c12c54417175990017706",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1241619"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.1051098"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.1051098"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R032",
+      "sha256": "b638a005b42edea54de3411ecbe16ab9573145256700355db1b075e65bf7b654",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1278214"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.983349"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.983349"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R033",
+      "sha256": "a2a4a6d16484ff15446ab777234bbc46f17a0b0272c0b51a6314ff0b928c0322",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1282892"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.1004748"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.1004748"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R034",
+      "sha256": "e1d753e35c210fee02596a20a705c354ce1180adefb5c8237114fdd38d4617a6",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1293693"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.1102011"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.1102011"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R035",
+      "sha256": "933fad71759aa03b85752dceadd330f876505fe63210adf93776314bd93b31ed",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1294485"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1213358"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1213358"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R036",
+      "sha256": "9f4c7c2fa8955c743f79847c770597ef6c95ce9aa770c0bd58c918629d7399db",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1310645"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1012786"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1012786"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R037",
+      "sha256": "960b59abb2de5b9cee20bb8aad0f78e9a1ffcb1d309e9c8cbfda2a7a1465afef",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1331867"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2021.650236"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2021.650236"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R038",
+      "sha256": "62900d1f117bf71756d21c6c3f1d9706cf485185d3d8f2f7c3ec003994b4a4cf",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1333190"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1293754"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1293754"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R039",
+      "sha256": "69dbd757b6bd3ddaf6b59bd6d604c81002e7b636deb13de1ef32a2c23fb8ee78",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1333929"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1231701"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1231701"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R040",
+      "sha256": "f65e7b3221411053f5aeeb7b95dcbbbbe86ee11eec0070b484d7d032c38dc3c7",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2023.1336287"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2022.868729"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2022.868729"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R041",
+      "sha256": "96feddee142d2eae8642c45996ad247da5aefd4fa05f0b888e7f2645271ab201",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1342874"
+      ],
+      "headers": [
+        "perspective"
+      ],
+      "badges": [],
+      "original_link": [],
+      "other_resolvers": [],
+      "also_resolver": 0
+    },
+    {
+      "key": "R042",
+      "sha256": "00b6c49e99bc1d01c5edc3750fb033334027d7a0cbca779d41e261c52e1d8f0d",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1368959"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1217806"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1217806"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R043",
+      "sha256": "c00a150328b315def4359fd8d90e6a369cc69a1b81924d8ad447843e77767094",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1402007"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1271245"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1271245"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R044",
+      "sha256": "dfff76d503f4cc909b0fd98b3213c0fdcecf1cd36c70645bc3d55f9f47aa8268",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1434305"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1334357"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1334357"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R045",
+      "sha256": "4c336e708e96468bf4189b760af32b27cc917ee29dbfd6fa23b98c0b887c4909",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1444361"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2024.1359558"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2024.1359558"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R046",
+      "sha256": "2bd9214317b11e9f0e065eb99b085056511194d3f496153364124541d72d41e9",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1445169"
+      ],
+      "headers": [
+        "general commentary"
+      ],
+      "badges": [
+        "this article is a commentary on:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1183162"
+      ],
+      "other_resolvers": [
+        "10.3389/fcomm.2023.1243474",
+        "10.3389/feduc.2023.1183162"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R047",
+      "sha256": "6fe58ee3e0c2e8c5780c447f2e073e136a00609d7f947cd855c014dc82bff03b",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1489233"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2024.1334031"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2024.1334031"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R048",
+      "sha256": "77074a7a5ccc1278b36e4971857c03d433fe31d5ddb9737446012382792d089c",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1489765"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1000328"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1000328"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R049",
+      "sha256": "a23b9dd5ea814fa66d458381c6a56475e22db61542cc9281b70ee325ee489be7",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1507343"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2024.1462822"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2024.1462822"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R050",
+      "sha256": "82f84ffe9b872083e8ddbf9736c3c71fb1de75184e416ecc7f2630383c361128",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1543092"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2024.1466021"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2024.1466021"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R051",
+      "sha256": "d4a588dbe9cc48ebd67db48141aa904a6527ea54e82941a710bf7381fdc15b81",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2024.1544993"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2024.1457504"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2024.1457504"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R052",
+      "sha256": "f813540d8a87afc938f4a86eb1da5acce9e6ea079e1ea63ebc0a165d49c81ee4",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1564524"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1143356"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1143356"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R053",
+      "sha256": "cb13865c30cb5831c53fe87071929ded7fbd267267909aa0a578ed6b1fb293d6",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1585036"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [],
+      "original_link": [],
+      "other_resolvers": [
+        "10.3389/feduc.2024.1488410"
+      ],
+      "also_resolver": 0
+    },
+    {
+      "key": "R054",
+      "sha256": "fcbcfd086ea1d0e0fab9f15f47cda1cf4e626d38b343524736d0e3628af205cb",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1585695"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1493442"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1493442"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R055",
+      "sha256": "a52cb38614027b3d556c2fd13925661abafc14042b6ab3da4a4c99cfa3ef9a3b",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1627475"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1558188"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1558188"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R056",
+      "sha256": "5d98cdd73823bc40fec3522f2d338d3b42d8d435b973f8b105fc1ef9074f5777",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1642346"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1503997"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1503997"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R057",
+      "sha256": "8c59be710c27407e9e224ab9010970e753034f0c1914524c28a68e694d533551",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1648163"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1594199"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1594199"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R058",
+      "sha256": "fe0e3dbe27b2f2d22dc3260178f17baa60567d8363ce3fe2f704b7a3bd5fc891",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1650983"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1589105"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1589105"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R059",
+      "sha256": "e6c2c410feb4c211008c3af91d8d6e2f2d1ae187acf473b8258678e790261acb",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1654509"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1594921"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1594921"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R060",
+      "sha256": "d1bb141cfe67e786d27c1f3af3a5f28fd5055d06a5c3723a24ce0c0d5ca0515a",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1662258"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1571104"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1571104"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R061",
+      "sha256": "8711e98d9530704fa31ee53699c178e292d041f11b32c6c14b1f9b724749822e",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1663734"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1562664"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1562664"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R062",
+      "sha256": "ba4f32f951c87cf27dbe38dce16d92e50416a42a04f2ad627f2a4ed4f7c4d8fa",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1670959"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1576196"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1576196"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R063",
+      "sha256": "cdf9c5433528cfe86af48212bb40f82f9a898875c6b79f4359b57509b0da7b71",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1681252"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1565938"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1565938"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R064",
+      "sha256": "86c99976d9ebcb7ca90dc32b9c2f7f49fe14718eee82ec308a9b534da462e119",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1717017"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1659256"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1614353",
+        "10.3389/feduc.2025.1659256"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R065",
+      "sha256": "12d6a4868eb8028d90cd28a41e8f4ed25bfd801b893778f6c57beeb879b4c89e",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1717153"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1672901"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1672901"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R066",
+      "sha256": "5c22891e75fb5e1bfd98f5913ec72449a48dd21ed748bb2411c877dad9b37528",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1722319"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2023.1297055"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2023.1297055"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R067",
+      "sha256": "2ae88b5054ed969135189cd80d9c5bb02183d71c95d09b1ac0538e1a977b8ee4",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1724583"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1610148"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1610148"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R068",
+      "sha256": "6c38cbdeed5df80a8500d35de1896b5b420839da428d738a419f6439d19e8405",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1729119"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1585036"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2024.1488410"
+      ],
+      "also_resolver": 0
+    },
+    {
+      "key": "R069",
+      "sha256": "0bc980359d94974b016ecde52ce6a5b37a37a1a9da8ea4148f1bed345ac5f91c",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1735001"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1629192"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1629192"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R070",
+      "sha256": "7089dda7694aa7a2b6f83b8470e5077bbf19b2cff23ec5f0e4b52d2f7eaea339",
+      "state": "parsed",
+      "identity": [
+        "10.3389/feduc.2025.1742859"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/feduc.2025.1629428"
+      ],
+      "other_resolvers": [
+        "10.3389/feduc.2025.1629428"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R071",
+      "sha256": "8e2908781371a0d71972fc61c2a1bdda099d2f79f58c411e14d7ddd3c07bce18",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2021.727073"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2021.648646"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2021.648646"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R072",
+      "sha256": "e439e7f54960cb679d4dd583f961ae7cf34273ce0afaddbe18cf91a6d2009a4e",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2021.750617"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2021.636734"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2021.636734"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R073",
+      "sha256": "d3907ffe3aef23b5cc8a470c1fa1490f7689a8a5ac4b13fe556ab7186adfe9fa",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2021.794704"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2021.696105"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2021.696105"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R074",
+      "sha256": "a142fd44be47cab02df6744cbc611c389a88aed36a1c1832ba21e88e4ba149dc",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2022.1111389"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2022.963682"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2022.963682"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R075",
+      "sha256": "dee9092bc27302cfe5d531926629e40f8338092c2107733d4191253836a1b524",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2023.1165088"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2022.977764"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2022.977764"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R076",
+      "sha256": "500f1d7522b1cde7e4039052ac11b78c1b4ade40371affbca80cec16d56aa566",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2023.1175440"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2022.981919"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2022.981919"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R077",
+      "sha256": "eef12bd8de442c0b1d277ba15046c23ae035447cf9d0a10a267de35515e8b05c",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2023.1177289"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2022.934996"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2022.934996"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R078",
+      "sha256": "92b7aaf24aae60d94f1db7597036f8b8c8b28044235036fadd6727ec2d8ade44",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2023.1181848"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2023.976756"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2023.976756"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R079",
+      "sha256": "ca7731c1bc510c3ceb1c1e44d0d8ed1ba398c59e85b1fc9fd812cb727462f5e9",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2023.1182415"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2022.1032204"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2022.1032204"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R080",
+      "sha256": "b122ac6bed6821681c88a15e532ff926eea24b81ec029bae8a21cdb095a23191",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2023.1221151"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2023.1037942"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2023.1037942"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R081",
+      "sha256": "8d43e053eb5d81b43496d5b14e1f4be3bef3b4e9adc667b04138aea1a62752ed",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2023.1230397"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2023.982558"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2023.982558"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R082",
+      "sha256": "783d1de1e08f9a4b06dc9c9371f61b80c1ea06df5c3044eeac46b4ec146f410c",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2023.1304455"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2023.1170294"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2023.1170294"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R083",
+      "sha256": "7b70f7257fdf465957fccab33c004aa44a4472e4fb0414ea23276605cfbeeb14",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2024.1484105"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2024.1415403"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2024.1415403"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R084",
+      "sha256": "b27340765842010cc7214f3bd5c26dad4326782344e47850a9cb646d9d50039d",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2025.1592992"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2024.1497731"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2024.1497731"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R085",
+      "sha256": "09a9f260ee402dfc3288856227e881541b6c5ca80b8c7276d2a35df833a4e241",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fpos.2025.1605103"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fpos.2022.954668"
+      ],
+      "other_resolvers": [
+        "10.3389/fpos.2022.954668"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R086",
+      "sha256": "e624e58a3067194b4f59a3e17df609b81f15d76ffb4ae4d5e1ef8e9fa961a2e6",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2019.00090"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [],
+      "original_link": [],
+      "other_resolvers": [
+        "10.3389/fsoc.2018.00022"
+      ],
+      "also_resolver": 0
+    },
+    {
+      "key": "R087",
+      "sha256": "988a37589c7042e121397faf0860c1ac13b711736ff50843e9b6a293673bd5f3",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2020.00031"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2019.00087"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2019.00087"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R088",
+      "sha256": "5befe1743d37de6afd5647b12d5d58f490efe615d618b8c81debf0cf1e6271e0",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2020.00056"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2020.00027"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2020.00027"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R089",
+      "sha256": "f5460fe4152fdc54bc9b8f486704e836b2183302805d5ee09a17856ec0307400",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2020.545366"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2019.00090"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2018.00022"
+      ],
+      "also_resolver": 0
+    },
+    {
+      "key": "R090",
+      "sha256": "e9a4b0cc6470d5533fe9caf8234748360c4dd054abfd9c79c3fe679f023666c3",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2020.584390"
+      ],
+      "headers": [
+        "general commentary"
+      ],
+      "badges": [],
+      "original_link": [],
+      "other_resolvers": [],
+      "also_resolver": 0
+    },
+    {
+      "key": "R091",
+      "sha256": "874a2524a7db9f6cb1046b754fd646bdddefa027b97a8530a232d2f427b34091",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2021.695303"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2021.636029"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2021.636029"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R092",
+      "sha256": "67f946b4c3a9ee3edc59465b781985bb130beb1368ea4e99c5e8915dc3406a18",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2021.723390"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2021.590760"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2021.590760"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R093",
+      "sha256": "c26ffe9940bcb42de5a7caf7b4659c42bf9769ea328651fe78bccc1aab390dca",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2021.748612"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2020.587024"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2020.587024"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R094",
+      "sha256": "532994664d990059c6586335f264012ed5e8a7222d3629316a8544be985cb229",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2021.764339"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2021.629720"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2021.629720"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R095",
+      "sha256": "4eac81798f41144caac96ad4229c42ed945179f74a4bd024be1b1cd84dd33bd3",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2021.836331"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2021.781057"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2021.781057"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R096",
+      "sha256": "0daedeffc56ae39db6cb1b26b7b3b0617f90cdf3e74b2a7b6b710c327abdf96f",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2021.845393"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2021.734985"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2021.734985"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R097",
+      "sha256": "53bca14532ad9930c2487f803336874f2ef3f8a2ce45090e9d6b23dfa040bf00",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2022.1089684"
+      ],
+      "headers": [
+        "erratum"
+      ],
+      "badges": [
+        "this article is an erratum on:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2021.699018"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2021.699018"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R098",
+      "sha256": "fa92bb3caf5012c665cd88a31f21f1c1b3deec016b2aea6a911dd3538595860c",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2022.856073"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2021.671897"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2021.671897"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R099",
+      "sha256": "3105604a2eb1bee204c93fc55438ac8a3170ef3c46a32ed761302d653f20d4fc",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2022.856609"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2021.729453"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2021.729453"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R100",
+      "sha256": "7626a25681e17023038925a44d8b755c8004d430eb014f446311615ff83dcaea",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2022.995770"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2022.910111"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2022.910111"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R101",
+      "sha256": "035b2b33707b19b16e6b851f3e2cd417c115a202fa15eb428afc96f70b660b75",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2023.1193232"
+      ],
+      "headers": [
+        "general commentary"
+      ],
+      "badges": [],
+      "original_link": [],
+      "other_resolvers": [
+        "10.3389/fsoc.2023.1113208"
+      ],
+      "also_resolver": 0
+    },
+    {
+      "key": "R102",
+      "sha256": "e41475f97bac62c0f4a970edd9234d94c317710f68d5872eefeae10647c55aeb",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2023.1219220"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2023.1120288"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2023.1120288"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R103",
+      "sha256": "cd8d924171315228f31abb23393e21bc7e499f6f5746f57791d0333032a93476",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2023.1353912"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2023.1183989"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2023.1183989"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R104",
+      "sha256": "984ac60ce85583dbc16ae04d4651f89011d3cf690a3b856a3e21391fd9ef69a5",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2024.1386270"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2023.1220438"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2023.1220438"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R105",
+      "sha256": "feaa1ee200ff1432ea7e7d2796fdd43eca26895ed18da6797a902dd961a9447d",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2024.1445137"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2024.1393607"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2024.1393607"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R106",
+      "sha256": "6e1188946a933a7154864f4f414520b6f5a9b55666f92144796b92d049f3ca21",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2024.1493733"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2024.1406156"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2024.1406156"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R107",
+      "sha256": "23ab16684c7c8191ba812dd56ce9f054a6c825f674ee16f01ca5edf4c7c2013c",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2024.1508436"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2023.1057220"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2023.1057220"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R108",
+      "sha256": "d16952c977f244d4880c888cdd3fcd77fc6f55c891c83b72403a5de63f64a9d6",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2024.1535266"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2024.1374042"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2024.1374042"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R109",
+      "sha256": "76bc44a4c5fa9c99ee29130e96161d43d41f8bab9c3513b60bdaf9006dee0785",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2025.1532386"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2024.1149368"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2024.1149368"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R110",
+      "sha256": "a1d2a8bd4bc0a80300758bec936e628b98e160fe99175e833546b3a5d40cba3f",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2025.1575969"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2024.1491058"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2024.1491058"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R111",
+      "sha256": "aa8dfb1504d08c54bd079618bebf6bd803ce1fc110d99304216861066aef56fd",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2025.1675052"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2025.1487326"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2025.1487326"
+      ],
+      "also_resolver": 1
+    },
+    {
+      "key": "R112",
+      "sha256": "8f3c5c650405361b4c28ed8389a6206e0e2a71026965449c2b9b8357e7aaec75",
+      "state": "parsed",
+      "identity": [
+        "10.3389/fsoc.2025.1688195"
+      ],
+      "headers": [
+        "correction"
+      ],
+      "badges": [
+        "this article is a correction to:"
+      ],
+      "original_link": [
+        "10.3389/fsoc.2025.1620096"
+      ],
+      "other_resolvers": [
+        "10.3389/fsoc.2025.1620096"
+      ],
+      "also_resolver": 1
+    }
+  ]
+}

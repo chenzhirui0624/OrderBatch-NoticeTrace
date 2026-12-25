@@ -1,0 +1,32 @@
+{
+  "files": 334,
+  "records": [
+    {
+      "box": [
+        175.747054,
+        439.662303,
+        222.208775,
+        448.8335
+      ],
+      "continuation": "2020.559122",
+      "file": "R006.pdf",
+      "prefix": "10.3389/feduc.",
+      "sha256": "0690e2fb695c8c805d59a139c89713908f9e25ce5a5a088edbf36289d9092f02",
+      "word": 3
+    },
+    {
+      "box": [
+        175.748,
+        407.007303,
+        222.209721,
+        416.1785
+      ],
+      "continuation": "2021.699785",
+      "file": "R010.pdf",
+      "prefix": "10.3389/feduc.",
+      "sha256": "37b18c81c5578e5aabf5e74cde866374d8a04e4d6e4628d7c5895da4c59ffc09",
+      "word": 2
+    }
+  ],
+  "schema": "noticetrace.lines.1"
+}

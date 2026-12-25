@@ -1,0 +1,44 @@
+{
+  "article": "10.1016/j.chemosphere.2024.143319",
+  "displayed_update": "2024-12-19",
+  "evidence": "Editor note and the two consecutive paragraphs under The correction, checked in the captured document and indexed rendering. An additional archive study, recorded separately under examples/archive, includes November and December 2024 captures. No October capture was retrieved.",
+  "first_published": "2024-10-17",
+  "inspection": "Zhirui Chen; offline browser parser",
+  "notices": [
+    {
+      "after": "420000",
+      "basis": "Indexed notice preview and institutional bibliographic record. The editorial note links to this notice.",
+      "before": "42000",
+      "byline": "Liu M, Brandsma SH, Schreder E",
+      "doi": "10.1016/j.chemosphere.2024.143903",
+      "med_first_publication": "2024-12-15",
+      "pii": "S004565352402811X",
+      "quantity": "reference",
+      "repository": "https://research.vu.nl/en/publications/corrigendum-to-from-e-waste-to-living-space-flame-retardants-cont/",
+      "unit": "ng/day",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S004565352402811X"
+    },
+    {
+      "after": "7900",
+      "basis": "Indexed notice preview and institutional bibliographic record. The revised estimate involves a different calculation and assumptions. No risk classification was extracted.",
+      "before": "34700",
+      "byline": "Liu M, Brandsma SH, Schreder E",
+      "doi": "10.1016/j.chemosphere.2025.144552",
+      "med_first_publication": "2025-07-03",
+      "pii": "S0045653525004965",
+      "quantity": "estimate",
+      "repository": "https://research.vu.nl/en/publications/corrigendum-to-from-e-waste-to-living-space-flame-retardants-cont-2/",
+      "unit": "ng/day",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0045653525004965"
+    }
+  ],
+  "request": {
+    "download_completed_utc": "2026-12-22T07:53:09+00:00",
+    "file": "ls.html",
+    "key": "LS",
+    "sha256": "9fea7d59f248b5ab65dec52d8ffb9263d53a412f6f6f950f52bcb9946d2ea16a",
+    "status": 200,
+    "url": "https://www.livescience.com/health/spatulas-and-takeout-containers-made-from-recycled-black-plastic-may-carry-flame-retardants"
+  },
+  "source_pii": "S0045653524022173"
+}

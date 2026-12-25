@@ -1,0 +1,1025 @@
+{
+  "calendar": {
+    "additional_both_directions": {
+      "crossref": 33,
+      "med": 34
+    },
+    "additional_pairs": 35,
+    "additional_paths": {
+      "Crossref": 1,
+      "Crossref+MED": 32,
+      "MED": 2
+    },
+    "candidates": 881,
+    "cr_any_target": 749,
+    "cr_first": 728,
+    "cr_literal": 489,
+    "cr_usable_inputs": 846,
+    "crossref_usable": 846,
+    "end_utc": "2026-12-22T05:52:01+00:00",
+    "first_entry_if_missed": {
+      "correction": 9,
+      "corrigendum": 2,
+      "erratum": 6,
+      "expression_of_concern": 2,
+      "new_version": 1,
+      "retraction": 1
+    },
+    "found": 846,
+    "inputs_with_candidates": 846,
+    "inputs_with_unresolved_pmids": 0,
+    "inputs_without_candidates": 0,
+    "interpretation": "Positive reference pairs only. Other candidates require separate review. An empty result does not establish absence.",
+    "med_links_without_pmid": 0,
+    "med_unique": 846,
+    "per_route_total": {
+      "alerts": 881,
+      "articles": 846,
+      "missed": 0,
+      "other": 35,
+      "papers_flagged": 846,
+      "recovered": 846,
+      "reference_pairs": 846,
+      "routes": {
+        "Crossref+MED": 749,
+        "MED": 97
+      }
+    },
+    "post_hoc_review": {
+      "flagged_pairs": 9,
+      "kinds": {
+        "article_status": 7,
+        "mixed_labels": 1,
+        "notice_update": 2
+      }
+    },
+    "queries": 846,
+    "reference_articles": 846,
+    "reference_pairs": 846,
+    "routes": {
+      "Crossref+MED": 749,
+      "MED": 97
+    },
+    "start_utc": "2026-12-22T05:38:09+00:00",
+    "via_crossref": 749,
+    "via_med": 846
+  },
+  "closed": {
+    "by_journal": {
+      "PLOS Climate": {
+        "in_frame": {
+          "n": 7,
+          "outcome": {
+            "correct": 7
+          },
+          "rule": {
+            "lead": 7
+          }
+        },
+        "non_notice": {
+          "n": 0,
+          "outcome": {},
+          "rule": {}
+        },
+        "outside": {
+          "n": 17,
+          "outcome": {
+            "no_proposal": 17
+          },
+          "rule": {
+            "absent": 17
+          }
+        }
+      },
+      "PLOS Digital Health": {
+        "in_frame": {
+          "n": 18,
+          "outcome": {
+            "correct": 18
+          },
+          "rule": {
+            "lead": 18
+          }
+        },
+        "non_notice": {
+          "n": 0,
+          "outcome": {},
+          "rule": {}
+        },
+        "outside": {
+          "n": 8,
+          "outcome": {
+            "no_proposal": 8
+          },
+          "rule": {
+            "absent": 8
+          }
+        }
+      }
+    },
+    "catalogue_sha256": "b9f74f117fc145c53d2b20358c9a8962fd732e5578b9bf20c57a2ff90f1a5433",
+    "screen": {
+      "abstentions": 25,
+      "distinct_original_titles": 975,
+      "leads": 25,
+      "meaning": "Unverified title leads only. Check the publisher before using any pair.",
+      "missing_titles": 0,
+      "prefixed_records": 50,
+      "records": 1025,
+      "repeated_original_titles": 0,
+      "status": {
+        "absent": 25,
+        "lead": 25
+      }
+    },
+    "total": {
+      "in_frame": {
+        "n": 25,
+        "outcome": {
+          "correct": 25
+        },
+        "rule": {
+          "lead": 25
+        }
+      },
+      "non_notice": {
+        "n": 0,
+        "outcome": {},
+        "rule": {}
+      },
+      "outside": {
+        "n": 25,
+        "outcome": {
+          "no_proposal": 25
+        },
+        "rule": {
+          "absent": 25
+        }
+      }
+    }
+  },
+  "cohort": {
+    "additional_both_directions": {
+      "crossref": 0,
+      "med": 0
+    },
+    "additional_pairs": 0,
+    "additional_paths": {},
+    "by_title": {
+      "PLOS Climate": {
+        "alerts": 7,
+        "articles": 310,
+        "missed": 0,
+        "other": 0,
+        "papers_flagged": 7,
+        "recovered": 7,
+        "reference_pairs": 7,
+        "routes": {
+          "Crossref": 7
+        }
+      },
+      "PLOS Digital Health": {
+        "alerts": 18,
+        "articles": 665,
+        "missed": 0,
+        "other": 0,
+        "papers_flagged": 18,
+        "recovered": 18,
+        "reference_pairs": 18,
+        "routes": {
+          "Crossref+MED": 18
+        }
+      }
+    },
+    "candidates": 25,
+    "catalogue_notices": 50,
+    "cr_any_target": 25,
+    "cr_first": 25,
+    "cr_literal": 25,
+    "cr_usable_inputs": 975,
+    "crossref_usable": 25,
+    "end_utc": "2026-12-22T06:07:29+00:00",
+    "first_entry_if_missed": {},
+    "found": 25,
+    "inputs_with_candidates": 25,
+    "inputs_with_unresolved_pmids": 0,
+    "inputs_without_candidates": 950,
+    "interpretation": "Positive reference pairs only. Other candidates require separate review. An empty result does not establish absence.",
+    "med_links_without_pmid": 0,
+    "med_unique": 669,
+    "new_only": {
+      "alerts": 16,
+      "articles": 966,
+      "missed": 0,
+      "other": 0,
+      "papers_flagged": 16,
+      "recovered": 16,
+      "reference_pairs": 16,
+      "routes": {
+        "Crossref": 4,
+        "Crossref+MED": 12
+      }
+    },
+    "overlap_calendar": 1,
+    "overlap_publisher": 8,
+    "per_route_total": {
+      "alerts": 25,
+      "articles": 975,
+      "missed": 0,
+      "other": 0,
+      "papers_flagged": 25,
+      "recovered": 25,
+      "reference_pairs": 25,
+      "routes": {
+        "Crossref": 7,
+        "Crossref+MED": 18
+      }
+    },
+    "post_hoc_review": {
+      "flagged_pairs": 0,
+      "kinds": {
+        "article_status": 0,
+        "mixed_labels": 0,
+        "notice_update": 0
+      }
+    },
+    "prior_papers": 9,
+    "queries": 975,
+    "reference_articles": 25,
+    "reference_pairs": 25,
+    "routes": {
+      "Crossref": 7,
+      "Crossref+MED": 18
+    },
+    "start_utc": "2026-12-22T05:58:34+00:00",
+    "via_crossref": 25,
+    "via_med": 18,
+    "xml_targets": 50
+  },
+  "communication": {
+    "additional_both_directions": {
+      "crossref": 0,
+      "med": 0
+    },
+    "additional_pairs": 0,
+    "additional_paths": {},
+    "assessed_dois": 50,
+    "by_title": {
+      "Communication Theory": {
+        "alerts": 0,
+        "articles": 1,
+        "missed": 1,
+        "other": 0,
+        "papers_flagged": 0,
+        "recovered": 0,
+        "reference_pairs": 1,
+        "routes": {
+          "neither": 1
+        }
+      },
+      "Digital Journalism": {
+        "alerts": 4,
+        "articles": 4,
+        "missed": 0,
+        "other": 0,
+        "papers_flagged": 4,
+        "recovered": 4,
+        "reference_pairs": 4,
+        "routes": {
+          "Crossref": 4
+        }
+      },
+      "Journal of Communication": {
+        "alerts": 0,
+        "articles": 4,
+        "missed": 4,
+        "other": 0,
+        "papers_flagged": 0,
+        "recovered": 0,
+        "reference_pairs": 4,
+        "routes": {
+          "neither": 4
+        }
+      },
+      "Journal of Computer-Mediated Communication": {
+        "alerts": 0,
+        "articles": 2,
+        "missed": 2,
+        "other": 0,
+        "papers_flagged": 0,
+        "recovered": 0,
+        "reference_pairs": 2,
+        "routes": {
+          "neither": 2
+        }
+      },
+      "Journalism Studies": {
+        "alerts": 4,
+        "articles": 4,
+        "missed": 0,
+        "other": 0,
+        "papers_flagged": 4,
+        "recovered": 4,
+        "reference_pairs": 4,
+        "routes": {
+          "Crossref": 4
+        }
+      },
+      "Public Opinion Quarterly": {
+        "alerts": 0,
+        "articles": 13,
+        "missed": 13,
+        "other": 0,
+        "papers_flagged": 0,
+        "recovered": 0,
+        "reference_pairs": 13,
+        "routes": {
+          "neither": 13
+        }
+      }
+    },
+    "candidates": 8,
+    "cr_any_target": 8,
+    "cr_first": 8,
+    "cr_literal": 8,
+    "cr_usable_inputs": 28,
+    "crossref_usable": 28,
+    "end_utc": "2026-12-22T06:24:58+00:00",
+    "first_entry_if_missed": {},
+    "found": 8,
+    "inputs_with_candidates": 8,
+    "inputs_with_unresolved_pmids": 0,
+    "inputs_without_candidates": 20,
+    "interpretation": "Positive reference pairs only. Other candidates require separate review. An empty result does not establish absence.",
+    "med_links_without_pmid": 0,
+    "med_unique": 0,
+    "per_route_total": {
+      "alerts": 8,
+      "articles": 28,
+      "missed": 20,
+      "other": 0,
+      "papers_flagged": 8,
+      "recovered": 8,
+      "reference_pairs": 28,
+      "routes": {
+        "Crossref": 8,
+        "neither": 20
+      }
+    },
+    "post_hoc_review": {
+      "flagged_pairs": 0,
+      "kinds": {
+        "article_status": 0,
+        "mixed_labels": 0,
+        "notice_update": 0
+      }
+    },
+    "queries": 28,
+    "reciprocity": {
+      "both": 8,
+      "neither": 20
+    },
+    "reference_articles": 28,
+    "reference_pairs": 28,
+    "routes": {
+      "Crossref": 8,
+      "neither": 20
+    },
+    "single_target_subset": {
+      "alerts": 8,
+      "articles": 21,
+      "missed": 13,
+      "other": 0,
+      "papers_flagged": 8,
+      "recovered": 8,
+      "reference_pairs": 21,
+      "routes": {
+        "Crossref": 8,
+        "neither": 13
+      }
+    },
+    "start_utc": "2026-12-22T06:24:40+00:00",
+    "unique_notices": 22,
+    "unique_notices_recovered": 8,
+    "via_crossref": 8,
+    "via_med": 0
+  },
+  "editorial": {
+    "articles": 2,
+    "dates": {
+      "after": 3
+    },
+    "evidence": {
+      "both": 3
+    },
+    "identity": "e2e40c02aa73e58e1f379d1f5359189d23f006e27cf8f383c02abbc60c797cca",
+    "items": 3,
+    "lags": {
+      "D01": "34",
+      "D02": "32",
+      "D03": "1219"
+    },
+    "notices": 2,
+    "queue_rows": 3
+  },
+  "input_sha256": {
+    "examples/abstentions/evidence.csv": "07aead8607cb0659e9196e995253a6f6a76a0854349c69fa2fa5e453192beb4e",
+    "examples/abstentions/follow.json": "d24ad3f5e528628063a406229d8dda94b5bc079c8f5cfc032893353e7ad8ea12",
+    "examples/abstentions/observations.csv": "e3469de45d1ee1cb6604850acff482896ba5be5a373989c4ec090e0fbac2f88f",
+    "examples/abstentions/origins.txt": "aad557ab6ef8987122c524e48ea554f64fdbfca5af15737535944a6474812114",
+    "examples/abstentions/reference.csv": "6d380029ef4532424706d472954ccd85dc366a88bfb3d67c3fb6c473b0a0df08",
+    "examples/calendar_discovery/follow.json": "984bc311299aced76ca7d6a0b565609013b35f5c5e9b680900d18288ce3495de",
+    "examples/calendar_discovery/origins.txt": "2bcee645bcb8794dd52b65a3bb9b17d359879652e612b822eff2da68c447463f",
+    "examples/calendar_discovery/reference.csv": "3e5ba47db12a281981502265863b17428479c22d03ca1a93c5aa3aa99a4478a6",
+    "examples/cohort/articles.json": "1a9e816737a445662f81e788eeda18856195f75a6cb96b0f80b95387bffe6772",
+    "examples/cohort/follow.json": "0da540779ab5a9cbfc0f6233dc2ba0d3d0de3bd2fb85d7f735c923abc754ea74",
+    "examples/cohort/notices.json": "2d70060bfcf3ebd552cddf20aca9e3be94ecff088586d2b897d01ddc44d7ccc4",
+    "examples/cohort/notices_xml/001.xml": "7f16705524abab7608fb7fff133a647c6765d94b7cff3490bdb245a128b0fec2",
+    "examples/cohort/notices_xml/002.xml": "63e9a4ba261b116e1eea7a84e06378f6676b9c78bc6e05e03c35282f786e52ed",
+    "examples/cohort/notices_xml/003.xml": "af780ed9143e40f97dceb81e4afa5eaed47e77a34e2f3d745559f6e5c43ea243",
+    "examples/cohort/notices_xml/004.xml": "efcb82443ad2852f46b2c719a6bce554f0289381ee85b45014ea9e4b75ec1190",
+    "examples/cohort/notices_xml/005.xml": "cc2c2a0c3528cb9698dd032f97c911c327d8d161d53ca5c391512e7389f053ef",
+    "examples/cohort/notices_xml/006.xml": "5bc45a2885335661540011bd098a8e15522a893a403bbddf6bec05c4ea04a3cd",
+    "examples/cohort/notices_xml/007.xml": "6b9617c3acfca7d681ff8fd5a4570f4863237461a611eb6e08d26fef15e0e673",
+    "examples/cohort/notices_xml/008.xml": "ab60e9185ab6471be12b4957a7b2754c9733e7d1ca03fe425b518a33d8ad117c",
+    "examples/cohort/notices_xml/009.xml": "4eadb0768ecf1ba18d13668cfc478feb956ab5c35d9a3b9ba8c20b81255565f6",
+    "examples/cohort/notices_xml/010.xml": "9688da825daa4011fb9330dfd0bb0e65addb6c9bd76e8034400e068a723fc76f",
+    "examples/cohort/notices_xml/011.xml": "256c1eeb4d2ef28c4e00343422eb87f877e74062f05a36241a7cfe29d3f1d515",
+    "examples/cohort/notices_xml/012.xml": "b4a29273e0419914672518022803e578f5ac6de47bb934634c1d76369656cff3",
+    "examples/cohort/notices_xml/013.xml": "fc8e515b2408ea40c142d8ff2b3811f86930f65690822b91cf1c7e496b526336",
+    "examples/cohort/notices_xml/014.xml": "f07bcaef9007b67171196a8515516f5281328dc6b4cc2d04d902db96d5dba7b5",
+    "examples/cohort/notices_xml/015.xml": "ac85fd7daf48a746a34b081a932d9a46f8a0c167993795814eb414743d26ad84",
+    "examples/cohort/notices_xml/016.xml": "11dcf2cff951b0b846360c5b180f10bcd3b50cbbd80a730854ecddf059e58089",
+    "examples/cohort/notices_xml/017.xml": "50677a542afd336c6c57c6964c142d858101e2b216bd2be7992d27d55924f0bb",
+    "examples/cohort/notices_xml/018.xml": "2e9dce6cc0b9be262ef8d43b0869ca4d3feb143fe8ed2631a87cb8dbdd9b42e0",
+    "examples/cohort/notices_xml/019.xml": "c109b2605d0f2ec5129faa343a64938adef5f33f0e02aeac95ffdab4d4bddcd4",
+    "examples/cohort/notices_xml/020.xml": "aa6c2bbcb047e59bd1c67354979e48d02d3737d6534d454e37cb69ea6ffd9b93",
+    "examples/cohort/notices_xml/021.xml": "fa7e7cea1778832245b0875ebc5d3f159966b18f6f0959484439b0a28d3eff1d",
+    "examples/cohort/notices_xml/022.xml": "7ab14077c6039d4e3a049d483c7165903b61024f9d59ef32898e8fc0f5c129da",
+    "examples/cohort/notices_xml/023.xml": "5fa4c97be1ba8466252486151bd7e2857cb2b8eb5b1698241c93db4d4b123664",
+    "examples/cohort/notices_xml/024.xml": "c25d59fe668e6fdd936c3b953228c719d5db4f67f484b2d3be97dc95eb2ff0c8",
+    "examples/cohort/notices_xml/025.xml": "21b7507b357c5eed1bc9e48a5b1ad38fde7b9eacec20463c72776654c42f7f5f",
+    "examples/cohort/notices_xml/026.xml": "24fd67797ab94f6f440b808d8629546f44296b34665c7e525a9cba42248d2703",
+    "examples/cohort/notices_xml/027.xml": "5a92b922875e6944428108391b76ebeccf0b3e5a5c82b7bb866ad6684e3e3c7c",
+    "examples/cohort/notices_xml/028.xml": "71046e99a52b8d831e925fa6451ceec60969c06a66dd216e4ee048de25f20071",
+    "examples/cohort/notices_xml/029.xml": "fc86330b936719f01e4a25a1fef591fb725de7584ae5c6f02e1f82b807d633d7",
+    "examples/cohort/notices_xml/030.xml": "dac3cec5a48791b348b6fef003e71b26409261d717f38a6a600f5ff05245267b",
+    "examples/cohort/notices_xml/031.xml": "37715ca9b6fb29a4554b4f82848209358fc3a9d344d518b1ef9b042e5629ec95",
+    "examples/cohort/notices_xml/032.xml": "9cfc57c26065ea58f98ab83253e3b3a51e3438120bc92c15105e1b91eabc25dc",
+    "examples/cohort/notices_xml/033.xml": "ea4021de0c3a6d6c9383e138d7e2fbbb3cb2a33ce2c12cebc6752f647d477796",
+    "examples/cohort/notices_xml/034.xml": "b358007fdaa725637e6b796293f4f6875cad04be9dc12b8d10958c51c4072ede",
+    "examples/cohort/notices_xml/035.xml": "0b8eac451e8b991d5eb04bb95ea0656dfabae3e1572322b685f6510b301aece0",
+    "examples/cohort/notices_xml/036.xml": "f265db249d52e8e3ddf199752e01017d80e70721ef82920437697fbb97e7ad54",
+    "examples/cohort/notices_xml/037.xml": "5764c9148a707288179ce1c51438d7a583011154ec6f0828a72e91198839a47a",
+    "examples/cohort/notices_xml/038.xml": "12bec6a3b6ac29d6f0f30ae0640446acafea1e930c602c1efb24c187ad43167b",
+    "examples/cohort/notices_xml/039.xml": "a9e5542adb54b6dd38a4836eefe5584d66cf57c59157ab4754bd6363e3c64bd4",
+    "examples/cohort/notices_xml/040.xml": "1ca7c5133ff08f3da68e05e941d2ce46d94d222b4a8fa2a2cbb2adfee24484cb",
+    "examples/cohort/notices_xml/041.xml": "5114a882d725ab8770d57ed3f42684bb8d21eca5036e257c416eda5a01ec2349",
+    "examples/cohort/notices_xml/042.xml": "1ba47308ac651684597c5e9ea7c3b9ef57da806429ee6c37c450c6629afc8e01",
+    "examples/cohort/notices_xml/043.xml": "7b05188c058d3d293d5b42f83b6168fb0190c92e4fc118472acd9b3aab03e1e0",
+    "examples/cohort/notices_xml/044.xml": "de9aafe03dd668a9ec3b68a1e41f82b11243750ee9e01a1bc7c2214347902cb4",
+    "examples/cohort/notices_xml/045.xml": "bd7a62d787b3e512696582d96be082872e235d8f04d6c5db0413f7f740fb096f",
+    "examples/cohort/notices_xml/046.xml": "31df019058168089de4c20d1f61f3ff9d3a02a48a4b7eeb9c76a417125931d9f",
+    "examples/cohort/notices_xml/047.xml": "db577b68ed85fbcc7b208fe7da1e957448f61011e065f3b5c994914bb60b35aa",
+    "examples/cohort/notices_xml/048.xml": "6ee0fa79611c65c27172069041ddc0bd5fc0ca1286d928a819b0ff04f18629b5",
+    "examples/cohort/notices_xml/049.xml": "038a64bb4035a347cdc3f0488c386f10aed9df42c99c16b3b85f8c1af7d3299a",
+    "examples/cohort/notices_xml/050.xml": "450ea43d004ad1b168088ce4879746641d192944852c8202e42ef44062084600",
+    "examples/cohort/origins.txt": "f3843b9bc854d27a8cf35b6f4c78766357e906cfc9e9ff5847d1a7d7f3615b5d",
+    "examples/cohort/reference.csv": "1a7e7c31fbcec7f3214ec337b245c117fad830bc9fdca63b911379aa00c7f57c",
+    "examples/cohort/screen/catalogue.csv": "b9f74f117fc145c53d2b20358c9a8962fd732e5578b9bf20c57a2ff90f1a5433",
+    "examples/cohort/screen/sources.json": "69d9838129d1f8f618305ff77b1a2dff080790d549ba5a4973a4b5bb0f02ea46",
+    "examples/communication/evidence.csv": "475057c39d35f76ca2baad062eafef83c7f6382a34743a6c45bdd940c3ab90fa",
+    "examples/communication/follow.json": "1738ee02e2463eaefc20e803087aa66482d374895e984a25899440a5685d3442",
+    "examples/communication/origins.txt": "b6818e33070144e954f5c5d3269fa9089da092f9ead23046dbf56fc2c15dc61f",
+    "examples/communication/pairs.json": "23f422e0517efeec7d647b26d98636e51bac6bfd62129f817158346afae2d234",
+    "examples/communication/publisher_cases.json": "44aafc9a20abd967b0b5f54b1e71ad9610f023600cdccc94701e824a03b5481c",
+    "examples/communication/reference.csv": "ec7f264814e1795728977b032928d734218f39b8dbb6e703f0f160396baaddc0",
+    "examples/editorial/events.csv": "9b90d32133f0307575bd04fce25e173045f6549e56d22dde77d14b9f72c86073",
+    "examples/editorial/follow.json": "42af03c53df9264c7f8e4b731fcb422eba13de2910fe46906a79979dec130ccb",
+    "examples/editorial/items.csv": "4d0dc637f933f68259434b5181995c97de1ad208d5db8e5b66afd234bfb623f6",
+    "examples/editorial/origins.txt": "80c73c00617cecbad784da218ffed11314071f629211cd3f7e38e1d8bcbcc326",
+    "examples/publisher/additional.json": "a104dfb5a2ea3a76a8abcab659da4d0d31e8cdb7bd50d684c3c6eea4b453d8d8",
+    "examples/publisher/additional_xml/001.xml": "7f8bb95fea035a3e58d9c3cdbcbc2837f761ec1eca0c7293ff1858773826e5dc",
+    "examples/publisher/additional_xml/002.xml": "13f7fc193ae3e25435b221de158bc8f166d92c2cc42b48d964a610f6cc6524a0",
+    "examples/publisher/additional_xml/003.xml": "4c416f2a0773cee224f7430fac6cfb34f78a7c9aef6fd77d7a5326c815ab96af",
+    "examples/publisher/additional_xml/004.xml": "38bf6d7106a657d7a508a97cbb043e99d9c672625332f27527cce2474f451730",
+    "examples/publisher/follow.json": "1c8545901220eb4435e86704fefc3f17d9ea8bdb1655bad1deb249072938ad1e",
+    "examples/publisher/origins.txt": "e65e326c34387e59b08d77002481777b5a20b8164b64fe7a10e6ca203cf75423",
+    "examples/publisher/reference.csv": "968d59ffa000fbd24dc3a1954f103ed025b65085bcab1b71ac8eb92d9c0636cd",
+    "examples/publisher/selection.json": "b31d9248b10ed892b17d2047a76b96c284e6ca4900fbaef37961c9fb2b1d013b",
+    "examples/publisher/selection_xml/001.xml": "f11efabb0d0d3a8d8690a33a8fd623c18b69f6dc655175558f897528be084a7e",
+    "examples/publisher/selection_xml/002.xml": "da3cee7709f8194f8d62b3a07b77f34b9ce2934da12ede3fedc4e064e0da29ce",
+    "examples/publisher/selection_xml/003.xml": "7cbca3727ccd98d135d023cb5afe1270ea435d4d89c51e7cf5e5be2fead54e7f",
+    "examples/publisher/selection_xml/004.xml": "9d49d7b185c1e1f5e0668f6e721a7e4306f1b2d47e699aa176a09f008f045eb1",
+    "examples/publisher/selection_xml/005.xml": "45eda85481a4cb27dc1fbe4ab90710f600001e0f165286e2782588e140f22981",
+    "examples/publisher/selection_xml/006.xml": "e8f23fb88f2846825b8ec967ac4539daa89587ad68eaa2214d07d4db4cbe8cf6",
+    "examples/publisher/selection_xml/007.xml": "35c2e285410aaa1ad6d5f5f318b3c8fac97d5afb652ef95d5077945960af8c06",
+    "examples/publisher/selection_xml/008.xml": "c7f66d6845fad15e758f76a7c47a4c3fe2b47361477108603679a5192c2b48f1",
+    "examples/publisher/selection_xml/009.xml": "c3c26ec48bfaca76370cf9de8aa0fc4f9715d68fdcc852864e03ce16f1e20b31",
+    "examples/publisher/selection_xml/010.xml": "575431de1422055b0cd5197706fffa95866c867fe9e6b2e61212960fc0f9f4cb",
+    "examples/publisher/selection_xml/011.xml": "f4883c14d8d293209b3aa30f4a1c417d803e32a5003e93710a81b4fd45134a0f",
+    "examples/publisher/selection_xml/012.xml": "f19b25735a3ff6616e5e47949eccb85304e2781d9e4dfe5ea61ac0a136d9708d",
+    "examples/publisher/selection_xml/013.xml": "21ccc1bb7751c81cab24fa99fbc581a089cace16a88156181eea973a9e947349",
+    "examples/publisher/selection_xml/014.xml": "965d9c9a3222d6d6b8d13561279df081d02f44b2021f1392fe0c349d8679ba29",
+    "examples/publisher/selection_xml/015.xml": "d57e277eabe4e33a64a23f7df8dfecb2c1398b17297eef1393feb6972009d0ba",
+    "examples/publisher/selection_xml/016.xml": "34f75a4926179178f0769af563e1fcf79545cc33ecb149b1d41315bea978dd30",
+    "examples/publisher/selection_xml/017.xml": "b959b99db4e4ed9f2bbcdf5eadc3bd808a92f73308549f0bb1e2d4560abe2e8d",
+    "examples/publisher/selection_xml/018.xml": "09e82ad22e03a97bf112fd753082d5eccb2c0340a089f5941e53237ea466aaa2",
+    "examples/publisher/selection_xml/019.xml": "858cb6be1faa2be3c5c61358fac283ee1004b295fd0f69ab494c13604a0a5924",
+    "examples/publisher/selection_xml/020.xml": "3416a7d8534d6a08b1b24d76e669fb0ea0e9fd7a997b9f6fb85931947d4c878b",
+    "examples/publisher/selection_xml/021.xml": "ee7ceed9bed2503ebc6578199cf3001fceef63e850cd70e96dc9acab8c94461b",
+    "examples/publisher/selection_xml/022.xml": "cc41c0ecec88e9362ad622e31fa537869e7dbb4ad9be2f80ee3b925861586b55",
+    "examples/publisher/selection_xml/023.xml": "f59b7781fc05214e416d4ca3a07b74985c347303b06374675bd1d2a5a0405692",
+    "examples/publisher/selection_xml/024.xml": "e1f13cdc8c6b34c1496cedce6724f1a5b3c92876d1c21da66b9e779f5cd6ac59",
+    "examples/publisher/selection_xml/025.xml": "963dec840f378228448806b4916ced8462419589678260743c39d771db6afa8c",
+    "examples/publisher/selection_xml/026.xml": "754ad33f415f4e97654074dc1b320bc936d3adfa6fa59f6f22ac6cc5395b1d86",
+    "examples/publisher/selection_xml/027.xml": "326b97d7a6918a767042a132b7d2ccb7adfe13aa86a6a6ddfaf2413c61ae7f3b",
+    "examples/publisher/selection_xml/028.xml": "85f8b8ebdc8741d17f57c638e3ffb95a3cb16cb7a6fe49b2872142ba83f1844c",
+    "examples/publisher/selection_xml/029.xml": "f339a8c3ab90c4de0a4e95beb4ed292fe76cbcc01a0dc26159f702868fd3154d",
+    "examples/publisher/selection_xml/030.xml": "e987e99011a61f4adfbd4e57cd94937abd35a2de8f032ebcfda6fa96dad5eb18",
+    "examples/publisher/selection_xml/031.xml": "87ef58a0f30051918e1465650c18b826767539ea873c5968629c5bcf407dad96",
+    "examples/publisher/selection_xml/032.xml": "647cbca0ac8d9fa1f52ffa244c2c7626adc5202b3e600fbf9b5cc03dd7209fd9",
+    "examples/publisher/selection_xml/033.xml": "a30aa0ce65010211a6e567f670644820ab1cbf3a7002f158b0ab942b98aedbe6",
+    "examples/publisher/selection_xml/034.xml": "dd1f270a2e78cd9e53226c65b7985134521ab4ceae2d69ecaee8932ec1ef5bcf",
+    "examples/publisher/selection_xml/035.xml": "f78a6378a09c246417edf54feb5ce96e6b740c434ee3752d55ece6f9454eef2e",
+    "examples/publisher/selection_xml/036.xml": "75e961e923f39c3975d8047db29f4a413455d3f57358c4abb3bd6975ae1aeb19",
+    "examples/publisher/selection_xml/037.xml": "f393d80e77b7e4bb9e98eba1b3992458795be17a0367c879ffc4f5a700db785e",
+    "examples/publisher/selection_xml/038.xml": "ef878b6386f7767c948b33be00ab3379e68b64372f66abb0ca68d17ccd8425f1",
+    "examples/publisher/selection_xml/039.xml": "8252f0b813f739b1095217f80ad567b72ab916d7da201f43403c777f7cb4664c",
+    "examples/publisher/selection_xml/040.xml": "73aaf28bafe0b691509fabd7641172633237addbf5246966461fb7c5f92b6b42",
+    "examples/publisher/selection_xml/041.xml": "256c1eeb4d2ef28c4e00343422eb87f877e74062f05a36241a7cfe29d3f1d515",
+    "examples/publisher/selection_xml/042.xml": "4eadb0768ecf1ba18d13668cfc478feb956ab5c35d9a3b9ba8c20b81255565f6",
+    "examples/publisher/selection_xml/043.xml": "cc2c2a0c3528cb9698dd032f97c911c327d8d161d53ca5c391512e7389f053ef",
+    "examples/publisher/selection_xml/044.xml": "5bc45a2885335661540011bd098a8e15522a893a403bbddf6bec05c4ea04a3cd",
+    "examples/publisher/selection_xml/045.xml": "6b9617c3acfca7d681ff8fd5a4570f4863237461a611eb6e08d26fef15e0e673",
+    "examples/publisher/selection_xml/046.xml": "1e210f103b871956c6405b81ac381a36e39c048787937de6bf02cb6f14a8b618",
+    "examples/publisher/selection_xml/047.xml": "37715ca9b6fb29a4554b4f82848209358fc3a9d344d518b1ef9b042e5629ec95",
+    "examples/publisher/selection_xml/048.xml": "12bec6a3b6ac29d6f0f30ae0640446acafea1e930c602c1efb24c187ad43167b",
+    "examples/publisher/selection_xml/049.xml": "0b8eac451e8b991d5eb04bb95ea0656dfabae3e1572322b685f6510b301aece0",
+    "examples/publisher/selection_xml/050.xml": "fc86330b936719f01e4a25a1fef591fb725de7584ae5c6f02e1f82b807d633d7",
+    "examples/publisher/selection_xml/051.xml": "ea4021de0c3a6d6c9383e138d7e2fbbb3cb2a33ce2c12cebc6752f647d477796",
+    "examples/publisher/selection_xml/052.xml": "eab37ff86c99298def3a5ac747617ad6c5026b332f1eefa4d4698878142cf950",
+    "examples/publisher/selection_xml/053.xml": "abd09600554aa7d9356834f498699e72dd67aa5207396d1a8f0e00fd17b0fc77",
+    "examples/publisher/selection_xml/054.xml": "2059785de36368caddaca8250524f18b1ffebfc17ed8a8e2fec3ea8ab85921af",
+    "examples/publisher/selection_xml/055.xml": "4157106bbff14a4352d6830a54f18679985e337cea1af183ae1721b9efbb1767",
+    "examples/publisher/selection_xml/056.xml": "cbb903f220cd9496cea09c5e29027a769e15a170bb7230fd663a260bcc76fef2",
+    "examples/publisher/selection_xml/057.xml": "c8b1b2219207bf7eddb6a76057049b1100a815cc43495e6f3875cd7f87dfcb4b",
+    "examples/publisher/selection_xml/058.xml": "f910ccf25b88c28731f074e2ed1576f27b7c661f251ce65df13ffd0a7ee8e72b",
+    "examples/publisher/selection_xml/059.xml": "b3f68ae42fc42f59c2d0bc62e4d003ee2063a03b9e6361401c735499c5f1c5c0",
+    "examples/publisher/selection_xml/060.xml": "4e0fde9c5121d512159601b516b64fe51cc8f390277a111e5d36d61b76b7053d",
+    "examples/publisher/selection_xml/061.xml": "821d844bab706b69b3c747baed20d33915bda5f63ad8413efad25d53e811ecd7",
+    "examples/publisher/selection_xml/062.xml": "a2dae651449c7a1c2c2560ebf7778bee985d5624ac5308ee825eabd4dd201e9a",
+    "examples/publisher/selection_xml/063.xml": "fa8fcadb0404b2ee439fcc81320fc7d8dd847b286418860cef91c765bc02b929",
+    "examples/publisher/selection_xml/064.xml": "069e4c262546aedcd96fc1fdfcf7dcd4c6d178e5d912771da3972a1c8302a867",
+    "examples/publisher/selection_xml/065.xml": "4a69d43e2c690d478fd0ac320976794792382f40f612637413794971d80402e5",
+    "examples/publisher/selection_xml/066.xml": "7fa5244a5d5af53b4f25d76a03fe3a149ccf97b6e1bc7973fd3a55f6c2c61fb2",
+    "examples/publisher/selection_xml/067.xml": "346ea3a9fa7a5a34d675633e808cd38683e16bd0590638d0516a163420609ad1",
+    "examples/publisher/selection_xml/068.xml": "2082f38e6593c3bb9347468e73684dfb0cf924307e4e25525ee6e052c66ccd93",
+    "examples/publisher/selection_xml/069.xml": "16984d8f4f2b3b3323fb26eb07d41fc4945b27b62f9f16c1134e0c1c17f7f092",
+    "examples/publisher/selection_xml/070.xml": "419ee01302198ede4cea79f7a957fb77b7fc70706705a5fe4a7dd648a3afc9c1",
+    "examples/publisher/selection_xml/071.xml": "d91322eec248b5444c76d847a0338d6bb7a67326dce41f097f7a4dfce1cc47e7",
+    "examples/publisher/selection_xml/072.xml": "9c93c1292ea1bdd372b61ac9fd8fc7a602d8f3457de7b93818d60dedb9df96f5",
+    "examples/publisher/selection_xml/073.xml": "e25edd24b4726bcb4403d5248eb1be3375a9de64ef91713cdd984ce84fceb567",
+    "examples/publisher/selection_xml/074.xml": "bc55502553dd5876a949686e57406cc6b218cf4a8b23616fba515e100cb18c7e",
+    "examples/publisher/selection_xml/075.xml": "2e805b00ce1ce9e4af00f6b33f570c4750882c304154c537f90343a57919c002",
+    "examples/publisher/selection_xml/076.xml": "135d83df5539b4a29ad9ec353e2ac268918b83007541f8b6a94ce50b2dc7834d",
+    "examples/publisher/selection_xml/077.xml": "e875967b8619b291178287badd2670b5f27d10f290fcf7248a408dfe51b0ad95",
+    "examples/publisher/selection_xml/078.xml": "b8d5e9f69d3fb8d7b7ac2096e9ff56ef65d36880ee6c9db7608b860e24157042",
+    "examples/publisher/selection_xml/079.xml": "63b1ed2acd1128001a3f7834746e750701f3a5723d67b5fa27a4e96fdd5dadb5",
+    "examples/publisher/selection_xml/080.xml": "dad447fd73bd039cef0da301ab76b5cfcf51d383879dee520d8f2e32a489e2b6",
+    "examples/publisher/selection_xml/081.xml": "660fb9f7f54b61c677c10c32bfcf62323662093350e937aee8b11d219286835c",
+    "examples/publisher/selection_xml/082.xml": "6bc5bc2b3b8169e5ae210bf38c76b0af861a75f3d61a4ef98efa86c9236feaa2",
+    "examples/publisher/selection_xml/083.xml": "df25c8cda7a26fcdbee54075641a3492e7e5018ef0f5bd41108e31e22ca344de",
+    "examples/publisher/selection_xml/084.xml": "e5bba9f40e9c00cbbed5515ef8266dea90cf22f79579c543ba3468de5e3ab6d6",
+    "examples/publisher/selection_xml/085.xml": "d45d480784e881d5b48625e9c540954e63a5b89c81f1ba0dc5e5ce0df4ab0fc9",
+    "examples/publisher/selection_xml/086.xml": "d3842ab01cc35c9c7da1ac97bc78055d530110b030d0ab1ef4460341b1b4bef3",
+    "examples/publisher/selection_xml/087.xml": "c90b338558f134ad1f44e40f3cdb8c34c47834b664ce0a7111c2613e7196abe4",
+    "examples/publisher/selection_xml/088.xml": "0fe53d0604a5d149260205c0d2adf42aaad233cd333a15466c01fb30bb7bfeb1",
+    "examples/publisher/selection_xml/089.xml": "b1837ba9b030c13c3c45afa848d0ee79a10620d4212d07b11f210a23f04255f9",
+    "examples/publisher/selection_xml/090.xml": "478a21a3218fd44880df050d383ae2744cd1f19dfa719297df7d3e9892b8e61b",
+    "examples/publisher/selection_xml/091.xml": "13006f32919fe38a805432d42a3afbcc779990ce18441b6d07ea36bf5d67958a",
+    "examples/publisher/selection_xml/092.xml": "e88ad99c30fa013444101026bcfa8b4f1e5af93532845687a070e0ee99fa65e5",
+    "examples/publisher/selection_xml/093.xml": "4fa760c72e529e7158f402dfa003380d271bd3969a1cf45362767bd183d06b60",
+    "examples/titles/catalogue.csv": "2b0f72af58f2858ab4d666e66ce8a7ef9e804685eea16b2b1f9e7aaf359a1144",
+    "examples/titles/checklist.csv": "e3b5f01ccb39257b131c631ea9713221ef1c79d1ab83800c2c9f96134124b415",
+    "examples/titles/follow.json": "42612778808bc2523122050a82cbdd89a02dd384c7d93efaff298986c5f6e176",
+    "examples/titles/inspection.csv": "c21a8f68247995626fb30c572448efacce965e204a7e6285d41573c3f8aa6adb",
+    "examples/titles/journals.csv": "921383ecb2b68b372505610ac14c17d192debbd15c3e0b08090982e59aecec82",
+    "examples/titles/origins.txt": "c1492ec3c96921d54db64e84044f193cfff73c40bb5bc355e1f614fb2fa6b2ec",
+    "examples/titles/print.csv": "4047042175a765fc1ecfd3474d817db9912e9e9ff0a01db65377513da11f5fc3",
+    "examples/titles/records.json": "1470160a8b49451a7a17f413c3a43d19b0c4de1eb806ec277e32c7fcd85df056"
+  },
+  "publisher": {
+    "additional_both_directions": {
+      "crossref": 4,
+      "med": 3
+    },
+    "additional_pairs": 4,
+    "additional_paths": {
+      "Crossref": 1,
+      "Crossref+MED": 3
+    },
+    "additional_xml_links": 4,
+    "artificial_shift": {
+      "any_target": 93,
+      "found": 0,
+      "pairs": 93
+    },
+    "by_publisher": {
+      "PLOS": {
+        "alerts": 64,
+        "articles": 63,
+        "missed": 0,
+        "other": 1,
+        "papers_flagged": 63,
+        "recovered": 63,
+        "reference_pairs": 63,
+        "routes": {
+          "Crossref": 13,
+          "Crossref+MED": 50
+        }
+      },
+      "eLife": {
+        "alerts": 33,
+        "articles": 30,
+        "missed": 0,
+        "other": 3,
+        "papers_flagged": 30,
+        "recovered": 30,
+        "reference_pairs": 30,
+        "routes": {
+          "Crossref": 1,
+          "Crossref+MED": 29
+        }
+      }
+    },
+    "candidates": 97,
+    "catalogue": {
+      "elife": 30,
+      "pbio": 13,
+      "pcbi": 21,
+      "pclm": 8,
+      "pcsy": 1,
+      "pdig": 12,
+      "pgen": 8,
+      "pgph": 52,
+      "pmed": 9,
+      "pmen": 7,
+      "pntd": 24,
+      "pone": 919,
+      "ppat": 27,
+      "pstr": 2,
+      "pwat": 7
+    },
+    "cr_any_target": 93,
+    "cr_first": 81,
+    "cr_literal": 93,
+    "cr_usable_inputs": 93,
+    "crossref_usable": 93,
+    "end_utc": "2026-12-22T05:36:32+00:00",
+    "excluded_overlaps": 0,
+    "first_entry_if_missed": {
+      "correction": 3,
+      "expression_of_concern": 1,
+      "new_version": 8
+    },
+    "found": 93,
+    "inputs_with_candidates": 93,
+    "inputs_with_unresolved_pmids": 0,
+    "inputs_without_candidates": 0,
+    "interpretation": "Positive reference pairs only. Other candidates require separate review. An empty result does not establish absence.",
+    "med_links_without_pmid": 0,
+    "med_unique": 79,
+    "per_route_total": {
+      "alerts": 97,
+      "articles": 93,
+      "missed": 0,
+      "other": 4,
+      "papers_flagged": 93,
+      "recovered": 93,
+      "reference_pairs": 93,
+      "routes": {
+        "Crossref": 14,
+        "Crossref+MED": 79
+      }
+    },
+    "post_hoc_review": {
+      "flagged_pairs": 1,
+      "kinds": {
+        "article_status": 1,
+        "mixed_labels": 0,
+        "notice_update": 0
+      }
+    },
+    "queries": 93,
+    "reference_articles": 93,
+    "reference_pairs": 93,
+    "routes": {
+      "Crossref": 14,
+      "Crossref+MED": 79
+    },
+    "start_utc": "2026-12-22T05:34:59+00:00",
+    "via_crossref": 93,
+    "via_med": 79
+  },
+  "residual": {
+    "available": 10,
+    "notices": 8,
+    "pairs": 10,
+    "retrieved": 0,
+    "targets_also_prefixed": [
+      "10.1093/hcr/hqz021"
+    ],
+    "with_target": 5
+  },
+  "titles": {
+    "all": {
+      "both": 3,
+      "evidence": {
+        "supported": 69,
+        "unavailable": 2,
+        "uncertain": 1
+      },
+      "leads": 72,
+      "no_proposal": 59,
+      "prefixed": 131,
+      "records": 11921,
+      "status": {
+        "absent": 9,
+        "generic": 48,
+        "lead": 72,
+        "short": 2
+      },
+      "supported": 69,
+      "supported_no_index": 67,
+      "typed": 30,
+      "typed_only": 27
+    },
+    "exploration": {
+      "both": 0,
+      "evidence": {
+        "supported": 44,
+        "unavailable": 1,
+        "uncertain": 1
+      },
+      "leads": 46,
+      "no_proposal": 43,
+      "prefixed": 89,
+      "records": 6256,
+      "status": {
+        "absent": 8,
+        "generic": 34,
+        "lead": 46,
+        "short": 1
+      },
+      "supported": 44,
+      "supported_no_index": 44,
+      "typed": 19,
+      "typed_only": 19
+    },
+    "extension": {
+      "both": 3,
+      "evidence": {
+        "supported": 25,
+        "unavailable": 1
+      },
+      "leads": 26,
+      "no_proposal": 16,
+      "prefixed": 42,
+      "records": 5665,
+      "status": {
+        "absent": 1,
+        "generic": 14,
+        "lead": 26,
+        "short": 1
+      },
+      "supported": 25,
+      "supported_no_index": 23,
+      "typed": 11,
+      "typed_only": 8
+    },
+    "journals": {
+      "Communication Theory": {
+        "both": 0,
+        "evidence": {
+          "supported": 7,
+          "unavailable": 1,
+          "uncertain": 1
+        },
+        "leads": 9,
+        "no_proposal": 3,
+        "prefixed": 12,
+        "records": 462,
+        "status": {
+          "generic": 2,
+          "lead": 9,
+          "short": 1
+        },
+        "supported": 7,
+        "supported_no_index": 7,
+        "typed": 0,
+        "typed_only": 0
+      },
+      "Communication, Culture and Critique": {
+        "both": 0,
+        "evidence": {
+          "supported": 9
+        },
+        "leads": 9,
+        "no_proposal": 4,
+        "prefixed": 13,
+        "records": 733,
+        "status": {
+          "generic": 4,
+          "lead": 9
+        },
+        "supported": 9,
+        "supported_no_index": 9,
+        "typed": 0,
+        "typed_only": 0
+      },
+      "Digital Journalism": {
+        "both": 0,
+        "evidence": {},
+        "leads": 0,
+        "no_proposal": 9,
+        "prefixed": 9,
+        "records": 1220,
+        "status": {
+          "generic": 9
+        },
+        "supported": 0,
+        "supported_no_index": 0,
+        "typed": 9,
+        "typed_only": 9
+      },
+      "Human Communication Research": {
+        "both": 0,
+        "evidence": {
+          "supported": 2
+        },
+        "leads": 2,
+        "no_proposal": 4,
+        "prefixed": 6,
+        "records": 456,
+        "status": {
+          "absent": 1,
+          "generic": 2,
+          "lead": 2,
+          "short": 1
+        },
+        "supported": 2,
+        "supported_no_index": 2,
+        "typed": 0,
+        "typed_only": 0
+      },
+      "International Journal of Public Opinion Research": {
+        "both": 0,
+        "evidence": {
+          "supported": 12
+        },
+        "leads": 12,
+        "no_proposal": 0,
+        "prefixed": 12,
+        "records": 782,
+        "status": {
+          "lead": 12
+        },
+        "supported": 12,
+        "supported_no_index": 12,
+        "typed": 0,
+        "typed_only": 0
+      },
+      "Journal of Communication": {
+        "both": 0,
+        "evidence": {
+          "supported": 12
+        },
+        "leads": 12,
+        "no_proposal": 6,
+        "prefixed": 18,
+        "records": 1027,
+        "status": {
+          "absent": 2,
+          "generic": 4,
+          "lead": 12
+        },
+        "supported": 12,
+        "supported_no_index": 12,
+        "typed": 0,
+        "typed_only": 0
+      },
+      "Journal of Computer-Mediated Communication": {
+        "both": 0,
+        "evidence": {
+          "supported": 13
+        },
+        "leads": 13,
+        "no_proposal": 2,
+        "prefixed": 15,
+        "records": 575,
+        "status": {
+          "absent": 1,
+          "generic": 1,
+          "lead": 13
+        },
+        "supported": 13,
+        "supported_no_index": 13,
+        "typed": 0,
+        "typed_only": 0
+      },
+      "Journalism & Mass Communication Quarterly": {
+        "both": 3,
+        "evidence": {
+          "supported": 2,
+          "unavailable": 1
+        },
+        "leads": 3,
+        "no_proposal": 0,
+        "prefixed": 3,
+        "records": 1883,
+        "status": {
+          "lead": 3
+        },
+        "supported": 2,
+        "supported_no_index": 0,
+        "typed": 3,
+        "typed_only": 0
+      },
+      "Journalism Practice": {
+        "both": 0,
+        "evidence": {},
+        "leads": 0,
+        "no_proposal": 8,
+        "prefixed": 8,
+        "records": 1811,
+        "status": {
+          "generic": 8
+        },
+        "supported": 0,
+        "supported_no_index": 0,
+        "typed": 8,
+        "typed_only": 8
+      },
+      "Journalism Studies": {
+        "both": 0,
+        "evidence": {},
+        "leads": 0,
+        "no_proposal": 11,
+        "prefixed": 11,
+        "records": 1745,
+        "status": {
+          "generic": 11
+        },
+        "supported": 0,
+        "supported_no_index": 0,
+        "typed": 10,
+        "typed_only": 10
+      },
+      "Public Opinion Quarterly": {
+        "both": 0,
+        "evidence": {
+          "supported": 12
+        },
+        "leads": 12,
+        "no_proposal": 12,
+        "prefixed": 24,
+        "records": 1227,
+        "status": {
+          "absent": 5,
+          "generic": 7,
+          "lead": 12
+        },
+        "supported": 12,
+        "supported_no_index": 12,
+        "typed": 0,
+        "typed_only": 0
+      }
+    },
+    "overlap": {
+      "in_catalogue": 28,
+      "leads": 7,
+      "leads_among_misses": 7,
+      "missed_by_both": 13,
+      "typed": 8
+    },
+    "retrieved_candidates": 3,
+    "screen": {
+      "abstentions": 59,
+      "distinct_original_titles": 11338,
+      "leads": 72,
+      "meaning": "Unverified title leads only. Check the publisher before using any pair.",
+      "missing_titles": 0,
+      "prefixed_records": 131,
+      "records": 11921,
+      "repeated_original_titles": 61,
+      "status": {
+        "absent": 9,
+        "generic": 48,
+        "lead": 72,
+        "short": 2
+      }
+    },
+    "unique_proposed_articles": 71
+  }
+}

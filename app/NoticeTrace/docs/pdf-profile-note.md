@@ -1,0 +1,5 @@
+# Secondary restriction for the Frontiers file layout
+
+The unrestricted comparison returned five disagreements in the motivating PDFs. Four of these printed strings ended at the journal code. Such prefixes can be recognized as DOIs by the unrestricted syntax even when a line break cuts off the rest of the DOI. Preserve the unfiltered rule, counts, and all words.
+
+During acquisition of the 334 additional PDFs we saw the first response status, but have not inspected their text, geometry, document-level matches or results. For a separate sensitivity check, restrict printed words to the complete article format used across the sampled Frontiers records: 10.3389/ followed by letters a-z, a period, four digits, a period and one or more digits. Use case-folded DOI strings and full matches. Do not require that the destination has the same form. This decision is informed by the first 74 PDFs and the pre-existing XML and HTML and is not part of the initial rule. This check could exclude valid identifiers in other formats. Keep it optional. Verify printed and linked candidates on every discrepant document.

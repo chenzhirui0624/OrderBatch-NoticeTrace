@@ -1,0 +1,108 @@
+{
+  "cases": 368,
+  "conflicts": [
+    {
+      "doi": "10.3389/fpsyg.2021.717059",
+      "embedded": "10.3389/fpsyg.2019.00598",
+      "id": "D057",
+      "link": "10.3389/fphys.2021.625044",
+      "link_routes": "Crossref+MED",
+      "link_title": "different",
+      "object_routes": "no_candidate",
+      "object_title": "equal"
+    },
+    {
+      "doi": "10.3389/fphar.2022.894462",
+      "embedded": "10.3389/fphar.2021.804000",
+      "id": "M040",
+      "link": "10.3389/fphar.2019.00079",
+      "link_routes": "Crossref+MED",
+      "link_title": "different",
+      "object_routes": "no_candidate",
+      "object_title": "equal"
+    }
+  ],
+  "digests": {
+    "follow.json": "e693997f9a5a85cabec08e110a1828c2a7505ebc13601fa9c5899a52e7a47389",
+    "origins.txt": "5855326fd60f1ea233749365b30a8e73de1e82917e03011b60fe01e264a1ce19",
+    "target_titles.csv": "f29870bb16a71a68c681e0b199f72fec9b274ac9b527adf79fdd3ff1ac01ce2a",
+    "titles.json": "0ac74fec4792c3aacdeb792ee80b2b40b9fd74b026a7e4c4896f3e5dfdf4eabc"
+  },
+  "documents": 408,
+  "links": 66,
+  "new_targets": 43,
+  "queries": 331,
+  "relations": 366,
+  "summary": {
+    "challenge": {
+      "by_scheme": {
+        "doi": 144,
+        "pmid": 1
+      },
+      "documents": 180,
+      "relations": 145,
+      "scheme_changes": 0,
+      "states": {
+        "different_doi": 1,
+        "same_doi": 143,
+        "same_pmid": 1
+      },
+      "title_states": {
+        "different": 1,
+        "equal": 145
+      }
+    },
+    "frontiers": {
+      "by_scheme": {
+        "doi": 49
+      },
+      "documents": 50,
+      "relations": 49,
+      "scheme_changes": 0,
+      "states": {
+        "same_doi": 49
+      },
+      "title_states": {
+        "different": 3,
+        "equal": 46
+      }
+    },
+    "repeated": {
+      "by_scheme": {
+        "doi": 58,
+        "pubmed": 8
+      },
+      "documents": 66,
+      "relations": 66,
+      "scheme_changes": 8,
+      "states": {
+        "different_doi": 1,
+        "same_doi": 57,
+        "same_pmid": 8
+      },
+      "title_states": {
+        "different": 8,
+        "equal": 59
+      }
+    },
+    "replication": {
+      "by_scheme": {
+        "doi": 106
+      },
+      "documents": 112,
+      "relations": 106,
+      "scheme_changes": 0,
+      "states": {
+        "same_doi": 106
+      },
+      "title_states": {
+        "equal": 106
+      }
+    }
+  },
+  "title_states": {
+    "different": 12,
+    "equal": 356
+  },
+  "titles": 331
+}

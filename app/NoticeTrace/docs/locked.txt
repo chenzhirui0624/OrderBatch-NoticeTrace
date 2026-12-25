@@ -1,0 +1,4 @@
+Tue Dec 22 07:53:40 UTC 2026
+d7b016ef2f1c57bb5a74862e885a23a5fd3253c1e45250274be72a91076dfc6d  docs/frontiers-plan.md
+9db8ce7c5073da3af7737e3cb89e76759a924ca51e316c3d658eb11bfc65dd5a  src/noticetrace/leads.py
+6f75b82e43bc7a780891e6f3625372ec7f0c9436b9a1fddb90ae12863583afd9  validation/title_catalogue.py

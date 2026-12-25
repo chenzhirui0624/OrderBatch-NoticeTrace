@@ -1,0 +1,30 @@
+[
+  {
+    "digest": "4b1c57a8bc51d08175b457219d6952d3916cf45fccad6d1633aa8820a7c7799f",
+    "med_matches": 1,
+    "requested": "10.1037//0096-1523.21.4.719",
+    "returned": "10.1037/0096-1523.21.4.719",
+    "status": 200
+  },
+  {
+    "digest": null,
+    "med_matches": 0,
+    "requested": "10.1146/annurev-marine-032320-095045",
+    "returned": null,
+    "status": 404
+  },
+  {
+    "digest": "9d2a0584cfd888ae0e648d97aaae714ee474e8b5f1d28c4b497f9cbca7154584",
+    "med_matches": 1,
+    "requested": "10.1172/jci22263",
+    "returned": "10.1172/jci200522263",
+    "status": 200
+  },
+  {
+    "digest": null,
+    "med_matches": 0,
+    "requested": "10.6084/m9.figshare.7413365.v1",
+    "returned": null,
+    "status": 404
+  }
+]

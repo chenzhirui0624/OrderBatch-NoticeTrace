@@ -1,0 +1,176 @@
+{
+  "both_buttons": 22,
+  "both_fields": 58,
+  "both_links": 29,
+  "chosen": 33,
+  "counts": {
+    "comparison": {
+      "TN": 58,
+      "TP": 8
+    },
+    "flag": {
+      "label_without_typed_pair": 8,
+      "no_rule_trigger": 58
+    },
+    "html_status": {
+      "200": 66
+    },
+    "html_type": {
+      "correction": 63,
+      "erratum": 3
+    },
+    "med_equals_button": {
+      "0": 20,
+      "1": 46
+    },
+    "med_equals_object": {
+      "0": 1,
+      "1": 65
+    },
+    "med_equals_typed": {
+      "0": 8,
+      "1": 58
+    },
+    "target_state": {
+      "disjoint": 9,
+      "observed_only": 7,
+      "same": 40,
+      "unobserved": 10
+    },
+    "xml_status": {
+      "200": 66
+    },
+    "xml_type": {
+      "correction": 66
+    }
+  },
+  "different": 1,
+  "digests": {
+    "repeated/buttons.csv": "c52b18d7145959202ed6596c16832bfd5c30b63d8a90e384097715d984d70d69",
+    "repeated/fimmu.json": "c5afb1531bb611ba63b8b97b443b4c101e5d26d527f1b00b14a2ad31cc9701b4",
+    "repeated/fmed.json": "5020a23d99b87556e0a33df59316418bb88e1d484eeac813dc97401abd32fd2f",
+    "repeated/fmicb.json": "62e0bd699c9955d5fbe4ad254840e9956ade7892cda6b5757d429c6694af7426",
+    "repeated/fonc.json": "9e64fc1b80ce7d1363b6d12e9972809d0cddf4fd37952f7bf7c22ffbb9397be9",
+    "repeated/fphar.json": "b3d9d1168a85365a305e417a82a7c2a251dfd33aa62242fe5511c15c84ff8ea6",
+    "repeated/fpls.json": "efb86c32b74be57234e334cd4227f4481705b7911191563ad246cf7c46c9a5c7",
+    "repeated/ledger.json": "839c56cc79b279ea56e1c2ca287b2a599db00500125c2cb79df2f5d276837ebb",
+    "repeated/pmids.json": "31605de3d9329594576dbcf8cd23cc2273adece7040163dd79fa67991946ec1e",
+    "repeated/selection.json": "6a155ec319a7a874680530812783cdc66ea369fb1683265366cf81193367dace",
+    "repeated/xml/M001.xml": "4e36e3cc11580fc4f2b648623486d3dfd3dbefebbfe60d07eb1e9640baee902f",
+    "repeated/xml/M002.xml": "4355fdbb368075650c2b41a508cecdfaba83addbb1336d9f4ebbb840b546202d",
+    "repeated/xml/M003.xml": "430ea5178c84c309139f203ccb23491c48cc09983742ed3761476da3222a8ac7",
+    "repeated/xml/M004.xml": "ba5f3b1c2b99e91d44ed3535091758f7e33b1dd43c8b49bc646fb2608750f579",
+    "repeated/xml/M005.xml": "04b19ccb46d31bae723e7dd2d85cbf5e4cacf6560992e598ae115a962c978912",
+    "repeated/xml/M006.xml": "4271d9632718dd45a4741350399501863d829f7f7b72ddb2a7a05144b396e57f",
+    "repeated/xml/M007.xml": "9fca8fe5365fe21a4ee527ebb16ee1278d9efb8af10f6eeaf51c025e6e7dda6c",
+    "repeated/xml/M008.xml": "a9a26465d2d43298bfa73c26b3dc9ba664cabaace9e4313a96b1660175ee17be",
+    "repeated/xml/M009.xml": "322033b656e5935fd54206c3a61040624ef4e83c8dd2844458d5dbfaef3e448b",
+    "repeated/xml/M010.xml": "90d1785faad40e253ecc47bf31a0857a6d268806e9edba0f7b3d1b12c35e6e47",
+    "repeated/xml/M011.xml": "ab4041ad637ca0bd64a8731d53fa3dcffbd830439291cc9531d4cf5917d5fb51",
+    "repeated/xml/M012.xml": "36d98448dc15802a3f6a36ca5aeaf0d423d2cf9c511af13182bcb352b9ebc024",
+    "repeated/xml/M013.xml": "4f96a6f7ef0d7894806017c4c5a6efa02b0fc1154dea57591a3aa3f1345acd84",
+    "repeated/xml/M014.xml": "19ad738689483b6aebdf7a709e068fd24f7a5502fb0ea5b1d485b43fd47d7bb8",
+    "repeated/xml/M015.xml": "0455a316c98549d369e0792ba8e3a0f4e05048483f8c95bace646edcdd130204",
+    "repeated/xml/M016.xml": "b389df2e1b9173bb16d90fc1ee3171ef63a1935ccd94eda2f408a9538106a0e6",
+    "repeated/xml/M017.xml": "990734ddd2383846b80ee52cb21db7a09da6937995944f246ee09ed21585a1b0",
+    "repeated/xml/M018.xml": "ce4ae26513bb1b74d7ffd3396071f30f7229223be39cd63a2e4139fdaf24e29f",
+    "repeated/xml/M019.xml": "08cbe8df64d1d98483eff460dc2d5d7b452d63106a3428f0ed05d4720394cdd6",
+    "repeated/xml/M020.xml": "b251bbefda7dfcb5c55bed74712d83d33bf14192d2aafadc73e287c05acef93e",
+    "repeated/xml/M021.xml": "578b69aadf939603aec2aeb4587613e55f090a5471e5cef210a1d386f77e1ef6",
+    "repeated/xml/M022.xml": "3246ee40d970b3a74620f52825737fa2328e2c963f8bae76d32c1b7ae57b8f07",
+    "repeated/xml/M023.xml": "25c07b69648dcda49f33eac0b6cb8b326377fba5b5f40a0b4664d2335518f0ea",
+    "repeated/xml/M024.xml": "e6df3ced5317f0a6f848f2278e656f9361e9c30443dae87989c0e5e12b72a7d7",
+    "repeated/xml/M025.xml": "0371c6cc537a2d90761a89d0b127dc0ddb20aac8d6b566c5c5c2b2be5365722b",
+    "repeated/xml/M026.xml": "44afc425c70415b1d57569308748dc1b0715a29bbaddd9d467a243e5ad14b78e",
+    "repeated/xml/M027.xml": "851a827879892434ea293eca587039b3175f2c43e5557a2a49fecbfb9fb25c53",
+    "repeated/xml/M028.xml": "148e61ac8543b4c67be1a837e4f01bb2134142dc0745de5aded55ce9cc07f57b",
+    "repeated/xml/M029.xml": "74645498c28bb0c6fd91e5a3249b60e811be719791644c4e7fa51fa56d888599",
+    "repeated/xml/M030.xml": "729848963c5247b22a19d6f1f8fbf7429bef5390b2dc6f7e993315dbff9dac91",
+    "repeated/xml/M031.xml": "774f405ec25e9e539cc953acbd6c5bf4e9e9aa33edbab6e5c3594fa931c17933",
+    "repeated/xml/M032.xml": "6da64b1bd4b8f29fcfdeae841c558f930b9e59ca0da84d4f4a72e52f2becdf92",
+    "repeated/xml/M033.xml": "7e7a74eb58eb0242de8aab3c9c77bbb0f1d52e68e52c0e11237144f069bf85ac",
+    "repeated/xml/M034.xml": "ab141b63a8cbe682cc5cea69e1aa127e4e63be8d0a39465304e18f501dff6b8d",
+    "repeated/xml/M035.xml": "7497bb0aff73edac8710e950bf5c8de65dff9f836ec56b670b6c7009b20bd787",
+    "repeated/xml/M036.xml": "b7020678a7fbcf341687233f28f9b65125185091b42c6583475642a9ba69b76a",
+    "repeated/xml/M037.xml": "9fac413c1f0e015ba34b14ed70b03fd19efae680571516c6ee586bab307be53b",
+    "repeated/xml/M038.xml": "e4f239b71149dddaf2350269b6de5e296322d6cd6b33593a31e7ed622cf6fc16",
+    "repeated/xml/M039.xml": "017bd34a2c6d13f3e969a4868c9f9da5c63e8fa48b58c51eb33145736e111ad7",
+    "repeated/xml/M040.xml": "4c34b83cc6979cf89b5e5cfc8deba81e53d0d984a81eaef1082f94c33caffe3c",
+    "repeated/xml/M041.xml": "e50ed5498a252a1bdf3736334d82816e48e3ee3aa7e0251e0ade0e3a532070be",
+    "repeated/xml/M042.xml": "b241eda173ff58aa2fc13ccf6b68238bada9887148fc18b8d4ff7f054162f2cc",
+    "repeated/xml/M043.xml": "32ccc0d02df42db76f54ab5727e12d7dc98c120370f545f6f513453665ecdf60",
+    "repeated/xml/M044.xml": "81c77d0c5e8e2750c97513f4fa85d6796538672d5f40a940ebd1e0541ab2b904",
+    "repeated/xml/M045.xml": "d596582b024a5e7c3ccb18081edd4503f329a6cf6b1d69b2612b0bc8fab4b52c",
+    "repeated/xml/M046.xml": "02a636bcebc299dfaacdec3e563325717be491338cf362553aca76315acae23e",
+    "repeated/xml/M047.xml": "e8d252cd0e3972d3fec2ac463bbbf8343b1270691abc7ff2baf60007438ee1da",
+    "repeated/xml/M048.xml": "c2c28bc7cbf0625b108818af7d509df14120cc90ef65687950504f9f67b97294",
+    "repeated/xml/M049.xml": "b85165197b93fe48e37f0875eb75e303b820fff2f795c4ab4b0179be91d2e308",
+    "repeated/xml/M050.xml": "03cd58d2c2533d4f083673f78a81c9d6944e85279cf5ccc4a548ef8e86dbfc7f",
+    "repeated/xml/M051.xml": "3dd342e0292d6915c5902cd44ef35ade7d50fe82fa65bc057640683b6edd291e",
+    "repeated/xml/M052.xml": "6c6c38aa76f1326c82a54b5cf4b1bf25296f9e297b9f96936502ad15529f5e5f",
+    "repeated/xml/M053.xml": "7458a4dcd75eaba02cf8b2f87a3902b40b058a084e4c8a8f2be8efb7e11608ec",
+    "repeated/xml/M054.xml": "54cdfc538e8c67ce5b50ffb75721966528378cdb0ca024aca454e26d952c0e68",
+    "repeated/xml/M055.xml": "17e9c596deefadbddaa1553ace918e618d0bda4919e4ea0c6d8959eac2e5111a",
+    "repeated/xml/M056.xml": "1ec03f5dbbb8f08cdc15dd9a8f6db3bced38362870968b8325456f9d189cc99b",
+    "repeated/xml/M057.xml": "29e92d0cbea573dfa046398abd3fdd2627812966bb3e3d6ce5bad70db1af7f67",
+    "repeated/xml/M058.xml": "2cee60fc3bc27b49db48e63b51485ad09141f4bd6bc899ec690aa2e445ad153b",
+    "repeated/xml/M059.xml": "8e5ddec2f8b2e5c86c4ce25429c4285247bc675dc5eb6b9a6f46555ee4d5aac2",
+    "repeated/xml/M060.xml": "92bfd4308a324523f512faecc8938b7d0b4cca40beab29b5485a81b8f1c2fada",
+    "repeated/xml/M061.xml": "7f52705951d588f54808d367ab5fae67de84eee11c82ee038afd50af688a1d5a",
+    "repeated/xml/M062.xml": "4a18f19f3d675f45f96b3203795fda9deebbe57ce2de7e035def076db17aa57b",
+    "repeated/xml/M063.xml": "4b7d4eb24f33a11f957cb6fde0c8e9833df2153421f52c333dd48726f5992706",
+    "repeated/xml/M064.xml": "a3640dc927e6dc8ab16f65835e19a54d03a0a5f21837ceb579d46fc0eefe738b",
+    "repeated/xml/M065.xml": "e0b8aaf32327389ac762f287426d582d8109e45c1d15f021e694ca6a21dcca3d",
+    "repeated/xml/M066.xml": "eda14159a614f9714bea942bdc7e9bb54e309b07781692ab52b3eb7e7f9546e4",
+    "technical/repeated.json": "0d3282ece4e5852814b988569d97aea1ef61b8ab59eb65371a75b4df9ff36f2e"
+  },
+  "distinct_dois": 33,
+  "duplicates": 0,
+  "eligible": 33,
+  "id_states": {
+    "different_doi": 1,
+    "embedded_only": 8,
+    "same_doi": 57
+  },
+  "journals": {
+    "fimmu": {
+      "documents": 10,
+      "records": 841
+    },
+    "fmed": {
+      "documents": 0,
+      "records": 271
+    },
+    "fmicb": {
+      "documents": 18,
+      "records": 619
+    },
+    "fonc": {
+      "documents": 6,
+      "records": 597
+    },
+    "fphar": {
+      "documents": 22,
+      "records": 584
+    },
+    "fpls": {
+      "documents": 10,
+      "records": 433
+    }
+  },
+  "links": 58,
+  "missing": 13,
+  "notices": 66,
+  "overlap_articles": 2,
+  "overlap_documents": 2,
+  "overlap_groups": {
+    "published_sample": {
+      "articles": 2,
+      "documents": 2
+    }
+  },
+  "pmids": 3299,
+  "records": 3345,
+  "relations": 66,
+  "via": 8
+}

@@ -1,0 +1,2 @@
+8b8c7d616b99b62dec79a52208205d21a6624bc70e109d4a30374fa76ffcf1bf  docs/pathways-plan.md
+8016eaaeba7f71cb070799fa727b1d7ef445f1e9e1cc8f6cb42220e8befa4ba7  docs/pdf-plan.md

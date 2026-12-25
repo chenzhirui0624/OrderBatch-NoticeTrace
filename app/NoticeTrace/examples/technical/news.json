@@ -1,0 +1,19 @@
+{
+  "engine": "159.0.4402.72",
+  "playwright": "1.59.1",
+  "rows": [
+    {
+      "key": "LS",
+      "sha256": "9fea7d59f248b5ab65dec52d8ffb9263d53a412f6f6f950f52bcb9946d2ea16a",
+      "state": "parsed",
+      "update": "2024-12-19T21:24:17Z",
+      "editor_note": 1,
+      "first_notice": 2,
+      "second_notice": 0,
+      "original": 1,
+      "ref_comparison": 1,
+      "estimate": 1,
+      "revised_estimate": 0
+    }
+  ]
+}

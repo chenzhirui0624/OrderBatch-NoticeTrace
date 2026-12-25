@@ -1,0 +1,6 @@
+{
+  "keys": ["A","B","C"],
+  "weights": [1,9,1],
+  "cached": [["B"]],
+  "count": 3, "setup": 0, "slack": 2
+}

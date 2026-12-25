@@ -1,0 +1,16 @@
+{
+  "byline": "John Spevacek",
+  "doi": "10.1016/j.chemosphere.2024.143319",
+  "failed_request": {
+    "http_status": 403,
+    "recorded_utc": "2026-12-22T09:26:32+00:00",
+    "sha256": "d774aa9fb27ee2ed89a3ec4485c6791fa78857f29fdcdf9aec7ed562f366d3a3"
+  },
+  "inspection": "Indexed publisher page viewed on 22 December 2026 UTC. The report link points to the original ScienceDirect PII. The separate local request returned HTTP 403. No raw article is redistributed.",
+  "outlet": "Plastics Today",
+  "pii": "S0045653524022173",
+  "published": "2025-07-09",
+  "sampling": "Purposive counterexample located by searching on the two estimates. Include one mention of each value in the numerical contrasts. Repeated mentions are omitted. The two outlets discuss the same paper and cannot serve as independent replications.",
+  "scope": "A textual comparison, not an inference that someone reviewed or acted on a notice, or a risk assessment. Edition dates denote a stated publication or update date, not a retrieved historical version.",
+  "url": "https://www.plasticstoday.com/materials/black-plastic-fearmongers-won-t-be-silenced-even-though-the-math-doesn-t-add-up"
+}

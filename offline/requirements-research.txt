@@ -1,0 +1,5 @@
+python-docx==1.2.0
+pypdf==6.21.4
+Pillow==13.0.0
+matplotlib==3.10.6
+openpyxl==3.1.5

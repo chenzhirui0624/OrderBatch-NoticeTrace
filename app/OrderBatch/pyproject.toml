@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orderbatch"
+version = "0.1.1"
+description = "Exact ordered batch planning with a bounded number of reusable groups"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+ordergz-read = "orderbatch.reader:main"
+
+[tool.setuptools]
+packages = ["orderbatch"]
+
+[tool.ruff]
+line-length = 92
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

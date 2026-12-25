@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.csv -text
+*.xml -text
+paper/fonts/*-LICENSE.txt -text
+*.ttf -text

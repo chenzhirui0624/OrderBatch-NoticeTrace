@@ -1,0 +1,351 @@
+{
+  "calendar": {
+    "counts": {
+      "cr_article": {
+        "absent": 97,
+        "match": 749
+      },
+      "cr_notice": {
+        "absent": 96,
+        "match": 749,
+        "other_target": 1
+      },
+      "epmc_article": {
+        "match": 846
+      },
+      "epmc_notice": {
+        "match": 846
+      },
+      "pair_class": {
+        "both": 749,
+        "neither": 97
+      }
+    },
+    "distinct_journal_abbreviations": 468,
+    "excluded_notices": 12,
+    "n_pairs": 846,
+    "paired_cr_assessable": 846,
+    "paired_epmc_matches": 846
+  },
+  "candidate_recheck": {
+    "counts": {
+      "cr_article": {
+        "absent": 4,
+        "match": 7
+      },
+      "cr_notice": {
+        "absent": 4,
+        "match": 7
+      },
+      "epmc_article": {
+        "absent": 1,
+        "unresolved": 10
+      },
+      "epmc_notice": {
+        "absent": 1,
+        "unresolved": 10
+      },
+      "pair_class": {
+        "both": 7,
+        "neither": 4
+      }
+    },
+    "distinct_journal_abbreviations": 6,
+    "excluded_notices": 0,
+    "n_pairs": 11,
+    "paired_cr_assessable": 11,
+    "paired_epmc_matches": 0
+  },
+  "crossref_dois": 1701,
+  "crossref_urls": 48,
+  "discovery": {
+    "calendar_overlap": 1,
+    "discovered_calendar_overlap": 4,
+    "extra_updates": 2,
+    "pairs": 41,
+    "reference_recovered": 31,
+    "reference_recovered_sources": {
+      "Crossref": 3,
+      "Crossref+MED": 28
+    },
+    "reference_total": 32,
+    "seed_dois": 37,
+    "sources": {
+      "Crossref": 4,
+      "Crossref+MED": 36,
+      "MED": 1
+    },
+    "without_candidate": 3
+  },
+  "input_sha256": {
+    "calendar2024.json": "26b16052f4dd2b638245c23fe1f46aae0f7ffb588364146b6cf0eb86c4bcb37d",
+    "candidates.csv": "0295883702adcfe0ed8bb1c1f4fa0c9ada9b0e160014bde69545769b10f7a782",
+    "candidates.json": "c8d7f02c66fdcef6c72167489cf04fc3e899da54255ca346f1578e9020a16f0e",
+    "external.csv": "73f6eadea076e27386c8ba87091cb036cee8b9b98579ea06be1ee1d46d021c40",
+    "external.json": "3f17b37f6fba782dc50ea0c2d8b48fc8e1d22559a3e6360f2324160c7a8d52f6",
+    "follow.json": "7234a68cbe7602c9ab1e26c744186c480a162deef5c4a063e624ed8635f629e3",
+    "may2024.json": "646984fdfa533da2e8472cc2a5929c9e6f03dc72f93647819dc9f363d3b99862",
+    "publisher_anchors.json": "639115f2d5f48589d0f1c1d3dfb48b8a9e81c99e36798bfe653c4a7e833cc27d",
+    "publisher_review.csv": "79ff327d77590cd8bf2141e66f4492779f25c384830b1d0d1ade8af1cdd1358b",
+    "pubmed_calendar.json": "f0c82267560b4a7cf9b117a0b5e3c26be7b4ed51c62b9008c5173aa0ae052817",
+    "seeds.txt": "7b64ebbfe195792a2c50571e0ac55580c0e5ceda9155d33f7b0070935dd973e9"
+  },
+  "matched_pilot_records": 221,
+  "months": [
+    {
+      "both": 5,
+      "month": "2024-01",
+      "notices": 6,
+      "pairs": 6,
+      "unpaired": 0
+    },
+    {
+      "both": 101,
+      "month": "2024-02",
+      "notices": 109,
+      "pairs": 107,
+      "unpaired": 2
+    },
+    {
+      "both": 81,
+      "month": "2024-03",
+      "notices": 99,
+      "pairs": 98,
+      "unpaired": 1
+    },
+    {
+      "both": 24,
+      "month": "2024-04",
+      "notices": 25,
+      "pairs": 25,
+      "unpaired": 0
+    },
+    {
+      "both": 97,
+      "month": "2024-05",
+      "notices": 111,
+      "pairs": 110,
+      "unpaired": 1
+    },
+    {
+      "both": 86,
+      "month": "2024-06",
+      "notices": 105,
+      "pairs": 100,
+      "unpaired": 6
+    },
+    {
+      "both": 18,
+      "month": "2024-07",
+      "notices": 18,
+      "pairs": 18,
+      "unpaired": 0
+    },
+    {
+      "both": 75,
+      "month": "2024-08",
+      "notices": 85,
+      "pairs": 84,
+      "unpaired": 1
+    },
+    {
+      "both": 45,
+      "month": "2024-09",
+      "notices": 49,
+      "pairs": 50,
+      "unpaired": 0
+    },
+    {
+      "both": 46,
+      "month": "2024-10",
+      "notices": 59,
+      "pairs": 59,
+      "unpaired": 0
+    },
+    {
+      "both": 105,
+      "month": "2024-11",
+      "notices": 115,
+      "pairs": 116,
+      "unpaired": 0
+    },
+    {
+      "both": 66,
+      "month": "2024-12",
+      "notices": 74,
+      "pairs": 73,
+      "unpaired": 1
+    }
+  ],
+  "rules": {
+    "article": {
+      "any_target": 749,
+      "any_type": 749,
+      "assessable": 846,
+      "first": 728,
+      "literal": 489,
+      "multiple_targets": 37,
+      "other_target_only": 0,
+      "standard": 749,
+      "with_addendum": 749
+    },
+    "notice": {
+      "any_target": 750,
+      "any_type": 749,
+      "assessable": 846,
+      "first": 747,
+      "literal": 488,
+      "multiple_targets": 5,
+      "other_target_only": 1,
+      "standard": 749,
+      "with_addendum": 749
+    }
+  },
+  "unique_paired_notices": 843,
+  "unlinked": {
+    "agreement": 6,
+    "crossref_only": 1,
+    "no_hint": 1,
+    "xml_only": 4
+  },
+  "web": {
+    "all": {
+      "a": {
+        "direct": 6,
+        "indexed": 5,
+        "indirect": 8,
+        "not_seen": 4,
+        "unknown": 3
+      },
+      "anchor_both": 9,
+      "anchor_either": 13,
+      "direct_both": 6,
+      "direct_either": 8,
+      "directions": 52,
+      "evidence": {
+        "direct": 14,
+        "indexed": 8,
+        "indirect": 22,
+        "mention": 1,
+        "not_seen": 4,
+        "unknown": 3
+      },
+      "n": {
+        "direct": 8,
+        "indexed": 3,
+        "indirect": 14,
+        "mention": 1
+      },
+      "pairs": 26
+    },
+    "by_crossref": {
+      "both": {
+        "a": {
+          "direct": 5,
+          "indexed": 3,
+          "indirect": 3,
+          "not_seen": 1,
+          "unknown": 1
+        },
+        "anchor_both": 6,
+        "anchor_either": 8,
+        "direct_both": 5,
+        "direct_either": 5,
+        "directions": 26,
+        "evidence": {
+          "direct": 10,
+          "indexed": 4,
+          "indirect": 10,
+          "not_seen": 1,
+          "unknown": 1
+        },
+        "n": {
+          "direct": 5,
+          "indexed": 1,
+          "indirect": 7
+        },
+        "pairs": 13
+      },
+      "neither": {
+        "a": {
+          "direct": 1,
+          "indexed": 2,
+          "indirect": 5,
+          "not_seen": 3,
+          "unknown": 2
+        },
+        "anchor_both": 3,
+        "anchor_either": 5,
+        "direct_both": 1,
+        "direct_either": 3,
+        "directions": 26,
+        "evidence": {
+          "direct": 4,
+          "indexed": 4,
+          "indirect": 12,
+          "mention": 1,
+          "not_seen": 3,
+          "unknown": 2
+        },
+        "n": {
+          "direct": 3,
+          "indexed": 2,
+          "indirect": 7,
+          "mention": 1
+        },
+        "pairs": 13
+      }
+    }
+  },
+  "xml": {
+    "all_target_med_reverse_links": 880,
+    "all_target_pubmed_reverse_links": 880,
+    "doi_comparison": {
+      "singleton_match": 1701
+    },
+    "link_set_disagreements": {
+      "ErratumFor": [],
+      "ErratumIn": []
+    },
+    "med_notices_without_pmid_link": [
+      "38323565",
+      "38389901",
+      "38450001",
+      "38745876",
+      "39038238",
+      "39156142",
+      "39156156",
+      "39156161",
+      "39156166",
+      "39156167",
+      "39156168",
+      "39744149"
+    ],
+    "med_pairs_with_both_pubmed_links": 846,
+    "med_pairs_with_med_reverse": 846,
+    "med_pairs_with_pubmed_forward": 846,
+    "med_pairs_with_pubmed_reverse": 846,
+    "med_unique_pairs": 846,
+    "notices": 855,
+    "pubmed_notices_without_pmid_link": [
+      "38323565",
+      "38389901",
+      "38450001",
+      "38745876",
+      "39038238",
+      "39156142",
+      "39156156",
+      "39156161",
+      "39156166",
+      "39156167",
+      "39156168",
+      "39744149"
+    ],
+    "pubmed_relationships_without_pmid": {
+      "ErratumFor": 10,
+      "ErratumIn": 0
+    },
+    "records": 1701,
+    "targets": 846
+  }
+}

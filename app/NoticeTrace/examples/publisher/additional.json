@@ -1,0 +1,70 @@
+[
+  {
+    "article_doi": "10.1371/journal.pgph.0003767",
+    "hrefs": [
+      "info:doi/10.1371/journal.pgph.0003767"
+    ],
+    "notice_date": "2025-08-12",
+    "notice_doi": "10.1371/journal.pgph.0005057",
+    "sha256": "8a066e75037f6613fa4e2319e5cec353bd32c6ff092193042e321d9e24df0ea5",
+    "state": "included",
+    "status": 200,
+    "targets": [
+      "10.1371/journal.pgph.0003767"
+    ],
+    "time": "2026-12-22T05:38:16+00:00",
+    "url": "https://journals.plos.org/globalpublichealth/article/file?id=10.1371/journal.pgph.0005057&type=manuscript",
+    "via": "Crossref;MED"
+  },
+  {
+    "article_doi": "10.7554/elife.00049",
+    "hrefs": [
+      "10.7554/eLife.00049"
+    ],
+    "notice_date": "2014-11-20",
+    "notice_doi": "10.7554/elife.05570",
+    "sha256": "e7ac5db08296ac96f2dc65ae1564aa10b0d3533c802fdd3c5ce8f3f4ffa88ca2",
+    "state": "included",
+    "status": 200,
+    "targets": [
+      "10.7554/elife.00049"
+    ],
+    "time": "2026-12-22T05:38:21+00:00",
+    "url": "https://cdn.elifesciences.org/articles/05570/elife-05570-v1.xml",
+    "via": "Crossref"
+  },
+  {
+    "article_doi": "10.7554/elife.09457",
+    "hrefs": [
+      "10.7554/eLife.09457"
+    ],
+    "notice_date": "2015-10-09",
+    "notice_doi": "10.7554/elife.11988",
+    "sha256": "ed84f418038b25fd5ecf05e9d4d840f93d780c772e46eb937ee5a8cb130c0dba",
+    "state": "included",
+    "status": 200,
+    "targets": [
+      "10.7554/elife.09457"
+    ],
+    "time": "2026-12-22T05:38:26+00:00",
+    "url": "https://cdn.elifesciences.org/articles/11988/elife-11988-v1.xml",
+    "via": "Crossref;MED"
+  },
+  {
+    "article_doi": "10.7554/elife.45051",
+    "hrefs": [
+      "10.7554/eLife.45051"
+    ],
+    "notice_date": "2019-08-12",
+    "notice_doi": "10.7554/elife.50980",
+    "sha256": "bc45c610d8ce4146e2faf9b605d42cfb8ae6c34916c097f454bfecd323072c90",
+    "state": "included",
+    "status": 200,
+    "targets": [
+      "10.7554/elife.45051"
+    ],
+    "time": "2026-12-22T05:38:31+00:00",
+    "url": "https://cdn.elifesciences.org/articles/50980/elife-50980-v1.xml",
+    "via": "Crossref;MED"
+  }
+]

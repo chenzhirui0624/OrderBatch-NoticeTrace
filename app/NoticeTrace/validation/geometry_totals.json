@@ -1,0 +1,498 @@
+{
+  "334": {
+    "all": {
+      "assessable_documents": 307,
+      "assessable_words": 328,
+      "by_frame": {
+        "challenge": {
+          "assessed": 191,
+          "conflicts": 0,
+          "counts": {
+            "same": 191
+          },
+          "documents": 172,
+          "words": 191
+        },
+        "frontiers": {
+          "assessed": 29,
+          "conflicts": 0,
+          "counts": {
+            "same": 29,
+            "unobserved": 10
+          },
+          "documents": 29,
+          "words": 39
+        },
+        "replication": {
+          "assessed": 108,
+          "conflicts": 2,
+          "counts": {
+            "different": 2,
+            "same": 106
+          },
+          "documents": 106,
+          "words": 108
+        }
+      },
+      "counts": {
+        "different": 2,
+        "same": 326,
+        "unobserved": 10
+      },
+      "documents": 334,
+      "documents_to_check": 2,
+      "files_with_words": 317,
+      "in_profile": 338,
+      "non_self": 338,
+      "pertinent": {
+        "assessed": 299,
+        "conflicts": 1,
+        "counts": {
+          "different": 1,
+          "same": 298,
+          "unobserved": 7
+        },
+        "documents": 297,
+        "words": 306
+      },
+      "profile": "all",
+      "statuses": {
+        "read": 333,
+        "unsupported": 1
+      }
+    },
+    "disagreements": [
+      {
+        "centre_x": "523.130999",
+        "centre_y": "432.795735",
+        "destinations": "10.3389/feduc.2020.634597",
+        "document_doi": "10.3389/feduc.2020.634597",
+        "file": "R006.pdf",
+        "in_profile": "no",
+        "overlays": [
+          {
+            "box": [
+              496.403,
+              427.862,
+              549.921,
+              437.33
+            ],
+            "doi": "10.3389/feduc.2020.634597"
+          }
+        ],
+        "page": "1",
+        "printed": "10.3389/feduc",
+        "state": "different",
+        "word": "3",
+        "word_box": [
+          496.398237,
+          428.210137,
+          549.863762,
+          437.381334
+        ]
+      },
+      {
+        "centre_x": "523.133839",
+        "centre_y": "400.140736",
+        "destinations": "10.3389/feduc.2021.699785",
+        "document_doi": "10.3389/feduc.2021.772114",
+        "file": "R010.pdf",
+        "in_profile": "no",
+        "overlays": [
+          {
+            "box": [
+              496.403,
+              395.207,
+              549.921,
+              404.675
+            ],
+            "doi": "10.3389/feduc.2021.699785"
+          }
+        ],
+        "page": "1",
+        "printed": "10.3389/feduc",
+        "state": "different",
+        "word": "2",
+        "word_box": [
+          496.401076,
+          395.555137,
+          549.866602,
+          404.726334
+        ]
+      }
+    ],
+    "frontiers": {
+      "assessable_documents": 302,
+      "assessable_words": 308,
+      "by_frame": {
+        "challenge": {
+          "assessed": 177,
+          "conflicts": 0,
+          "counts": {
+            "same": 177
+          },
+          "documents": 171,
+          "words": 177
+        },
+        "frontiers": {
+          "assessed": 29,
+          "conflicts": 0,
+          "counts": {
+            "same": 29,
+            "unobserved": 7
+          },
+          "documents": 29,
+          "words": 36
+        },
+        "replication": {
+          "assessed": 102,
+          "conflicts": 0,
+          "counts": {
+            "same": 102
+          },
+          "documents": 102,
+          "words": 102
+        }
+      },
+      "counts": {
+        "same": 308,
+        "unobserved": 7
+      },
+      "documents": 334,
+      "documents_to_check": 0,
+      "files_with_words": 309,
+      "in_profile": 315,
+      "non_self": 338,
+      "pertinent": {
+        "assessed": 298,
+        "conflicts": 0,
+        "counts": {
+          "same": 298,
+          "unobserved": 7
+        },
+        "documents": 296,
+        "words": 305
+      },
+      "profile": "frontiers",
+      "statuses": {
+        "read": 333,
+        "unsupported": 1
+      }
+    },
+    "retried": 5,
+    "versions": {
+      "poppler": "pdftotext version 26.11.0",
+      "pypdf": "6.21.4"
+    }
+  },
+  "74": {
+    "all": {
+      "assessable_documents": 63,
+      "assessable_words": 67,
+      "by_frame": {
+        "challenge": {
+          "assessed": 3,
+          "conflicts": 0,
+          "counts": {
+            "same": 3
+          },
+          "documents": 3,
+          "words": 3
+        },
+        "frontiers": {
+          "assessed": 5,
+          "conflicts": 1,
+          "counts": {
+            "different": 1,
+            "same": 4
+          },
+          "documents": 3,
+          "words": 5
+        },
+        "repeated": {
+          "assessed": 57,
+          "conflicts": 4,
+          "counts": {
+            "different": 4,
+            "same": 53,
+            "unobserved": 1
+          },
+          "documents": 55,
+          "words": 58
+        },
+        "replication": {
+          "assessed": 2,
+          "conflicts": 0,
+          "counts": {
+            "same": 2
+          },
+          "documents": 2,
+          "words": 2
+        }
+      },
+      "counts": {
+        "different": 5,
+        "same": 62,
+        "unobserved": 1
+      },
+      "documents": 74,
+      "documents_to_check": 5,
+      "files_with_words": 64,
+      "in_profile": 68,
+      "non_self": 68,
+      "pertinent": {
+        "assessed": 64,
+        "conflicts": 5,
+        "counts": {
+          "different": 5,
+          "same": 59,
+          "unobserved": 1
+        },
+        "documents": 63,
+        "words": 65
+      },
+      "profile": "all",
+      "statuses": {
+        "read": 74
+      }
+    },
+    "disagreements": [
+      {
+        "centre_x": "520.267012",
+        "centre_y": "407.624136",
+        "destinations": "10.3389/fcomm.2021.660917",
+        "document_doi": "10.3389/fcomm.2021.748991",
+        "file": "F006.pdf",
+        "in_profile": "no",
+        "overlays": [
+          {
+            "box": [
+              490.677,
+              402.634,
+              549.921,
+              412.101
+            ],
+            "doi": "10.3389/fcomm.2021.660917"
+          }
+        ],
+        "page": "1",
+        "printed": "10.3389/fcomm",
+        "state": "different",
+        "word": "3",
+        "word_box": [
+          490.67594,
+          403.038537,
+          549.858084,
+          412.209734
+        ]
+      },
+      {
+        "centre_x": "515.979548",
+        "centre_y": "480.304348",
+        "destinations": "10.3389/fphar.2019.00079",
+        "document_doi": "10.3389/fphar.2020.617329",
+        "file": "M036.pdf",
+        "in_profile": "no",
+        "overlays": [
+          {
+            "box": [
+              496.006,
+              475.371,
+              549.921,
+              484.838
+            ],
+            "doi": "10.3389/fphar.2019.00079"
+          }
+        ],
+        "page": "1",
+        "printed": "10.3389/fphar",
+        "state": "different",
+        "word": "3",
+        "word_box": [
+          482.110477,
+          475.718749,
+          549.848619,
+          484.889946
+        ]
+      },
+      {
+        "centre_x": "264.765402",
+        "centre_y": "491.813302",
+        "destinations": "10.3389/fphar.2019.00079",
+        "document_doi": "10.3389/fphar.2022.894462",
+        "file": "M040.pdf",
+        "in_profile": "yes",
+        "overlays": [
+          {
+            "box": [
+              221.556,
+              486.823,
+              321.959,
+              496.29
+            ],
+            "doi": "10.3389/fphar.2019.00079"
+          }
+        ],
+        "page": "1",
+        "printed": "10.3389/fphar.2021.804000",
+        "state": "different",
+        "word": "3",
+        "word_box": [
+          207.665471,
+          487.227703,
+          321.865334,
+          496.3989
+        ]
+      },
+      {
+        "centre_x": "497.328036",
+        "centre_y": "567.534873",
+        "destinations": "10.3389/fphar.2020.567238",
+        "document_doi": "10.3389/fphar.2024.1452605",
+        "file": "M052.pdf",
+        "in_profile": "no",
+        "overlays": [
+          {
+            "box": [
+              474.348999,
+              563.981018,
+              520.327026,
+              570.955017
+            ],
+            "doi": "10.3389/fphar.2020.567238"
+          }
+        ],
+        "page": "1",
+        "printed": "10.3389/fphar",
+        "state": "different",
+        "word": "3",
+        "word_box": [
+          474.349714,
+          564.351333,
+          520.306358,
+          570.718413
+        ]
+      },
+      {
+        "centre_x": "497.328036",
+        "centre_y": "567.534873",
+        "destinations": "10.3389/fphar.2020.567238",
+        "document_doi": "10.3389/fphar.2025.1499242",
+        "file": "M054.pdf",
+        "in_profile": "no",
+        "overlays": [
+          {
+            "box": [
+              474.348999,
+              563.981018,
+              520.327026,
+              570.955017
+            ],
+            "doi": "10.3389/fphar.2020.567238"
+          }
+        ],
+        "page": "1",
+        "printed": "10.3389/fphar",
+        "state": "different",
+        "word": "3",
+        "word_box": [
+          474.349714,
+          564.351333,
+          520.306358,
+          570.718413
+        ]
+      }
+    ],
+    "frontiers": {
+      "assessable_documents": 60,
+      "assessable_words": 61,
+      "by_frame": {
+        "challenge": {
+          "assessed": 3,
+          "conflicts": 0,
+          "counts": {
+            "same": 3
+          },
+          "documents": 3,
+          "words": 3
+        },
+        "frontiers": {
+          "assessed": 4,
+          "conflicts": 0,
+          "counts": {
+            "same": 4
+          },
+          "documents": 3,
+          "words": 4
+        },
+        "repeated": {
+          "assessed": 52,
+          "conflicts": 1,
+          "counts": {
+            "different": 1,
+            "same": 51,
+            "unobserved": 1
+          },
+          "documents": 52,
+          "words": 53
+        },
+        "replication": {
+          "assessed": 2,
+          "conflicts": 0,
+          "counts": {
+            "same": 2
+          },
+          "documents": 2,
+          "words": 2
+        }
+      },
+      "counts": {
+        "different": 1,
+        "same": 60,
+        "unobserved": 1
+      },
+      "documents": 74,
+      "documents_to_check": 1,
+      "files_with_words": 61,
+      "in_profile": 62,
+      "non_self": 68,
+      "pertinent": {
+        "assessed": 60,
+        "conflicts": 1,
+        "counts": {
+          "different": 1,
+          "same": 59,
+          "unobserved": 1
+        },
+        "documents": 60,
+        "words": 61
+      },
+      "profile": "frontiers",
+      "statuses": {
+        "read": 74
+      }
+    },
+    "retried": 1,
+    "versions": {
+      "poppler": "pdftotext version 26.11.0",
+      "pypdf": "6.21.4"
+    }
+  },
+  "digests": {
+    "geometry_334.json": "c20428c8aa202d468d6baedac9f3c32d9c4632eaa629607881dc3f5c0b42a8e6",
+    "geometry_74.json": "f8085e8856de92a8549743cb9b5d04fb7737343bdbe032baaa9ab6c31dd80c2b",
+    "pdf.json": "bde0f0a8da3b6ecd466f116ce5dae6bffe399e8e19b69ea8a3c315925e75952a"
+  },
+  "pdf": {
+    "multiple": {
+      "glyph_test": 66,
+      "pypdf": 58,
+      "uri": 65
+    },
+    "other": {
+      "glyph_test": 8,
+      "pypdf": 7,
+      "uri": 8
+    }
+  }
+}

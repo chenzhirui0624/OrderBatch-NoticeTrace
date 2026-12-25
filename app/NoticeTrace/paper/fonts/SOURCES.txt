@@ -1,0 +1,14 @@
+The diagrams use two static optical instances of Inter (SIL OFL 1.1) with
+family name NT Report Sans, exported using fontTools at optical size 27
+and weights 420 and 625. All outlines come from the Inter variable font.
+https://github.com/google/fonts/tree/main/ofl/inter
+
+The fixed-width labels use unmodified IBM Plex Mono Medium (SIL OFL 1.1).
+https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+
+The license text for each font is provided alongside the files. These
+licenses apply to the typefaces, independently of the NoticeTrace code.
+
+Upstream accessions by SHA-256
+29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031  Inter.ttf
+a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755  PlexMono.ttf

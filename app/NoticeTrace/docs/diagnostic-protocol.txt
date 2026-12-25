@@ -1,0 +1,5 @@
+Tue Dec 22 08:29:52 UTC 2026
+c016c31ebcbac0e0a9d6708a3766355f0e8bf8740c4d7ddc538a1e59dd2befc3  docs/diagnostic-plan.md
+55627cad55b4be42df86fa7f3d7d591bd54318928b865c40f8137ca866ee8b29  src/noticetrace/jats.py
+a15aa4041ef9ffabd90cc58eb23b49decb763cacdf1d46cbed9b785368c167fb  src/noticetrace/genres.py
+9db8ce7c5073da3af7737e3cb89e76759a924ca51e316c3d658eb11bfc65dd5a  src/noticetrace/leads.py

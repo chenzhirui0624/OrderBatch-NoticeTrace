@@ -1,0 +1,47 @@
+name: Offline checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.9', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install .
+      - run: python -m unittest discover -s tests
+      - run: python validation/pubmed_check.py
+      - run: python validation/verify.py
+      - run: noticetrace audit examples/may2024.json --out out
+      - run: python validation/verify_v2.py
+      - run: noticetrace review examples/calendar2024.json examples/publisher_review.csv --out publisher
+      - run: python validation/verify_v3.py
+      - run: python validation/title_check.py
+      - run: python validation/closed_titles.py
+      - run: python validation/compare_citecheck.py
+      - run: python validation/verify_v4.py
+      - run: python validation/extra_checks.py
+      - run: python validation/repeat_check.py
+      - run: python validation/pathways_check.py
+      - run: python validation/geometry_check.py
+      - run: python validation/line_check.py
+      - run: python validation/digest_check.py
+      - run: python validation/phrase_check.py
+      - run: python validation/visibility_check.py
+      - run: python validation/portability.py
+      - run: python validation/sql_check.py
+      - run: python validation/visual_check.py
+      - run: python validation/status_check.py
+      - run: python validation/prompt_check.py
+      - run: python validation/mentions_check.py
+      - run: python validation/passage_check.py
+      - run: python validation/section_check.py
+      - run: python validation/primer_check.py
+      - run: python validation/value_check.py
+      - run: python validation/reproduce_paper.py --out displays
+      - run: python validation/replay.py --out out-archive

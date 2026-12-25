@@ -1,0 +1,181 @@
+{
+  "crossref": {
+    "10.1016/j.chemosphere.2024.143319": {
+      "DOI": "10.1016/j.chemosphere.2024.143319",
+      "sha256": "d77f4f74e300eac50efd38c522840604eebd05772b8eed383843a9a88e035afc",
+      "status": 200,
+      "time": "2026-12-22T07:51:57+00:00",
+      "update-to": [],
+      "updated-by": [
+        {
+          "DOI": "10.1016/j.chemosphere.2024.143903",
+          "source": "publisher",
+          "type": "erratum"
+        },
+        {
+          "DOI": "10.1016/j.chemosphere.2025.144552",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1016%2Fj.chemosphere.2024.143319&rows=1&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1016/j.chemosphere.2024.143903": {
+      "DOI": "10.1016/j.chemosphere.2024.143903",
+      "sha256": "154cce00aec6a08db628486532e57457a002682b4322f9c8e9c2d6f8aa3a49c9",
+      "status": 200,
+      "time": "2026-12-22T07:52:18+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.chemosphere.2024.143319",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1016%2Fj.chemosphere.2024.143903%2Cdoi%3A10.1016%2Fj.chemosphere.2025.144552&rows=2&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1016/j.chemosphere.2025.144552": {
+      "DOI": "10.1016/j.chemosphere.2025.144552",
+      "sha256": "154cce00aec6a08db628486532e57457a002682b4322f9c8e9c2d6f8aa3a49c9",
+      "status": 200,
+      "time": "2026-12-22T07:52:18+00:00",
+      "update-to": [
+        {
+          "DOI": "10.1016/j.chemosphere.2024.143319",
+          "source": "publisher",
+          "type": "erratum"
+        }
+      ],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1016%2Fj.chemosphere.2024.143903%2Cdoi%3A10.1016%2Fj.chemosphere.2025.144552&rows=2&select=DOI%2Cupdated-by%2Cupdate-to"
+    }
+  },
+  "discovery": [
+    {
+      "article_doi": "10.1016/j.chemosphere.2024.143319",
+      "notice_doi": "10.1016/j.chemosphere.2024.143903",
+      "via": [
+        "Crossref",
+        "MED"
+      ]
+    },
+    {
+      "article_doi": "10.1016/j.chemosphere.2024.143319",
+      "notice_doi": "10.1016/j.chemosphere.2025.144552",
+      "via": [
+        "Crossref",
+        "MED"
+      ]
+    }
+  ],
+  "med": {
+    "39271080": {
+      "date": "2024-09-11",
+      "doi": "10.1016/j.chemosphere.2024.143319",
+      "journal": "Chemosphere",
+      "pmid": "39271080",
+      "relations": [
+        {
+          "id": "39675991",
+          "source": "MED",
+          "type": "Erratum in"
+        },
+        {
+          "id": "40610250",
+          "source": "MED",
+          "type": "Erratum in"
+        }
+      ]
+    },
+    "39675991": {
+      "date": "2024-12-15",
+      "doi": "10.1016/j.chemosphere.2024.143903",
+      "journal": "Chemosphere",
+      "pmid": "39675991",
+      "relations": [
+        {
+          "id": "39271080",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    },
+    "40610250": {
+      "date": "2025-07-03",
+      "doi": "10.1016/j.chemosphere.2025.144552",
+      "journal": "Chemosphere",
+      "pmid": "40610250",
+      "relations": [
+        {
+          "id": "39271080",
+          "source": "MED",
+          "type": "Erratum for"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "first_utc": "2026-12-22T07:51:51+00:00",
+    "mode": "pairs",
+    "n_notices": 2,
+    "origin": "article_doi",
+    "query": "Original study in a news story with an editorial update",
+    "retrieved_utc": "2026-12-22T07:52:18+00:00",
+    "seed_count": 1
+  },
+  "pairs": [
+    [
+      "10.1016/j.chemosphere.2024.143319",
+      "10.1016/j.chemosphere.2024.143903"
+    ],
+    [
+      "10.1016/j.chemosphere.2024.143319",
+      "10.1016/j.chemosphere.2025.144552"
+    ]
+  ],
+  "requests": [
+    {
+      "hit_count": 1,
+      "page_records": 1,
+      "sha256": "4c9fa8a4dbb4d79f920ee0586f24c2f7229543eef6b4a3962250e92444bf9734",
+      "status": 200,
+      "time": "2026-12-22T07:51:51+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1016%2Fj.chemosphere.2024.143319%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    },
+    {
+      "hit_count": 2,
+      "page_records": 2,
+      "sha256": "95b654616e66fe677bcfb79ed8d9f1672fb8d5bbfa3eba54951fc3505698c4f7",
+      "status": 200,
+      "time": "2026-12-22T07:52:06+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A39675991+OR+EXT_ID%3A40610250%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    },
+    {
+      "hit_count": 2,
+      "page_records": 2,
+      "sha256": "93ab9574701b1f0cbff42e52fec2f6922107de1abaf2b34fc5f7ab63fd82eae9",
+      "status": 200,
+      "time": "2026-12-22T07:52:09+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1016%2Fj.chemosphere.2024.143903%22+OR+DOI%3A%2210.1016%2Fj.chemosphere.2025.144552%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    }
+  ],
+  "schema": 1,
+  "seeds": [
+    {
+      "article_doi": "10.1016/j.chemosphere.2024.143319",
+      "article_pmid": "39271080",
+      "cr_usable": true,
+      "med_matches": 1,
+      "target_dois": [
+        "10.1016/j.chemosphere.2024.143903",
+        "10.1016/j.chemosphere.2025.144552"
+      ],
+      "target_pmids": [
+        "39675991",
+        "40610250"
+      ],
+      "unresolved_target_pmids": []
+    }
+  ]
+}

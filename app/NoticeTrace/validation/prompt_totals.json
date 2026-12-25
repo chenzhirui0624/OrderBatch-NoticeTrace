@@ -1,0 +1,124 @@
+{
+  "articles": 186,
+  "articles_by_specified_notices": {
+    "1": 178,
+    "2": 6,
+    "3": 2
+  },
+  "database_comparison": {
+    "crossref": 182,
+    "med": 161,
+    "queries": 186,
+    "union": 185
+  },
+  "diagnostic": {
+    "classes": {
+      "both": 6,
+      "neither": 15,
+      "unassessable": 2
+    },
+    "extra_reciprocal_crossref": 6,
+    "extra_reciprocal_med": 4,
+    "identifiers": 45,
+    "mismatched_doi": 2,
+    "missing_with_status": 1,
+    "missing_without_notice_pmid": 14,
+    "pairs": 23,
+    "status_and_different_id": 1
+  },
+  "distinct_notices": 196,
+  "eligible": 228,
+  "flagged_articles": 26,
+  "fully_recovered_articles": 170,
+  "med_doi_unique": 183,
+  "med_mentions_without_pmid": 27,
+  "method": [
+    {
+      "alert_articles": 169,
+      "candidates": 169,
+      "gained_vs_single": 0,
+      "lost_vs_single": 0,
+      "matched_pairs": 166,
+      "method": "single",
+      "missing": 30,
+      "previously_unqueried_pairs": 162,
+      "represented_rows": 186,
+      "unlisted": 3
+    },
+    {
+      "alert_articles": 169,
+      "candidates": 169,
+      "gained_vs_single": 9,
+      "lost_vs_single": 8,
+      "matched_pairs": 167,
+      "method": "reverse",
+      "missing": 29,
+      "previously_unqueried_pairs": 163,
+      "represented_rows": 188,
+      "unlisted": 2
+    },
+    {
+      "alert_articles": 169,
+      "candidates": 180,
+      "gained_vs_single": 8,
+      "lost_vs_single": 0,
+      "matched_pairs": 174,
+      "method": "two",
+      "missing": 22,
+      "previously_unqueried_pairs": 170,
+      "represented_rows": 198,
+      "unlisted": 6
+    },
+    {
+      "alert_articles": 169,
+      "candidates": 182,
+      "gained_vs_single": 10,
+      "lost_vs_single": 0,
+      "matched_pairs": 176,
+      "method": "crossref",
+      "missing": 20,
+      "previously_unqueried_pairs": 170,
+      "represented_rows": 204,
+      "unlisted": 6
+    },
+    {
+      "alert_articles": 151,
+      "candidates": 161,
+      "gained_vs_single": 12,
+      "lost_vs_single": 21,
+      "matched_pairs": 157,
+      "method": "med",
+      "missing": 39,
+      "previously_unqueried_pairs": 151,
+      "represented_rows": 184,
+      "unlisted": 4
+    },
+    {
+      "alert_articles": 172,
+      "candidates": 185,
+      "gained_vs_single": 13,
+      "lost_vs_single": 0,
+      "matched_pairs": 179,
+      "method": "union",
+      "missing": 17,
+      "previously_unqueried_pairs": 173,
+      "represented_rows": 207,
+      "unlisted": 6
+    }
+  ],
+  "missing_pairs_despite_candidate": 2,
+  "missing_pairs_with_warning": 15,
+  "neither_flag_nor_candidate": 1,
+  "no_candidate": 14,
+  "no_candidate_but_flagged": 13,
+  "paths": {
+    "Crossref": 22,
+    "Crossref+MED": 154,
+    "MED": 3,
+    "neither": 17
+  },
+  "previous_articles": 4,
+  "previous_pairs": 6,
+  "single_reversed_different": 11,
+  "source_pairs": 196
+}

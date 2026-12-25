@@ -1,0 +1,1362 @@
+{
+  "challenge": {
+    "all": {
+      "buttons": {
+        "disjoint": 2,
+        "same": 140,
+        "unobserved": 2
+      },
+      "confusion": {
+        "FN": 0,
+        "FP": 1,
+        "TN": 178,
+        "TP": 1,
+        "unassessed": 0
+      },
+      "flags": {
+        "label_without_typed_pair": 2,
+        "no_rule_trigger": 178
+      },
+      "headings": {
+        "correction": 137,
+        "erratum": 8,
+        "general commentary": 31,
+        "opinion": 3,
+        "original research": 1
+      },
+      "n": 180,
+      "strata": {
+        "both": 145,
+        "comparison": 34,
+        "label": 1
+      },
+      "typed": 144,
+      "via": 1
+    },
+    "journals": {
+      "neuroscience": {
+        "buttons": {
+          "same": 34,
+          "unobserved": 1
+        },
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 41,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "no_rule_trigger": 41
+        },
+        "headings": {
+          "correction": 34,
+          "erratum": 1,
+          "general commentary": 6
+        },
+        "n": 41,
+        "strata": {
+          "both": 35,
+          "comparison": 6
+        },
+        "typed": 35,
+        "via": 0
+      },
+      "psychology": {
+        "buttons": {
+          "disjoint": 2,
+          "same": 87,
+          "unobserved": 1
+        },
+        "confusion": {
+          "FN": 0,
+          "FP": 1,
+          "TN": 110,
+          "TP": 1,
+          "unassessed": 0
+        },
+        "flags": {
+          "label_without_typed_pair": 2,
+          "no_rule_trigger": 110
+        },
+        "headings": {
+          "correction": 85,
+          "erratum": 6,
+          "general commentary": 18,
+          "opinion": 2,
+          "original research": 1
+        },
+        "n": 112,
+        "strata": {
+          "both": 91,
+          "comparison": 20,
+          "label": 1
+        },
+        "typed": 90,
+        "via": 1
+      },
+      "public-health": {
+        "buttons": {
+          "same": 19
+        },
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 27,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "no_rule_trigger": 27
+        },
+        "headings": {
+          "correction": 18,
+          "erratum": 1,
+          "general commentary": 7,
+          "opinion": 1
+        },
+        "n": 27,
+        "strata": {
+          "both": 19,
+          "comparison": 8
+        },
+        "typed": 19,
+        "via": 0
+      }
+    },
+    "source": {
+      "neuroscience": {
+        "comparison_pool": 6,
+        "frame": 1874,
+        "selected": 41
+      },
+      "psychology": {
+        "comparison_pool": 20,
+        "frame": 6443,
+        "selected": 112
+      },
+      "public-health": {
+        "comparison_pool": 8,
+        "frame": 2259,
+        "selected": 27
+      }
+    },
+    "strata": {
+      "both": {
+        "buttons": {
+          "disjoint": 2,
+          "same": 140,
+          "unobserved": 2
+        },
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 144,
+          "TP": 1,
+          "unassessed": 0
+        },
+        "flags": {
+          "label_without_typed_pair": 1,
+          "no_rule_trigger": 144
+        },
+        "headings": {
+          "correction": 137,
+          "erratum": 8
+        },
+        "n": 145,
+        "strata": {
+          "both": 145
+        },
+        "typed": 144,
+        "via": 1
+      },
+      "comparison": {
+        "buttons": {},
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 34,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "no_rule_trigger": 34
+        },
+        "headings": {
+          "general commentary": 31,
+          "opinion": 3
+        },
+        "n": 34,
+        "strata": {
+          "comparison": 34
+        },
+        "typed": 0,
+        "via": 0
+      },
+      "label": {
+        "buttons": {},
+        "confusion": {
+          "FN": 0,
+          "FP": 1,
+          "TN": 0,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "label_without_typed_pair": 1
+        },
+        "headings": {
+          "original research": 1
+        },
+        "n": 1,
+        "strata": {
+          "label": 1
+        },
+        "typed": 0,
+        "via": 0
+      }
+    },
+    "unused": {
+      "buttons": {
+        "disjoint": 2,
+        "same": 140,
+        "unobserved": 2
+      },
+      "confusion": {
+        "FN": 0,
+        "FP": 1,
+        "TN": 178,
+        "TP": 1,
+        "unassessed": 0
+      },
+      "flags": {
+        "label_without_typed_pair": 2,
+        "no_rule_trigger": 178
+      },
+      "headings": {
+        "correction": 137,
+        "erratum": 8,
+        "general commentary": 31,
+        "opinion": 3,
+        "original research": 1
+      },
+      "n": 180,
+      "strata": {
+        "both": 145,
+        "comparison": 34,
+        "label": 1
+      },
+      "typed": 144,
+      "via": 1
+    }
+  },
+  "digests": {
+    "examples/challenge/buttons.csv": "3324c4165fe253b57dde8cc859caa9b9eec2cc135fdb9162801348e29dabba91",
+    "examples/challenge/ledger.json": "83ebc7e5307e68961f2028acfc87a75978bec1e54d8138b81598691cbf2eccbe",
+    "examples/challenge/neuroscience.json": "28168f3faaa32cf9e3b23a2d8b627dc1d48f0dbe5a6bd2e31f6caf70eb1a62ae",
+    "examples/challenge/psychology.json": "d561cb2cba7ae768971c5b8ecb43eb56ecadeb14cc7542aa4a314f5cad258a10",
+    "examples/challenge/public-health.json": "5868389072ef37838ac675e11408743c30ab2393db9962f3e7ccf0ef0e53f715",
+    "examples/challenge/xml/D001.xml": "0ba1bd2355e38453df43d096d39dce22b0c00e15e4c398f65959cb85a6e0390c",
+    "examples/challenge/xml/D002.xml": "6c2ae763275113d803eab424b31ef792a8b85cb3dc7a28acf11f6084b8da6180",
+    "examples/challenge/xml/D003.xml": "07372933b5f843787364f593cf946780cd90a9d32902d68f5503374ad6281387",
+    "examples/challenge/xml/D004.xml": "393fb6263649029a52e5e44db7fd50bb5a784fc5924c9dadf5339b5535cbc72f",
+    "examples/challenge/xml/D005.xml": "0078c3d88d52d044e917b449940b5d28a25f92428289b05ed73aae3ef535a880",
+    "examples/challenge/xml/D006.xml": "9c85350e4728ff94d19d26b7eacef4cac5a58b6b847b5d386414949c77c4aa6c",
+    "examples/challenge/xml/D007.xml": "29c757c8bdb7775f722ebb8bd5dfd41accfef029ffe10b4f46a9a57cac674ba1",
+    "examples/challenge/xml/D008.xml": "28a08db2dcd8d2cc75d40c41131411b4933fedc6b852258f91b3ebe4df5172c7",
+    "examples/challenge/xml/D009.xml": "24c6a9558a387c816b32d80a2e1f181f4225e1522b0eec8a56da4e048f11bef8",
+    "examples/challenge/xml/D010.xml": "0eeb2e735fbcd60736751bd529a0ff4a29c6c17c5add07640f31ebc435e9674b",
+    "examples/challenge/xml/D011.xml": "3cfabcc9ab172fa4dd594816bc5bd751f061d0dd279ddc0fad3e11174e89ece9",
+    "examples/challenge/xml/D012.xml": "9b705deefb25dafcfe71923fb285166c8ff4c6ca07f54aab7228b885a7d75c05",
+    "examples/challenge/xml/D013.xml": "fd0ab685d2d3fc3d4a28e17d4c5c09299f0b4d6a011535f684b7ae0deccf7012",
+    "examples/challenge/xml/D014.xml": "e147483716f87527355695bde44ebe7a4740ae08e612c0a06ab65d0fc794ed12",
+    "examples/challenge/xml/D015.xml": "6c585176b06e207112d8ce0145699208f1e0045af902ac964385212648d86029",
+    "examples/challenge/xml/D016.xml": "4fe3d68870c29ec5d626d45ea73c18f6ea96869f5c92ad9ebf294303c575af8c",
+    "examples/challenge/xml/D017.xml": "6046a7996afe2cff7c97fac8a8e185760582ae2a925335f14ba07a31ecb37f3a",
+    "examples/challenge/xml/D018.xml": "79423c2f1a33068251b669f3e008bbfa2d406a822bff2d49880fe6da2f22e985",
+    "examples/challenge/xml/D019.xml": "a51c4e01889234b7be79803120a0cf9aa6f3ce97bed68cd4e1e75cfb25082229",
+    "examples/challenge/xml/D020.xml": "6cb967b5505c78c517b4345c483a07d4812535df30d06a8de7410eef150c56e8",
+    "examples/challenge/xml/D021.xml": "06a7cca7615f8a9d5709bf6b1dd58aac5e538f4779d809198b7140aa95012050",
+    "examples/challenge/xml/D022.xml": "b370f94d3e6af5d9c8be1cb5b06cbfcd598c3a7172f85e966e871adde100b5e3",
+    "examples/challenge/xml/D023.xml": "7112f3deb47a888cfc2fe9a81dee5bb11f407fc8997bb3636f98ad5f50cc4e0b",
+    "examples/challenge/xml/D024.xml": "df9abc7c637eaacc21803b3ad55fdaf6a8ef467dbad7f1b90e261c370e6a24e4",
+    "examples/challenge/xml/D025.xml": "7aacf7da7e7320d8efe97120f3b534806e6b4b2dd6c9263cb550f21f538abb32",
+    "examples/challenge/xml/D026.xml": "1fdc8cbd42aeb8ea0a2285badb54eefbc62f004903cbe3b800646db2340c31f7",
+    "examples/challenge/xml/D027.xml": "1e56c75b6a0f0347faa2666e17c4686cf4b768bed0253598ed35c9bd8f35fa5e",
+    "examples/challenge/xml/D028.xml": "b6cb9ddab5b6b16d372996af689f2ae32c0371ce8b2d9fc53ffbc1385ec94f94",
+    "examples/challenge/xml/D029.xml": "ad44164c9700d1fcca9e705a48454d5eec4ea0761f3f642da78bd13cf7960f81",
+    "examples/challenge/xml/D030.xml": "46d85bee09a71486e702cd3706f3d02eb82e0a3b8b6eecc983f6cff613dbd11f",
+    "examples/challenge/xml/D031.xml": "69e4c35d0c1a0e716a7672d0225be6ff656fcbbb86dede1802ea19c2c01b63a1",
+    "examples/challenge/xml/D032.xml": "98418d3332338e748c7d2ae7d46ba8983561c86663e69cf6a73a108cfed8a432",
+    "examples/challenge/xml/D033.xml": "2216dddb3de313e37a0fa1a644e5caa121cfcc484b5df3a592eb1534d7055e62",
+    "examples/challenge/xml/D034.xml": "ba8b5491933e8683884f0c9e11dff941154f19612305dfe62f8ba291636f1803",
+    "examples/challenge/xml/D035.xml": "59dca010bdf8667fd028c8b438c0d8671df82b047b4c6f345472aa3f301d722d",
+    "examples/challenge/xml/D036.xml": "bfb674457f498d618551bdd76dd7153741aba7fedeb827d54fbbe72efdc9e698",
+    "examples/challenge/xml/D037.xml": "abeac5998da90ba682f741adc61d6b9c6f88fdd38d35c6873dae96dd1b32e79e",
+    "examples/challenge/xml/D038.xml": "f27dcd8aac3da7a419e0999fa7ad691ccb18f7f23b34e37d59f0e7c9c617f1f9",
+    "examples/challenge/xml/D039.xml": "837dc16e454223866dbe8184a8d5e4a969d0505bd5feb14db55a3dd77360a27d",
+    "examples/challenge/xml/D040.xml": "594171507caafd09b6e8b125970c96394322ecfde0d2b48b10d070c074d9dbd8",
+    "examples/challenge/xml/D041.xml": "24eb860a25fa79858b75b767464371030ef8077fbe85f2d1561726c400893c27",
+    "examples/challenge/xml/D042.xml": "d65089f5e118f2947de4f457dc83520b6ba07afc28702754ff270e0eeb293c6e",
+    "examples/challenge/xml/D043.xml": "4ed70209b14a23b253471faad9459eda766ccfbddcf4f589ab25e26b3ee315c5",
+    "examples/challenge/xml/D044.xml": "d6d4e0e33e3454713bb14c32758b8e65f32ed07a5e9e6953b81fe973c906593f",
+    "examples/challenge/xml/D045.xml": "984a7a5abb161e1938aee403ba5390d3bc605d9d61d1980b990633ba00269725",
+    "examples/challenge/xml/D046.xml": "97b4e41d19179ec1830df03e291e984e41590990a6eeaafd47f6775c6185deef",
+    "examples/challenge/xml/D047.xml": "63613f95317e33eb00132a37d944aeac093c6289557af29d10492a05a10e1f47",
+    "examples/challenge/xml/D048.xml": "bd3034277067280db80da0c58689d9785115d7ba7ba555b5bcac45121d7b45ff",
+    "examples/challenge/xml/D049.xml": "0cc4cdaf3fd4ba131e4abdf39afd33c718209ca4e7f6d3a8272a50a82d2c4d23",
+    "examples/challenge/xml/D050.xml": "aa9512adf783373464b8ead119bc50446823d9cd1a32e24332884e12102df3ab",
+    "examples/challenge/xml/D051.xml": "824a99b715ed6d07b822a4e1619924572533425ad8890c455901e89031ece55c",
+    "examples/challenge/xml/D052.xml": "09d2eb8f64765fced6a9895eafcc900128ad0c3efd117083c4b342029597f6d4",
+    "examples/challenge/xml/D053.xml": "f83dc7e0348daa5b9bc83546c9d6c4c7a268c31f1254e23b9334e66b9e5b4450",
+    "examples/challenge/xml/D054.xml": "abf9eb65b5c18b63a958e22baa1ca7db458ff39a20f045884ed58cc73430e9cd",
+    "examples/challenge/xml/D055.xml": "c9bacafefc00e27ecdd7f106d2c3fa030c4e6fbccb75f01b8321443c842795d2",
+    "examples/challenge/xml/D056.xml": "892e4a9be4008952ae73d60b3e706692a49dd38587719de2c9886a625957fb70",
+    "examples/challenge/xml/D057.xml": "d9734f7362854b17bcdae78d5f64cc1312ab845d278b82e74f1d9b52f4e94636",
+    "examples/challenge/xml/D058.xml": "3a3facbd7ca1e28bee4a04152d961813ffbc4b896f3af959e804faf7b2725628",
+    "examples/challenge/xml/D059.xml": "d2af60b6230a6ec8bbc7947406057170c8f6aa721bbf4041d75fa933aecbdace",
+    "examples/challenge/xml/D060.xml": "900c2ceb71fbc7953b04fe56f8c05e155033f6822d5da3b4e50c22b03d04c108",
+    "examples/challenge/xml/D061.xml": "98234e4f9bbbf60322889be6c2432fc704040c797a2d7d85896c88f9c2bdc1d2",
+    "examples/challenge/xml/D062.xml": "b9397a328366698a1163ac6ef2010a72d3bce5956fb9e58b70f244e25805df8e",
+    "examples/challenge/xml/D063.xml": "077983ddcd7f36affd260e3c29cbf6444470e17002a6ee20070bace6a773718d",
+    "examples/challenge/xml/D064.xml": "73a155e3ac0df8e901020fcbcd484a7e9f9e200ff23dc813b33ed6f0a739251a",
+    "examples/challenge/xml/D065.xml": "64abac4b6cb193dc477e87017629f6c5792b5ad916216c523c08e79892df76bc",
+    "examples/challenge/xml/D066.xml": "f789177784c2983498561e29b5ae60dcdb145229d1d36601e57654221149c116",
+    "examples/challenge/xml/D067.xml": "9a958738bb1c21298f243ab042cdd3b8254d88678a5118c964bbd71b865d7ffc",
+    "examples/challenge/xml/D068.xml": "825cf8cdd59526e524fc14dfe2e5156e72a45f58ce939eaa3bf358393d8c0040",
+    "examples/challenge/xml/D069.xml": "68f11f7a421ce3d41f69f396e60ac18971207de06c16f644ae40609417d18df2",
+    "examples/challenge/xml/D070.xml": "276a1a37285cb7e045dff0fb254cb72e3bdb7a661ec9dd99bd91b200f22a0303",
+    "examples/challenge/xml/D071.xml": "d890b7739f7dffd1a695f8d1c3cfa991026a4b0743606de95f5b3f750b2a4ce2",
+    "examples/challenge/xml/D072.xml": "e5066c9561c9a0fc01158ced01cbba1a73c18723f0de3ff399ecd72217a5cefc",
+    "examples/challenge/xml/D073.xml": "5b2b357d0a128cfbf5566a5ad4153f34f78d845d027ee79462388651121abbcb",
+    "examples/challenge/xml/D074.xml": "5102f56556618fa7c9f07c6b209161f9a418af0f97c4fe73536fa26953fe8619",
+    "examples/challenge/xml/D075.xml": "b51a118a21ac1ed8eab3e0ebf3fba9b34fed2c32a485c90491a68e04f47e7780",
+    "examples/challenge/xml/D076.xml": "0e213cad0b3cd6ab7ffe8082cfd09725d57c85926e1725d57402a412019621a5",
+    "examples/challenge/xml/D077.xml": "73ab7d6e1e3a3bc85911b1bdf54c71586d49e70a63daed92290e5bf322b7a56e",
+    "examples/challenge/xml/D078.xml": "c0919cccbae957781c1c047fa227a96f0c1a50012cbb422a396ed8f0b2c11e99",
+    "examples/challenge/xml/D079.xml": "a56687aea3639dd83b1028c73214519db04e72e17538603b28b356d6b3b045ae",
+    "examples/challenge/xml/D080.xml": "0563634874c05c9d144601c335c5839fc42a25c9a5e5bd72088fb44e3d02798a",
+    "examples/challenge/xml/D081.xml": "b76b1745529f8b14a95eb6b8790e3a4397806ca6fe244f827b94b3c89b2c4d5e",
+    "examples/challenge/xml/D082.xml": "73890af027a0ba2b80f0716b97be419906e6965bf513c1b5b242c77dfb37c1cc",
+    "examples/challenge/xml/D083.xml": "4a777a26f10c25b14a333154d1b04b02fb85a789b94c8188c954f97322532b4b",
+    "examples/challenge/xml/D084.xml": "2747b271092adbb6e2ce5364402c9e6b24ee33debd185907ea4b1325f7fa3c7e",
+    "examples/challenge/xml/D085.xml": "fd0721fad139413cffbb126535dbcde6443a6dc6750930542b62c8bf1990bddd",
+    "examples/challenge/xml/D086.xml": "138be5255317bf2586d4f0408e171dd88691fa140643b8b1cbb035f9dc560e1a",
+    "examples/challenge/xml/D087.xml": "bca13b4e07fd6b360f97c187ca3c9770512f80893c93c796b67ff93b5c34682a",
+    "examples/challenge/xml/D088.xml": "580b998a665baf5453ba2394f7c1ac3b761cac929c511f7ca18a693d781963ff",
+    "examples/challenge/xml/D089.xml": "9178cefc1fe7b20d73034c729192928327e98cd69f0f23def35cd911c45f0ed1",
+    "examples/challenge/xml/D090.xml": "40e22b3bd92813e9169a281cfe11d8859b61f04cfda14d1e96ce0fe715aa13e0",
+    "examples/challenge/xml/D091.xml": "60b57803ab463ac06e2cd605313426cb46632f162c94c09b53a69a05ab109528",
+    "examples/challenge/xml/D092.xml": "012713fb2c0770c253e67f7c8e9cf988b47647553f8efbb25ff5c32c20b6c581",
+    "examples/challenge/xml/D093.xml": "3519f5f9869b91d6254a06da07e2e4b27de4b522e0e5f628bf617d55f44a51f1",
+    "examples/challenge/xml/D094.xml": "711b93ff629f65653837cf6ed72ad38a494d57f8be030f90e5569dd0382e1fb4",
+    "examples/challenge/xml/D095.xml": "0cba6500ac2102eef03d953310684f59cd6cb163a56c7a3ada50acc19c73a085",
+    "examples/challenge/xml/D096.xml": "28342ac040c32fb525d8bfe385da6618b476c84f83aea7d63cdac1b963e7f455",
+    "examples/challenge/xml/D097.xml": "b9accdd11d11bcfa4bfbf15178fd01141338f98d589cf10672077ca73b9721e4",
+    "examples/challenge/xml/D098.xml": "35080d3502ddb522dd4d49ff95c243e917e756bbf1f59b93e346a26f702e04c2",
+    "examples/challenge/xml/D099.xml": "6d8e17b841e56f37dc8ecd7ea81fd528770e729998980d63e79b0029126ee922",
+    "examples/challenge/xml/D100.xml": "1007080d695227aff7eff3af6fae667ced3b6e9de028aca69855dbf057172709",
+    "examples/challenge/xml/D101.xml": "2cc1c7a2443c9c9e56a4504701e4251f72fd6bd2c4151a9add268a36b4036b31",
+    "examples/challenge/xml/D102.xml": "0dafa5287b99b3378b3b58a99517133f86ef976df1f38a7f7cc7c28ca7cecf92",
+    "examples/challenge/xml/D103.xml": "15fd2f914eba5bcf0ba89323e8c5f1acf59a16dfe53bb72e8db82b0b73f52986",
+    "examples/challenge/xml/D104.xml": "9449e766e1efa9ee43843d18a8c08de59e0331044d94e899cb45fcd9d340a2a9",
+    "examples/challenge/xml/D105.xml": "a04898cda710d7e9b94c9e1e4aceec28ff9a9533e371c25d423ce4d617c56c91",
+    "examples/challenge/xml/D106.xml": "8e40d52af6cffa70ecee86bab810a319c81026c04c273a3d7401ede541af7930",
+    "examples/challenge/xml/D107.xml": "8310d8f5fc5d0ab76556f97dfc2d352dfc65da1c07fb884ff987bc44647dd14e",
+    "examples/challenge/xml/D108.xml": "00123e06a0e8df8c9ec407548092c2e6f85cdd0cadfb49a5671c870f04644992",
+    "examples/challenge/xml/D109.xml": "5efc0cee456e07075a8743dab8f7b49e9ebcb949cd3a8cbcdde47c17e1607b82",
+    "examples/challenge/xml/D110.xml": "775e398bf9b487297238da660997cf4cdb49676f604da6dd73204c0db664be74",
+    "examples/challenge/xml/D111.xml": "2003cb6bb44baed57a3aee027ba830b9afd6001a9a283ec8ed46dc3c8ee5cdb8",
+    "examples/challenge/xml/D112.xml": "6282e4d35fb954049aba14904bc84128512219884063146fe27ba7f6e8e5496d",
+    "examples/challenge/xml/D113.xml": "4335b885953671eaab84a9e15fbdc7b173d92d7096740f7f23e956b6e1c92009",
+    "examples/challenge/xml/D114.xml": "d942bb9ed94936e135b4a0cc252deeafe954d565ed94afa48f539c07127bba0d",
+    "examples/challenge/xml/D115.xml": "3f4303b425d974ba186bd3845b9e41f0fba25bfdbe99e5792d94f077a938f09b",
+    "examples/challenge/xml/D116.xml": "b4b56bf2ad26d358105db8b6f42584feb9881b07586a7a06f3458865ea3adea5",
+    "examples/challenge/xml/D117.xml": "e83a5e869be0f98fbf99440cce2fef0968fb951661fc7e770bda353bcf471c08",
+    "examples/challenge/xml/D118.xml": "b95a9ac219197cef284a2c6138559f712f3e7a60737f05a292d69ded3a26d4b1",
+    "examples/challenge/xml/D119.xml": "ee156854da17e3a25068e6a20d66da6749aa490f2b196a855da745a82b609b23",
+    "examples/challenge/xml/D120.xml": "9a6560702d2f28461c0d3776698226d28990fc8538c10d48a2ac37218521ab52",
+    "examples/challenge/xml/D121.xml": "1f97ed3fb3b11bd8528061c341ce4024b99328293effdbb9134220470863df38",
+    "examples/challenge/xml/D122.xml": "a2bc4796b395c5b266c2e82b5c068c86614a49b61c5b8a06e8c0a2fa35a3424d",
+    "examples/challenge/xml/D123.xml": "68d40401bd4cc1349444ebc3a3098f1ffda4e130cfded230cda74413ab1eddf6",
+    "examples/challenge/xml/D124.xml": "cd2309c9fb8decd4738368248a73a71c54f80c1242d083fb8733e79ad2e7f8f7",
+    "examples/challenge/xml/D125.xml": "1e79e332403b8e976e69593795e43193175c64eaefb616dd17fa26f986470d5a",
+    "examples/challenge/xml/D126.xml": "197c9a54808860eb30ad5ec115fe8921e0af9ee07dd94c96a813c32f6a028369",
+    "examples/challenge/xml/D127.xml": "faf0f15dce5f700781b90927b7d2f113b266ba323034cb464d8cdf94f0d610e5",
+    "examples/challenge/xml/D128.xml": "170d86d068510db19eb46f9855718da3557e21f01d561a3540dc5b002d439acd",
+    "examples/challenge/xml/D129.xml": "7aeeb1eb85963059cc46f88fea000b19ee97a29e70ecced43eada0687d12fdc4",
+    "examples/challenge/xml/D130.xml": "6c166a8d3796eb10ad789c5ae5edc1542adec00e32c525e2ae5ce0abfd5b9a7d",
+    "examples/challenge/xml/D131.xml": "61ce8effc97cb9ee65c2662dfadfe4c026bb31b2bf9d81fc870a71b93a1b2a93",
+    "examples/challenge/xml/D132.xml": "23a6230fdfd929b0b035e2e1c144b5dc08b750c14f31d1d79226bef90d91fd59",
+    "examples/challenge/xml/D133.xml": "a068c63e0941a466c0f233cf13c325c95d59d2e57ed78bf84cc8ae2754883915",
+    "examples/challenge/xml/D134.xml": "4d65ce33317d611823781a38a169d9b890862386e15c6e5ce3d3e488551a04b9",
+    "examples/challenge/xml/D135.xml": "64c9709ccd2da0efb9b0237b5cd386fd7be08031840609a6adec72c503ae25d6",
+    "examples/challenge/xml/D136.xml": "50d572c35f0ed32c584b0a7c0365a38e4f1859436eacb96dbc1c7243560b0a67",
+    "examples/challenge/xml/D137.xml": "1d0b3df521abe4996cf3128dbdc5a8399e7282a47831dcd98c6d71adea1433f0",
+    "examples/challenge/xml/D138.xml": "de31a171c25a45a2652548c74e4096d1ab24a8af0f0bf527adecb21fa5f07039",
+    "examples/challenge/xml/D139.xml": "5c85f13498b5a63c6397045805eebf44044faff309146c33a51ed5877366ab27",
+    "examples/challenge/xml/D140.xml": "727eda3bc8e5684151e272fa44bb1445cd2374f4cea0ffe35ec5cf6aa97b40d3",
+    "examples/challenge/xml/D141.xml": "2d09a88d92d5de131034ae9fbb944da64bfe9556ea7f443de7c8ec72d259b094",
+    "examples/challenge/xml/D142.xml": "d823501bc67886375eb6ca7f6d1a22645f2f364ba053c890088954e9776de7f5",
+    "examples/challenge/xml/D143.xml": "36730b62185914d2e4b966c5d7baf23ef57314d7a9cec252df62b952ce81c747",
+    "examples/challenge/xml/D144.xml": "15e29ca8d22b4445c0fc515d2e2b55b0eeb5d8177d67dfc16b124ed1b8230b26",
+    "examples/challenge/xml/D145.xml": "5ad3584cbed24374463b793316c2e2e898ccef28d650ad2cc9df53b995cea47f",
+    "examples/challenge/xml/D146.xml": "e4ee0d87b154267381ef5a27bc048ee59adc44b17b0af9ea03ec316e90597a7e",
+    "examples/challenge/xml/D147.xml": "461a53d2c9596ec7afa91c1a3c28eb7b5e761c6e4150a4adbd3e74460291f264",
+    "examples/challenge/xml/D148.xml": "c78ea4adbe180af93d6bc838000c73aeae831b3e61b3e8df05cdf0e1824ae358",
+    "examples/challenge/xml/D149.xml": "b58381f369fcc9043c3771e84d9a3257aa72d7c694e54a3466a05b4b566fd692",
+    "examples/challenge/xml/D150.xml": "946ddf08b46c7f86dac61306b3c2557996c3422583100dcc296045050292388b",
+    "examples/challenge/xml/D151.xml": "d49fb4fef0ad02461f9f82871f2a6ccda1a6aa336a4d595e684d06540fe2c483",
+    "examples/challenge/xml/D152.xml": "d1817ccbcda3e306b20b5ae765d809155f129fa269c313811b16b7347b74280f",
+    "examples/challenge/xml/D153.xml": "231ebfe2a9363b2345a8c9a3a1543b8f0809e582eb4f4cbc32b3108e12252111",
+    "examples/challenge/xml/D154.xml": "34705e29201495b2f8044866d089fbdb24860c7621505af7ca00208d81386f26",
+    "examples/challenge/xml/D155.xml": "2afdc0de4ca33a9116e0d894228a8dc2c24336c5e3ee721892719cdb118d9266",
+    "examples/challenge/xml/D156.xml": "96cfa6d94ab50969694895842d41fb1f12515ea2aadb8b201de81b1768a56bd8",
+    "examples/challenge/xml/D157.xml": "b986a8ec8645ea40fb0f01aad3616ad720bdf074b4cb2e7bac00dd5823aa7a63",
+    "examples/challenge/xml/D158.xml": "850042287be74d11278bf8d847e94fe630e73b08e201f4391fa318990f929231",
+    "examples/challenge/xml/D159.xml": "6c59121b7276a024a69a6bf775de2662b6950d6e485ca3e0d6fe92448fb09657",
+    "examples/challenge/xml/D160.xml": "8289fe0f0d2555a1d2526ff57df9ec65d737e43d7405be223817c6abda9119c3",
+    "examples/challenge/xml/D161.xml": "48a0c83dfe034167c6fbd241fdacf42fe76bec5faced37052a8c2e43f1ba9d06",
+    "examples/challenge/xml/D162.xml": "6609cb127c91c2f03eb723fd4ef13edd4a45e74c790d4d71c3319f0b2ebcce59",
+    "examples/challenge/xml/D163.xml": "d2deb0c7df47b8e971250bb27e7e6c94660b8c255b69795681c510c8b6c1e03b",
+    "examples/challenge/xml/D164.xml": "21f0f46c5ddfbbea7d6c721777ec3e4acb7b873c47638afc7226c4f84eb4ba23",
+    "examples/challenge/xml/D165.xml": "f95ac54544a00410d84a3175188537e326ab0ba83d5a0142c39f4073b2ca3ef1",
+    "examples/challenge/xml/D166.xml": "fcce8f6718107f3ab55e744985b0bbfd2fb5b7446e2e2eb1f4758a5a767266d8",
+    "examples/challenge/xml/D167.xml": "b5ef07a0247fa63d98a8a9c0bbe456748747031255d40a4d87394cf25f3475e6",
+    "examples/challenge/xml/D168.xml": "12ad77d0a26a0a920f1eaf11672bfc1b883339fcdfde51146c3071e3c25d6077",
+    "examples/challenge/xml/D169.xml": "0957a4181422cb8425895ec619a812a147fe725c3a105a54de603a9fc171ce58",
+    "examples/challenge/xml/D170.xml": "1a3197a680c1e2f6ad44f049314349d6738a91c8f487adf658fd4096bfa5ac36",
+    "examples/challenge/xml/D171.xml": "abfe4c30f933e02bf67597108d25778647d46655467c563256bd111ae3d312ca",
+    "examples/challenge/xml/D172.xml": "bf786e35d9478c612a9dcfd6046e31a8ec8c4bcff2a87a7259b4ab92068e5872",
+    "examples/challenge/xml/D173.xml": "6ddeee4c63d3154a6b4e0f6bd8b1e543735bfca4c1213c4a382be0ea9b921c82",
+    "examples/challenge/xml/D174.xml": "425f8136a9816c735414bda91eeef574ecf708c524c9788ec25c2e2600a3d70b",
+    "examples/challenge/xml/D175.xml": "8862a7cde6dca431c0f8f5247a1a858034a2f8e20b62e008f6b51543c797c53a",
+    "examples/challenge/xml/D176.xml": "950e580cc8eee97979a4d181732279a6663adf77ce3408e5984bd7b618741ca1",
+    "examples/challenge/xml/D177.xml": "95502294f81d930e5882db2da614288c6913f1b07339845f3878268c800132de",
+    "examples/challenge/xml/D178.xml": "95f2ca399cb32e72e749fa4123122eb30a88bb0d6cdc53337cb4cc129640bafa",
+    "examples/challenge/xml/D179.xml": "8c006a3b630a6f17a3cacd737e868b6f38ccfb40145095f2e7e691e2f17027b0",
+    "examples/challenge/xml/D180.xml": "e5dcd89dd5c2625776a5c13633a5ccc208d062277bdd27b42015dce4db48af51",
+    "examples/frontiers/buttons.csv": "9d0674a8cf8a4cdfc851073e1b43a0f2067f5dc5b4d8475517649483ccf07e70",
+    "examples/frontiers/catalogue.csv": "dd037446e135b1664f669cc03ee2439a1ce6fba910932546f7b6573313a1e313",
+    "examples/frontiers/extra_origin.txt": "a5525b43b4310ebd2fbc8b1753a3971e9fdf64e92823a7a6db0d02c3a2ee2474",
+    "examples/frontiers/follow.json": "ba49d6108dad81d93a14616b1bc01ebcafafa7293bc211a2a7a1c7bfad225950",
+    "examples/frontiers/ledger.json": "50aa650d5a99e222f5aeb291c27c7144138df9b09c29ec4d8a840c03643de81a",
+    "examples/frontiers/origins.txt": "7c9bcffb9775c84df696b5ab8dcbd0e96106e7307cbfc7efaf3f9011723e89c8",
+    "examples/frontiers/records.json": "2d8ee8e493a36bbdc3510960b690aed492b5d66e60d44b003ba241dc5de20430",
+    "examples/frontiers/reference.csv": "1bd48e374b8e8828e357b99308ee942d5d3b1ddc77135cf1c744a8d2393017eb",
+    "examples/frontiers/retry.json": "c74c60c3e49440832f7f9b587603247c790b9ce3a6b5708ca3db165f03e15c5a",
+    "examples/frontiers/title_follow.json": "f18b1903b8917443534af33682e7b72788a8be3abf8db1f861dd776139e2ede3",
+    "examples/frontiers/xml/F001.xml": "b61717dda6aa1eb7f86d7e51fcd5b78f8c890166220b49c5066e7d0cd896812b",
+    "examples/frontiers/xml/F002.xml": "2a46c58c26204cf5aad1fe760e8f32068a7917803b04c257a2f075025d397a7a",
+    "examples/frontiers/xml/F003.xml": "ae04e18764035bb00e1e909c668bb6038da7ff920b1d0753c6341bb71fdd1e6d",
+    "examples/frontiers/xml/F004.xml": "196dd50264439d202094dbde2163f59215d4d6f4bc9e99d6bc55183c82ecfffb",
+    "examples/frontiers/xml/F005.xml": "691746c8d6beb4a121ebee689176a5050ee263834a452caa5515febf4c8b19fa",
+    "examples/frontiers/xml/F006.xml": "a2bfe02e5772fad2f801ef0769b52864e0c37413c3382d0ad32d131a52687d49",
+    "examples/frontiers/xml/F007.xml": "d58410c607cfb9248f5bd5b02f05dd6e9972e9595d91ae86f7c2234b5145eeb8",
+    "examples/frontiers/xml/F008.xml": "1693d004d960fffdf563ad24949c357112eed88210c4206c581e71974413ee19",
+    "examples/frontiers/xml/F009.xml": "6d374dd86180456115c5500203a11405bf2aa111159f422b928892468fc2c7ab",
+    "examples/frontiers/xml/F010.xml": "9129cd65e0988703466a33e547c08005fb391e14607f6601af99b33a028da9ea",
+    "examples/frontiers/xml/F011.xml": "a1a7b9d5f36d207b0b4ca4774095ecd7d242f223723fa82bd593cf2452cd7dbe",
+    "examples/frontiers/xml/F012.xml": "a3da0492041a00b31be496489116bceaecd9e373e46486843a9792387fe8abe9",
+    "examples/frontiers/xml/F013.xml": "f735df6768b7221e816ac3124fa7d3d87c0b2892c0cb3fdd0f9911c2026d0fe8",
+    "examples/frontiers/xml/F014.xml": "4580df8a16a7f42a690fa9e9b1733cc608c76bfdaad6aeec206de27eb0206b48",
+    "examples/frontiers/xml/F015.xml": "f3428a28864041de63d9498c68c692ad07bb983c4b8c3e8afc1da5c3124e82c1",
+    "examples/frontiers/xml/F016.xml": "3180c250416f25fc29b20097652f1e8b92f13bc928a101ce5f82c020ff2f68f5",
+    "examples/frontiers/xml/F017.xml": "552e6e6aafda5850880beeb2fad5fea51babae53ba283ecb8b3e7767eeeba138",
+    "examples/frontiers/xml/F018.xml": "0eb128168f0b37b0171433e93630662136ddadbf668c2edcdb7c1f527ac23360",
+    "examples/frontiers/xml/F019.xml": "157a58f3b81872422e98ad0bd0d4965cf7f6b264e5d33c17ee954063d7d725f2",
+    "examples/frontiers/xml/F020.xml": "2ae1a355ec1ff725030c4170cd217759f1fcb87de95e3cdde79521e7b82666d5",
+    "examples/frontiers/xml/F021.xml": "43897ce3377274806c30a1f19c13ed55fcfb16a81ff4baf0bc5635db8dc11d2f",
+    "examples/frontiers/xml/F022.xml": "5c18d6543708466c929f9dd4388ad9fcd21481d3752274b0c560d103696bd192",
+    "examples/frontiers/xml/F023.xml": "e336bebd683b39399f117af81d60f845f4f47651b2bf854b8a318f14caedfff2",
+    "examples/frontiers/xml/F024.xml": "9892c685d837afdcc57aa618874161877a181c6d2387b322fde4fc61bb314380",
+    "examples/frontiers/xml/F025.xml": "d0f2976ec96bf197e771ee730caa23053f5ebfcfd29810e897587dd537f47aee",
+    "examples/frontiers/xml/F026.xml": "d5cd5cd1aa4687a9b1dcba589707fa21871202c35dbdaa6ffaa257e9dabf01e5",
+    "examples/frontiers/xml/F027.xml": "e8ab1549eb26b87e21b6337cf64704fd0071f2c595d9e36f373ddd03596902a5",
+    "examples/frontiers/xml/F028.xml": "785507ce76294e44d1dd9439ed313fd72216339864688cec565596a71988edd1",
+    "examples/frontiers/xml/F029.xml": "204eca2ca5cef233fddf86b3d38a1a5d471714ae711e8b820c3649b53551bd3b",
+    "examples/frontiers/xml/F030.xml": "805409a751ec2aba1cc8c23782ef33da5697192f06adbe874471c9965739e5b1",
+    "examples/frontiers/xml/F031.xml": "caa0cc84d5c8d53cda67d11a32d85ca3d95e9c447921fd66166dc96bb80d7a5e",
+    "examples/frontiers/xml/F032.xml": "e0b57a6716edde42e087bfda202fc87a5ce80b6e562ca666241db3159062e5d0",
+    "examples/frontiers/xml/F033.xml": "464466ede870b093f830bda193d65477ba1a6a2e6bde56fac48df3a3b48f9d9a",
+    "examples/frontiers/xml/F034.xml": "5a71f5cd69ec4d842726a19edc2789dfc09e7757c71ec1733240a76cef2cf3eb",
+    "examples/frontiers/xml/F035.xml": "5e32406b1a3ac2494eb22f683f6aa00f27ffbf87a40b4b21cc06848c859551fb",
+    "examples/frontiers/xml/F036.xml": "a0c0740d848ca240ff0e0e71b445c7cbd215ea2693970f4fc66e6d0ad27c31de",
+    "examples/frontiers/xml/F037.xml": "71e46fca09a5667e7a0aaf116eda2baf9b5f2b6d37cd8072245fcd04f9c7001d",
+    "examples/frontiers/xml/F038.xml": "84151abd7d2a8ec82032ea5b5875ac6109370f0d679c5b921e4f171a08d372f0",
+    "examples/frontiers/xml/F039.xml": "3f9191ee19613e97dff8884cdae8bc697ddfd714d4a9114612fe514f0b57ca07",
+    "examples/frontiers/xml/F040.xml": "a79b3a6ab5129f6ee4d3f3f6489f75ea0a88f0596a49c284cdaecd490dba6f66",
+    "examples/frontiers/xml/F041.xml": "5836d7049b055f6b2a42e565cfad52ab3f3e862d48a141c5909ed095bdb90b8e",
+    "examples/frontiers/xml/F042.xml": "8544cb36337b71d7f8e394b02a3e079f73b56c2b2ac287735257acd38712a7b6",
+    "examples/frontiers/xml/F043.xml": "1837460bf1c7a4e3fa2566e7cfc4e8c76890e17e9dd5cb10e8189df4dcb3777a",
+    "examples/frontiers/xml/F044.xml": "1c946debc7d8b9ad9af4957462fa7c7dabe90a5c6ff20461d90b720a81c0e2cc",
+    "examples/frontiers/xml/F045.xml": "1241010b3c5ecf1e28b18d1078c5bbbf69ac5c86b57c33f19655736807d55abb",
+    "examples/frontiers/xml/F046.xml": "3f5bf7a7bf0140cda97579a073e7f0a322d24b369e2ae8a70fe67fe0869e0449",
+    "examples/frontiers/xml/F047.xml": "cdde596df203551696594bdc3b3e1f9ef9931054406ba98cfe52522ca753cbb2",
+    "examples/frontiers/xml/F048.xml": "1517e1ca6176aa97b2010345f540c72d15daf8838f0595613c7c92919ad8c40f",
+    "examples/frontiers/xml/F049.xml": "af4b3395aa0f7fbbf40d7e0bc8389a604179af928468a3e95c875d96b706610b",
+    "examples/frontiers/xml/F050.xml": "0b317558e1d7986ad7628b923605ec8e06b9780c5c5578a6ac2647c4d72e39f1",
+    "examples/news/climate_events.csv": "368e8942d1ec10cfdb42ec9b0faf94a087cd783ea83cd15254361d042f5166e2",
+    "examples/news/climate_items.csv": "6cfab73da856b0f9b7124f225ebf7b8202e8cf2dbb7d299ac8740d47de1c4d1d",
+    "examples/news/climate_values.csv": "08a14b7154ffef8ccdab7842ec359c5a6dfdd49be227d819839e417d54919514",
+    "examples/news/context_items.csv": "3599bc47f27c1c632c997e01909ccdb51c41e051e9683d0fc32ccea2faec08f0",
+    "examples/news/context_source.json": "005232940e12bf71a735efc66cdd94ddd2cbb926aff38e37ac8f65ab2d62dacd",
+    "examples/news/events.csv": "d73fa873654399344768410af4c8a2984d7414252c86de658e20cdaa5ffcb349",
+    "examples/news/follow.json": "43275cb4f4014780f52e22354eb407b03f49638333fb3de1793d83ef2239f397",
+    "examples/news/form.json": "f560d66bdd018e35a083722821670dfc8a4b7345c076ce567d503e107eae72da",
+    "examples/news/items.csv": "bb6f39f4de8c155c093c2aaac77add6880b03390cdb3a8042324d84772fbd9bf",
+    "examples/news/observation.json": "1c1a33fdc9435a5fa7093bb0cd8535745022a7d58caa90660486500148e0c4e7",
+    "examples/news/origins.txt": "babcc21c09a1efc6190be584959225ebabec4828e55e24c622e587f079581f8b",
+    "examples/news/values.csv": "8fa28a26606d12e33564fc72b37007ce7296aa4f20b40a405606b1797c5213db",
+    "examples/replication/buttons.csv": "bbbbe13605e5590aa914eee82e565eb24b234928cd3b0252b7b8dd4e03136c18",
+    "examples/replication/education.json": "12c581e77c614044e2afb2b5b1955303b7763beaad91d69633f7c3f9c5369700",
+    "examples/replication/ledger.json": "c7fc6199fbf871b513cc27e0f884af6f09fa7fe3849489d6b85689a075d12a92",
+    "examples/replication/political-science.json": "2425d879296113b5acbd7515233d090478865fef5c7139572a2052c97846efb7",
+    "examples/replication/sociology.json": "f66c2d16322199069904b579918e019d322bb38db7465b543a0eb4a71780a151",
+    "examples/replication/xml/R001.xml": "5c3133e15af5058e9f70aa1cf2538de9b9fa32d060b1328f2528eaa411b012cb",
+    "examples/replication/xml/R002.xml": "5b104a5cf6cf58ba88eb82d3e520ff14432915ff2073bb4dd514d91fae7923d8",
+    "examples/replication/xml/R003.xml": "c36e7968a7e55a506f3498f72d972be9b73fe647641482c6c533004ea43d4280",
+    "examples/replication/xml/R004.xml": "b287a6181c1499bbf081a1f2f6335ba7c5da63b032a5ded61a1eb47ef9f952e9",
+    "examples/replication/xml/R005.xml": "14a77170dd6c8e873cf08079358c2ddc0eacdcb41335d6cba95761da2d5c1855",
+    "examples/replication/xml/R006.xml": "50a6d048d9e98ebfb7e005826990c4aa287ccab306ec58c19d15af60d322feaa",
+    "examples/replication/xml/R007.xml": "89dde3ae3165b399ef187e73db43de460771976c02ae89c67fc911ff909b1855",
+    "examples/replication/xml/R008.xml": "326ab9606918f72b52834ee4172054b336bb0c727e5ff3ed2fe33db30ef05f9a",
+    "examples/replication/xml/R009.xml": "04860464e93f4e68ecc690a7dfec3d9df0221b9a34113eb48e786975c6229dde",
+    "examples/replication/xml/R010.xml": "fdd208df190e63b3e24e9c6d7d0d2df59716ad8bad3489c0b96723a29d24bbd6",
+    "examples/replication/xml/R011.xml": "34c497927df19f8232a534785b0bf1992baa8f5f6e545354dfa4b297888ddf96",
+    "examples/replication/xml/R012.xml": "10d69e5b3c0e26faba2aad5c66d1df4bef48ed9502fce1f9a0a73b9dd963a77d",
+    "examples/replication/xml/R013.xml": "038b40300ed015474db904d3fd5e941509105d68ab167a08759ebd0897f7cdce",
+    "examples/replication/xml/R014.xml": "ac6238e658f448f8c744d6194a6575bbf374edd191218fac618bcaea40f63a85",
+    "examples/replication/xml/R015.xml": "8fe613a5f6cbc07ebf585622ddf5fa10286ffeccd70c3d03b4b539e5d741c19c",
+    "examples/replication/xml/R016.xml": "74588930b0da8954a8239dbd7e84213c23b596707164c550ccb4a9e145a45973",
+    "examples/replication/xml/R017.xml": "796193cac5ec9c9d9c25fca8187293186515229ef051d100d23a777752e34f43",
+    "examples/replication/xml/R018.xml": "618207c6eab3735265e401636ee8e92638c7d627e42c4e6efb3365de1e7c621b",
+    "examples/replication/xml/R019.xml": "6578d96f2d6676d24d3df9775fbf8e68efcbd71af1f79e579ca71b61648e5990",
+    "examples/replication/xml/R020.xml": "97d00d41c7d47cb6cb47ceeb1c1ac30bb37db5b2d3b8240d286c07bb6c92f453",
+    "examples/replication/xml/R021.xml": "4786ff5f938770bc370674004b4d5bca3e59e4efad3146c6c4300853e10c9742",
+    "examples/replication/xml/R022.xml": "5848b20338dcd3be36444568368ae25c6fbdf18cd0c00a83e4832af9dd53ea90",
+    "examples/replication/xml/R023.xml": "18728ce64d27d9d1167d3315a8f3bac2f1dab81eb0d2b2334672ac5c1ae805f9",
+    "examples/replication/xml/R024.xml": "7b2d8a21ab11ab837b07f1dc1cf49447e68691cab8cc697b04c7aab9c31de8c3",
+    "examples/replication/xml/R025.xml": "125c57d62ce17995b2fa3f5d6be78c252b867e6726caaa2d57b60e4206b01bd0",
+    "examples/replication/xml/R026.xml": "226bf7aab595db476272c6bc51e56a8b8b71d8c5ab2172ecf76d641cb6a2be03",
+    "examples/replication/xml/R027.xml": "75cc53ce3309a8a54c09a0efacbc0f9f23d4cf498d9616150ce80830be79b60f",
+    "examples/replication/xml/R028.xml": "db04549f5a66330c11096437671aaab2da355f0098ccab78285ee6b5484c261c",
+    "examples/replication/xml/R029.xml": "1eb30eeafde7b6ee9f73edf5ed14fce49e6b427bd45f923dad71c26182fa85fb",
+    "examples/replication/xml/R030.xml": "06db01d8a39e0135554f2c8a218789ba391d6f205a30803e962161b6ebd79d00",
+    "examples/replication/xml/R031.xml": "9753a8c86073efc0d786f00245b6fd013a7d8f7e13b9b4faa32e64092da9a928",
+    "examples/replication/xml/R032.xml": "19dd13f4a15195502302eba6ef21b4aebaaed44515b673637b8c7551ccae9d31",
+    "examples/replication/xml/R033.xml": "fd62250d02d92b9ed8cd4aeca77538d77ea09352acd7f8c1abb6e0cbbb0dd698",
+    "examples/replication/xml/R034.xml": "34024e259dcd1129d0a25e9bb0755d4b336a8897cf4bb80a7231b7384ac86de1",
+    "examples/replication/xml/R035.xml": "b91d0e1fceb3fba3001e84f9b519971b84c812326202c8295556d1f49eff303d",
+    "examples/replication/xml/R036.xml": "345732743a248de8ab41a625cd4d3bb090d6b4bb92ca1f6c83065da75e28592a",
+    "examples/replication/xml/R037.xml": "bd6c2d8e62946297dd42baf93247f1f5c95452a725a581cdaa46e436ff6e4fcd",
+    "examples/replication/xml/R038.xml": "515d4f1b194de22f08bef3f9b4e8f529d5639851dfa8bba5ed016fe3f4304f5a",
+    "examples/replication/xml/R039.xml": "44b979aa50ca37a88a504c3f0ea2f4bf867b67a0f1617b8e74750a16b41658c5",
+    "examples/replication/xml/R040.xml": "037e27b73a07a22792a72b869e146fb978e53fb6abc2b7cf670379716e417298",
+    "examples/replication/xml/R041.xml": "788e46985058f3e10b1d672e8047a1defa9be4cdc293a8ca081d1f5c2a4db28b",
+    "examples/replication/xml/R042.xml": "1d090e3f21a0aafc1451b4bde652988a0b8d1d786ede6ee10b88293da9cf2510",
+    "examples/replication/xml/R043.xml": "f052edc2cd0094d0fc57dcdf6365fc7543eb27ed3f8a0957d59383259c4b2e08",
+    "examples/replication/xml/R044.xml": "473770cbdaed9533a9e817c9724903158431bf60563f2aad56c2418837e6be5a",
+    "examples/replication/xml/R045.xml": "19559f83ebc34daf9517380db6933cb52f96938c815ef19975de0b2264a20f5e",
+    "examples/replication/xml/R046.xml": "86938dea735f5fa47e2b778294580b78da5fcf0298c6c05a3307ad6a8e29df59",
+    "examples/replication/xml/R047.xml": "2ff56d4bb0fa10f1c8ef41b9377714f856932758dd86992008e9225b0b095895",
+    "examples/replication/xml/R048.xml": "2da4551fc98dcf45f4260d21cdacf60521cf8b241307fd7b882a77ae257d5c5b",
+    "examples/replication/xml/R049.xml": "39ad6274bb12982a1ea4fdf683f90fd38cd16646cf943fd38eb8dd9e1cb84ab8",
+    "examples/replication/xml/R050.xml": "01e409c7c96a4e26f5deb53ad3402bba58f8a8be08fffc8e63347b5a223a22da",
+    "examples/replication/xml/R051.xml": "c92b0d9558d6bea7a4f327297c2aa93ed36370074cb039d8e45268c40d927ced",
+    "examples/replication/xml/R052.xml": "d4b8f2443f5eea5a2984fb63cb482afc52c63cdcaef5ae68b3480c8b5646be75",
+    "examples/replication/xml/R053.xml": "b1f31bdfda87d1d970990487942d572cdd5a342a3c81c2fffd1275eacde9025f",
+    "examples/replication/xml/R054.xml": "9e84ab8f238b617b92fa9db9a8003b90b0cc7ad1b2cc985301ee7440ba064f66",
+    "examples/replication/xml/R055.xml": "bf8ba3e915b27e638f538fb2a107859c7ece90831453cb2a2bb86201694b3747",
+    "examples/replication/xml/R056.xml": "9b02b2c24694ce223d5bf4105e6b31aa0ba609e7613cd7b9ce7b16db5f46f610",
+    "examples/replication/xml/R057.xml": "b638e2ffaa612f4195a1589f619df2eeb31fad17c126266729c90132ab1d3d32",
+    "examples/replication/xml/R058.xml": "e666b34d8fff331f8f340059c37c639d01c2eb5f32b8d73a78e270afb49e4225",
+    "examples/replication/xml/R059.xml": "579c89b9898c87aaa9284d38e22158fef890b7295ad69ea28d28625cdb2edc9a",
+    "examples/replication/xml/R060.xml": "d81c5719f5bd531cd8dec4d67008d9941ed7467ef3e770a11d53a990060d9037",
+    "examples/replication/xml/R061.xml": "bc74a7d7cefbce062d0ebb3f00ad21ea179aca740bb47834b6cb4a91da4fa3b1",
+    "examples/replication/xml/R062.xml": "f3ccc3f9a4eb03c4ebb5421a041b34c16c4ea433a40394caccc0434e2217da7b",
+    "examples/replication/xml/R063.xml": "4131b776ef19412be6fa24e6e12190c893e3b66bc03df623d582bd638de4be20",
+    "examples/replication/xml/R064.xml": "82696af9550c6fcf6e2168ff54a6a8939c4d6e625fbe4cdd37dddc27b8658f6f",
+    "examples/replication/xml/R065.xml": "de0649c6d73addf45f9f7d105829d7d6ec27bf1a3ea4fbef1892a799c9803e43",
+    "examples/replication/xml/R066.xml": "d3b12911f8b4d3d8b78d1930a368d327b1a05eb62dcbcc1887e1ac2c58316c3a",
+    "examples/replication/xml/R067.xml": "968764f7ccb7a70b5098f5455974578db202e10bf0efc622220d013c3cfaad9d",
+    "examples/replication/xml/R068.xml": "14dac6940047a4f366278200e1056ef671b2beff2b2093117749c5cbee99f0da",
+    "examples/replication/xml/R069.xml": "ecd9204b8ba7aeea3658ac74652186d4cc8f8b220af7a5ba7028fd60a5b9ca3f",
+    "examples/replication/xml/R070.xml": "09b21dcaa9dd79941ae25158693dedc5b838f2b43a1f67bb8dbdcf29709afedf",
+    "examples/replication/xml/R071.xml": "3869ddf66611acf9cd39a49f67c570e875c5469716735d19637d3a645fadd3d2",
+    "examples/replication/xml/R072.xml": "c0e6f85d34da03def17db4666a4da4c8f98b2a79e1e17c34377c468c38b73c8a",
+    "examples/replication/xml/R073.xml": "3b9f5e78743ac9e5d8010006158dda45386974ae833369a09e59efbe6dd41156",
+    "examples/replication/xml/R074.xml": "a300f82f145835110b618d7e5cc9182205abaddceeb964fe1468cce0949bea52",
+    "examples/replication/xml/R075.xml": "f20044ee3edf72a2fd8aaa3f8345e997385ecf23b459c408f23bbb457c0948bf",
+    "examples/replication/xml/R076.xml": "2bf5bb21f4307446ba6b2f5b13a959232490a2f7bdafacb814b186b02f9a1163",
+    "examples/replication/xml/R077.xml": "b3d55138bf82c4b7b3c23c25d77c59406574d9867e21cd858d1338d5a8f5f300",
+    "examples/replication/xml/R078.xml": "cf1791b2620f4838f05f8f3820571c071e698ee73aefdcb05b45b12c63b9f689",
+    "examples/replication/xml/R079.xml": "639bcf46c1eac2c1d799d65f4e07f2b0aab203150258e0ae55930787f10132a4",
+    "examples/replication/xml/R080.xml": "f90aa62a5b60cd6d91c6f7a8f8982f7e9c718d1fbf3d82cfbd93a828caea82b3",
+    "examples/replication/xml/R081.xml": "d292b96f2a7d943f7d2c0e840452965a408ef74813dd019695a57f1ab8ff1fd4",
+    "examples/replication/xml/R082.xml": "9794a6a9d98e7128f3bedf78a1343a23914b779fcd95cab3f17bb228143b1356",
+    "examples/replication/xml/R083.xml": "dda243f526733b90696de273f54ca017ad9265fac6074040037ccbb82dccf190",
+    "examples/replication/xml/R084.xml": "1012698c26bb5ef485bc6af6fc522cccec1a4a0f920696a75e9e98e56cc458e4",
+    "examples/replication/xml/R085.xml": "0c08498519d0900a445ce3a6a889283c9ea4e937d1d13c2165ba9da4c3435359",
+    "examples/replication/xml/R086.xml": "9f78888d5edabb5c7845d502dd154fb39e18da6ae09a676c458daf892026e6f6",
+    "examples/replication/xml/R087.xml": "d31d3372ad5bc6f8a19a682ea3ba2006d18ed43cf34856ae3ad7f4cb70d5b418",
+    "examples/replication/xml/R088.xml": "e5cb63e3a245b1160b3ad810b4572956a0c3bac427d46f4a71c006bbbb251ff7",
+    "examples/replication/xml/R089.xml": "6b12eda060cbc5b02d1dd032d8b49979eb8ef5318cae147176a5946b7d8425a7",
+    "examples/replication/xml/R090.xml": "a8e805308c8d78d1dfbfe5dee8a8e30b6e0257c7676e5f312f4d92af0aab9463",
+    "examples/replication/xml/R091.xml": "b6d8664b627bcaa4cf3295db829bde306ecf7b2b6e650a0118b8913d20432599",
+    "examples/replication/xml/R092.xml": "741d9df33f96dd684b0f62557559e8fe32e24778be3a08062e6a81551347a345",
+    "examples/replication/xml/R093.xml": "3f12bd53ce050822aff1d7a6de75002e54daa54df6fadc44be78ec499207a423",
+    "examples/replication/xml/R094.xml": "c80476b7eea17f09dc1f4facd55cf505bf817252347d7aa12584dc0171a5bea4",
+    "examples/replication/xml/R095.xml": "75082daf2e3803dedad105162646f1ea5090321f4b7e7cf40eef915937aa800b",
+    "examples/replication/xml/R096.xml": "6ebdd32206b2882fbca824314666afcac22d35a3ea4ca8f23f3d3904edb8f917",
+    "examples/replication/xml/R097.xml": "b2c94f27fba410b32ef1a159a1c5e3b6410a9ddd60713a536ad0c9563202f51e",
+    "examples/replication/xml/R098.xml": "32047853352cb6ae0dcc87609422caed8634f289734ea3903ada60add1951678",
+    "examples/replication/xml/R099.xml": "094bf2dd885179050cb7bd1bbad3d26355d930afeccab66024f3308d085db340",
+    "examples/replication/xml/R100.xml": "61a6db1181754f35815b51ba704621ae423a9a40db80b0dce6f5ac49052cca28",
+    "examples/replication/xml/R101.xml": "d1d2910ece93189306224dec92f919dce52f6fd81b43a2f9fcf5bb34ae4f4398",
+    "examples/replication/xml/R102.xml": "f987f2dac3924a91331b335aab8d492fb0b01b8b746fc4b18ce2d71f3f1c1a03",
+    "examples/replication/xml/R103.xml": "1f863849dfadfc400716bc56c9a4ba3d8821d688d0f930bd810378b63b9301d7",
+    "examples/replication/xml/R104.xml": "d5e04676d6a47e8509a90cb2eb370b9297ba3d943b4c16dc7cbc586d3c9fb64d",
+    "examples/replication/xml/R105.xml": "5f3374ff3480e034ba039bb213af350bf83b04f88a39de9ae8a3a648d12bcc7e",
+    "examples/replication/xml/R106.xml": "9cc29dbabafcac3ab95591d5f9fb494f1fa686c32bd34e30700d721dab84af29",
+    "examples/replication/xml/R107.xml": "53f12946190e64c3d7c0d1fd40fe43abeadbc15d04bf1b1488a9e5d4d4b311f3",
+    "examples/replication/xml/R108.xml": "6a82a60c166d92ecde66dba8bd0e53279dec8dc8534811f1be13942dc3b20ffc",
+    "examples/replication/xml/R109.xml": "619716b763a523761c16249d88679133b04ccfc5b364423054cc1fe460826d5c",
+    "examples/replication/xml/R110.xml": "5cd2aae1cbead2a4285ac0d5cacd86a05530e17e08afd19d7c9d1e6a4f0c4199",
+    "examples/replication/xml/R111.xml": "cf523dbb772d3806978427d7d28d96249ff0c1300ba16adda57fe49f41dcebf2",
+    "examples/replication/xml/R112.xml": "4f7df200e566685f83b8dc715419e6f30f21f193ff3601ab2088e19e5ec3af35",
+    "examples/technical/bases.json": "9e310314b1d06e772c4af0f1e638dcf45ab006fe094517293a8fe44b3d0bef46",
+    "examples/technical/challenge.json": "dc82503ccf2b70e415865d7866ea68de4ef2ade09ae54488190c06766c8e83f9",
+    "examples/technical/frontiers.json": "f00a22093e0569298def0a7e3f84451d8f0600a44b9ba4756e4c93da62f4979c",
+    "examples/technical/history.json": "3af2e32bd577484f704b9040e4b8f8e4c0d4237189230c7d55d6c9bf2a367b58",
+    "examples/technical/news.json": "da0fbb956d14317211742ee980affe37cc199ea9063f9cfd78d1cf38305df95b",
+    "examples/technical/publisher.json": "bed16b76c2605233ad84b147d0f6709273ef35e8041da1cc712db017bcfcbf57",
+    "examples/technical/publisher_request.json": "a028292a812521b43efc56c60883173238f74904bd7fa69523e1e2ad495cb04f",
+    "examples/technical/repeated.json": "0d3282ece4e5852814b988569d97aea1ef61b8ab59eb65371a75b4df9ff36f2e",
+    "examples/technical/replication.json": "f50760979d4dba7fb62603de47863edba1e3fbdfc0e6829455e94b467f5d7259",
+    "examples/technical/title_exceptions.csv": "4b86a41ce82aca383aaa22de15f182b1e3c3efc3500f067ea524643ef27e00e9"
+  },
+  "frontiers": {
+    "all": {
+      "cr": 49,
+      "html_and_xml": 48,
+      "html_displayed_and_titles": 47,
+      "html_displayed_and_xml": 46,
+      "html_displayed_pairs": 47,
+      "html_link": 49,
+      "index_extra": 0,
+      "index_intersection": 49,
+      "med": 0,
+      "papers": 48,
+      "title_intersection": 46,
+      "title_only": 1,
+      "title_proposals": 47,
+      "xml_documents": 48,
+      "xml_only_vs_title": 3,
+      "xml_pairs": 49
+    },
+    "documents": 50,
+    "extra_lookup": 0,
+    "headings": {
+      "correction": 44,
+      "erratum": 3,
+      "general commentary": 2,
+      "original research": 1
+    },
+    "no_pilot": {
+      "cr": 48,
+      "html_and_xml": 47,
+      "html_displayed_and_titles": 46,
+      "html_displayed_and_xml": 45,
+      "html_displayed_pairs": 46,
+      "html_link": 48,
+      "index_extra": 0,
+      "index_intersection": 48,
+      "med": 0,
+      "papers": 47,
+      "title_intersection": 45,
+      "title_only": 1,
+      "title_proposals": 46,
+      "xml_documents": 47,
+      "xml_only_vs_title": 3,
+      "xml_pairs": 48
+    },
+    "records": 2480,
+    "retry_count": 3,
+    "signal_vs_discrepancy": {
+      "TN": 47,
+      "TP": 3
+    }
+  },
+  "order": {
+    "calendar_discovery": {
+      "alerted": 749,
+      "all_reference": 749,
+      "as_received": 732,
+      "changed": 31,
+      "multiple": 32,
+      "reversed": 735,
+      "transitions": {
+        "gain": 17,
+        "kept": 1,
+        "loss": 14,
+        "neither": 0
+      }
+    },
+    "cohort": {
+      "alerted": 25,
+      "all_reference": 25,
+      "as_received": 25,
+      "changed": 0,
+      "multiple": 0,
+      "reversed": 25,
+      "transitions": {
+        "gain": 0,
+        "kept": 0,
+        "loss": 0,
+        "neither": 0
+      }
+    },
+    "communication": {
+      "alerted": 8,
+      "all_reference": 8,
+      "as_received": 8,
+      "changed": 0,
+      "multiple": 0,
+      "reversed": 8,
+      "transitions": {
+        "gain": 0,
+        "kept": 0,
+        "loss": 0,
+        "neither": 0
+      }
+    },
+    "news": {
+      "alerted": 1,
+      "all_reference": 2,
+      "as_received": 1,
+      "changed": 1,
+      "multiple": 1,
+      "reversed": 1,
+      "transitions": {
+        "gain": 0,
+        "kept": 1,
+        "loss": 0,
+        "neither": 0
+      }
+    },
+    "publisher": {
+      "alerted": 93,
+      "all_reference": 93,
+      "as_received": 90,
+      "changed": 4,
+      "multiple": 4,
+      "reversed": 92,
+      "transitions": {
+        "gain": 3,
+        "kept": 0,
+        "loss": 1,
+        "neither": 0
+      }
+    }
+  },
+  "pages": {
+    "affected": [
+      "P13_a_pages",
+      "P13_n_pages",
+      "P26_a_pages",
+      "P26_n_pages"
+    ],
+    "assessable_directions": 18,
+    "direct": 14,
+    "directions": 52,
+    "final_count": 30,
+    "request_count": 26,
+    "requests": 80,
+    "states": {
+      "not_200": 54,
+      "parsed": 20,
+      "redirect": 6
+    }
+  },
+  "passages": {
+    "climate": [
+      [
+        "C01",
+        "10.1371/journal.pclm.0000657",
+        "stable",
+        "later_notice",
+        "-32"
+      ],
+      [
+        "C02",
+        "10.1371/journal.pclm.0000657",
+        "stable",
+        "later_notice",
+        "-32"
+      ]
+    ],
+    "context": [
+      [
+        "L01",
+        "revised",
+        "1"
+      ],
+      [
+        "L02",
+        "prior",
+        "0"
+      ],
+      [
+        "L03",
+        "prior",
+        "1"
+      ],
+      [
+        "T01",
+        "prior",
+        "1"
+      ],
+      [
+        "T02",
+        "revised",
+        "1"
+      ],
+      [
+        "T03",
+        "prior",
+        "1"
+      ],
+      [
+        "T04",
+        "revised",
+        "1"
+      ]
+    ],
+    "news": [
+      [
+        "L01",
+        "10.1016/j.chemosphere.2024.143903",
+        "revised",
+        "earlier_notice",
+        "4"
+      ],
+      [
+        "L01",
+        "10.1016/j.chemosphere.2025.144552",
+        "other_quantity",
+        "later_notice",
+        "-196"
+      ],
+      [
+        "L02",
+        "10.1016/j.chemosphere.2024.143903",
+        "other_quantity",
+        "earlier_notice",
+        "4"
+      ],
+      [
+        "L02",
+        "10.1016/j.chemosphere.2025.144552",
+        "prior",
+        "later_notice",
+        "-196"
+      ]
+    ]
+  },
+  "replication": {
+    "all": {
+      "buttons": {
+        "disjoint": 2,
+        "same": 102,
+        "unobserved": 2
+      },
+      "confusion": {
+        "FN": 0,
+        "FP": 0,
+        "TN": 112,
+        "TP": 0,
+        "unassessed": 0
+      },
+      "flags": {
+        "no_rule_trigger": 112
+      },
+      "headings": {
+        "correction": 97,
+        "erratum": 9,
+        "general commentary": 5,
+        "perspective": 1
+      },
+      "n": 112,
+      "strata": {
+        "both": 106,
+        "comparison": 6
+      },
+      "typed": 106,
+      "via": 2
+    },
+    "journals": {
+      "education": {
+        "buttons": {
+          "disjoint": 1,
+          "same": 64,
+          "unobserved": 1
+        },
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 70,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "no_rule_trigger": 70
+        },
+        "headings": {
+          "correction": 63,
+          "erratum": 3,
+          "general commentary": 3,
+          "perspective": 1
+        },
+        "n": 70,
+        "strata": {
+          "both": 66,
+          "comparison": 4
+        },
+        "typed": 66,
+        "via": 1
+      },
+      "political-science": {
+        "buttons": {
+          "same": 15
+        },
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 15,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "no_rule_trigger": 15
+        },
+        "headings": {
+          "correction": 13,
+          "erratum": 2
+        },
+        "n": 15,
+        "strata": {
+          "both": 15
+        },
+        "typed": 15,
+        "via": 0
+      },
+      "sociology": {
+        "buttons": {
+          "disjoint": 1,
+          "same": 23,
+          "unobserved": 1
+        },
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 27,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "no_rule_trigger": 27
+        },
+        "headings": {
+          "correction": 21,
+          "erratum": 4,
+          "general commentary": 2
+        },
+        "n": 27,
+        "strata": {
+          "both": 25,
+          "comparison": 2
+        },
+        "typed": 25,
+        "via": 1
+      }
+    },
+    "source": {
+      "education": {
+        "comparison_pool": 4,
+        "frame": 5808,
+        "selected": 70
+      },
+      "political-science": {
+        "comparison_pool": 0,
+        "frame": 1005,
+        "selected": 15
+      },
+      "sociology": {
+        "comparison_pool": 2,
+        "frame": 1569,
+        "selected": 27
+      }
+    },
+    "strata": {
+      "both": {
+        "buttons": {
+          "disjoint": 2,
+          "same": 102,
+          "unobserved": 2
+        },
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 106,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "no_rule_trigger": 106
+        },
+        "headings": {
+          "correction": 97,
+          "erratum": 9
+        },
+        "n": 106,
+        "strata": {
+          "both": 106
+        },
+        "typed": 106,
+        "via": 2
+      },
+      "comparison": {
+        "buttons": {},
+        "confusion": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 6,
+          "TP": 0,
+          "unassessed": 0
+        },
+        "flags": {
+          "no_rule_trigger": 6
+        },
+        "headings": {
+          "general commentary": 5,
+          "perspective": 1
+        },
+        "n": 6,
+        "strata": {
+          "comparison": 6
+        },
+        "typed": 0,
+        "via": 0
+      }
+    },
+    "unused": {
+      "buttons": {
+        "disjoint": 2,
+        "same": 102,
+        "unobserved": 2
+      },
+      "confusion": {
+        "FN": 0,
+        "FP": 0,
+        "TN": 112,
+        "TP": 0,
+        "unassessed": 0
+      },
+      "flags": {
+        "no_rule_trigger": 112
+      },
+      "headings": {
+        "correction": 97,
+        "erratum": 9,
+        "general commentary": 5,
+        "perspective": 1
+      },
+      "n": 112,
+      "strata": {
+        "both": 106,
+        "comparison": 6
+      },
+      "typed": 106,
+      "via": 2
+    }
+  },
+  "scaling": {
+    "1000": {
+      "digest": "c75d5883c095d48945947782f344aad61555a80be6f3ca2e7f6a6b02e98a3619",
+      "indexed": {
+        "hi_ms": 5.350650000000001,
+        "lo_ms": 5.20875,
+        "max_ms": 5.6831,
+        "median_ms": 5.2861,
+        "min_ms": 5.0705,
+        "peak_python_bytes": 783992
+      },
+      "nested": {
+        "hi_ms": 5.34195,
+        "lo_ms": 5.186775,
+        "max_ms": 5.511,
+        "median_ms": 5.2997,
+        "min_ms": 4.9515,
+        "peak_python_bytes": 466284
+      }
+    },
+    "10000": {
+      "digest": "e768162803c4acb0b1995470be03caf6976066ae02fcdf07a3c9584a17ae8d04",
+      "indexed": {
+        "hi_ms": 55.133125,
+        "lo_ms": 54.725975000000005,
+        "max_ms": 55.3859,
+        "median_ms": 54.86895,
+        "min_ms": 53.477,
+        "peak_python_bytes": 7598643
+      },
+      "nested": {
+        "hi_ms": 67.059525,
+        "lo_ms": 66.03715,
+        "max_ms": 68.1895,
+        "median_ms": 66.58914999999999,
+        "min_ms": 65.3928,
+        "peak_python_bytes": 4507012
+      }
+    },
+    "11921": {
+      "digest": "af7f87d979ea90c7d8058560f1c1958ca36afbb77cc10efb9c00981e7c3a852a",
+      "indexed": {
+        "hi_ms": 65.678125,
+        "lo_ms": 64.675425,
+        "max_ms": 66.4877,
+        "median_ms": 64.87925,
+        "min_ms": 64.269,
+        "peak_python_bytes": 9186763
+      },
+      "nested": {
+        "hi_ms": 82.835025,
+        "lo_ms": 81.85204999999999,
+        "max_ms": 83.4485,
+        "median_ms": 82.1909,
+        "min_ms": 80.7718,
+        "peak_python_bytes": 5257551
+      }
+    },
+    "2500": {
+      "digest": "1ce9348a81e0b3da5d3c1cb227d46b4f6425c4ae6a917fe294c47abf18849687",
+      "indexed": {
+        "hi_ms": 13.466525,
+        "lo_ms": 13.2085,
+        "max_ms": 13.9221,
+        "median_ms": 13.34655,
+        "min_ms": 12.8989,
+        "peak_python_bytes": 1937403
+      },
+      "nested": {
+        "hi_ms": 13.706475,
+        "lo_ms": 13.4823,
+        "max_ms": 14.1481,
+        "median_ms": 13.58705,
+        "min_ms": 13.3457,
+        "peak_python_bytes": 1160933
+      }
+    },
+    "5000": {
+      "digest": "71790adce8d25d953b88f8c5ec32d31a7117eb2e56752ac3fb2e6025324bdb0f",
+      "indexed": {
+        "hi_ms": 26.8782,
+        "lo_ms": 26.757875,
+        "max_ms": 27.0725,
+        "median_ms": 26.82955,
+        "min_ms": 26.6667,
+        "peak_python_bytes": 4158285
+      },
+      "nested": {
+        "hi_ms": 29.2807,
+        "lo_ms": 28.778624999999998,
+        "max_ms": 29.3989,
+        "median_ms": 29.035249999999998,
+        "min_ms": 28.6262,
+        "peak_python_bytes": 2635323
+      }
+    },
+    "7500": {
+      "digest": "0a43c7243619630e55c9ae2280e2635758c1e0b10a37f669b4695deffef85150",
+      "indexed": {
+        "hi_ms": 41.504625000000004,
+        "lo_ms": 40.783699999999996,
+        "max_ms": 41.8159,
+        "median_ms": 41.0818,
+        "min_ms": 40.4518,
+        "peak_python_bytes": 5915264
+      },
+      "nested": {
+        "hi_ms": 47.57125,
+        "lo_ms": 46.809125,
+        "max_ms": 48.0437,
+        "median_ms": 47.303799999999995,
+        "min_ms": 46.1617,
+        "peak_python_bytes": 3515410
+      }
+    }
+  },
+  "stress": {
+    "add_pair": {
+      "flags": {
+        "other_genre": 6
+      },
+      "signals": 6,
+      "transitions": {
+        "observed_only-disjoint": 3,
+        "unobserved-unobserved": 3
+      },
+      "variants": 6
+    },
+    "relation": {
+      "flags": {
+        "label_without_typed_pair": 106
+      },
+      "signals": 106,
+      "transitions": {
+        "disjoint-observed_only": 2,
+        "same-observed_only": 102,
+        "unobserved-unobserved": 2
+      },
+      "variants": 106
+    },
+    "target": {
+      "flags": {
+        "no_rule_trigger": 106
+      },
+      "signals": 0,
+      "transitions": {
+        "disjoint-disjoint": 2,
+        "same-disjoint": 102,
+        "unobserved-unobserved": 2
+      },
+      "variants": 106
+    },
+    "title": {
+      "flags": {
+        "other_genre": 106
+      },
+      "signals": 106,
+      "transitions": {
+        "disjoint-disjoint": 2,
+        "same-same": 102,
+        "unobserved-unobserved": 2
+      },
+      "variants": 106
+    },
+    "type": {
+      "flags": {
+        "label_without_typed_pair": 106
+      },
+      "signals": 106,
+      "transitions": {
+        "disjoint-observed_only": 2,
+        "same-observed_only": 102,
+        "unobserved-unobserved": 2
+      },
+      "variants": 106
+    }
+  },
+  "title_sensitivity": {
+    "1": {
+      "count": 73,
+      "dates": {
+        "after": 63,
+        "before": 1,
+        "same_day": 3,
+        "unresolved": 6
+      },
+      "support": {
+        "supported": 69,
+        "unavailable": 2,
+        "uncertain": 1,
+        "unreviewed": 1
+      }
+    },
+    "10": {
+      "count": 53,
+      "dates": {
+        "after": 47,
+        "before": 1,
+        "same_day": 2,
+        "unresolved": 3
+      },
+      "support": {
+        "supported": 50,
+        "unavailable": 2,
+        "uncertain": 1
+      }
+    },
+    "3": {
+      "count": 73,
+      "dates": {
+        "after": 63,
+        "before": 1,
+        "same_day": 3,
+        "unresolved": 6
+      },
+      "support": {
+        "supported": 69,
+        "unavailable": 2,
+        "uncertain": 1,
+        "unreviewed": 1
+      }
+    },
+    "5": {
+      "count": 72,
+      "dates": {
+        "after": 62,
+        "before": 1,
+        "same_day": 3,
+        "unresolved": 6
+      },
+      "support": {
+        "supported": 69,
+        "unavailable": 2,
+        "uncertain": 1
+      }
+    },
+    "6": {
+      "count": 67,
+      "dates": {
+        "after": 58,
+        "before": 1,
+        "same_day": 3,
+        "unresolved": 5
+      },
+      "support": {
+        "supported": 64,
+        "unavailable": 2,
+        "uncertain": 1
+      }
+    },
+    "8": {
+      "count": 66,
+      "dates": {
+        "after": 57,
+        "before": 1,
+        "same_day": 3,
+        "unresolved": 5
+      },
+      "support": {
+        "supported": 63,
+        "unavailable": 2,
+        "uncertain": 1
+      }
+    },
+    "extra": {
+      "10.1093/ct/qtaa031": "10.1093/ct/qtz040"
+    },
+    "require_after": {
+      "count": 62,
+      "dates": {
+        "after": 62
+      },
+      "support": {
+        "supported": 60,
+        "unavailable": 2
+      }
+    }
+  }
+}

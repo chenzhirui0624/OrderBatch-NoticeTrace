@@ -1,0 +1,19 @@
+Fleerackers A, Nehring L, Alperin JP, Enkhbayar A, Maggio LA, Moorhead L (2022).
+Replication data for Identifying science in the news. Harvard Dataverse, V2.1.
+https://doi.org/10.7910/DVN/WNDOFL
+Original study https://doi.org/10.1007/s11192-022-04510-7
+
+The manual coding file 6050037 is supplied under CC0 1.0,
+https://creativecommons.org/publicdomain/zero/1.0/. We projected seven
+fields from the original comma-separated file and checked them against the
+tab-delimited export. Identifiers F000 to F673 preserve gold_id. We kept
+URL, identifier, ResearchMentioned, HasLink, outlet and the calendar part
+of mention_date. No story text, coder notes or Altmetric file is included.
+
+Counts, DOI lookups and PubMed XML checks
+are new analyses. The earlier researchers did not use NoticeTrace. A code
+for a link to a press release can be positive. A link to a different news
+story alone is negative. Consult codebook file 6050038. No rights in the
+source stories or external bibliographic records follow from the data waiver.
+
+For within-story retrieval we also read the MentionExcerpt field locally from both exports. Each excerpt is represented by an opaque ID, length and term counts relative to an article title, without the source text. Assignments are kept separately in key.json. See docs/passage-retrieval.md. Titles are Crossref bibliographic records, as documented in titles.json. No transfer of rights in the source stories is implied. Both starter CSVs are artificial software examples. Do not use their identifiers for live queries.

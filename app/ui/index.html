@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrderBatch · 有序分组</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="cycle-icon" viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 1 1 .8 7M4 4v6h6"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</defs></svg>
+<header><div class="frame top">
+<div class="logo"><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><path fill="#176856" d="M1 2h19v6H1zM23 2h10v6H23zM1 11h7v6H1zM11 11h22v6H11zM1 20h13v6H1z"/><path fill="#d16d36" d="M17 20h16v6H17z"/></svg>OrderBatch</div>
+<nav aria-label="研究工具"><span aria-current="page">分组规划</span><a href="/trace" target="_blank" rel="noopener">报道核查<svg><use href="#out"/></svg></a><a href="/locate" target="_blank" rel="noopener">段落定位<svg><use href="#out"/></svg></a></nav>
+<div class="live" id="status">连接中</div></div></header>
+<main class="frame">
+<div class="intro"><div><h1>有序分组实验台</h1><p>保持记录顺序，比较不同分组方式下的缓存复用和请求成本。</p></div>
+<button class="doc" id="help">输入与算法说明<svg><use href="#out"/></svg></button></div>
+<div class="layout">
+<form id="inputs" class="panel" novalidate>
+<div class="heading"><h2>输入数据</h2><button class="plain" type="button" id="reset"><svg><use href="#cycle-icon"/></svg>重置</button></div>
+<div class="formbody">
+<label for="preset">算例</label><div class="selectrow"><select id="preset"><option value="overlap">重叠缓存区间</option><option value="threshold">单条高权重记录</option><option value="repeated">含重复记录的序列</option><option value="custom" disabled>自定义输入</option></select><button type="button" class="upload" id="import">导入 JSON</button><input hidden type="file" id="file" accept=".json,application/json"></div>
+<div class="field"><label for="keys">记录顺序</label><input id="keys" spellcheck="false" autocomplete="off" placeholder="A, B, C"></div>
+<div class="field"><label for="weights">对应权重</label><input id="weights" inputmode="text" autocomplete="off" placeholder="1, 9, 1"><small>记录和权重一一对应，均用逗号分隔。</small></div>
+<div class="field"><label for="cached">可复用的缓存组</label><textarea id="cached" spellcheck="false" rows="5" placeholder="每行一个组，组内用逗号分隔"></textarea><small>每行一个完整组。只有连续、次序相同的记录才能命中。</small></div>
+<div class="pair field"><label>每组上限<input id="count" type="number" min="1" max="160" step="1"></label><label>新建组固定成本<input id="setup" type="number" min="0" max="1000000000" step="1"></label></div>
+<div class="field"><label for="slack">允许的额外组数 <output for="slack" id="slackval">1</output></label><div class="range"><span>0</span><input id="slack" type="range" min="0" max="16" step="1"><span>16</span></div></div>
+<div class="error" hidden role="alert" id="error"></div>
+<button class="run" id="run" type="submit">计算最优分组<svg><use href="#arrow"/></svg></button>
+</div></form>
+<section id="result" aria-live="polite">
+<div class="panel">
+<div class="heading"><h2>规划结果</h2><span id="checked" class="checked">等待计算</span><button id="export" class="plain" disabled><svg><use href="#down"/></svg>导出 JSON</button></div>
+<div class="metrics"><div><span>最优成本</span><strong id="cost">—</strong><small id="base">按上限分组</small></div>
+<div><span>节省成本</span><strong id="delta">—</strong><small id="percent">相对基线</small></div>
+<div><span>缓存复用</span><strong id="reused">—</strong><small id="budget">整组复用</small></div></div>
+<div class="viz">
+<div class="vistop"><h3>分组对照</h3><div class="legend"><span>新建</span><span>复用</span></div></div>
+<div id="blocks"></div>
+<p class="caption" id="explain"></p>
+</div></div>
+<div class="panel details">
+<div class="tabs"><button aria-pressed="true" data-tab="offers">缓存区间 <span id="num"></span></button><button aria-pressed="false" data-tab="chosen">逐组成本</button><button aria-pressed="false" data-tab="json">JSON</button></div>
+<div id="table"></div><p class="notes" id="notes"></p>
+</div></section></div>
+<footer><span>OrderBatch 0.1.1 &nbsp; / &nbsp; NoticeTrace 0.5.0</span><span>示例用于演示算法，数值不计入研究结果。</span></footer>
+</main>
+<dialog id="guide"><form method="dialog"><button class="plain" aria-label="关闭"><svg><use href="#close"/></svg></button></form>
+<h2>如何读这张图</h2><p>每个标识表示一条记录。新建一组的成本等于组内权重之和加一次固定成本。命中缓存时整组成本为零，不能从缓存中单独抽出一个片段。若新建的成本本来就是零，则按新建计数。</p>
+<h3>从三个记录开始</h3><p>选择“单条高权重记录”。A、B、C 的权重依次为 1、9、1，缓存只有 B。最多分为两组时无法单独取出 B。允许额外两组时，可以把三条记录各分一组，成本由 11 降至 2。</p>
+<h3>基线和最优方案</h3><p>基线从左往右尽量填满每一组，并复用恰好匹配的缓存。最优方案在组数限制内先最小化总成本，再最小化组数。两者都相同时，优先更长的首个不同组。稀疏算法和稠密算法须返回相同的成本与切分位置。</p>
+<h3>输入自己的数据</h3><p>记录和权重用逗号分隔，缓存每行一组。权重和固定成本为非负整数，相同标识代表同一版本。标识含逗号时请用 JSON 字符串数组。可导入随包 app/samples 中的 JSON 或上次导出的结果。网页版最多输入 160 条记录、160 个缓存组和 16 个额外组。更大的任务可直接用 Python 库。</p>
+<h3>数据范围</h3><p>本页只在当前本地服务中计算，不持久保存输入。报道核查与段落定位使用离线示例。打开其中的出版方链接时，浏览器会访问相应外部网站。</p>
+</dialog></body></html>

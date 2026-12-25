@@ -1,0 +1,27 @@
+{
+  "blank_notice": 900,
+  "changes_under_reversal": 750,
+  "comparable_companion": 360,
+  "items": 4500,
+  "matches": {
+    "other_quantity": 2070,
+    "other_value": 870,
+    "prior": 420,
+    "revised": 330,
+    "stable": 360,
+    "unassessed": 1800,
+    "unit_mismatch": 450
+  },
+  "permuted_unchanged": true,
+  "profiles": 15,
+  "rows": 6300,
+  "synthetic": true,
+  "timing": {
+    "conflict": 600,
+    "earlier_notice": 1200,
+    "later_notice": 960,
+    "same_day": 720,
+    "unknown": 2820
+  },
+  "with_companion": 240
+}

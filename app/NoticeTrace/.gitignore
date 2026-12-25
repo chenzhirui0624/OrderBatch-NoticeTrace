@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.egg-info/
+.venv/
+build/
+dist/
+cache*/
+out*/
+*.tmp
+.coverage*
+.ruff_cache/
+node_modules/
+*.raw
+NoticeTrace-progress*.json
+NoticeTrace-decisions*.csv

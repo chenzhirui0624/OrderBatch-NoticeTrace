@@ -1,0 +1,6 @@
+Tue Dec 22 09:37:13 UTC 2026
+8401debae935eca158e5bd470f9132ac548b8b814d876bcf6e14b763ce7f2501  docs/repeat-plan.md
+2c7c0aedadac6e758bdb39c17cbecbe553d77ccb5603a2509f5f8a11d47aa29e  src/noticetrace/identifiers.py
+92608b0e23f28162fcc90f4d5af031b8ee72af2578753c7877192a2e4367af63  src/noticetrace/targets.py
+55627cad55b4be42df86fa7f3d7d591bd54318928b865c40f8137ca866ee8b29  src/noticetrace/jats.py
+a15aa4041ef9ffabd90cc58eb23b49decb763cacdf1d46cbed9b785368c167fb  src/noticetrace/genres.py

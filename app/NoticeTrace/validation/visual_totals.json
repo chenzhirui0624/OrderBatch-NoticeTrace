@@ -1,0 +1,30 @@
+{
+  "closer": {
+    "LeafN_main": 4,
+    "SLA_correction": 1,
+    "SLA_main": 3,
+    "height_main": 4
+  },
+  "digests": {
+    "legends.csv": "00778bdabfd2762ecbf63053ad5595c6b2c44ed6e624e1b3b4a68124a6b67477",
+    "measurements.json": "bbd1d55bf78fd203f7336f5690be76a2f609318dc68b76808edde6ba84ebcef1",
+    "receipts.json": "13f64fce377f5f7b21fa629b934e0e1de18c1a549697a58098e2baeed887d84b",
+    "visual-plan.md": "b71adfa52a31c4c590c28465fbdc961150b7adc280d07718a4e1d8c6a1d329d7"
+  },
+  "directional_symbols": 10,
+  "map_targets": {
+    "%broadleaf": {
+      "caption": 5,
+      "cells": 7526,
+      "computed": 3.0944,
+      "legend": 3
+    },
+    "%urban": {
+      "caption": 17,
+      "cells": 34521,
+      "computed": 14.1936,
+      "legend": 14
+    }
+  },
+  "rows": 26
+}

@@ -1,0 +1,13 @@
+panel,label,news_legend,article_legend,news_caption,article_caption,news_arrow_visible,article_arrow
+A,temp_avg,44,44,,,0,↑
+A,lc_diversity,16,16,,,0,↑
+A,%broadleaf,12,12,,,0,↑
+A,temp_diu_ran,7,7,,,0,↑
+A,%conifer,5,5,,,0,↑
+A,other,16,16,,,,
+B,rain_warm_qtr,48,48,,,0,↑
+B,lc_diversity,15,15,,,0,↓
+B,%urban,14,14,17,17,0,↑
+B,%seminat_grs,5,5,,,0,↓
+B,%broadleaf,3,3,5,5,0,↓
+B,other,15,15,,,,

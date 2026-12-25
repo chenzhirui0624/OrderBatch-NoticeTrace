@@ -1,0 +1,4 @@
+Section observations for 145 Muser Press climate science digests from 2025.
+The URL, paper identifiers and observation information are documented in examples/digest. See the 145 original source links in examples/digest/manifest.csv. Observations were collected on 22 December 2026 UTC. The Crossref titles are retained with their request times and digests in titles.json.
+
+These are analytical projections for a software comparison. blocks.json and browser.json record positions, lengths, digests and parser checks. full.json and masked.json contain titles and title-specific frequencies. They contain no article or digest bodies. Rights in source publications and in external records remain with their respective holders. Source links indicate destinations and do not certify use of the corrected material. See docs/passage-retrieval.md for limitations and instructions.

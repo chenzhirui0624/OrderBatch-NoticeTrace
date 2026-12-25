@@ -1,0 +1,330 @@
+[
+  {
+    "doi": "",
+    "key": "cross0",
+    "sha256": "3ebb1e0bb670f30c302d5aa4e356772d4293952ace12c6bfad129fdc2f409dc4",
+    "status": 200,
+    "time": "2026-12-22T10:33:19+00:00",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1126%2Fscience.adw6462%2Cdoi%3A10.1016%2Fj.foodpol.2025.102818%2Cdoi%3A10.1038%2Fs41586-025-08857-8%2Cdoi%3A10.1038%2Fs41598-025-22314-6%2Cdoi%3A10.1038%2Fs41597-025-05244-w%2Cdoi%3A10.1038%2Fs41467-025-57017-z%2Cdoi%3A10.1002%2Flom3.10707%2Cdoi%3A10.1093%2Fjxb%2Feraf359%2Cdoi%3A10.1073%2Fpnas.2536297123%2Cdoi%3A10.1371%2Fjournal.pone.0324556%2Cdoi%3A10.1002%2Fwea.7711%2Cdoi%3A10.1038%2Fs41559-025-02677-9%2Cdoi%3A10.1021%2Facs.est.6c06564%2Cdoi%3A10.1038%2Fs41559-025-02758-9%2Cdoi%3A10.1371%2Fjournal.pclm.0000657%2Cdoi%3A10.1126%2Fscience.aen4323%2Cdoi%3A10.1073%2Fpnas.2515237122%2Cdoi%3A10.1073%2Fpnas.2622614123%2Cdoi%3A10.1038%2Fs41561-025-01774-5%2Cdoi%3A10.1038%2Fs44221-025-00513-9%2Cdoi%3A10.1038%2Fs41564-025-02145-x%2Cdoi%3A10.1038%2Fs41467-025-64720-4%2Cdoi%3A10.1016%2Fs0140-6736%2825%2902475-4%2Cdoi%3A10.1038%2Fs41561-025-01881-3%2Cdoi%3A10.1038%2Fs41467-026-75081-x&rows=25&select=DOI%2Ctitle%2Cpublished-online%2Cpublished-print%2Cpublished%2Cissued%2Ccontainer-title%2CURL%2Cresource%2Cupdate-to%2Crelation%2Clink"
+  },
+  {
+    "doi": "",
+    "key": "cross1",
+    "sha256": "8f428f089e315c6683b6820f773a2385ff47fbbf556d2bf416387be84a355002",
+    "status": 200,
+    "time": "2026-12-22T10:33:26+00:00",
+    "url": "https://api.crossref.org/works?filter=doi%3A10.1126%2Fscience.adq8594%2Cdoi%3A10.1016%2Fj.foodpol.2024.102794%2Cdoi%3A10.1038%2Fs41586-024-08456-z%2Cdoi%3A10.1038%2Fs41598-025-87792-0%2Cdoi%3A10.1038%2Fs41597-024-04254-4%2Cdoi%3A10.1038%2Fs41467-025-56508-3%2Cdoi%3A10.1002%2Flom3.10669%2Cdoi%3A10.1093%2Fjxb%2Feraf045%2Cdoi%3A10.1073%2Fpnas.2320961122%2Cdoi%3A10.1371%2Fjournal.pone.0317412%2Cdoi%3A10.1002%2Fwea.7668%2Cdoi%3A10.1038%2Fs41559-024-02626-y%2Cdoi%3A10.1021%2Facs.est.4c10006%2Cdoi%3A10.1038%2Fs41559-025-02667-x%2Cdoi%3A10.1371%2Fjournal.pclm.0000541%2Cdoi%3A10.1126%2Fscience.adt6788%2Cdoi%3A10.1073%2Fpnas.2421181122%2Cdoi%3A10.1073%2Fpnas.2426017122%2Cdoi%3A10.1038%2Fs41561-025-01728-x%2Cdoi%3A10.1038%2Fs44221-025-00473-0%2Cdoi%3A10.1038%2Fs41564-025-02106-4%2Cdoi%3A10.1038%2Fs41467-025-63093-y%2Cdoi%3A10.1016%2Fs0140-6736%2825%2901919-1%2Cdoi%3A10.1038%2Fs41561-025-01829-7%2Cdoi%3A10.1038%2Fs41467-025-66679-8&rows=25&select=DOI%2Ctitle%2Cpublished-online%2Cpublished-print%2Cpublished%2Cissued%2Ccontainer-title%2CURL%2Cresource%2Cupdate-to%2Crelation%2Clink"
+  },
+  {
+    "doi": "",
+    "key": "med0",
+    "sha256": "3f7ca9c64267e1a15fc002242409a2145e81ac6f89a7008ed90ee875fbc2c946",
+    "status": 200,
+    "time": "2026-12-22T10:33:29+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1126%2Fscience.adw6462%22+OR+DOI%3A%2210.1016%2Fj.foodpol.2025.102818%22+OR+DOI%3A%2210.1038%2Fs41586-025-08857-8%22+OR+DOI%3A%2210.1038%2Fs41598-025-22314-6%22+OR+DOI%3A%2210.1038%2Fs41597-025-05244-w%22+OR+DOI%3A%2210.1038%2Fs41467-025-57017-z%22+OR+DOI%3A%2210.1002%2Flom3.10707%22+OR+DOI%3A%2210.1093%2Fjxb%2Feraf359%22+OR+DOI%3A%2210.1073%2Fpnas.2536297123%22+OR+DOI%3A%2210.1371%2Fjournal.pone.0324556%22&resultType=core&format=json&pageSize=90"
+  },
+  {
+    "doi": "",
+    "key": "med10",
+    "sha256": "8e2551ab4bc2ff7aca282bacefb5d6cea0219f081a450f5e488775c3ed767438",
+    "status": 200,
+    "time": "2026-12-22T10:33:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2Fwea.7711%22+OR+DOI%3A%2210.1038%2Fs41559-025-02677-9%22+OR+DOI%3A%2210.1021%2Facs.est.6c06564%22+OR+DOI%3A%2210.1038%2Fs41559-025-02758-9%22+OR+DOI%3A%2210.1371%2Fjournal.pclm.0000657%22+OR+DOI%3A%2210.1126%2Fscience.aen4323%22+OR+DOI%3A%2210.1073%2Fpnas.2515237122%22+OR+DOI%3A%2210.1073%2Fpnas.2622614123%22+OR+DOI%3A%2210.1038%2Fs41561-025-01774-5%22+OR+DOI%3A%2210.1038%2Fs44221-025-00513-9%22&resultType=core&format=json&pageSize=90"
+  },
+  {
+    "doi": "",
+    "key": "med20",
+    "sha256": "83bb623b6e4529693d2959552a003fa30eee3ca888f2578ed1fd33f04ba11e85",
+    "status": 200,
+    "time": "2026-12-22T10:33:34+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41564-025-02145-x%22+OR+DOI%3A%2210.1038%2Fs41467-025-64720-4%22+OR+DOI%3A%2210.1016%2Fs0140-6736%2825%2902475-4%22+OR+DOI%3A%2210.1038%2Fs41561-025-01881-3%22+OR+DOI%3A%2210.1038%2Fs41467-026-75081-x%22&resultType=core&format=json&pageSize=90"
+  },
+  {
+    "doi": "",
+    "key": "G117_source",
+    "sha256": "c4039172e693c819ba355483b6068507ec9be5639796571556d9adcc20984274",
+    "status": 200,
+    "time": "2026-12-22T10:40:58+00:00",
+    "url": "https://www.nature.com/articles/s41467-025-63093-y"
+  },
+  {
+    "doi": "10.1126/science.adw6462",
+    "key": "G003-006",
+    "sha256": "ef631eda01b5cc9bcc0fde29309e5d80de30bad5c7f9ab9812fe7ac50ee13d2f",
+    "status": 403,
+    "time": "2026-12-22T10:33:36+00:00",
+    "url": "https://doi.org/10.1126/science.adw6462"
+  },
+  {
+    "doi": "10.1016/j.foodpol.2025.102818",
+    "key": "G004-003",
+    "sha256": "f0c4c37cee7ff547d24a637f7bbd35f70b107cf80cd8c49e5a20162091d31bcc",
+    "status": 200,
+    "time": "2026-12-22T10:33:40+00:00",
+    "url": "https://doi.org/10.1016/j.foodpol.2025.102818"
+  },
+  {
+    "doi": "10.1038/s41586-025-08857-8",
+    "key": "G014-005",
+    "sha256": "f516f8518d89b21409a0b9236fbf1b85ba37482c2c8e0ba0884f3a56e4e9fc96",
+    "status": 200,
+    "time": "2026-12-22T10:33:44+00:00",
+    "url": "https://www.nature.com/articles/s41586-025-08857-8"
+  },
+  {
+    "doi": "10.1038/s41598-025-22314-6",
+    "key": "G016-007",
+    "sha256": "8a8c5484fea095afd5e4ddc2472c3ebe7462f40164d1832abd1fff796e491cbe",
+    "status": 200,
+    "time": "2026-12-22T10:33:47+00:00",
+    "url": "https://www.nature.com/articles/s41598-025-22314-6"
+  },
+  {
+    "doi": "10.1038/s41598-025-22314-6",
+    "key": "G016-007_epmc",
+    "sha256": "e14c8d84fb40e07e0a3998c4c0d3ffc67ab2cab4a30b8043cb5cf787bcfd97fc",
+    "status": 200,
+    "time": "2026-12-22T10:34:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12501314/fullTextXML"
+  },
+  {
+    "doi": "10.1038/s41597-025-05244-w",
+    "key": "G017-005",
+    "sha256": "d62c5648c1955349dfa02e0e482ec877b01a6047b5334135e342f54dc95594f6",
+    "status": 200,
+    "time": "2026-12-22T10:33:51+00:00",
+    "url": "https://www.nature.com/articles/s41597-025-05244-w"
+  },
+  {
+    "doi": "10.1038/s41597-025-05244-w",
+    "key": "G017-005_epmc",
+    "sha256": "f53795c85773fe963009959f48ea8835477a9bbe6638bc820ad06e0ac1025d6f",
+    "status": 200,
+    "time": "2026-12-22T10:34:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12141557/fullTextXML"
+  },
+  {
+    "doi": "10.1038/s41467-025-57017-z",
+    "key": "G018-003",
+    "sha256": "c7ff11e4370a9ff357c6ba6ba3d690c710bcd135b6d2bd2c24d8fc9447df937d",
+    "status": 200,
+    "time": "2026-12-22T10:33:54+00:00",
+    "url": "https://www.nature.com/articles/s41467-025-57017-z"
+  },
+  {
+    "doi": "10.1002/lom3.10707",
+    "key": "G018-011",
+    "sha256": "d8d2dfae92097ac00fa73e79750e1d2ae97f92fda89a92ea752a6045f0a74758",
+    "status": 403,
+    "time": "2026-12-22T10:33:56+00:00",
+    "url": "https://doi.org/10.1002/lom3.10707"
+  },
+  {
+    "doi": "10.1093/jxb/eraf359",
+    "key": "G024-001",
+    "sha256": "5583c6b9125e19c70e78e4f05d65e906ca6ac143ec194d7865f07081d77480a7",
+    "status": 403,
+    "time": "2026-12-22T10:33:58+00:00",
+    "url": "https://doi.org/10.1093/jxb/eraf359"
+  },
+  {
+    "doi": "10.1073/pnas.2536297123",
+    "key": "G029-005",
+    "sha256": "e66dd450692b4fb56cea86ecff06648bc617b4c5511097f704086944b70ba8e9",
+    "status": 403,
+    "time": "2026-12-22T10:34:00+00:00",
+    "url": "https://doi.org/10.1073/pnas.2536297123"
+  },
+  {
+    "doi": "10.1073/pnas.2536297123",
+    "key": "G029-005_epmc",
+    "sha256": "d64e747b42325a456e35eb07bf86dabd82580c6925fc50c279659ce00c1867c5",
+    "status": 200,
+    "time": "2026-12-22T10:34:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12974512/fullTextXML"
+  },
+  {
+    "doi": "10.1371/journal.pone.0324556",
+    "key": "G032-006",
+    "sha256": "80dfde8f1dd2c173a983c0d07c3b6b049e94a072816e6fff558388f79f7a10f6",
+    "status": 200,
+    "time": "2026-12-22T10:34:02+00:00",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324556"
+  },
+  {
+    "doi": "10.1371/journal.pone.0324556",
+    "key": "G032-006_epmc",
+    "sha256": "37df5d0c49b9749ca4a6a464c2bb4298eb9f24ba7faf1060bca536c430ab7968",
+    "status": 200,
+    "time": "2026-12-22T10:34:39+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12080755/fullTextXML"
+  },
+  {
+    "doi": "10.1002/wea.7711",
+    "key": "G035-005",
+    "sha256": "b974f6ade9308575b307e1baecb2e36c1732722d6445b0464b87c1703d5481ce",
+    "status": 403,
+    "time": "2026-12-22T10:34:04+00:00",
+    "url": "https://doi.org/10.1002/wea.7711"
+  },
+  {
+    "doi": "10.1038/s41559-025-02677-9",
+    "key": "G036-005",
+    "sha256": "8ca0951c487814d17f295abd06abc5c524580673aba60fa5b68303f3056447c7",
+    "status": 200,
+    "time": "2026-12-22T10:34:08+00:00",
+    "url": "https://www.nature.com/articles/s41559-025-02677-9"
+  },
+  {
+    "doi": "10.1021/acs.est.6c06564",
+    "key": "G042-002",
+    "sha256": "183a40c90c6d57dc5f4d5f0cfa22760c933d47e7faa48fa8b625fc57c1a51d12",
+    "status": 403,
+    "time": "2026-12-22T10:34:10+00:00",
+    "url": "https://doi.org/10.1021/acs.est.6c06564"
+  },
+  {
+    "doi": "10.1021/acs.est.6c06564",
+    "key": "G042-002_epmc",
+    "sha256": "675cf3a6928a976e7f8217f23f843a6e08f1cdded441753fb18d27e8e505bd62",
+    "status": 200,
+    "time": "2026-12-22T10:34:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13394395/fullTextXML"
+  },
+  {
+    "doi": "10.1038/s41559-025-02758-9",
+    "key": "G043-002",
+    "sha256": "fbb35b9c60dc259e45f3e67aa2d75319c38cba568e8e1bc4d298857c8d1992a0",
+    "status": 200,
+    "time": "2026-12-22T10:34:14+00:00",
+    "url": "https://www.nature.com/articles/s41559-025-02758-9"
+  },
+  {
+    "doi": "10.1038/s41559-025-02758-9",
+    "key": "G043-002_epmc",
+    "sha256": "dc0890b11065d154a1f604267b645c35822cc9d2fb4dc3ab66d1348d98bfdbdd",
+    "status": 200,
+    "time": "2026-12-22T10:34:45+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12240835/fullTextXML"
+  },
+  {
+    "doi": "10.1371/journal.pclm.0000657",
+    "key": "G053-005",
+    "sha256": "55376f231a5407ebf573ab2a12a1ab2dc61ba26f90aac2639ce2cd5af1725b5f",
+    "status": 200,
+    "time": "2026-12-22T10:34:16+00:00",
+    "url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000657"
+  },
+  {
+    "doi": "10.1126/science.aen4323",
+    "key": "G057-007",
+    "sha256": "1c20353ee4ba45eb5451fc6ffd8c8e93e60910882814427d910e90143b294279",
+    "status": 403,
+    "time": "2026-12-22T10:34:18+00:00",
+    "url": "https://doi.org/10.1126/science.aen4323"
+  },
+  {
+    "doi": "10.1073/pnas.2515237122",
+    "key": "G061-004",
+    "sha256": "16d344c9a38d761d941be94f884e60fbdbeef487c1d132cb996df43b4594d276",
+    "status": 403,
+    "time": "2026-12-22T10:34:20+00:00",
+    "url": "https://doi.org/10.1073/pnas.2515237122"
+  },
+  {
+    "doi": "10.1073/pnas.2515237122",
+    "key": "G061-004_epmc",
+    "sha256": "1b01d6182faa0ce3a934068abd134c99a335b405b6b00046ffce1e2ba5f08007",
+    "status": 200,
+    "time": "2026-12-22T10:34:48+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12260551/fullTextXML"
+  },
+  {
+    "doi": "10.1073/pnas.2622614123",
+    "key": "G068-007",
+    "sha256": "c870fc8be7e210b80bb2f4084984897ffcd86b8a45e5f46f6610218b52af7ffc",
+    "status": 403,
+    "time": "2026-12-22T10:34:22+00:00",
+    "url": "https://doi.org/10.1073/pnas.2622614123"
+  },
+  {
+    "doi": "10.1073/pnas.2622614123",
+    "key": "G068-007_epmc",
+    "sha256": "86ec389189fe6e641a81e44ffca9e8f63a9f303da6198dc1a801f2c18b0de36d",
+    "status": 200,
+    "time": "2026-12-22T10:34:51+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13389282/fullTextXML"
+  },
+  {
+    "doi": "10.1038/s41561-025-01774-5",
+    "key": "G075-001",
+    "sha256": "37fe4816eb87329d9144d08836d3d6b673a954ab3e7e726c481263254cc07daa",
+    "status": 200,
+    "time": "2026-12-22T10:34:26+00:00",
+    "url": "https://www.nature.com/articles/s41561-025-01774-5"
+  },
+  {
+    "doi": "10.1038/s44221-025-00513-9",
+    "key": "G091-004",
+    "sha256": "3ec5fa8f3fc5bfc792a1704700ae452d3ca7f1180674582a0bc94c58310c7299",
+    "status": 200,
+    "time": "2026-12-22T10:34:29+00:00",
+    "url": "https://www.nature.com/articles/s44221-025-00513-9"
+  },
+  {
+    "doi": "10.1038/s41564-025-02145-x",
+    "key": "G109-002",
+    "sha256": "2d71ce7c755dc7c2907eb4882608a19e46e26afeb23584c0e0d441c8a2138edd",
+    "status": 200,
+    "time": "2026-12-22T10:34:33+00:00",
+    "url": "https://www.nature.com/articles/s41564-025-02145-x"
+  },
+  {
+    "doi": "10.1038/s41564-025-02145-x",
+    "key": "G109-002_epmc",
+    "sha256": "a4e48efd3a8fb069cc6986700d441e6cf4d3ad0aa96c210089951639a95958b2",
+    "status": 200,
+    "time": "2026-12-22T10:34:55+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12488473/fullTextXML"
+  },
+  {
+    "doi": "10.1038/s41467-025-64720-4",
+    "key": "G117-004",
+    "sha256": "d515479d3283042aaac6f2123fbc47704ea25e93923f3a81d950f644aa53327d",
+    "status": 200,
+    "time": "2026-12-22T10:34:37+00:00",
+    "url": "https://www.nature.com/articles/s41467-025-64720-4"
+  },
+  {
+    "doi": "10.1038/s41467-025-64720-4",
+    "key": "G117-004_epmc",
+    "sha256": "a9ea4234e98806d81d07d46aedf1a81d9995c2283bb0f472fe0441ba9ffdb7f6",
+    "status": 200,
+    "time": "2026-12-22T10:35:03+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12488915/fullTextXML"
+  },
+  {
+    "doi": "10.1016/s0140-6736(25)02475-4",
+    "key": "G126-003",
+    "sha256": "0c3c72927769a4c567ee9580982ce39eb46eabc5c8c318d1d9b4649f37ec27c7",
+    "status": 200,
+    "time": "2026-12-22T10:34:40+00:00",
+    "url": "https://doi.org/10.1016/s0140-6736(25)02475-4"
+  },
+  {
+    "doi": "10.1038/s41561-025-01881-3",
+    "key": "G132-002",
+    "sha256": "892aa0b081055c79b77004f018a9375b8aed472f19d9586cb8935e530517514c",
+    "status": 200,
+    "time": "2026-12-22T10:34:44+00:00",
+    "url": "https://www.nature.com/articles/s41561-025-01881-3"
+  },
+  {
+    "doi": "10.1038/s41467-026-75081-x",
+    "key": "G140-002",
+    "sha256": "e9e269c090d5036f072bc5938b109636c45762e08f2d9a1bd968f1b5cec24feb",
+    "status": 200,
+    "time": "2026-12-22T10:34:47+00:00",
+    "url": "https://www.nature.com/articles/s41467-026-75081-x"
+  }
+]

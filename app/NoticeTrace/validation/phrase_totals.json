@@ -1,0 +1,50 @@
+{
+  "article_pages": 9,
+  "basis": {
+    "indexed": 1,
+    "pmc": 10,
+    "publisher": 8,
+    "publisher_indexed": 2,
+    "unavailable": 4
+  },
+  "both_daily": 16,
+  "captions": [
+    "G017-005",
+    "G117-004"
+  ],
+  "daily": 22,
+  "date_field": {
+    "published-online": 21,
+    "published-print": 4
+  },
+  "desk_dates": {
+    "after": 18,
+    "conflict": 6,
+    "unknown": 1
+  },
+  "different_days": 6,
+  "digests": {
+    "browser.json": "0e4aae66cd9230535bd10ae4a6cce7f1a167c68f71bb62cd49ede4f67d5b4f18",
+    "events.csv": "9d1dd0e73ee41e0ba2ef667f576ca145601a71617ce1f6cd854dfbb4f1f52e76",
+    "inspection.csv": "710fe92991948af12ec7a80b21f38cb05d31dc65a880afd218cee1459d9ffac5",
+    "observed.json": "8cd16d18f6e64c8276343608d888570d3b9f9afb576e0de0e14305711d1b77be",
+    "probes.csv": "bb03f329b534623b75debc1a36ed59e5b91caab6db22fbee2a5e9e24a41ad42b",
+    "receipts.json": "3d3aaff201c05f701b4a687f2386a8bacbadec09f3e53bb940b48749b11f9390"
+  },
+  "later": 24,
+  "orders_differ": [
+    "G036-005"
+  ],
+  "paragraphs": 640,
+  "phrases": {
+    "occurrences": 3,
+    "probes": 10,
+    "status": {
+      "after": 1,
+      "before": 1,
+      "neither": 8
+    }
+  },
+  "receipts": 41,
+  "reviews": 25
+}

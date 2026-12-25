@@ -1,0 +1,102 @@
+{
+  "external": {
+    "assessable_med_pairs": 28,
+    "counts": {
+      "cr_article": {
+        "match": 31,
+        "other_type": 1
+      },
+      "cr_notice": {
+        "match": 31,
+        "other_type": 1
+      },
+      "epmc_article": {
+        "match": 28,
+        "unresolved": 4
+      },
+      "epmc_notice": {
+        "match": 28,
+        "unresolved": 4
+      },
+      "pair_class": {
+        "both": 31,
+        "neither": 1
+      }
+    },
+    "distinct_journal_abbreviations": 28,
+    "excluded_notices": 0,
+    "med_records": 57,
+    "n_pairs": 32,
+    "paired_cr_assessable": 32,
+    "paired_epmc_matches": 28,
+    "response_status": {
+      "200": 64
+    },
+    "sensitivity": {
+      "article": {
+        "first_entry_typed_exact": 29,
+        "literal_correction_exact": 19,
+        "raw_entries_across_rows": 39,
+        "rows_with_multiple_distinct_targets": 4,
+        "typed_exact": 31
+      },
+      "notice": {
+        "first_entry_typed_exact": 31,
+        "literal_correction_exact": 19,
+        "raw_entries_across_rows": 34,
+        "rows_with_multiple_distinct_targets": 0,
+        "typed_exact": 31
+      }
+    },
+    "sha256": "3f17b37f6fba782dc50ea0c2d8b48fc8e1d22559a3e6360f2324160c7a8d52f6"
+  },
+  "may2024": {
+    "assessable_med_pairs": 110,
+    "counts": {
+      "cr_article": {
+        "absent": 13,
+        "match": 97
+      },
+      "cr_notice": {
+        "absent": 13,
+        "match": 97
+      },
+      "epmc_article": {
+        "match": 110
+      },
+      "epmc_notice": {
+        "match": 110
+      },
+      "pair_class": {
+        "both": 97,
+        "neither": 13
+      }
+    },
+    "distinct_journal_abbreviations": 80,
+    "excluded_notices": 1,
+    "med_records": 221,
+    "n_pairs": 110,
+    "paired_cr_assessable": 110,
+    "paired_epmc_matches": 110,
+    "response_status": {
+      "200": 221
+    },
+    "sensitivity": {
+      "article": {
+        "first_entry_typed_exact": 94,
+        "literal_correction_exact": 71,
+        "raw_entries_across_rows": 106,
+        "rows_with_multiple_distinct_targets": 6,
+        "typed_exact": 97
+      },
+      "notice": {
+        "first_entry_typed_exact": 97,
+        "literal_correction_exact": 70,
+        "raw_entries_across_rows": 98,
+        "rows_with_multiple_distinct_targets": 0,
+        "typed_exact": 97
+      }
+    },
+    "sha256": "646984fdfa533da2e8472cc2a5929c9e6f03dc72f93647819dc9f363d3b99862"
+  }
+}

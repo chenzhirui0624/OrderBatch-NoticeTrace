@@ -1,0 +1,2886 @@
+[
+  {
+    "file": "F005.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.628780"
+  },
+  {
+    "file": "F005.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.627316"
+  },
+  {
+    "file": "F006.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.660917"
+  },
+  {
+    "file": "F006.pdf",
+    "index": 3,
+    "segment": 2,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.660917"
+  },
+  {
+    "file": "F006.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.639398"
+  },
+  {
+    "file": "F007.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.650382"
+  },
+  {
+    "file": "R068.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2024.1488410"
+  },
+  {
+    "file": "R089.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2018.00022"
+  },
+  {
+    "file": "D057.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2019.00598"
+  },
+  {
+    "file": "D060.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.563493"
+  },
+  {
+    "file": "D069.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2013.00157"
+  },
+  {
+    "file": "M001.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fimmu.2020.00216"
+  },
+  {
+    "file": "M002.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fimmu.2020.00216"
+  },
+  {
+    "file": "M011.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2016.01733"
+  },
+  {
+    "file": "M012.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2016.01733"
+  },
+  {
+    "file": "M013.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2018.02077"
+  },
+  {
+    "file": "M014.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2018.02930"
+  },
+  {
+    "file": "M015.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2018.02077"
+  },
+  {
+    "file": "M016.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2018.02930"
+  },
+  {
+    "file": "M017.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2015.00075"
+  },
+  {
+    "file": "M018.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2015.00075"
+  },
+  {
+    "file": "M019.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2020.00333"
+  },
+  {
+    "file": "M019.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.5281/zenodo.4020511"
+  },
+  {
+    "file": "M019.pdf",
+    "index": 5,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.5281/zenodo.4020511"
+  },
+  {
+    "file": "M020.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2020.00333"
+  },
+  {
+    "file": "M021.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2022.956602"
+  },
+  {
+    "file": "M022.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2020.00366"
+  },
+  {
+    "file": "M023.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2020.00366"
+  },
+  {
+    "file": "M024.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2024.1450804"
+  },
+  {
+    "file": "M025.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2022.767912"
+  },
+  {
+    "file": "M026.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2022.767912"
+  },
+  {
+    "file": "M027.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2024.1450804"
+  },
+  {
+    "file": "M028.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fmicb.2022.956602"
+  },
+  {
+    "file": "M029.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fonc.2019.00033"
+  },
+  {
+    "file": "M030.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fonc.2021.738801"
+  },
+  {
+    "file": "M031.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fonc.2022.879167"
+  },
+  {
+    "file": "M032.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fonc.2021.738801"
+  },
+  {
+    "file": "M033.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fonc.2019.00033"
+  },
+  {
+    "file": "M034.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fonc.2022.879167"
+  },
+  {
+    "file": "M035.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2020.00695"
+  },
+  {
+    "file": "M036.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2019.00079"
+  },
+  {
+    "file": "M036.pdf",
+    "index": 3,
+    "segment": 2,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2019.00079"
+  },
+  {
+    "file": "M037.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2022.1015835"
+  },
+  {
+    "file": "M038.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2022.848435"
+  },
+  {
+    "file": "M039.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2022.848435"
+  },
+  {
+    "file": "M040.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2019.00079"
+  },
+  {
+    "file": "M041.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2022.1070464"
+  },
+  {
+    "file": "M042.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2022.1070464"
+  },
+  {
+    "file": "M043.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2023.1150774"
+  },
+  {
+    "file": "M044.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2023.1150270"
+  },
+  {
+    "file": "M045.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2023.1199010"
+  },
+  {
+    "file": "M046.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2023.1199010"
+  },
+  {
+    "file": "M047.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2023.1150270"
+  },
+  {
+    "file": "M048.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2023.1150774"
+  },
+  {
+    "file": "M049.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2023.1156655"
+  },
+  {
+    "file": "M050.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2022.1015835"
+  },
+  {
+    "file": "M051.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2020.00695"
+  },
+  {
+    "file": "M052.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2020.567238"
+  },
+  {
+    "file": "M052.pdf",
+    "index": 3,
+    "segment": 2,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2020.567238"
+  },
+  {
+    "file": "M053.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2023.1156655"
+  },
+  {
+    "file": "M054.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2020.567238"
+  },
+  {
+    "file": "M054.pdf",
+    "index": 3,
+    "segment": 2,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fphar.2020.567238"
+  },
+  {
+    "file": "M057.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "M058.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2017.00076"
+  },
+  {
+    "file": "M059.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2017.00076"
+  },
+  {
+    "file": "M060.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2017.01069"
+  },
+  {
+    "file": "M061.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2016.00740"
+  },
+  {
+    "file": "M062.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2017.01069"
+  },
+  {
+    "file": "M063.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2022.830519"
+  },
+  {
+    "file": "M064.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2022.830519"
+  },
+  {
+    "file": "M065.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2023.1238704"
+  },
+  {
+    "file": "M066.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpls.2023.1238704"
+  },
+  {
+    "file": "F001.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2018.00016"
+  },
+  {
+    "file": "F002.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2019.00077"
+  },
+  {
+    "file": "F003.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2020.00018"
+  },
+  {
+    "file": "F004.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2020.00059"
+  },
+  {
+    "file": "F008.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.646445"
+  },
+  {
+    "file": "F009.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2022.1029400"
+  },
+  {
+    "file": "F010.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.637585"
+  },
+  {
+    "file": "F011.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2022.842443"
+  },
+  {
+    "file": "F013.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2022.887739"
+  },
+  {
+    "file": "F014.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2022.958349"
+  },
+  {
+    "file": "F015.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2023.1162219"
+  },
+  {
+    "file": "F016.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2023.1226432"
+  },
+  {
+    "file": "F017.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2023.1155840"
+  },
+  {
+    "file": "F018.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2023.1189234"
+  },
+  {
+    "file": "F019.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.748578"
+  },
+  {
+    "file": "F020.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2023.1151812"
+  },
+  {
+    "file": "F021.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2023.1096639"
+  },
+  {
+    "file": "F022.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2024.1336325"
+  },
+  {
+    "file": "F023.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2023.1258851"
+  },
+  {
+    "file": "F024.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2024.1338813"
+  },
+  {
+    "file": "F025.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2024.1463182"
+  },
+  {
+    "file": "F026.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2024.1470343"
+  },
+  {
+    "file": "F027.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2025.1536392"
+  },
+  {
+    "file": "F028.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2025.1628346"
+  },
+  {
+    "file": "F029.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2025.1545306"
+  },
+  {
+    "file": "F030.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2025.1625763"
+  },
+  {
+    "file": "F031.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2023.1310001"
+  },
+  {
+    "file": "F032.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2025.1568839"
+  },
+  {
+    "file": "F033.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2025.1532750"
+  },
+  {
+    "file": "F034.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F036.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F038.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F040.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F042.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F045.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F046.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F047.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F048.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "F049.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "none",
+    "uri": ""
+  },
+  {
+    "file": "R001.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2019.00086"
+  },
+  {
+    "file": "R002.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2020.00018"
+  },
+  {
+    "file": "R003.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2019.00111"
+  },
+  {
+    "file": "R004.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2020.00115"
+  },
+  {
+    "file": "R005.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2020.00151"
+  },
+  {
+    "file": "R006.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2020.634597"
+  },
+  {
+    "file": "R006.pdf",
+    "index": 3,
+    "segment": 2,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2020.634597"
+  },
+  {
+    "file": "R007.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2020.582873"
+  },
+  {
+    "file": "R008.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2021.585075"
+  },
+  {
+    "file": "R008.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1007/978-3-030-57646-2_9"
+  },
+  {
+    "file": "R009.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2021.620827"
+  },
+  {
+    "file": "R010.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2021.699785"
+  },
+  {
+    "file": "R010.pdf",
+    "index": 2,
+    "segment": 2,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2021.699785"
+  },
+  {
+    "file": "R011.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2020.569018"
+  },
+  {
+    "file": "R013.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2021.774900"
+  },
+  {
+    "file": "R014.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.956416"
+  },
+  {
+    "file": "R015.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.872888"
+  },
+  {
+    "file": "R016.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.854342"
+  },
+  {
+    "file": "R017.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.1041316"
+  },
+  {
+    "file": "R018.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1080/01421590903002821"
+  },
+  {
+    "file": "R018.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1111/ap.12086"
+  },
+  {
+    "file": "R019.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2021.686633"
+  },
+  {
+    "file": "R020.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1106679"
+  },
+  {
+    "file": "R021.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1082249"
+  },
+  {
+    "file": "R022.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1115984"
+  },
+  {
+    "file": "R023.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1159864"
+  },
+  {
+    "file": "R024.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.887726"
+  },
+  {
+    "file": "R025.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1125259"
+  },
+  {
+    "file": "R026.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.982788"
+  },
+  {
+    "file": "R027.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1112835"
+  },
+  {
+    "file": "R028.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1154893"
+  },
+  {
+    "file": "R029.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1215719"
+  },
+  {
+    "file": "R030.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2021.732295"
+  },
+  {
+    "file": "R031.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.1051098"
+  },
+  {
+    "file": "R032.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.983349"
+  },
+  {
+    "file": "R033.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.1004748"
+  },
+  {
+    "file": "R034.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.1102011"
+  },
+  {
+    "file": "R035.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1213358"
+  },
+  {
+    "file": "R036.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1012786"
+  },
+  {
+    "file": "R037.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2021.650236"
+  },
+  {
+    "file": "R038.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1293754"
+  },
+  {
+    "file": "R039.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1231701"
+  },
+  {
+    "file": "R040.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2022.868729"
+  },
+  {
+    "file": "R042.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1217806"
+  },
+  {
+    "file": "R043.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1271245"
+  },
+  {
+    "file": "R044.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1334357"
+  },
+  {
+    "file": "R045.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2024.1359558"
+  },
+  {
+    "file": "R046.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1183162"
+  },
+  {
+    "file": "R047.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2024.1334031"
+  },
+  {
+    "file": "R048.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1000328"
+  },
+  {
+    "file": "R049.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2024.1462822"
+  },
+  {
+    "file": "R050.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2024.1466021"
+  },
+  {
+    "file": "R051.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2024.1457504"
+  },
+  {
+    "file": "R052.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1143356"
+  },
+  {
+    "file": "R053.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2024.1488410"
+  },
+  {
+    "file": "R054.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1493442"
+  },
+  {
+    "file": "R055.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1558188"
+  },
+  {
+    "file": "R056.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1503997"
+  },
+  {
+    "file": "R057.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1594199"
+  },
+  {
+    "file": "R058.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1589105"
+  },
+  {
+    "file": "R059.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1594921"
+  },
+  {
+    "file": "R060.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1571104"
+  },
+  {
+    "file": "R061.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1562664"
+  },
+  {
+    "file": "R062.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1576196"
+  },
+  {
+    "file": "R063.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1565938"
+  },
+  {
+    "file": "R064.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1659256"
+  },
+  {
+    "file": "R065.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1672901"
+  },
+  {
+    "file": "R066.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2023.1297055"
+  },
+  {
+    "file": "R067.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1610148"
+  },
+  {
+    "file": "R069.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1629192"
+  },
+  {
+    "file": "R070.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/feduc.2025.1629428"
+  },
+  {
+    "file": "R071.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2021.648646"
+  },
+  {
+    "file": "R072.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2021.636734"
+  },
+  {
+    "file": "R073.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2021.696105"
+  },
+  {
+    "file": "R074.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2022.963682"
+  },
+  {
+    "file": "R075.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2022.977764"
+  },
+  {
+    "file": "R076.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2022.981919"
+  },
+  {
+    "file": "R077.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2022.934996"
+  },
+  {
+    "file": "R078.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2023.976756"
+  },
+  {
+    "file": "R079.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2022.1032204"
+  },
+  {
+    "file": "R080.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2023.1037942"
+  },
+  {
+    "file": "R081.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2023.982558"
+  },
+  {
+    "file": "R082.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2023.1170294"
+  },
+  {
+    "file": "R083.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2024.1415403"
+  },
+  {
+    "file": "R084.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2024.1497731"
+  },
+  {
+    "file": "R085.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpos.2022.954668"
+  },
+  {
+    "file": "R086.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2018.00022"
+  },
+  {
+    "file": "R087.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2019.00087"
+  },
+  {
+    "file": "R088.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2020.00027"
+  },
+  {
+    "file": "R090.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1007/s00127-020-01896-8"
+  },
+  {
+    "file": "R091.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2021.636029"
+  },
+  {
+    "file": "R092.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2021.590760"
+  },
+  {
+    "file": "R094.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2021.629720"
+  },
+  {
+    "file": "R096.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2021.734985"
+  },
+  {
+    "file": "R097.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2021.699018"
+  },
+  {
+    "file": "R098.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2021.671897"
+  },
+  {
+    "file": "R099.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2021.729453"
+  },
+  {
+    "file": "R100.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2022.910111"
+  },
+  {
+    "file": "R101.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2023.1113208"
+  },
+  {
+    "file": "R102.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2023.1120288"
+  },
+  {
+    "file": "R103.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2023.1183989"
+  },
+  {
+    "file": "R104.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2023.1220438"
+  },
+  {
+    "file": "R105.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2024.1393607"
+  },
+  {
+    "file": "R106.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2024.1406156"
+  },
+  {
+    "file": "R107.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2023.1057220"
+  },
+  {
+    "file": "R108.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2024.1374042"
+  },
+  {
+    "file": "R109.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2024.1149368"
+  },
+  {
+    "file": "R110.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2024.1491058"
+  },
+  {
+    "file": "R111.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2025.1487326"
+  },
+  {
+    "file": "R112.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fsoc.2025.1620096"
+  },
+  {
+    "file": "D001.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.01967"
+  },
+  {
+    "file": "D002.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.573134"
+  },
+  {
+    "file": "D003.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.602466"
+  },
+  {
+    "file": "D004.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.589431"
+  },
+  {
+    "file": "D005.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.01941"
+  },
+  {
+    "file": "D006.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2019.02471"
+  },
+  {
+    "file": "D007.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.613512"
+  },
+  {
+    "file": "D008.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2018.02735"
+  },
+  {
+    "file": "D010.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.00816"
+  },
+  {
+    "file": "D011.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.01153"
+  },
+  {
+    "file": "D012.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.583868"
+  },
+  {
+    "file": "D013.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.604556"
+  },
+  {
+    "file": "D014.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2019.02977"
+  },
+  {
+    "file": "D015.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.587129"
+  },
+  {
+    "file": "D015.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1515/zaa-2020-2019"
+  },
+  {
+    "file": "D016.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.602931"
+  },
+  {
+    "file": "D017.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.613908"
+  },
+  {
+    "file": "D018.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.535353"
+  },
+  {
+    "file": "D019.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.02211"
+  },
+  {
+    "file": "D020.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.566293"
+  },
+  {
+    "file": "D020.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1037/mgr0000070"
+  },
+  {
+    "file": "D020.pdf",
+    "index": 5,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1037/mgr0000070"
+  },
+  {
+    "file": "D020.pdf",
+    "index": 6,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1037/mgr0000070"
+  },
+  {
+    "file": "D021.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.618650"
+  },
+  {
+    "file": "D022.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.503153"
+  },
+  {
+    "file": "D023.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.599703"
+  },
+  {
+    "file": "D024.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.609617"
+  },
+  {
+    "file": "D025.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.563493"
+  },
+  {
+    "file": "D026.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.577028"
+  },
+  {
+    "file": "D027.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.619334"
+  },
+  {
+    "file": "D028.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2018.01862"
+  },
+  {
+    "file": "D029.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.547687"
+  },
+  {
+    "file": "D030.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.648383"
+  },
+  {
+    "file": "D031.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.653458"
+  },
+  {
+    "file": "D032.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.607559"
+  },
+  {
+    "file": "D033.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.622905"
+  },
+  {
+    "file": "D034.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.612224"
+  },
+  {
+    "file": "D035.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.639131"
+  },
+  {
+    "file": "D036.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.600533"
+  },
+  {
+    "file": "D037.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.589258"
+  },
+  {
+    "file": "D038.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.564484"
+  },
+  {
+    "file": "D039.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.00786"
+  },
+  {
+    "file": "D040.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.00796"
+  },
+  {
+    "file": "D040.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1108/17410401311285273"
+  },
+  {
+    "file": "D040.pdf",
+    "index": 5,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1007/s12144-019-00339-1"
+  },
+  {
+    "file": "D041.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.638659"
+  },
+  {
+    "file": "D042.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.565657"
+  },
+  {
+    "file": "D043.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.577100"
+  },
+  {
+    "file": "D044.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.00359"
+  },
+  {
+    "file": "D045.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.573123"
+  },
+  {
+    "file": "D046.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.584309"
+  },
+  {
+    "file": "D047.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.01706"
+  },
+  {
+    "file": "D047.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1037/h0046419"
+  },
+  {
+    "file": "D048.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.585897"
+  },
+  {
+    "file": "D049.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.554678"
+  },
+  {
+    "file": "D050.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.01430"
+  },
+  {
+    "file": "D051.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.588293"
+  },
+  {
+    "file": "D052.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.01360"
+  },
+  {
+    "file": "D053.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.00944"
+  },
+  {
+    "file": "D054.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2016.01081"
+  },
+  {
+    "file": "D055.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.614469"
+  },
+  {
+    "file": "D056.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.612030"
+  },
+  {
+    "file": "D059.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.584424"
+  },
+  {
+    "file": "D059.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1016/j.heliyon.2020.e04259"
+  },
+  {
+    "file": "D061.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.657015"
+  },
+  {
+    "file": "D062.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.584320"
+  },
+  {
+    "file": "D063.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.619255"
+  },
+  {
+    "file": "D064.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.602635"
+  },
+  {
+    "file": "D065.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.655352"
+  },
+  {
+    "file": "D066.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.684773"
+  },
+  {
+    "file": "D067.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.663881"
+  },
+  {
+    "file": "D067.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2013.00806"
+  },
+  {
+    "file": "D067.pdf",
+    "index": 5,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2013.00806"
+  },
+  {
+    "file": "D067.pdf",
+    "index": 6,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2013.00806"
+  },
+  {
+    "file": "D068.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.655964"
+  },
+  {
+    "file": "D070.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.622873"
+  },
+  {
+    "file": "D071.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.674054"
+  },
+  {
+    "file": "D072.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.702565"
+  },
+  {
+    "file": "D073.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.683843"
+  },
+  {
+    "file": "D074.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.590388"
+  },
+  {
+    "file": "D075.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.605784"
+  },
+  {
+    "file": "D076.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.728048"
+  },
+  {
+    "file": "D077.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.710042"
+  },
+  {
+    "file": "D078.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.635085"
+  },
+  {
+    "file": "D079.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.670100"
+  },
+  {
+    "file": "D080.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.662237"
+  },
+  {
+    "file": "D081.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.682931"
+  },
+  {
+    "file": "D082.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.671470"
+  },
+  {
+    "file": "D083.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.652543"
+  },
+  {
+    "file": "D083.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2019.00768"
+  },
+  {
+    "file": "D084.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.708441"
+  },
+  {
+    "file": "D085.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.631179"
+  },
+  {
+    "file": "D086.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.01728"
+  },
+  {
+    "file": "D087.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.640341"
+  },
+  {
+    "file": "D088.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.669119"
+  },
+  {
+    "file": "D089.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.602635"
+  },
+  {
+    "file": "D090.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.591572"
+  },
+  {
+    "file": "D091.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.705715"
+  },
+  {
+    "file": "D092.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.579199"
+  },
+  {
+    "file": "D093.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.713477"
+  },
+  {
+    "file": "D095.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.673596"
+  },
+  {
+    "file": "D096.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.712416"
+  },
+  {
+    "file": "D097.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.662934"
+  },
+  {
+    "file": "D097.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.640354"
+  },
+  {
+    "file": "D097.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fcomm.2021.639390"
+  },
+  {
+    "file": "D098.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.611429"
+  },
+  {
+    "file": "D099.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.662050"
+  },
+  {
+    "file": "D099.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.5281/zenodo.5156186"
+  },
+  {
+    "file": "D100.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2018.02721"
+  },
+  {
+    "file": "D101.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.573825"
+  },
+  {
+    "file": "D102.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.657408"
+  },
+  {
+    "file": "D103.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.671232"
+  },
+  {
+    "file": "D104.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.585300"
+  },
+  {
+    "file": "D105.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.719318"
+  },
+  {
+    "file": "D106.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2020.01426"
+  },
+  {
+    "file": "D106.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1016/j.jshs.2020.02.001"
+  },
+  {
+    "file": "D107.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.728495"
+  },
+  {
+    "file": "D108.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.717379"
+  },
+  {
+    "file": "D109.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.759445"
+  },
+  {
+    "file": "D110.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.643109"
+  },
+  {
+    "file": "D110.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1016/j.jshs.2020.02.001"
+  },
+  {
+    "file": "D111.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.662409"
+  },
+  {
+    "file": "D112.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpsyg.2021.784005"
+  },
+  {
+    "file": "D113.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.535668"
+  },
+  {
+    "file": "D114.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.582961"
+  },
+  {
+    "file": "D115.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.602957"
+  },
+  {
+    "file": "D116.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.604339"
+  },
+  {
+    "file": "D117.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2018.00202"
+  },
+  {
+    "file": "D118.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.00277"
+  },
+  {
+    "file": "D119.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.577499"
+  },
+  {
+    "file": "D121.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.624092"
+  },
+  {
+    "file": "D122.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.589359"
+  },
+  {
+    "file": "D123.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.581569"
+  },
+  {
+    "file": "D124.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.634396"
+  },
+  {
+    "file": "D125.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.590315"
+  },
+  {
+    "file": "D126.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.636089"
+  },
+  {
+    "file": "D127.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.645268"
+  },
+  {
+    "file": "D128.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.645405"
+  },
+  {
+    "file": "D129.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2020.575029"
+  },
+  {
+    "file": "D130.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.660114"
+  },
+  {
+    "file": "D131.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.675766"
+  },
+  {
+    "file": "D132.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.637042"
+  },
+  {
+    "file": "D133.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.714971"
+  },
+  {
+    "file": "D134.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.694306"
+  },
+  {
+    "file": "D135.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.561367"
+  },
+  {
+    "file": "D136.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.583377"
+  },
+  {
+    "file": "D137.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.614476"
+  },
+  {
+    "file": "D139.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fpubh.2021.797838"
+  },
+  {
+    "file": "D140.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2018.00514"
+  },
+  {
+    "file": "D141.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.00874"
+  },
+  {
+    "file": "D142.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.00067"
+  },
+  {
+    "file": "D143.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.00847"
+  },
+  {
+    "file": "D144.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1007/s00415-020-10047-7"
+  },
+  {
+    "file": "D145.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.00215"
+  },
+  {
+    "file": "D146.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.584161"
+  },
+  {
+    "file": "D147.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2016.00221"
+  },
+  {
+    "file": "D148.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.579431"
+  },
+  {
+    "file": "D149.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2011.00084"
+  },
+  {
+    "file": "D150.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2016.00142"
+  },
+  {
+    "file": "D151.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.601757"
+  },
+  {
+    "file": "D152.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.604715"
+  },
+  {
+    "file": "D153.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.00576"
+  },
+  {
+    "file": "D154.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.579263"
+  },
+  {
+    "file": "D155.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.614012"
+  },
+  {
+    "file": "D156.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.594696"
+  },
+  {
+    "file": "D157.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.579062"
+  },
+  {
+    "file": "D158.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.623692"
+  },
+  {
+    "file": "D159.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.583392"
+  },
+  {
+    "file": "D160.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.620176"
+  },
+  {
+    "file": "D161.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.625167"
+  },
+  {
+    "file": "D162.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.608453"
+  },
+  {
+    "file": "D163.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.579984"
+  },
+  {
+    "file": "D164.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.00632"
+  },
+  {
+    "file": "D165.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.617175"
+  },
+  {
+    "file": "D166.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.639281"
+  },
+  {
+    "file": "D167.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.668852"
+  },
+  {
+    "file": "D168.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.649982"
+  },
+  {
+    "file": "D169.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.663962"
+  },
+  {
+    "file": "D170.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.596711"
+  },
+  {
+    "file": "D171.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.717956"
+  },
+  {
+    "file": "D172.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.674719"
+  },
+  {
+    "file": "D173.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.693623"
+  },
+  {
+    "file": "D174.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.00913"
+  },
+  {
+    "file": "D175.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2020.00547"
+  },
+  {
+    "file": "D176.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.698718"
+  },
+  {
+    "file": "D177.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.702353"
+  },
+  {
+    "file": "D178.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.751730"
+  },
+  {
+    "file": "D178.pdf",
+    "index": 4,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1080/07420528.2019.1692859"
+  },
+  {
+    "file": "D178.pdf",
+    "index": 5,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.1016/j.sleep.2021.01.035"
+  },
+  {
+    "file": "D179.pdf",
+    "index": 3,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.650154"
+  },
+  {
+    "file": "D180.pdf",
+    "index": 2,
+    "segment": 1,
+    "status": "url",
+    "uri": "https://doi.org/10.3389/fnins.2021.771557"
+  }
+]

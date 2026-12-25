@@ -1,0 +1,47 @@
+{
+  "format": "NoticeTrace-entry-1",
+  "story": {
+    "article_doi": "10.1371/journal.pclm.0000541",
+    "outlet": "Muser Press",
+    "item_url": "https://www.muser.press/2025/05/09/climate-science-digest-may-9-2025/",
+    "published": "2025-05-09",
+    "edition": "2025-05-09"
+  },
+  "passages": [
+    {
+      "locator": "Scientific links in Reddit posts",
+      "quantity": "posts",
+      "value": "4.0",
+      "unit": "%"
+    },
+    {
+      "locator": "Scientific links in comments",
+      "quantity": "comments",
+      "value": "6.5",
+      "unit": "%"
+    }
+  ],
+  "notices": [
+    {
+      "notice_doi": "10.1371/journal.pclm.0000657",
+      "notice_date": "2025-06-10",
+      "event_date": "2025-05-28",
+      "source_url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000657",
+      "change_note": "The publisher reports moving external links from footnotes into the text. Compare that change with the passage under review.",
+      "values": [
+        {
+          "quantity": "posts",
+          "before": "4.0",
+          "after": "4.0",
+          "unit": "%"
+        },
+        {
+          "quantity": "comments",
+          "before": "6.5",
+          "after": "6.5",
+          "unit": "%"
+        }
+      ]
+    }
+  ]
+}

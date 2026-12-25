@@ -1,0 +1,209 @@
+{
+  "crossref": {
+    "10.1093/ccc/tcac015": {
+      "DOI": "10.1093/ccc/tcac015",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1093/ccc/tcac016": {
+      "DOI": "10.1093/ccc/tcac016",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1093/hcr/hqz008": {
+      "DOI": "10.1093/hcr/hqz008",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1093/hcr/hqz012": {
+      "DOI": "10.1093/hcr/hqz012",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1093/hcr/hqz013": {
+      "DOI": "10.1093/hcr/hqz013",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1093/hcr/hqz014": {
+      "DOI": "10.1093/hcr/hqz014",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1093/hcr/hqz021": {
+      "DOI": "10.1093/hcr/hqz021",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1111/cccr.12089": {
+      "DOI": "10.1111/cccr.12089",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1111/hcre.12103": {
+      "DOI": "10.1111/hcre.12103",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    },
+    "10.1111/j.1468-2958.2010.01389.x": {
+      "DOI": "10.1111/j.1468-2958.2010.01389.x",
+      "sha256": "260b0a5e0d193dc1791ad0d5b0084ea163cd86941bc38f8412f47c59def4f54c",
+      "status": 200,
+      "time": "2026-12-22T07:27:42+00:00",
+      "update-to": [],
+      "updated-by": [],
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1093%2Fccc%2Ftcac015%2Cdoi%3A10.1093%2Fccc%2Ftcac016%2Cdoi%3A10.1093%2Fhcr%2Fhqz008%2Cdoi%3A10.1093%2Fhcr%2Fhqz012%2Cdoi%3A10.1093%2Fhcr%2Fhqz013%2Cdoi%3A10.1093%2Fhcr%2Fhqz014%2Cdoi%3A10.1093%2Fhcr%2Fhqz021%2Cdoi%3A10.1111%2Fcccr.12089%2Cdoi%3A10.1111%2Fhcre.12103%2Cdoi%3A10.1111%2Fj.1468-2958.2010.01389.x&rows=10&select=DOI%2Cupdated-by%2Cupdate-to"
+    }
+  },
+  "discovery": [],
+  "med": {},
+  "meta": {
+    "first_utc": "2026-12-22T07:27:36+00:00",
+    "mode": "pairs",
+    "n_notices": 0,
+    "origin": "article_doi",
+    "query": "Candidate updates discovered from article DOIs",
+    "retrieved_utc": "2026-12-22T07:27:42+00:00",
+    "seed_count": 10
+  },
+  "pairs": [],
+  "requests": [
+    {
+      "hit_count": 0,
+      "page_records": 0,
+      "sha256": "d5d6c601ec2b381e9754f53f230f38bc1e42f6ab039c29a4f7e31335e864fb1b",
+      "status": 200,
+      "time": "2026-12-22T07:27:36+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28DOI%3A%2210.1093%2Fccc%2Ftcac015%22+OR+DOI%3A%2210.1093%2Fccc%2Ftcac016%22+OR+DOI%3A%2210.1093%2Fhcr%2Fhqz008%22+OR+DOI%3A%2210.1093%2Fhcr%2Fhqz012%22+OR+DOI%3A%2210.1093%2Fhcr%2Fhqz013%22+OR+DOI%3A%2210.1093%2Fhcr%2Fhqz014%22+OR+DOI%3A%2210.1093%2Fhcr%2Fhqz021%22+OR+DOI%3A%2210.1111%2Fcccr.12089%22+OR+DOI%3A%2210.1111%2Fhcre.12103%22+OR+DOI%3A%2210.1111%2Fj.1468-2958.2010.01389.x%22%29&resultType=core&format=json&pageSize=250&cursorMark=%2A"
+    }
+  ],
+  "schema": 1,
+  "seeds": [
+    {
+      "article_doi": "10.1093/ccc/tcac015",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1093/ccc/tcac016",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1093/hcr/hqz008",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1093/hcr/hqz012",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1093/hcr/hqz013",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1093/hcr/hqz014",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1093/hcr/hqz021",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1111/cccr.12089",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1111/hcre.12103",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    },
+    {
+      "article_doi": "10.1111/j.1468-2958.2010.01389.x",
+      "article_pmid": "",
+      "cr_usable": true,
+      "med_matches": 0,
+      "target_dois": [],
+      "target_pmids": [],
+      "unresolved_target_pmids": []
+    }
+  ]
+}
