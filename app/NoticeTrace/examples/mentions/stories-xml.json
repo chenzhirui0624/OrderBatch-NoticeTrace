@@ -1,0 +1,2588 @@
+{
+  "records": {
+    "10537960": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.2165/00019053-199915050-00001"
+      ]
+    },
+    "10599770": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1212/wnl.53.9.1992"
+      ]
+    },
+    "11339626": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1191/096032701676731093"
+      ]
+    },
+    "11445258": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/s0197-4580(01)00231-7"
+      ]
+    },
+    "11516376": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1098/rstb.2001.0888"
+      ]
+    },
+    "11694150": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jama.286.17.2099"
+      ]
+    },
+    "11701389": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/s1532-0456(01)00255-1"
+      ]
+    },
+    "11875246": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1353/bhm.2002.0022"
+      ]
+    },
+    "14568354": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/s0166-445x(03)00177-2"
+      ]
+    },
+    "15860589": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "ErratumIn_without_pmid": [
+        {
+          "doi_hints": []
+        }
+      ],
+      "doi": [
+        "10.1126/science.1114103"
+      ]
+    },
+    "16394300": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa052985"
+      ]
+    },
+    "16594799": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1037/0882-7974.21.1.140"
+      ]
+    },
+    "17038079": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/j.1532-5415.2006.00894.x"
+      ]
+    },
+    "17251974": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/nature05464"
+      ]
+    },
+    "18340380": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1172/JCI34241"
+      ]
+    },
+    "19161556": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "29315744"
+      ],
+      "doi": [
+        "10.1111/j.1348-0421.2008.00083.x"
+      ]
+    },
+    "19171835": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1212/01.wnl.0000341271.90478.8e"
+      ]
+    },
+    "19395695": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/aje/kwp067"
+      ]
+    },
+    "19502515": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1210/er.2009-0002"
+      ]
+    },
+    "19906416": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.bandl.2009.09.005"
+      ]
+    },
+    "19917053": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/j.1461-0248.2009.01400.x"
+      ]
+    },
+    "20668659": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1371/journal.pmed.1000316"
+      ]
+    },
+    "20765421": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmj.1.2613.187"
+      ]
+    },
+    "21074638": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.arr.2010.10.007"
+      ]
+    },
+    "21164283": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1097/PAS.0b013e3182036d05"
+      ]
+    },
+    "21464700": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1097/PAI.0b013e318205b059"
+      ]
+    },
+    "21778395": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.1206275"
+      ]
+    },
+    "22138051": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.mce.2011.05.048"
+      ]
+    },
+    "22308440": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.1119598109"
+      ]
+    },
+    "2236357": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1017/s0033291700016962"
+      ]
+    },
+    "22401258": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1103/PhysRevLett.108.078101"
+      ]
+    },
+    "22411736": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/dvdy.23770"
+      ]
+    },
+    "22491033": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/embor.2012.50"
+      ]
+    },
+    "22962585": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1371/journal.pone.0043542"
+      ]
+    },
+    "22996960": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/STROKEAHA.112.671453"
+      ]
+    },
+    "23243350": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.4103/0970-2113.102824"
+      ]
+    },
+    "23589887": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.1301365110"
+      ]
+    },
+    "23661762": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.1235294"
+      ]
+    },
+    "23719198": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1097/IOP.0b013e3182937527"
+      ]
+    },
+    "23840541": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1371/journal.pone.0066875"
+      ]
+    },
+    "24010145": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/501027a"
+      ]
+    },
+    "24843720": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/jdi.12087"
+      ]
+    },
+    "24913812": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1007/s12032-014-0048-y"
+      ]
+    },
+    "24966406": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1212/WNL.0000000000000616"
+      ]
+    },
+    "25103085": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.chemosphere.2014.07.009"
+      ]
+    },
+    "25338036": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1590/s0104-59702014000300010"
+      ]
+    },
+    "25745167": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.aaa3350"
+      ]
+    },
+    "26344749": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3390/vaccines2030624"
+      ]
+    },
+    "26455669": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.4088/JCP.14m09475"
+      ]
+    },
+    "26598653": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.1509433112"
+      ]
+    },
+    "26871628": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.cell.2015.12.040"
+      ]
+    },
+    "26874595": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jalz.2015.12.007"
+      ]
+    },
+    "26934393": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "40802446"
+      ],
+      "doi": [
+        "10.1210/jc.2015-4061"
+      ]
+    },
+    "27126045": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.aaf3621"
+      ]
+    },
+    "27493785": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1098/rsos.160313"
+      ]
+    },
+    "27782131": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/ncomms13304"
+      ]
+    },
+    "27843335": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.2147/IJGM.S114188"
+      ]
+    },
+    "27886747": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S2213-8587(16)30272-8"
+      ]
+    },
+    "27929018": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/nature20146"
+      ]
+    },
+    "28129565": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jpsychires.2017.01.002"
+      ]
+    },
+    "28148633": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1212/WNL.0000000000003657"
+      ]
+    },
+    "28220095": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3389/fpsyg.2017.00117"
+      ]
+    },
+    "28269777": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3233/JAD-161002"
+      ]
+    },
+    "28281574": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/srep44071"
+      ]
+    },
+    "28352662": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1172/jci.insight.91204"
+      ]
+    },
+    "28475026": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1099/ijsem.0.001706"
+      ]
+    },
+    "28808491": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.4103/atm.ATM_276_16"
+      ]
+    },
+    "28981654": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/humupd/dmx022"
+      ]
+    },
+    "28983261": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3389/fpsyt.2017.00176"
+      ]
+    },
+    "29030624": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-017-13282-7"
+      ]
+    },
+    "29179576": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "30929503"
+      ],
+      "doi": [
+        "10.1176/appi.ajp.2017.17020223"
+      ]
+    },
+    "29269933": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-017-18364-0"
+      ]
+    },
+    "29315744": {
+      "ErratumFor": [
+        "19161556"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/1348-0421.12568"
+      ]
+    },
+    "29342393": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa1708618"
+      ]
+    },
+    "29483247": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.1720554115"
+      ]
+    },
+    "29615983": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3389/fmicb.2018.00310"
+      ]
+    },
+    "29866584": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S2215-0366(18)30221-9"
+      ]
+    },
+    "30024795": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.2105/AJPH.2018.304514"
+      ]
+    },
+    "30109720": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/jan.13818"
+      ]
+    },
+    "30127539": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41559-018-0644-x"
+      ]
+    },
+    "30180880": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1186/s40359-018-0257-9"
+      ]
+    },
+    "30195482": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jalz.2018.07.216"
+      ]
+    },
+    "30205746": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa1806382"
+      ]
+    },
+    "30221597": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa1805819"
+      ]
+    },
+    "30423539": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.envpol.2018.10.116"
+      ]
+    },
+    "30446538": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1242/jeb.174862"
+      ]
+    },
+    "30497965": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34800420"
+      ],
+      "doi": [
+        "10.1016/S1474-4422(18)30415-0"
+      ]
+    },
+    "30758486": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "30865235"
+      ],
+      "doi": [
+        "10.1001/jamapsychiatry.2018.4500"
+      ]
+    },
+    "30865235": {
+      "ErratumFor": [
+        "30758486"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamapsychiatry.2019.0464"
+      ]
+    },
+    "30875095": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/nyas.14016"
+      ]
+    },
+    "30888711": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/ecy.2651"
+      ]
+    },
+    "30902669": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S2215-0366(19)30048-3"
+      ]
+    },
+    "30929503": {
+      "ErratumFor": [
+        "29179576"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1176/appi.ajp.2019.1764correction2"
+      ]
+    },
+    "30955503": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1186/s40168-019-0666-x"
+      ]
+    },
+    "31002578": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "31461635"
+      ],
+      "doi": [
+        "10.1200/JCO.18.01568"
+      ]
+    },
+    "31071074": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.15585/mmwr.mm6818e1"
+      ]
+    },
+    "31075187": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa1901981"
+      ]
+    },
+    "31119452": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1007/s00415-019-09363-4"
+      ]
+    },
+    "31130820": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/faf.12368"
+      ]
+    },
+    "31183524": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1007/s00345-019-02837-0"
+      ]
+    },
+    "31289321": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-019-46303-8"
+      ]
+    },
+    "31341059": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/scitranslmed.aaw1736"
+      ]
+    },
+    "31392715": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/bjd.18349"
+      ]
+    },
+    "31402165": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.ygyno.2019.08.004"
+      ]
+    },
+    "31425171": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1097/HCO.0000000000000674"
+      ]
+    },
+    "31461635": {
+      "ErratumFor": [
+        "31002578"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1200/JCO.19.01365"
+      ]
+    },
+    "31575872": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-019-12176-8"
+      ]
+    },
+    "31832196": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/conphys/coz100"
+      ]
+    },
+    "31932426": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.1910837117"
+      ]
+    },
+    "31932659": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41391-020-0204-8"
+      ]
+    },
+    "32027076": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/brv.12582"
+      ]
+    },
+    "32109012": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMp2003762"
+      ]
+    },
+    "32133393": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/sciadv.aax1420"
+      ]
+    },
+    "32144246": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-020-14857-1"
+      ]
+    },
+    "32243779": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S0140-6736(20)30756-X"
+      ]
+    },
+    "32247602": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.ygyno.2020.03.024"
+      ]
+    },
+    "32251768": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.antiviral.2020.104787"
+      ]
+    },
+    "32355280": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-020-64094-1"
+      ]
+    },
+    "32396561": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1371/journal.pone.0232746"
+      ]
+    },
+    "32410124": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1007/s11606-020-05880-5"
+      ]
+    },
+    "32572385": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41893-020-0488-7"
+      ]
+    },
+    "32641500": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2012176117"
+      ]
+    },
+    "32703868": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abc3189"
+      ]
+    },
+    "32703990": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "33033348"
+      ],
+      "doi": [
+        "10.1038/s41598-020-69258-7"
+      ]
+    },
+    "32732325": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1183/13993003.02144-2020"
+      ]
+    },
+    "32788164": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmjebm-2020-111492"
+      ]
+    },
+    "32883884": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abe2803"
+      ]
+    },
+    "32944569": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3389/feart.2020.00326"
+      ]
+    },
+    "32958636": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2004516117"
+      ]
+    },
+    "33028530": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/sciadv.abc6434"
+      ]
+    },
+    "33033348": {
+      "ErratumFor": [
+        "32703990"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-020-74313-4"
+      ]
+    },
+    "33044483": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jama.2020.19545"
+      ]
+    },
+    "33044486": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamapediatrics.2020.3231"
+      ]
+    },
+    "33172721": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.eururo.2020.10.019"
+      ]
+    },
+    "33192691": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3389/fpsyt.2020.567887"
+      ]
+    },
+    "33230328": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34992257"
+      ],
+      "doi": [
+        "10.1038/s41593-020-00742-z"
+      ]
+    },
+    "33238155": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.cub.2020.10.081"
+      ]
+    },
+    "33251499": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.eclinm.2020.100639"
+      ]
+    },
+    "33257418": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmjgh-2020-003627"
+      ]
+    },
+    "33293339": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abe9728"
+      ]
+    },
+    "33301246": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa2034577"
+      ]
+    },
+    "33306257": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/brv.12672"
+      ]
+    },
+    "33323376": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmj.m4750"
+      ]
+    },
+    "33328621": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/d41586-020-03564-y"
+      ]
+    },
+    "33380279": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1089/end.2020.1093"
+      ]
+    },
+    "33388478": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jaip.2020.12.047"
+      ]
+    },
+    "33408181": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abf4063"
+      ]
+    },
+    "33443147": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2012626118"
+      ]
+    },
+    "33444123": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1152/japplphysiol.00840.2020"
+      ]
+    },
+    "33461022": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.schres.2020.11.059"
+      ]
+    },
+    "33464286": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamapediatrics.2020.5494"
+      ]
+    },
+    "33507935": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1371/journal.pbio.3001068"
+      ]
+    },
+    "33515491": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S0140-6736(21)00183-5"
+      ]
+    },
+    "33539330": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.15585/mmwr.mm7005a1"
+      ]
+    },
+    "33540203": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jenvman.2021.112031"
+      ]
+    },
+    "33542110": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.aba4658"
+      ]
+    },
+    "33545090": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34237260"
+      ],
+      "doi": [
+        "10.1016/S1473-3099(20)30985-3"
+      ]
+    },
+    "33547053": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmj.n359"
+      ]
+    },
+    "33558417": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2017548118"
+      ]
+    },
+    "33574211": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abf1876"
+      ]
+    },
+    "33591062": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1097/HCR.0000000000000585"
+      ]
+    },
+    "33597517": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-21343-9"
+      ]
+    },
+    "33600768": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.cub.2021.01.070"
+      ]
+    },
+    "33602806": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2004370118"
+      ]
+    },
+    "33603008": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "33854139"
+      ],
+      "doi": [
+        "10.1038/s41598-021-83040-3"
+      ]
+    },
+    "33627806": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/d41586-021-00470-9"
+      ]
+    },
+    "33630259": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1007/s11356-021-13001-w"
+      ]
+    },
+    "33637702": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "33727545"
+      ],
+      "doi": [
+        "10.1038/s41467-020-19607-x"
+      ]
+    },
+    "33653144": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1098/rspb.2020.2754"
+      ]
+    },
+    "33654094": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-21326-w"
+      ]
+    },
+    "33658326": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abg3055"
+      ]
+    },
+    "33664018": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmj.n631"
+      ]
+    },
+    "33664218": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.12659/AJCR.928122"
+      ]
+    },
+    "33664494": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41591-021-01294-w"
+      ]
+    },
+    "33667373": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.cub.2021.02.010"
+      ]
+    },
+    "33667916": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.aquatox.2021.105793"
+      ]
+    },
+    "33674309": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/sciadv.abe2412"
+      ]
+    },
+    "33674494": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abd3010"
+      ]
+    },
+    "33676614": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S0140-6736(21)00528-6"
+      ]
+    },
+    "33686134": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-021-84342-2"
+      ]
+    },
+    "33687142": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/alz.12315"
+      ]
+    },
+    "33687801": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/smi.3038"
+      ]
+    },
+    "33687932": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bcr-2020-237294"
+      ]
+    },
+    "33689716": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.cub.2021.01.014"
+      ]
+    },
+    "33704422": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "35170734"
+      ],
+      "doi": [
+        "10.1093/cid/ciab230"
+      ]
+    },
+    "33707240": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abc9531"
+      ]
+    },
+    "33710287": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamanetworkopen.2021.3223"
+      ]
+    },
+    "33715097": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1007/s13280-021-01544-8"
+      ]
+    },
+    "33715433": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1098/rspb.2021.0267"
+      ]
+    },
+    "33720292": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jama.2021.4385"
+      ]
+    },
+    "33723012": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2021442118"
+      ]
+    },
+    "33723013": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2023008118"
+      ]
+    },
+    "33725430": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMc2035906"
+      ]
+    },
+    "33725432": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa2102214"
+      ]
+    },
+    "33727350": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1128/mBio.00360-21"
+      ]
+    },
+    "33727354": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1128/mBio.03181-20"
+      ]
+    },
+    "33727545": {
+      "ErratumFor": [
+        "33637702"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-22067-6"
+      ]
+    },
+    "33728432": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/humrep/deaa378"
+      ]
+    },
+    "33728926": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/STROKEAHA.121.034301"
+      ]
+    },
+    "33728999": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34694915"
+      ],
+      "doi": [
+        "10.1089/thy.2020.0944"
+      ]
+    },
+    "33730991": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1080/15504263.2021.1891360"
+      ]
+    },
+    "33731437": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/scitranslmed.abb7225"
+      ]
+    },
+    "33731930": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "33833440"
+      ],
+      "doi": [
+        "10.1038/s41586-021-03371-z"
+      ]
+    },
+    "33734404": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/neuros/nyab111"
+      ]
+    },
+    "33734416": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "33861333"
+      ],
+      "doi": [
+        "10.1001/jamanetworkopen.2021.1955"
+      ]
+    },
+    "33738469": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/aje/kwab076"
+      ]
+    },
+    "33741949": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-21980-0"
+      ]
+    },
+    "33750188": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.7326/M20-7381"
+      ]
+    },
+    "33755164": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamanetworkopen.2021.5344"
+      ]
+    },
+    "33755344": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/acn3.51350"
+      ]
+    },
+    "33757972": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bjsports-2020-103274"
+      ]
+    },
+    "33758245": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-021-84846-x"
+      ]
+    },
+    "33758256": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-021-85801-6"
+      ]
+    },
+    "33758927": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/eurjpc/zwaa141"
+      ]
+    },
+    "33761207": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa2019380"
+      ]
+    },
+    "33762262": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmj.n532"
+      ]
+    },
+    "33762421": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1212/WNL.0000000000011822"
+      ]
+    },
+    "33764964": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "33793466"
+      ],
+      "doi": [
+        "10.15585/mmwr.mm7012a2"
+      ]
+    },
+    "33766258": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jacc.2021.01.047"
+      ]
+    },
+    "33766266": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jacc.2021.01.049"
+      ]
+    },
+    "33766997": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1212/WNL.0000000000011885"
+      ]
+    },
+    "33767178": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-22132-0"
+      ]
+    },
+    "33768222": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/cid/ciab263"
+      ]
+    },
+    "33768230": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/eurheartj/ehab029"
+      ]
+    },
+    "33769771": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1097/CCM.0000000000005014"
+      ]
+    },
+    "33770502": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34171320"
+      ],
+      "doi": [
+        "10.1016/j.cell.2021.02.014"
+      ]
+    },
+    "33775108": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/CIRCULATIONAHA.120.050418"
+      ]
+    },
+    "33775116": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/HYPERTENSIONAHA.120.16535"
+      ]
+    },
+    "33775633": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.amjcard.2021.03.031"
+      ]
+    },
+    "33775692": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.ajog.2021.03.023"
+      ]
+    },
+    "33779213": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/CIR.0000000000000961"
+      ]
+    },
+    "33780974": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/eurheartj/ehab139"
+      ]
+    },
+    "33782046": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bjsports-2020-103640"
+      ]
+    },
+    "33782474": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-021-86445-2"
+      ]
+    },
+    "33782518": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-021-86617-0"
+      ]
+    },
+    "33782619": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41591-021-01316-7"
+      ]
+    },
+    "33787826": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamasurg.2021.0254"
+      ]
+    },
+    "33787869": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/ajcn/nqaa448"
+      ]
+    },
+    "33787910": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamanetworkopen.2021.3789"
+      ]
+    },
+    "33790445": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41586-021-03289-6"
+      ]
+    },
+    "33790880": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3389/fmicb.2021.639396"
+      ]
+    },
+    "33793460": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.15585/mmwr.mm7013e3"
+      ]
+    },
+    "33793466": {
+      "ErratumFor": [
+        "33764964"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.15585/mmwr.mm7013a6"
+      ]
+    },
+    "33795115": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jchf.2021.02.004"
+      ]
+    },
+    "33795451": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abf1969"
+      ]
+    },
+    "33795670": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-22306-w"
+      ]
+    },
+    "33795811": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-021-86805-y"
+      ]
+    },
+    "33797550": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jama.2021.5199"
+      ]
+    },
+    "33797557": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jama.2021.5120"
+      ]
+    },
+    "33811041": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/gutjnl-2020-322670"
+      ]
+    },
+    "33813836": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/CIRCULATIONAHA.120.052386"
+      ]
+    },
+    "33814444": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3233/JAD-201565"
+      ]
+    },
+    "33818619": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamanetworkopen.2021.4157"
+      ]
+    },
+    "33819101": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1377/hlthaff.2020.01251"
+      ]
+    },
+    "33819504": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jep.2021.114039"
+      ]
+    },
+    "33821078": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/mam.12245"
+      ]
+    },
+    "33821254": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/mco2.60"
+      ]
+    },
+    "33822494": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "35108484"
+      ],
+      "doi": [
+        "10.1056/NEJMc2103916"
+      ]
+    },
+    "33822740": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34544885"
+      ],
+      "doi": [
+        "10.1073/pnas.2002324118"
+      ]
+    },
+    "33824310": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34016975"
+      ],
+      "doi": [
+        "10.1038/s41467-021-22265-2"
+      ]
+    },
+    "33824331": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-22256-3"
+      ]
+    },
+    "33824345": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-22336-4"
+      ]
+    },
+    "33826395": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.2105/AJPH.2020.306137"
+      ]
+    },
+    "33828303": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41586-021-03418-1"
+      ]
+    },
+    "33828315": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41586-021-03191-1"
+      ]
+    },
+    "33831010": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1371/journal.pone.0249097"
+      ]
+    },
+    "33831349": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.neuron.2021.03.024"
+      ]
+    },
+    "33831947": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/eurheartj/ehab105"
+      ]
+    },
+    "33831954": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/eurheartj/ehab087"
+      ]
+    },
+    "33832929": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmj.n931"
+      ]
+    },
+    "33832976": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/lupus-2020-000446"
+      ]
+    },
+    "33833440": {
+      "ErratumFor": [
+        "33731930"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41586-021-03496-1"
+      ]
+    },
+    "33838734": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S2542-5196(21)00026-7"
+      ]
+    },
+    "33841311": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.3389/fneur.2021.645706"
+      ]
+    },
+    "33843983": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/brain/awab032"
+      ]
+    },
+    "33846251": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2020719118"
+      ]
+    },
+    "33847747": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamanetworkopen.2021.5723"
+      ]
+    },
+    "33852780": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa2032994"
+      ]
+    },
+    "33852911": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.cell.2021.03.055"
+      ]
+    },
+    "33853850": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1158/1055-9965.EPI-20-1456"
+      ]
+    },
+    "33854139": {
+      "ErratumFor": [
+        "33603008"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41598-021-87640-x"
+      ]
+    },
+    "33855861": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/CIRCULATIONAHA.120.051683"
+      ]
+    },
+    "33857129": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1371/journal.pgen.1009465"
+      ]
+    },
+    "33858945": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/sciimmunol.abi6950"
+      ]
+    },
+    "33859033": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.abc8300"
+      ]
+    },
+    "33859187": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-22509-1"
+      ]
+    },
+    "33861333": {
+      "ErratumFor": [
+        "33734416"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamanetworkopen.2021.9962"
+      ]
+    },
+    "33865501": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S2213-8587(21)00056-5"
+      ]
+    },
+    "33865504": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S2213-2600(21)00158-2"
+      ]
+    },
+    "33865505": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S2213-2600(21)00187-9"
+      ]
+    },
+    "33866033": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.jaip.2021.03.053"
+      ]
+    },
+    "33869725": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/dad2.12172"
+      ]
+    },
+    "33871541": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamapediatrics.2021.0385"
+      ]
+    },
+    "33871547": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamapediatrics.2021.0376"
+      ]
+    },
+    "33871555": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamapediatrics.2021.0382"
+      ]
+    },
+    "33875787": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41388-021-01782-w"
+      ]
+    },
+    "33876379": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1007/s11606-021-06732-6"
+      ]
+    },
+    "33877274": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jama.2021.3414"
+      ]
+    },
+    "33877286": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jama.2021.3399"
+      ]
+    },
+    "33878889": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/CIRCRESAHA.120.318380"
+      ]
+    },
+    "33880759": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1111/jgs.17149"
+      ]
+    },
+    "33880885": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/art.41763"
+      ]
+    },
+    "33881929": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1097/JU.0000000000001703"
+      ]
+    },
+    "33882219": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa2105000"
+      ]
+    },
+    "33885715": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamainternmed.2021.2114"
+      ]
+    },
+    "33885740": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34779828"
+      ],
+      "doi": [
+        "10.1001/jamapediatrics.2021.1050"
+      ]
+    },
+    "33890334": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/hec.4282"
+      ]
+    },
+    "33890475": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/JAHA.120.019672"
+      ]
+    },
+    "33891447": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1103/PhysRevLett.126.141801"
+      ]
+    },
+    "33894641": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.neurobiolaging.2021.03.007"
+      ]
+    },
+    "33896190": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/HCG.0000000000000082"
+      ]
+    },
+    "33900360": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "34028506"
+      ],
+      "doi": [
+        "10.1001/jamaneurol.2021.0659"
+      ]
+    },
+    "33908056": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1002/ab.21965"
+      ]
+    },
+    "33911269": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41586-021-03436-z"
+      ]
+    },
+    "33914720": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.15585/mmwr.mm7017e2"
+      ]
+    },
+    "33914721": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.15585/mmwr.mm7017e1"
+      ]
+    },
+    "33969332": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.medj.2021.04.016"
+      ]
+    },
+    "33997665": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.isci.2021.102223"
+      ]
+    },
+    "33997675": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.isci.2021.102385"
+      ]
+    },
+    "34013113": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.ekir.2021.02.005"
+      ]
+    },
+    "34016975": {
+      "ErratumFor": [
+        "33824310"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41467-021-23538-6"
+      ]
+    },
+    "34023029": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.kint.2021.02.027"
+      ]
+    },
+    "34028506": {
+      "ErratumFor": [
+        "33900360"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamaneurol.2021.1617"
+      ]
+    },
+    "34029337": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1371/journal.pmed.1003648"
+      ]
+    },
+    "34043553": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/scirobotics.abf1571"
+      ]
+    },
+    "34043958": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S2352-4642(21)00138-3"
+      ]
+    },
+    "34079902": {
+      "ErratumFor": [],
+      "ErratumIn": [
+        "42799159"
+      ],
+      "doi": [
+        "10.1021/acscentsci.1c00070"
+      ]
+    },
+    "34113106": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.2147/NDT.S312011"
+      ]
+    },
+    "34161702": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMc2107717"
+      ]
+    },
+    "34171320": {
+      "ErratumFor": [
+        "33770502"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.cell.2021.06.010"
+      ]
+    },
+    "34237260": {
+      "ErratumFor": [
+        "33545090"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S1473-3099(21)00398-4"
+      ]
+    },
+    "34303115": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/j.genhosppsych.2021.07.003"
+      ]
+    },
+    "34308120": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1136/bmjnph-2021-000228"
+      ]
+    },
+    "34347950": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMoa2109682"
+      ]
+    },
+    "34544885": {
+      "ErratumFor": [
+        "33822740"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1073/pnas.2115409118"
+      ]
+    },
+    "34694915": {
+      "ErratumFor": [
+        "33728999"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1089/thy.2020.0944.correx"
+      ]
+    },
+    "34779828": {
+      "ErratumFor": [
+        "33885740"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1001/jamapediatrics.2021.4953"
+      ]
+    },
+    "34800420": {
+      "ErratumFor": [
+        "30497965"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/S1474-4422(21)00383-5"
+      ]
+    },
+    "34992257": {
+      "ErratumFor": [
+        "33230328"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1038/s41593-021-01004-2"
+      ]
+    },
+    "35108484": {
+      "ErratumFor": [
+        "33822494"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1056/NEJMx220001"
+      ]
+    },
+    "35170734": {
+      "ErratumFor": [
+        "33704422"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1093/cid/ciab1049"
+      ]
+    },
+    "37145657": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1097/UPJ.0000000000000215"
+      ]
+    },
+    "3901279": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/0277-9536(85)90042-5"
+      ]
+    },
+    "40802446": {
+      "ErratumFor": [
+        "26934393"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1210/clinem/dgaf445"
+      ]
+    },
+    "42799159": {
+      "ErratumFor": [
+        "34079902"
+      ],
+      "ErratumIn": [],
+      "doi": [
+        "10.1021/acscentsci.6c01291"
+      ]
+    },
+    "6078151": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1161/01.res.21.6.919"
+      ]
+    },
+    "8612832": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1016/s0015-0282(16)58284-3"
+      ]
+    },
+    "8688069": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1126/science.273.5277.924"
+      ]
+    },
+    "9464208": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "ErratumIn_without_pmid": [
+        {
+          "doi_hints": []
+        }
+      ],
+      "doi": [
+        "10.1176/ajp.155.2.264"
+      ]
+    },
+    "9924010": {
+      "ErratumFor": [],
+      "ErratumIn": [],
+      "doi": [
+        "10.1289/ehp.99107141"
+      ]
+    }
+  },
+  "requests": [
+    {
+      "n_records": 75,
+      "retrieved_utc": "2026-12-22T13:27:42+00:00",
+      "sha256": "c5d0303cf880ff870e7bd3eb60e83ea21718c159e755c8a29b86c15f26cb78c7",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=10537960%2C10599770%2C11339626%2C11445258%2C11516376%2C11694150%2C11701389%2C11875246%2C14568354%2C15860589%2C16394300%2C16594799%2C17038079%2C17251974%2C18340380%2C19161556%2C19171835%2C19395695%2C19502515%2C19906416%2C19917053%2C20668659%2C20765421%2C21074638%2C21164283%2C21464700%2C21778395%2C22138051%2C22308440%2C2236357%2C22401258%2C22411736%2C22491033%2C22962585%2C22996960%2C23243350%2C23589887%2C23661762%2C23719198%2C23840541%2C24010145%2C24843720%2C24913812%2C24966406%2C25103085%2C25338036%2C25745167%2C26344749%2C26455669%2C26598653%2C26871628%2C26874595%2C26934393%2C27126045%2C27493785%2C27782131%2C27843335%2C27886747%2C27929018%2C28129565%2C28148633%2C28220095%2C28269777%2C28281574%2C28352662%2C28475026%2C28808491%2C28981654%2C28983261%2C29030624%2C29179576%2C29269933%2C29315744%2C29342393%2C29483247&tool=NoticeTrace"
+    },
+    {
+      "n_records": 75,
+      "retrieved_utc": "2026-12-22T13:27:51+00:00",
+      "sha256": "51198d3d8e2bcfc8bb9262c046b0195af8ae281b32ddfadbf7ae70c4e2e81a4e",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=29615983%2C29866584%2C30024795%2C30109720%2C30127539%2C30180880%2C30195482%2C30205746%2C30221597%2C30423539%2C30446538%2C30497965%2C30758486%2C30865235%2C30875095%2C30888711%2C30902669%2C30929503%2C30955503%2C31002578%2C31071074%2C31075187%2C31119452%2C31130820%2C31183524%2C31289321%2C31341059%2C31392715%2C31402165%2C31425171%2C31461635%2C31575872%2C31832196%2C31932426%2C31932659%2C32027076%2C32109012%2C32133393%2C32144246%2C32243779%2C32247602%2C32251768%2C32355280%2C32396561%2C32410124%2C32572385%2C32641500%2C32703868%2C32703990%2C32732325%2C32788164%2C32883884%2C32944569%2C32958636%2C33028530%2C33033348%2C33044483%2C33044486%2C33172721%2C33192691%2C33230328%2C33238155%2C33251499%2C33257418%2C33293339%2C33301246%2C33306257%2C33323376%2C33328621%2C33380279%2C33388478%2C33408181%2C33443147%2C33444123%2C33461022&tool=NoticeTrace"
+    },
+    {
+      "n_records": 75,
+      "retrieved_utc": "2026-12-22T13:28:11+00:00",
+      "sha256": "1288bbcdcf3da9207330431d50850c16e13cd583ddb66fb5f45460156045a9b8",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=33464286%2C33507935%2C33515491%2C33539330%2C33540203%2C33542110%2C33545090%2C33547053%2C33558417%2C33574211%2C33591062%2C33597517%2C33600768%2C33602806%2C33603008%2C33627806%2C33630259%2C33637702%2C33653144%2C33654094%2C33658326%2C33664018%2C33664218%2C33664494%2C33667373%2C33667916%2C33674309%2C33674494%2C33676614%2C33686134%2C33687142%2C33687801%2C33687932%2C33689716%2C33704422%2C33707240%2C33710287%2C33715097%2C33715433%2C33720292%2C33723012%2C33723013%2C33725430%2C33725432%2C33727350%2C33727354%2C33727545%2C33728432%2C33728926%2C33728999%2C33730991%2C33731437%2C33731930%2C33734404%2C33734416%2C33738469%2C33741949%2C33750188%2C33755164%2C33755344%2C33757972%2C33758245%2C33758256%2C33758927%2C33761207%2C33762262%2C33762421%2C33764964%2C33766258%2C33766266%2C33766997%2C33767178%2C33768222%2C33768230%2C33769771&tool=NoticeTrace"
+    },
+    {
+      "n_records": 75,
+      "retrieved_utc": "2026-12-22T13:28:17+00:00",
+      "sha256": "734ade3a4b29e3497d8e864dd735fef3d4267913281cc96ef0236b07d53f4642",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=33770502%2C33775108%2C33775116%2C33775633%2C33775692%2C33779213%2C33780974%2C33782046%2C33782474%2C33782518%2C33782619%2C33787826%2C33787869%2C33787910%2C33790445%2C33790880%2C33793460%2C33793466%2C33795115%2C33795451%2C33795670%2C33795811%2C33797550%2C33797557%2C33811041%2C33813836%2C33814444%2C33818619%2C33819101%2C33819504%2C33821078%2C33821254%2C33822494%2C33822740%2C33824310%2C33824331%2C33824345%2C33826395%2C33828303%2C33828315%2C33831010%2C33831349%2C33831947%2C33831954%2C33832929%2C33832976%2C33833440%2C33838734%2C33841311%2C33843983%2C33846251%2C33847747%2C33852780%2C33852911%2C33853850%2C33854139%2C33855861%2C33857129%2C33858945%2C33859033%2C33859187%2C33861333%2C33865501%2C33865504%2C33865505%2C33866033%2C33869725%2C33871541%2C33871547%2C33871555%2C33875787%2C33876379%2C33877274%2C33877286%2C33878889&tool=NoticeTrace"
+    },
+    {
+      "n_records": 50,
+      "retrieved_utc": "2026-12-22T13:28:21+00:00",
+      "sha256": "54d2abc373137346303eaa0836692147b848d43d848fd90a27c612bb02610c6e",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=33880759%2C33880885%2C33881929%2C33882219%2C33885715%2C33885740%2C33890334%2C33890475%2C33891447%2C33894641%2C33896190%2C33900360%2C33908056%2C33911269%2C33914720%2C33914721%2C33969332%2C33997665%2C33997675%2C34013113%2C34016975%2C34023029%2C34028506%2C34029337%2C34043553%2C34043958%2C34079902%2C34113106%2C34161702%2C34171320%2C34237260%2C34303115%2C34308120%2C34347950%2C34544885%2C34694915%2C34779828%2C34800420%2C34992257%2C35108484%2C35170734%2C37145657%2C3901279%2C40802446%2C42799159%2C6078151%2C8612832%2C8688069%2C9464208%2C9924010&tool=NoticeTrace"
+    }
+  ]
+}
