@@ -1,0 +1,92 @@
+{
+  "G017article": {
+    "final": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11655663/fullTextXML",
+    "mime": "application/xml",
+    "sha256": "60254115ab9f6d948961ab954418964772559facda2f45c4e06bd0f9d19aa4ba",
+    "size": 103981,
+    "status": 200,
+    "time": "2026-12-22T11:20:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11655663/fullTextXML"
+  },
+  "G017change": {
+    "final": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12141557.1/41597_2025_5244_Figb_HTML.jpg",
+    "mime": "binary/octet-stream",
+    "sha256": "39acabd6e8b4cc252e2eff36eaf8a7de9092c0c8c6143c3647e3aae261112104",
+    "size": 58881,
+    "status": 200,
+    "time": "2026-12-22T11:20:47+00:00",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12141557.1/41597_2025_5244_Figb_HTML.jpg"
+  },
+  "G017news": {
+    "final": "https://b3303905.assetcdn.net/2.0/3303905/wp-content/uploads/2025/02/phylogenetic-distribution-res.jpg?lossy=2&strip=1&avif=1",
+    "mime": "image/jpeg",
+    "sha256": "7885ab3255da6b4d51cdd92729d3cf06ec568a5801412dea8867facdb7b2d820",
+    "size": 45803,
+    "status": 200,
+    "time": "2026-12-22T11:20:36+00:00",
+    "url": "https://b3303905.assetcdn.net/2.0/3303905/wp-content/uploads/2025/02/phylogenetic-distribution-res.jpg?lossy=2&strip=1&avif=1"
+  },
+  "G017notice": {
+    "final": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12141557/fullTextXML",
+    "mime": "application/xml",
+    "sha256": "f53795c85773fe963009959f48ea8835477a9bbe6638bc820ad06e0ac1025d6f",
+    "size": 29386,
+    "status": 200,
+    "time": "2026-12-22T10:34:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12141557/fullTextXML"
+  },
+  "G017now": {
+    "final": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11655663.1/41597_2024_4254_Fig2_HTML.jpg",
+    "mime": "binary/octet-stream",
+    "sha256": "52237ed97cbf18cdc177e9bed3a035402dd182fc6864c8a3e9f436256b25004d",
+    "size": 56795,
+    "status": 200,
+    "time": "2026-12-22T11:20:45+00:00",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11655663.1/41597_2024_4254_Fig2_HTML.jpg"
+  },
+  "G117article": {
+    "final": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12398571/fullTextXML",
+    "mime": "application/xml",
+    "sha256": "09898144d46fb77db1c251e3bf2aaded288a9d4de18af22b68d25260992d3493",
+    "size": 152845,
+    "status": 200,
+    "time": "2026-12-22T11:20:57+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12398571/fullTextXML"
+  },
+  "G117data": {
+    "final": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12398571.1/41467_2025_63093_MOESM4_ESM.zip",
+    "mime": "binary/octet-stream",
+    "sha256": "301a08b54d82d6a831e96e8639b5dfce2bd41a4b8e4f2863b7cd2b510965c3d9",
+    "size": 62320507,
+    "status": 200,
+    "time": "2026-12-22T11:21:50+00:00",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12398571.1/41467_2025_63093_MOESM4_ESM.zip"
+  },
+  "G117news": {
+    "final": "https://b3303905.assetcdn.net/2.0/3303905/wp-content/uploads/2025/09/maps-local-drivers-insect-occ-changes-res.jpg?lossy=2&strip=1&avif=1",
+    "mime": "image/jpeg",
+    "sha256": "03db73beed46d780e344430c0209fb40d34835f9efd615c630ad8cb9a4e76479",
+    "size": 77569,
+    "status": 200,
+    "time": "2026-12-22T11:20:50+00:00",
+    "url": "https://b3303905.assetcdn.net/2.0/3303905/wp-content/uploads/2025/09/maps-local-drivers-insect-occ-changes-res.jpg?lossy=2&strip=1&avif=1"
+  },
+  "G117notice": {
+    "final": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12488915/fullTextXML",
+    "mime": "application/xml",
+    "sha256": "a9ea4234e98806d81d07d46aedf1a81d9995c2283bb0f472fe0441ba9ffdb7f6",
+    "size": 8309,
+    "status": 200,
+    "time": "2026-12-22T10:35:03+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12488915/fullTextXML"
+  },
+  "G117now": {
+    "final": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12398571.1/41467_2025_63093_Fig5_HTML.jpg",
+    "mime": "binary/octet-stream",
+    "sha256": "219f25671a885e613bcffff2f5aea6f6b9fabcf87c1373697abf646b540f6ec8",
+    "size": 233723,
+    "status": 200,
+    "time": "2026-12-22T11:20:59+00:00",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12398571.1/41467_2025_63093_Fig5_HTML.jpg"
+  }
+}
